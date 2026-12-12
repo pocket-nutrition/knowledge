@@ -4,7 +4,7 @@ name_fr: laitue
 food_group: vegetable
 states:
   raw:
-    portion_g: 8.0
+    portion_g: 80.0
     density_g_ml: 1.013
 can_eat_raw: true
 can_eat_cooked: true

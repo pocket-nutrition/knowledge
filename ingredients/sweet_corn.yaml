@@ -4,7 +4,7 @@ name_fr: maïs doux
 food_group: vegetable
 states:
   raw:
-    portion_g: 28.0
+    portion_g: 80.0
     density_g_ml: 1.086
 can_eat_raw: true
 can_eat_cooked: true

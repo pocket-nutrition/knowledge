@@ -7,5 +7,5 @@ name_fr: asperge
 states:
   raw:
     density_g_ml: 1.018
-    portion_g: 16
+    portion_g: 80
 typical_state: raw

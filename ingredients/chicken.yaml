@@ -5,8 +5,8 @@ serving_mode: weight
 food_group: meat
 states:
   cooked:
-    portion_g: 32.0
-    density_g_ml: 1.927
+    portion_g: 85.0
+    density_g_ml: 1.05
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted
