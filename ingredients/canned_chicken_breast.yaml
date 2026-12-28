@@ -1,6 +1,9 @@
 id: canned_chicken_breast
-name_en: canned chicken breast
-name_fr: blanc de poulet en conserve
+names:
+  en:
+    name: canned chicken breast
+  fr:
+    name: blanc de poulet en conserve
 serving_mode: weight
 food_group: meat
 states:

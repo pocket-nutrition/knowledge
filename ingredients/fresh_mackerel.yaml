@@ -1,8 +1,12 @@
 id: fresh_mackerel
-name_en: fresh mackerel
-name_fr: maquereau frais
+names:
+  en:
+    name: fresh mackerel
+  fr:
+    name: maquereau frais
 serving_mode: weight
 food_group: fish
+variant_of: mackerel
 states:
   cooked: {}
   raw:

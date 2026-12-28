@@ -1,8 +1,14 @@
 id: sweetened_condensed_milk
-name_en: sweetened condensed milk
-name_fr: lait concentré sucré
+names:
+  en:
+    name: sweetened condensed milk
+    aliases:
+    - condensed milk
+  fr:
+    name: lait concentré sucré
 serving_mode: measure
 food_group: dairy
+foodex2: A02PG
 states:
   raw:
     portion_g: 30.0

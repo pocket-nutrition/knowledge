@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32739'
+label: CIDER, PEAR CIDER, ALCOHOL-FREE, 0.02% VOLUME, RAINBOW
+meta:
+  foodex2: A03ND
+  name_original: SIIDERIJUOMA, PEAR, ALKOHOLITON SIIDERI, 0,02 TIL% ALKOHOLIA, RAINBOW
+canonical_ingredient_id: cider
+confidence: 0.8
+match_method: foodex2

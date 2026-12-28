@@ -1,8 +1,16 @@
 id: saint_felicien
-name_en: Saint-Félicien
-name_fr: Saint-Félicien
+names:
+  en:
+    name: Saint-Félicien
+    aliases:
+    - Saint-Félicien cheese
+  fr:
+    name: Saint-Félicien
+    aliases:
+    - fromage Saint-Félicien
 serving_mode: weight
 food_group: dairy
+foodex2: A02RT
 states:
   processed:
     portion_g: 30.0
@@ -11,8 +19,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- Saint-Félicien cheese
-aliases_fr:
-- fromage Saint-Félicien
 display_unit: g

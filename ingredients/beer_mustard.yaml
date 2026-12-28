@@ -1,6 +1,9 @@
 id: beer_mustard
-name_en: beer mustard
-name_fr: moutarde à la bière
+names:
+  en:
+    name: beer mustard
+  fr:
+    name: moutarde à la bière
 serving_mode: measure
 food_group: sauce
 states:

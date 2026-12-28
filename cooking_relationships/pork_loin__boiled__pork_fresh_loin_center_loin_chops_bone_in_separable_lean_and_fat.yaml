@@ -2,6 +2,18 @@ confidence: 0.75
 cooking_method: boiled
 notes: USDA Cooking Yields for Meat and Poultry, Release 2 (2014) — Pork, fresh, loin,
   center loin (chops), bone-in, separable lean and fat / Braised
+nutrient_retention:
+  calcium_mg: 0.9
+  iron_mg: 0.95
+  magnesium_mg: 0.81
+  niacin_mg: 0.6
+  phosphorus_mg: 0.69
+  potassium_mg: 0.58
+  sodium_mg: 0.75
+  vitamin_b12_ug: 0.68
+  vitamin_b6_mg: 0.51
+  vitamin_d_ug: 0.89
+  zinc_mg: 0.89
 raw_id: pork_loin
 source: usda_yield_mp_r2
 yield_factor: 0.74

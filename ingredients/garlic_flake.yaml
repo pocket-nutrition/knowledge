@@ -1,6 +1,9 @@
 id: garlic_flake
-name_en: garlic flake
-name_fr: ail en flocons
+names:
+  en:
+    name: garlic flake
+  fr:
+    name: ail en flocons
 serving_mode: measure
 food_group: spice_herb
 states:

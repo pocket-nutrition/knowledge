@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor -38 % for "Pork" (Stewed, Boiled)
+raw_id: pork
+source: fsanz_npc
+yield_factor: 0.62

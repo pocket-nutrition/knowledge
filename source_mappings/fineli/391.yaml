@@ -1,0 +1,12 @@
+source: fineli
+source_id: '391'
+label: SOYA BEANS, DRIED / SOIJAPAPU, KUIVATTU
+canonical_ingredient_id: soybean
+cooking_method: dry
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: soybean
+  verdict: same_food
+  reason: Dried soybeans, uncooked; values fit dry state.
+  reader: ai

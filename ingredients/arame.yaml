@@ -1,6 +1,9 @@
 id: arame
-name_en: arame
-name_fr: aramé
+names:
+  en:
+    name: arame
+  fr:
+    name: aramé
 serving_mode: weight
 food_group: seaweed
 states:

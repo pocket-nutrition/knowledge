@@ -1,6 +1,9 @@
 id: onion_paste
-name_en: onion paste
-name_fr: pâte d'oignon
+names:
+  en:
+    name: onion paste
+  fr:
+    name: pâte d’oignon
 serving_mode: measure
 food_group: sauce
 states:

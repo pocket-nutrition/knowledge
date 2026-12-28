@@ -1,12 +1,16 @@
 id: cottage_cheese
-name_en: cottage cheese
-name_fr: fromage cottage
+names:
+  en:
+    name: cottage cheese
+  fr:
+    name: fromage cottage
 serving_mode: weight
 food_group: dairy
+foodex2: A02QG
 states:
   raw:
     portion_g: 100.0
-    density_g_ml: 1.05
+    density_g_ml: 0.89
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

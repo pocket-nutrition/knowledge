@@ -1,0 +1,12 @@
+source: crea
+source_id: 005185
+label: Broccoli, verde ramoso, boiled in distilled water, no salt, drained / Cavolo broccolo verde ramoso, cotto, bollito
+canonical_ingredient_id: broccoli
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: broccoli
+  verdict: variety
+  reason: Sprouting broccoli (verde ramoso) variety; water content looks low.
+  reader: ai

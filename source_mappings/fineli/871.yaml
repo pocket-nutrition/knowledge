@@ -1,0 +1,9 @@
+source: fineli
+source_id: '871'
+label: SALMON FILLET
+meta:
+  foodex2: A028P
+  name_original: LOHIFILEE
+canonical_ingredient_id: salmon_fillet
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: raw_milk
-name_en: raw milk
-name_fr: lait cru
+names:
+  en:
+    name: raw milk
+  fr:
+    name: lait cru
 serving_mode: volume
 food_group: dairy
 states:

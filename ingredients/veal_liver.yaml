@@ -1,8 +1,14 @@
 id: veal_liver
-name_en: veal liver
-name_fr: foie de veau
+names:
+  en:
+    name: veal liver
+    aliases:
+    - calf liver
+  fr:
+    name: foie de veau
 serving_mode: weight
 food_group: meat
+foodex2: A01XH
 states:
   raw:
     portion_g: 150.0
@@ -10,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
-aliases_en:
-- calf liver
 display_unit: g

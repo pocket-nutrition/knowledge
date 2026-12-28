@@ -1,6 +1,9 @@
 id: apricot_jam
-name_en: apricot jam
-name_fr: confiture d'abricots
+names:
+  en:
+    name: apricot jam
+  fr:
+    name: confiture d’abricots
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,12 +1,18 @@
 id: bean_chips
-name_en: bean chips
-name_fr: chips de haricots
+names:
+  en:
+    name: bean chips
+  fr:
+    name: chips de haricots
 serving_mode: weight
 food_group: legume
 states:
   processed:
     portion_g: 30.0
+  cooked:
+    density_g_ml: 0.13
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

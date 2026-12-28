@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706228'
-canonical_ingredient_id: fish_raw
+canonical_ingredient_id: null
 label: Fish, NS as to type, steamed
 cooking_method: steamed
 match_method: auto_before_comma

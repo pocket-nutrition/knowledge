@@ -1,0 +1,9 @@
+source: isgem
+source_id: '850'
+label: Muffins
+meta:
+  foodex2: A00BC
+  name_original: MUFFINS
+canonical_ingredient_id: muffin
+confidence: 0.8
+match_method: foodex2

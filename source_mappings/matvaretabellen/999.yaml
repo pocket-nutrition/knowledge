@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '999'
+label: Jackfruit, raw
+meta:
+  foodex2: A01LR
+  name_original: Jackfrukt, rå
+canonical_ingredient_id: jackfruit
+confidence: 0.8
+match_method: foodex2

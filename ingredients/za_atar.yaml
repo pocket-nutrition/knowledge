@@ -1,6 +1,9 @@
 id: za_atar
-name_en: za'atar
-name_fr: za'atar
+names:
+  en:
+    name: za'atar
+  fr:
+    name: za’atar
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,6 +1,9 @@
 id: white_cornmeal
-name_en: white cornmeal
-name_fr: semoule de maïs blanche
+names:
+  en:
+    name: white cornmeal
+  fr:
+    name: semoule de maïs blanche
 serving_mode: weight
 food_group: cereal
 states:

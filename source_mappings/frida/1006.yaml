@@ -1,0 +1,9 @@
+source: frida
+source_id: '1006'
+label: Fructose
+meta:
+  foodex2: A032T
+  name_original: Fruktose
+canonical_ingredient_id: fructose
+confidence: 0.8
+match_method: foodex2

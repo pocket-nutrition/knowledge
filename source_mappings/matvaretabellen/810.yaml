@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '810'
+label: Mushroom, common, raw / Sjampinjong, champignon, rå
+canonical_ingredient_id: button_mushroom
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Raw common mushroom; values match raw button mushroom.
+  reader: ai

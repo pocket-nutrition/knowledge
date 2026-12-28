@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20050'
-canonical_ingredient_id: topinambur
+canonical_ingredient_id: jerusalem_artichoke
 label: Topinambour, cuit
 cooking_method: cooked
 match_method: auto_before_comma

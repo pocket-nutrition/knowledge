@@ -1,12 +1,18 @@
 id: bamboo_shoot
-name_en: bamboo shoot
-name_fr: pousse de bambou
+names:
+  en:
+    name: bamboo shoot
+  fr:
+    name: pousse de bambou
 serving_mode: weight
 food_group: vegetable
+foodex2: A00RV
 states:
   raw:
     portion_g: 132.0
     density_g_ml: 1.012
+  cooked:
+    density_g_ml: 0.66
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

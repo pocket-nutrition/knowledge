@@ -1,18 +1,26 @@
 id: cashews
-name_en: cashew nuts
-name_fr: noix de cajou
+names:
+  en:
+    name: cashew nuts
+    aliases:
+    - cashews
+    - cashew
+    - cashew nut
+  fr:
+    name: noix de cajou
+    aliases:
+    - cajou
+    - noix d’acajou
 serving_mode: weight
 food_group: nut_seed
+foodex2: A014H
 states:
   raw:
     portion_g: 30.0
-    density_g_ml: 0.6
+    density_g_ml: 0.55
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- cashews
-- cashew
 serving_unit_types:
 - small_handful
 - handful

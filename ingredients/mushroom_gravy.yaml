@@ -1,6 +1,9 @@
 id: mushroom_gravy
-name_en: mushroom gravy
-name_fr: sauce aux champignons
+names:
+  en:
+    name: mushroom gravy
+  fr:
+    name: sauce aux champignons
 serving_mode: volume
 food_group: sauce
 states:

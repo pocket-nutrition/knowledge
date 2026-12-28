@@ -1,0 +1,10 @@
+source: bls
+source_id: K703100
+label: Morel raw
+meta:
+  group: K
+  name_de: Morchel roh
+canonical_ingredient_id: morel_mushroom
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

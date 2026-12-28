@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706343'
-canonical_ingredient_id: clam
+canonical_ingredient_id: null
 label: Clams, canned
 cooking_method: cooked
 match_method: auto_before_comma

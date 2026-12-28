@@ -1,6 +1,12 @@
 id: baruka
-name_en: baru nut
-name_fr: noix de baru
+names:
+  en:
+    name: baru nut
+    aliases:
+    - baruka
+    - baru
+  fr:
+    name: noix de baru
 serving_mode: weight
 food_group: nut_seed
 states:
@@ -10,9 +16,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted
-aliases_en:
-- baruka
-- baru
 serving_unit_types:
 - small_handful
 - handful

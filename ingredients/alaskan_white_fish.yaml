@@ -1,8 +1,12 @@
 id: alaskan_white_fish
-name_en: alaskan white fish
-name_fr: lieu et colin de l'Alaska
+names:
+  en:
+    name: alaskan white fish
+  fr:
+    name: lieu et colin de l’Alaska
 serving_mode: weight
 food_group: fish
+foodex2: A0FAP
 states:
   raw:
     portion_g: 130.0

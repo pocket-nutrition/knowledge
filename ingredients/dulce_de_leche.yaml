@@ -1,6 +1,11 @@
 id: dulce_de_leche
-name_en: dulce de leche
-name_fr: dulce de leche
+names:
+  en:
+    name: dulce de leche
+  fr:
+    name: dulce de leche
+    aliases:
+    - confiture de lait
 serving_mode: measure
 food_group: sweetener
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- confiture de lait
 serving_unit_types:
 - teaspoon
 - tablespoon

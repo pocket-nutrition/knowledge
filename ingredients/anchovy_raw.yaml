@@ -1,7 +1,15 @@
 id: anchovy_raw
-name_en: anchovy
-name_fr: anchois
+names:
+  en:
+    name: anchovy
+    aliases:
+    - fresh anchovy
+  fr:
+    name: anchois
+    aliases:
+    - anchois frais
 food_group: fish
+foodex2: A02DD
 states:
   raw:
     portion_g: 130.0

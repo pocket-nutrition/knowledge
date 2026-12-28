@@ -1,6 +1,9 @@
 id: rib_rub
-name_en: rib rub
-name_fr: mélange à frotter pour côtes
+names:
+  en:
+    name: rib rub
+  fr:
+    name: mélange à frotter pour côtes
 serving_mode: measure
 food_group: spice_herb
 states:

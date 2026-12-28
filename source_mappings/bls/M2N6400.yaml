@@ -1,0 +1,9 @@
+source: bls
+source_id: M2N6400
+label: Yogurt min. 10 % fat, sweetened
+meta:
+  group: M
+  name_de: Sahnejoghurt mind. 10 % Fett, gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

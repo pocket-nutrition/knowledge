@@ -1,0 +1,9 @@
+source: crea
+source_id: '140300'
+label: Milk Cream, 35% lipid
+meta:
+  foodex2: A02MM
+  name_original: Panna da montare, 35% di lipidi
+canonical_ingredient_id: cream
+confidence: 0.8
+match_method: manual

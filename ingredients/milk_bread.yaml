@@ -1,10 +1,16 @@
 id: milk_bread
-name_en: milk bread
-name_fr: pain au lait
+names:
+  en:
+    name: milk bread
+    aliases:
+    - milk roll
+    unit_label: roll
+  fr:
+    name: pain au lait
+    unit_label: pain
 serving_mode: item
-unit_label_en: roll
-unit_label_fr: pain
 food_group: baked_good
+foodex2: A00BL
 states:
   raw:
     portion_g: 40.0
@@ -12,6 +18,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- milk roll
 display_unit: g

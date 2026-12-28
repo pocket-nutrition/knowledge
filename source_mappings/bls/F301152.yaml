@@ -1,0 +1,10 @@
+source: bls
+source_id: F301152
+label: Strawberry stewed
+meta:
+  group: F
+  name_de: Erdbeere gedünstet
+canonical_ingredient_id: strawberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

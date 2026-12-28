@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '5863'
+label: Brussel sprouts boiled / Brysselkål kokt
+canonical_ingredient_id: brussels_sprout
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brussels_sprout
+  verdict: same_food
+  reason: Boiled sprouts; values fit.
+  reader: ai

@@ -1,0 +1,10 @@
+source: bls
+source_id: V351262
+label: Quail meat, without skin, deep-frozen, fried without fat (oven)
+meta:
+  group: V
+  name_de: Wachtel Fleisch, ohne Haut, tiefgefroren, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

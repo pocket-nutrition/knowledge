@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: hominy
+confidence: 0.9
 label: Hominy, canned, white
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '169701'
+review:
+  ingredient: hominy
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

@@ -1,10 +1,14 @@
 id: veal_chop
-name_en: veal chop
-name_fr: côte de veau
+names:
+  en:
+    name: veal chop
+    unit_label: chop
+  fr:
+    name: côte de veau
+    unit_label: côte
 serving_mode: item
-unit_label_en: chop
-unit_label_fr: côte
 food_group: meat
+foodex2: A01QY
 states:
   raw:
     portion_g: 250.0

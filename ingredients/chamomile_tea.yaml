@@ -1,6 +1,9 @@
 id: chamomile_tea
-name_en: chamomile tea
-name_fr: infusion de camomille
+names:
+  en:
+    name: chamomile tea
+  fr:
+    name: infusion de camomille
 serving_mode: volume
 food_group: beverage
 states:

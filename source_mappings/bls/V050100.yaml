@@ -1,0 +1,10 @@
+source: bls
+source_id: V050100
+label: Snails edible/escargots, raw
+meta:
+  group: V
+  name_de: Schnecken roh
+canonical_ingredient_id: snail
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

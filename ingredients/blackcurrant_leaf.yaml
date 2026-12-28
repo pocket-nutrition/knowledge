@@ -1,6 +1,9 @@
 id: blackcurrant_leaf
-name_en: blackcurrant leaf
-name_fr: feuille de cassis
+names:
+  en:
+    name: blackcurrant leaf
+  fr:
+    name: feuille de cassis
 serving_mode: weight
 food_group: spice_herb
 states:

@@ -1,8 +1,15 @@
 id: creme_de_cassis
-name_en: creme de cassis
-name_fr: crème de cassis
+names:
+  en:
+    name: creme de cassis
+    aliases:
+    - blackcurrant liqueur
+    - cassis liqueur
+  fr:
+    name: crème de cassis
 serving_mode: volume
 food_group: alcohol
+foodex2: A03NT
 states:
   raw:
     portion_g: 100.0
@@ -10,7 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- blackcurrant liqueur
-- cassis liqueur
 display_unit: ml

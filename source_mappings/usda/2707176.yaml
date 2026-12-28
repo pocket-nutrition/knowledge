@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707176'
-canonical_ingredient_id: duck_egg
+canonical_ingredient_id: null
 label: Duck egg, cooked
 cooking_method: cooked
 match_method: auto_before_comma

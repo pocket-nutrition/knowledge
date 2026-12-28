@@ -1,0 +1,10 @@
+source: bls
+source_id: G430152
+label: Fennel/Florence fennel, stewed
+meta:
+  group: G
+  name_de: Gemüsefenchel gedünstet
+canonical_ingredient_id: fennel
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed

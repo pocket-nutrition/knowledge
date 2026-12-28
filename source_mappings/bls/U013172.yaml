@@ -1,0 +1,10 @@
+source: bls
+source_id: U013172
+label: Beef patty, grilled
+meta:
+  group: U
+  name_de: Rind Frikadelle, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

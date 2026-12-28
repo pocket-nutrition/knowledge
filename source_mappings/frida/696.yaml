@@ -1,0 +1,15 @@
+source: frida
+source_id: '696'
+label: Eggs, chicken, pasteurized
+meta:
+  foodex2: A031G
+  name_original: Æg, høne, pasteuriseret
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Plain whole egg, only pasteurised; values match raw egg.
+  reader: ai
+  rechecked_by: ai

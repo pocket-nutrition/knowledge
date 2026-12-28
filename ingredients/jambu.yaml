@@ -1,7 +1,11 @@
 food_group: vegetable
 id: jambu
-name_en: jambu
-name_fr: jambu
+names:
+  en:
+    name: jambu
+  fr:
+    name: jambu
 states:
   raw:
     portion_g: 80
+typical_state: boiled

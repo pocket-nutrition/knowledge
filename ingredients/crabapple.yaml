@@ -1,10 +1,14 @@
 id: crabapple
-name_en: crabapple
-name_fr: pomme sauvage
+names:
+  en:
+    name: crabapple
+  fr:
+    name: pomme sauvage
 food_group: fruit
 states:
   raw:
     portion_g: 120.0
+    density_g_ml: 0.46
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

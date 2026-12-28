@@ -1,6 +1,9 @@
 id: protein_drink
-name_en: protein drink
-name_fr: boisson protéinée
+names:
+  en:
+    name: protein drink
+  fr:
+    name: boisson protéinée
 serving_mode: volume
 food_group: beverage
 states:

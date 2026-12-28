@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1357'
+label: Beer, light beer, low carbohydrate
+meta:
+  foodex2: A03MB
+  name_original: Øl, redusert energiinnhold, lavkarbo
+canonical_ingredient_id: beer
+confidence: 0.8
+match_method: foodex2

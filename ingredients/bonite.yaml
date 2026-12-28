@@ -1,8 +1,12 @@
 id: bonite
-name_en: bonito
-name_fr: bonite
+names:
+  en:
+    name: bonito
+  fr:
+    name: bonite
 serving_mode: weight
 food_group: fish
+foodex2: A02DT
 states:
   raw:
     portion_g: 130.0

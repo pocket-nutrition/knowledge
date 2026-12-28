@@ -1,0 +1,11 @@
+source: bls
+source_id: T118152
+label: Atlantic horse mackerel stewed
+meta:
+  group: T
+  name_de: Schildmakrele/Stöcker, gedünstet
+canonical_ingredient_id: chinchard
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed
+ignored: "BLS gives fish and seafood cooked in water a weight gain (11 % at the median against its own raw row); measured yields and the other tables show a loss"

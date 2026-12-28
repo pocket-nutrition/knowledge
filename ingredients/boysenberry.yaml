@@ -1,11 +1,16 @@
 id: boysenberry
-name_en: boysenberry
-name_fr: mûre de Boysen
+names:
+  en:
+    name: boysenberry
+  fr:
+    name: mûre de Boysen
 serving_mode: weight
 food_group: fruit
+foodex2: A01EH
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.56
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

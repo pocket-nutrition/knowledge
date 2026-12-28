@@ -1,0 +1,14 @@
+source: fineli
+source_id: '3334'
+label: CHAMPIGNON, FRIED / HERKKUSIENI, PAISTETTU
+canonical_ingredient_id: button_mushroom
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: button_mushroom
+  verdict: added_fat
+  reason: Fried mushroom with 9.6 g fat, clearly added.
+  reader: ai
+  rechecked_by: ai

@@ -1,6 +1,9 @@
 id: achiote_oil
-name_en: achiote oil
-name_fr: huile de rocou
+names:
+  en:
+    name: achiote oil
+  fr:
+    name: huile de rocou
 serving_mode: volume
 food_group: fat
 states:

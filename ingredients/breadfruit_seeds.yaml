@@ -1,6 +1,9 @@
 id: breadfruit_seeds
-name_en: breadfruit seeds
-name_fr: graines de fruit à pain
+names:
+  en:
+    name: breadfruit seeds
+  fr:
+    name: graines de fruit à pain
 serving_mode: weight
 food_group: nut_seed
 states:

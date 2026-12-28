@@ -1,14 +1,17 @@
 id: fish_ball
-name_en: fish ball
-name_fr: boulette de poisson
+names:
+  en:
+    name: fish ball
+    unit_label: fish ball
+  fr:
+    name: boulette de poisson
+    unit_label: boulette
 serving_mode: item
-unit_label_en: fish ball
-unit_label_fr: boulette
 food_group: fish
 states:
   cooked:
     portion_g: 15.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

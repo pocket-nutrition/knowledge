@@ -1,6 +1,9 @@
 id: white_rum
-name_en: white rum
-name_fr: rhum blanc
+names:
+  en:
+    name: white rum
+  fr:
+    name: rhum blanc
 serving_mode: volume
 food_group: alcohol
 states:

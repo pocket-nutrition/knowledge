@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '587'
+label: Grapes
+meta:
+  foodex2: A01DX
+  name_original: Vindruvor
+canonical_ingredient_id: grape
+confidence: 0.8
+match_method: foodex2

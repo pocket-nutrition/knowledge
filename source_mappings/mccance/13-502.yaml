@@ -1,6 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.75
+canonical_ingredient_id: broccoli
+confidence: 0.9
 label: Broccoli, green, raw
-match_method: name_en_before_comma
+match_method: ai_review
 source: mccance
 source_id: 13-502
+cooking_method: raw
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

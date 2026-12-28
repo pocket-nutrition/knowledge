@@ -1,0 +1,10 @@
+source: bls
+source_id: S820100
+label: Energy bar fortified with vitamins and minerals
+meta:
+  group: S
+  name_de: Energieriegel angereichert mit Vitaminen und Mineralstoffen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: flathead
-name_en: flathead
-name_fr: poisson-crocodile
+names:
+  en:
+    name: flathead
+  fr:
+    name: poisson-crocodile
 serving_mode: weight
 food_group: fish
 states:

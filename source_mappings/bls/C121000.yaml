@@ -1,0 +1,10 @@
+source: bls
+source_id: C121000
+label: Rye whole grain, raw
+meta:
+  group: C
+  name_de: Roggen ganzes Korn, roh
+canonical_ingredient_id: rye
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Analysis and calculation from dried
   food_group: DB
+review:
+  ingredient: adzuki_bean
+  verdict: same_food
+  reason: Dried aduki beans boiled unsalted, values fit.
+  reader: ai

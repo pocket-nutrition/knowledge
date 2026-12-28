@@ -1,8 +1,12 @@
 id: beef_shank
-name_en: beef shank
-name_fr: jarret de bœuf
+names:
+  en:
+    name: beef shank
+  fr:
+    name: jarret de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 100.0

@@ -1,6 +1,9 @@
 id: canned_salmon
-name_en: canned salmon
-name_fr: saumon en conserve
+names:
+  en:
+    name: canned salmon
+  fr:
+    name: saumon en conserve
 serving_mode: weight
 food_group: fish
 states:

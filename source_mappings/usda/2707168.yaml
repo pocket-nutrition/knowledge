@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707168'
-canonical_ingredient_id: egg_white
+canonical_ingredient_id: null
 label: Egg, white only, raw
 cooking_method: raw
 match_method: ai_review

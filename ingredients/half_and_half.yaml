@@ -1,6 +1,9 @@
 id: half_and_half
-name_en: half and half
-name_fr: moitié-moitié
+names:
+  en:
+    name: half and half
+  fr:
+    name: moitié-moitié
 serving_mode: volume
 food_group: dairy
 states:

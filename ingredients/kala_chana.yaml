@@ -1,11 +1,15 @@
 id: kala_chana
-name_en: kala chana
-name_fr: pois chiche noir
+names:
+  en:
+    name: kala chana
+  fr:
+    name: pois chiche noir
 serving_mode: weight
 food_group: legume
+variant_of: chickpea
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 200.0
   raw:
     portion_g: 70.0
 can_eat_raw: false

@@ -1,10 +1,14 @@
 id: rack_of_lamb
-name_en: rack of lamb
-name_fr: carré d'agneau
+names:
+  en:
+    name: rack of lamb
+  fr:
+    name: carré d’agneau
 food_group: meat
+variant_of: lamb
 states:
   raw:
     portion_g: 150.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted

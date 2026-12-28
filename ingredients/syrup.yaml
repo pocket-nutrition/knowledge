@@ -1,6 +1,9 @@
 id: syrup
-name_en: syrup
-name_fr: sirop
+names:
+  en:
+    name: syrup
+  fr:
+    name: sirop
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '3'
+label: SYRUP
+meta:
+  foodex2: A034D
+  name_original: SIIRAPPI
+canonical_ingredient_id: syrup
+confidence: 0.8
+match_method: name_en_exact

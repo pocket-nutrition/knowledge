@@ -1,9 +1,13 @@
 id: turkey_giblet
-name_en: turkey giblet
-name_fr: abats de dinde
-name_en_plural: turkey giblets
+names:
+  en:
+    name: turkey giblet
+    plural: turkey giblets
+  fr:
+    name: abats de dinde
 serving_mode: weight
 food_group: meat
+foodex2: A022D
 states:
   cooked:
     portion_g: 150.0

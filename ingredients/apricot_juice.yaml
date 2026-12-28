@@ -1,8 +1,12 @@
 id: apricot_juice
-name_en: apricot juice
-name_fr: jus d'abricot
+names:
+  en:
+    name: apricot juice
+  fr:
+    name: jus d’abricot
 serving_mode: volume
 food_group: beverage
+foodex2: A039N
 states:
   raw:
     portion_g: 249.0

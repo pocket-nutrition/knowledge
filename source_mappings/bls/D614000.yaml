@@ -1,0 +1,10 @@
+source: bls
+source_id: D614000
+label: Muesli biscuits gluten-free
+meta:
+  group: D
+  name_de: Müslikekse glutenfrei
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

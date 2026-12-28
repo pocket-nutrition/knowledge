@@ -1,4 +1,4 @@
-canonical_ingredient_id: navy_beans
+canonical_ingredient_id: null
 confidence: 0.9
 label: Beans, Dry, Navy (0% moisture)
 match_method: auto_ai

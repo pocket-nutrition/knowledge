@@ -1,0 +1,10 @@
+source: bls
+source_id: G691152
+label: Small red radish stewed
+meta:
+  group: G
+  name_de: Radieschen gedünstet
+canonical_ingredient_id: radish
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed

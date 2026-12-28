@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1955'
+label: Cheese Mozzarella made from cows milk
+meta:
+  foodex2: A02QJ
+  name_original: Kaas Mozzarella gemaakt v koemelk
+canonical_ingredient_id: fresh_mozzarella_cheese
+confidence: 0.8
+match_method: foodex2

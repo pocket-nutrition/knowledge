@@ -1,11 +1,17 @@
 id: winter_squash
-name_en: winter squash
-name_fr: courge d'hiver
+names:
+  en:
+    name: winter squash
+  fr:
+    name: courge d’hiver
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.59
+  cooked:
+    density_g_ml: 0.95
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

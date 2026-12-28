@@ -1,0 +1,10 @@
+source: bls
+source_id: T502600
+label: Common bream smoked
+meta:
+  group: T
+  name_de: Blei/Brachsen/Brasse, geräuchert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

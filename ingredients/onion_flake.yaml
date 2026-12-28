@@ -1,6 +1,9 @@
 id: onion_flake
-name_en: onion flake
-name_fr: oignon émincé
+names:
+  en:
+    name: onion flake
+  fr:
+    name: oignon émincé
 serving_mode: measure
 food_group: vegetable
 states:

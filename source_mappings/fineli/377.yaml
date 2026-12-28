@@ -1,0 +1,14 @@
+source: fineli
+source_id: '377'
+label: CHESTNUT
+meta:
+  foodex2: A014J
+  name_original: KASTANJA
+canonical_ingredient_id: chestnut
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: chestnut
+  verdict: same_food
+  reason: Raw chestnut; values fit.
+  reader: ai

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '515'
+label: Biscuit, digestive
+meta:
+  foodex2: A00AB
+  name_original: KEX, hafrakex
+canonical_ingredient_id: digestive_biscuit
+confidence: 0.8
+match_method: name_en_exact

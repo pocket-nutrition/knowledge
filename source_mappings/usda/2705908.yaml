@@ -1,4 +1,4 @@
-canonical_ingredient_id: goat_meat
+canonical_ingredient_id: null
 confidence: 0.9
 label: Goat
 match_method: auto_ai

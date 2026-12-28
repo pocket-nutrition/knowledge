@@ -1,6 +1,9 @@
 id: rye_berry
-name_en: rye berry
-name_fr: grain de seigle
+names:
+  en:
+    name: rye berry
+  fr:
+    name: grain de seigle
 serving_mode: weight
 food_group: cereal
 states:

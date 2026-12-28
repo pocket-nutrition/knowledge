@@ -1,6 +1,15 @@
 id: black_seed_oil
-name_en: black seed oil
-name_fr: huile de nigelle
+names:
+  en:
+    name: black seed oil
+    aliases:
+    - nigella oil
+    - black cumin oil
+    - kalonji oil
+  fr:
+    name: huile de nigelle
+    aliases:
+    - huile de cumin noir
 serving_mode: measure
 food_group: fat
 states:
@@ -10,12 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- nigella oil
-- black cumin oil
-- kalonji oil
-aliases_fr:
-- huile de cumin noir
 serving_unit_types:
 - teaspoon
 - tablespoon

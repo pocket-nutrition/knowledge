@@ -1,8 +1,12 @@
 id: black_pepper
-name_en: black pepper
-name_fr: poivre noir
+names:
+  en:
+    name: black pepper
+  fr:
+    name: poivre noir
 serving_mode: measure
 food_group: spice_herb
+foodex2: A019C
 states:
   raw:
     portion_g: 2.0

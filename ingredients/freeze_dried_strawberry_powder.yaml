@@ -1,6 +1,9 @@
 id: freeze_dried_strawberry_powder
-name_en: freeze-dried strawberry powder
-name_fr: poudre de fraise lyophilisée
+names:
+  en:
+    name: freeze-dried strawberry powder
+  fr:
+    name: poudre de fraise lyophilisée
 food_group: fruit
 states:
   raw:

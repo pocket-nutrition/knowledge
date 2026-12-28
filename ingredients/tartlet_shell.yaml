@@ -1,9 +1,12 @@
 id: tartlet_shell
-name_en: tartlet shell
-name_fr: fond de tartelette
+names:
+  en:
+    name: tartlet shell
+    unit_label: shell
+  fr:
+    name: fond de tartelette
+    unit_label: fond
 serving_mode: item
-unit_label_en: shell
-unit_label_fr: fond
 food_group: baked_good
 states:
   cooked:
@@ -11,5 +14,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

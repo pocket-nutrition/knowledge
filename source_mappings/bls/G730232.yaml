@@ -1,0 +1,10 @@
+source: bls
+source_id: G730232
+label: Broad bean immature, deep-frozen, boiled
+meta:
+  group: G
+  name_de: Dicke Bohne unreif, tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

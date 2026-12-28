@@ -1,6 +1,9 @@
 id: pizza_seasoning
-name_en: pizza seasoning
-name_fr: assaisonnement pour pizza
+names:
+  en:
+    name: pizza seasoning
+  fr:
+    name: assaisonnement pour pizza
 serving_mode: measure
 food_group: spice_herb
 states:

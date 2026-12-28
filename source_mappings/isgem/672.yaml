@@ -1,0 +1,9 @@
+source: isgem
+source_id: '672'
+label: Lard, pork
+meta:
+  foodex2: A037V
+  name_original: SVÍNAFITA, brædd
+canonical_ingredient_id: lard
+confidence: 0.8
+match_method: foodex2

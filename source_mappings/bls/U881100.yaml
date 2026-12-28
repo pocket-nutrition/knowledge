@@ -1,0 +1,10 @@
+source: bls
+source_id: U881100
+label: Sheep leg, lean, raw
+meta:
+  group: U
+  name_de: Schaf Keule, mager, roh
+canonical_ingredient_id: leg_of_lamb
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

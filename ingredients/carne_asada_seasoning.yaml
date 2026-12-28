@@ -1,6 +1,9 @@
 id: carne_asada_seasoning
-name_en: carne asada seasoning
-name_fr: assaisonnement carne asada
+names:
+  en:
+    name: carne asada seasoning
+  fr:
+    name: assaisonnement carne asada
 serving_mode: measure
 food_group: spice_herb
 states:

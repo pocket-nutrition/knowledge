@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1334'
+label: Goat milk
+meta:
+  foodex2: A02MB
+  name_original: GEITAMJÓLK
+canonical_ingredient_id: goat_milk
+confidence: 0.8
+match_method: foodex2

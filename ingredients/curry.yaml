@@ -1,8 +1,12 @@
 id: curry
-name_en: curry powder
-name_fr: curry en poudre
+names:
+  en:
+    name: curry powder
+  fr:
+    name: curry en poudre
 serving_mode: measure
 food_group: spice_herb
+foodex2: A043A
 states:
   raw:
     portion_g: 3.0

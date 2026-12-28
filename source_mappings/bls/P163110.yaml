@@ -1,0 +1,9 @@
+source: bls
+source_id: P163110
+label: Pilsner beer 0.0 % vol
+meta:
+  group: P
+  name_de: Pilsner Bier, 0,0 % vol
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,15 +1,19 @@
 id: diot
-name_en: diot
-name_fr: diot
+names:
+  en:
+    name: diot
+    unit_label: sausage
+  fr:
+    name: diot
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
+foodex2: A024G
 states:
   raw:
     portion_g: 80.0
     density_g_ml: 1.02
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

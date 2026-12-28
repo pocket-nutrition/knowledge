@@ -1,8 +1,14 @@
 id: pecorino_cheese
-name_en: pecorino cheese
-name_fr: pecorino
+names:
+  en:
+    name: pecorino cheese
+    aliases:
+    - pecorino romano
+  fr:
+    name: pecorino
 serving_mode: weight
 food_group: dairy
+foodex2: A02ZT
 states:
   processed:
     portion_g: 30.0
@@ -11,8 +17,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- pecorino romano
 serving_unit_types:
 - teaspoon
 - tablespoon

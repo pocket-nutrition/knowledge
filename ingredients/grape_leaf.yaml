@@ -1,6 +1,9 @@
 id: grape_leaf
-name_en: grape leaf
-name_fr: feuille de vigne
+names:
+  en:
+    name: grape leaf
+  fr:
+    name: feuille de vigne
 food_group: vegetable
 states:
   raw:

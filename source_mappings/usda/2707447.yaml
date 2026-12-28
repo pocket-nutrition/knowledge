@@ -1,4 +1,4 @@
-canonical_ingredient_id: worcestershire_sauce
+canonical_ingredient_id: null
 confidence: 0.9
 label: Worcestershire sauce
 match_method: name_en_exact

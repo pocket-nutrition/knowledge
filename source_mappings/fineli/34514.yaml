@@ -1,0 +1,14 @@
+source: fineli
+source_id: '34514'
+label: KALE, FRIED / LEHTIKAALI, PAISTETTU
+canonical_ingredient_id: kale
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: kale
+  verdict: added_fat
+  reason: Fried; fat 13.9 g against 0.8 raw shows added oil
+  reader: ai
+  rechecked_by: ai

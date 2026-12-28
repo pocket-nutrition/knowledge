@@ -1,0 +1,10 @@
+source: bls
+source_id: E612000
+label: Pasta egg-free, gluten-free, raw
+meta:
+  group: E
+  name_de: Teigwaren eifrei, glutenfrei, roh
+canonical_ingredient_id: gluten_free_pasta
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

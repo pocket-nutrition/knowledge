@@ -1,0 +1,9 @@
+source: fineli
+source_id: '449'
+label: CLOUDBERRY
+meta:
+  foodex2: A01EM
+  name_original: LAKKA, SUOMUURAIN, HILLA
+canonical_ingredient_id: cloudberry
+confidence: 0.8
+match_method: foodex2

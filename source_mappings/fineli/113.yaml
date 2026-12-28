@@ -1,0 +1,9 @@
+source: fineli
+source_id: '113'
+label: SEMOLINA, WHOLE WHEAT
+meta:
+  foodex2: A004F
+  name_original: MANNASUURIMO, TUMMA
+canonical_ingredient_id: semolina
+confidence: 0.8
+match_method: foodex2

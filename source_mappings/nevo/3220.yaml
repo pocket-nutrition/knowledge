@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3220'
+label: Asparagus green raw
+meta:
+  foodex2: A00RT
+  name_original: Asperge groene rauw
+canonical_ingredient_id: asparagus
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: crea
+source_id: '107010'
+label: Rabbit, whole, raw
+meta:
+  foodex2: A01RQ
+  name_original: Coniglio intero, crudo
+canonical_ingredient_id: rabbit
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: matzo_farfel
-name_en: matzo farfel
-name_fr: matzo farfel
+names:
+  en:
+    name: matzo farfel
+  fr:
+    name: matzo farfel
 serving_mode: weight
 food_group: cereal
 states:

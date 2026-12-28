@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710004'
-canonical_ingredient_id: winter_melon
+canonical_ingredient_id: null
 label: Winter melon, cooked
 cooking_method: cooked
 match_method: auto_ai

@@ -1,0 +1,10 @@
+source: bls
+source_id: V320262
+label: Partridge meat, deep-frozen, fried without fat (oven)
+meta:
+  group: V
+  name_de: Rebhuhn Fleisch, tiefgefroren, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

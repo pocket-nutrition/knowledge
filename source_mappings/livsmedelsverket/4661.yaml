@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4661'
+label: Rapeseed oil cold pressed
+meta:
+  foodex2: A036V
+  name_original: Rapsolja kallpressad
+canonical_ingredient_id: canola_oil
+confidence: 0.8
+match_method: foodex2

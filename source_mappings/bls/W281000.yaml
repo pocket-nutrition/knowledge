@@ -1,0 +1,10 @@
+source: bls
+source_id: W281000
+label: Scalded sausage with milt
+meta:
+  group: W
+  name_de: Milzwurst
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

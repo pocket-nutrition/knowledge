@@ -1,0 +1,9 @@
+source: bls
+source_id: N0A1000
+label: Nearwater/Aqua Plus beverage, with fruit juice, flavoured, sweetened
+meta:
+  group: N
+  name_de: Nearwater/Aqua Plus Getränk, mit Fruchtsaft, aromatisiert, gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

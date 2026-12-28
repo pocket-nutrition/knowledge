@@ -1,0 +1,10 @@
+source: bls
+source_id: B8A3000
+label: Buckwheat bread gluten-free
+meta:
+  group: B
+  name_de: Buchweizenbrot glutenfrei
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

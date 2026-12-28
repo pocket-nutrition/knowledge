@@ -1,4 +1,4 @@
-canonical_ingredient_id: chocolate_candy
+canonical_ingredient_id: null
 confidence: 0.65
 label: Almonds, chocolate covered candy
 match_method: auto_token

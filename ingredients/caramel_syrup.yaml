@@ -1,6 +1,9 @@
 id: caramel_syrup
-name_en: caramel syrup
-name_fr: sirop de caramel
+names:
+  en:
+    name: caramel syrup
+  fr:
+    name: sirop de caramel
 serving_mode: measure
 food_group: sweetener
 states:

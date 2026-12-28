@@ -1,0 +1,9 @@
+source: crea
+source_id: '002510'
+label: Croissants
+meta:
+  foodex2: A00BM
+  name_original: Croissants
+canonical_ingredient_id: croissant
+confidence: 0.8
+match_method: name_en_exact

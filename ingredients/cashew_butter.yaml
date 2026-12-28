@@ -1,8 +1,12 @@
 id: cashew_butter
-name_en: cashew butter
-name_fr: beurre de noix de cajou
+names:
+  en:
+    name: cashew butter
+  fr:
+    name: beurre de noix de cajou
 serving_mode: measure
 food_group: nut_seed
+foodex2: A0F0M
 states:
   raw:
     portion_g: 22.0

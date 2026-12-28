@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34848'
+label: EUROPEAN SPRAT
+meta:
+  foodex2: A02DH
+  name_original: KILOHAILI, TUORE
+canonical_ingredient_id: sprat
+confidence: 0.8
+match_method: foodex2

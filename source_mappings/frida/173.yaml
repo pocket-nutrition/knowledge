@@ -1,0 +1,9 @@
+source: frida
+source_id: '173'
+label: Wine, white, medium
+meta:
+  foodex2: A03MV
+  name_original: Hvidvin, medium
+canonical_ingredient_id: white_wine
+confidence: 0.8
+match_method: foodex2

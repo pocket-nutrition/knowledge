@@ -1,0 +1,14 @@
+source: fineli
+source_id: '852'
+label: EGG WHITE, 66% OF EGG MASS
+meta:
+  foodex2: A031T
+  name_original: KANANMUNAN VALKUAINEN, 66 % KANANMUNAN MASSASTA
+canonical_ingredient_id: egg_white
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg_white
+  verdict: same_food
+  reason: Raw egg white, 66% of egg mass; values match.
+  reader: ai

@@ -1,8 +1,12 @@
 id: tempeh
-name_en: Tempeh
-name_fr: Tempeh
+names:
+  en:
+    name: Tempeh
+  fr:
+    name: Tempeh
 serving_mode: weight
 food_group: legume
+foodex2: A16RC
 states:
   processed:
     portion_g: 100.0

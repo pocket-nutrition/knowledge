@@ -1,10 +1,14 @@
 id: doughnut
-name_en: doughnut
-name_fr: beignet
+names:
+  en:
+    name: doughnut
+    unit_label: doughnut
+  fr:
+    name: beignet
+    unit_label: beignet
 serving_mode: item
-unit_label_en: doughnut
-unit_label_fr: beignet
 food_group: baked_good
+foodex2: A00BR
 states:
   raw:
     portion_g: 100.0

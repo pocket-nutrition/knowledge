@@ -1,0 +1,10 @@
+source: bls
+source_id: G570232
+label: Sweetcorn deep-frozen, boiled
+meta:
+  group: G
+  name_de: Zuckermais tiefgefroren, gekocht
+canonical_ingredient_id: sweet_corn
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

@@ -1,6 +1,9 @@
 id: pork_dripping
-name_en: pork dripping
-name_fr: graisse de porc fondue
+names:
+  en:
+    name: pork dripping
+  fr:
+    name: graisse de porc fondue
 serving_mode: measure
 food_group: fat
 states:

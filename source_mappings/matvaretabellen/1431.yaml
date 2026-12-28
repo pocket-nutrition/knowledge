@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1431'
+label: Milk, semi-skimmed, 1 % fat, unspecified
+meta:
+  foodex2: A02LZ
+  name_original: Lettmelk, 1 % fett, uspesifisert
+canonical_ingredient_id: semi_skimmed_milk
+confidence: 0.8
+match_method: foodex2

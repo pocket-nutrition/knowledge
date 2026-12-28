@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2433'
+label: Nutritional yeast
+meta:
+  foodex2: A03TB
+  name_original: Næringsgjær
+canonical_ingredient_id: nutritional_yeast
+confidence: 0.8
+match_method: name_en_exact

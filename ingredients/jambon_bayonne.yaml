@@ -1,9 +1,14 @@
 id: jambon_bayonne
-name_en: Bayonne ham
-name_fr: Jambon de Bayonne
+names:
+  en:
+    name: Bayonne ham
+    aliases:
+    - Bayonne ham
+    unit_label: slice
+  fr:
+    name: Jambon de Bayonne
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: processed_meat
 states:
   processed:
@@ -13,6 +18,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- Bayonne ham
 display_unit: g

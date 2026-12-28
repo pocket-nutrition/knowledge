@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '333'
+label: Button mushroom
+meta:
+  foodex2: A00TQ
+  name_original: Champinjon
+canonical_ingredient_id: button_mushroom
+confidence: 0.8
+match_method: foodex2

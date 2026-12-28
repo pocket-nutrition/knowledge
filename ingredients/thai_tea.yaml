@@ -1,6 +1,9 @@
 id: thai_tea
-name_en: thai tea
-name_fr: thé thaïlandais
+names:
+  en:
+    name: thai tea
+  fr:
+    name: thé thaïlandais
 serving_mode: volume
 food_group: beverage
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: U564142
+label: Pork breast tip cut braised without fat
+meta:
+  group: U
+  name_de: Schwein Dicke Rippe geschmort ohne Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

@@ -1,8 +1,12 @@
 id: pork_loin
-name_en: pork loin
-name_fr: longe de porc
+names:
+  en:
+    name: pork loin
+  fr:
+    name: longe de porc
 serving_mode: weight
 food_group: meat
+foodex2: A01RG
 states:
   raw:
     portion_g: 112.0
@@ -10,6 +14,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted
-aliases_fr:
-- filet de porc
 display_unit: g

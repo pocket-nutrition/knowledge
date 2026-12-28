@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '27030'
-canonical_ingredient_id: atlantic_sea_bass
+canonical_ingredient_id: sea_bas
 label: Bar commun ou loup, rôti/cuit au four
 cooking_method: roasted
 match_method: auto_ai

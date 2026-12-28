@@ -1,0 +1,9 @@
+source: nevo
+source_id: '110'
+label: Rabbit wild raw
+meta:
+  foodex2: A01RQ
+  name_original: Konijn wild rauw
+canonical_ingredient_id: rabbit
+confidence: 0.8
+match_method: foodex2

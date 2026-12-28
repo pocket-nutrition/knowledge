@@ -1,0 +1,10 @@
+source: bls
+source_id: U711172
+label: Sheep fillet medaillon, grilled
+meta:
+  group: U
+  name_de: Schaf Filetmedaillon, gegrillt
+canonical_ingredient_id: lamb_loin
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

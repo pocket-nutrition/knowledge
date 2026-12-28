@@ -1,10 +1,15 @@
 id: gooseberry
-name_en: gooseberry
-name_fr: groseille à maquereau
+names:
+  en:
+    name: gooseberry
+  fr:
+    name: groseille à maquereau
 food_group: fruit
+foodex2: A0CFN
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.63
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

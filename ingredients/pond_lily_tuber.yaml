@@ -1,6 +1,11 @@
 id: pond_lily_tuber
-name_en: pond lily tuber
-name_fr: tubercule de nénuphar
+names:
+  en:
+    name: pond lily tuber
+    aliases:
+    - wocas tuber
+  fr:
+    name: tubercule de nénuphar
 serving_mode: weight
 food_group: vegetable
 states:
@@ -10,6 +15,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- wocas tuber
 display_unit: g

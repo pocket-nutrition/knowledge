@@ -1,0 +1,14 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor +156 % for "Noodles, including Asian style,
+  egg noodles etc." (Boiled)
+nutrient_retention:
+  magnesium_mg: 0.78
+  niacin_mg: 0.78
+  phosphorus_mg: 0.78
+  potassium_mg: 0.75
+  vitamin_b6_mg: 0.68
+  vitamin_c_mg: 0.6
+raw_id: noodle
+source: fsanz_npc
+yield_factor: 2.56

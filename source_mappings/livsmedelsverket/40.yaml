@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '40'
+label: Sunflower oil
+meta:
+  foodex2: A037D
+  name_original: Solrosolja
+canonical_ingredient_id: sunflower_oil
+confidence: 0.8
+match_method: foodex2

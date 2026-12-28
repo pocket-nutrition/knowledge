@@ -1,0 +1,10 @@
+source: bls
+source_id: T106100
+label: Sprat raw
+meta:
+  group: T
+  name_de: Sprotte roh
+canonical_ingredient_id: sprat
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,8 +1,12 @@
 id: pike
-name_en: pike
-name_fr: brochet
+names:
+  en:
+    name: pike
+  fr:
+    name: brochet
 serving_mode: weight
 food_group: fish
+foodex2: A027T
 states:
   cooked:
     portion_g: 130.0

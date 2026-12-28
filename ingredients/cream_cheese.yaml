@@ -1,8 +1,12 @@
 id: cream_cheese
-name_en: cream cheese
-name_fr: fromage à la crème
+names:
+  en:
+    name: cream cheese
+  fr:
+    name: fromage à la crème
 serving_mode: weight
 food_group: dairy
+foodex2: A02QF
 states:
   raw:
     portion_g: 30.0

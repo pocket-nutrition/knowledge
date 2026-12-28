@@ -1,0 +1,9 @@
+source: isgem
+source_id: '25'
+label: Lobster, raw
+meta:
+  foodex2: A02FS
+  name_original: HUMAR, hrár
+canonical_ingredient_id: lobster
+confidence: 0.8
+match_method: name_en_exact

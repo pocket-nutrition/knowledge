@@ -1,0 +1,10 @@
+source: bls
+source_id: G332152
+label: Brussels sprouts stewed
+meta:
+  group: G
+  name_de: Rosenkohl gedünstet
+canonical_ingredient_id: brussels_sprout
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed

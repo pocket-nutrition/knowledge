@@ -1,0 +1,9 @@
+source: fineli
+source_id: '819'
+label: BURBOT
+meta:
+  foodex2: A02BT
+  name_original: MADE
+canonical_ingredient_id: burbot
+confidence: 0.8
+match_method: name_en_exact

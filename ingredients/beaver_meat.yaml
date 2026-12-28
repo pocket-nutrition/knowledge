@@ -1,6 +1,13 @@
 id: beaver_meat
-name_en: beaver meat
-name_fr: viande de castor
+names:
+  en:
+    name: beaver meat
+    aliases:
+    - beaver
+  fr:
+    name: viande de castor
+    aliases:
+    - castorine
 serving_mode: weight
 food_group: meat
 states:

@@ -1,8 +1,12 @@
 id: soy_sauce
-name_en: soy sauce
-name_fr: sauce soja
+names:
+  en:
+    name: soy sauce
+  fr:
+    name: sauce soja
 serving_mode: measure
 food_group: sauce
+foodex2: A044R
 states:
   raw:
     portion_g: 15.0

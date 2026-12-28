@@ -1,0 +1,9 @@
+source: frida
+source_id: '436'
+label: Corn flakes, frosted
+meta:
+  foodex2: A00DD
+  name_original: Cornflakes, frosted
+canonical_ingredient_id: corn_flake
+confidence: 0.8
+match_method: foodex2

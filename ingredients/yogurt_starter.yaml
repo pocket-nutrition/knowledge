@@ -1,6 +1,9 @@
 id: yogurt_starter
-name_en: yogurt starter
-name_fr: ferment lactique
+names:
+  en:
+    name: yogurt starter
+  fr:
+    name: ferment lactique
 serving_mode: measure
 food_group: dairy
 states:

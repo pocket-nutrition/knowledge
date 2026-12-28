@@ -1,4 +1,4 @@
-canonical_ingredient_id: squirrel
+canonical_ingredient_id: null
 confidence: 0.9
 label: Squirrel
 match_method: auto_ai

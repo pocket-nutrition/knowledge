@@ -1,0 +1,10 @@
+source: bls
+source_id: T861100
+label: Caviar (sturgeon)
+meta:
+  group: T
+  name_de: Kaviar echt (Stör)
+canonical_ingredient_id: caviar
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

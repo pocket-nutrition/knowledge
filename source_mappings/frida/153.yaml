@@ -1,0 +1,9 @@
+source: frida
+source_id: '153'
+label: Pepper, white
+meta:
+  foodex2: A019B
+  name_original: Peber, hvid
+canonical_ingredient_id: white_pepper
+confidence: 0.8
+match_method: foodex2

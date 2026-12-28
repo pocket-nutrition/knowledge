@@ -1,8 +1,12 @@
 id: maroilles
-name_en: Maroilles cheese
-name_fr: Maroilles
+names:
+  en:
+    name: Maroilles cheese
+  fr:
+    name: Maroilles
 serving_mode: weight
 food_group: dairy
+foodex2: A02RJ
 states:
   raw:
     portion_g: 30.0

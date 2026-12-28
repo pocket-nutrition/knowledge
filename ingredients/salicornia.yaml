@@ -1,8 +1,17 @@
 id: salicornia
-name_en: Salicornia
-name_fr: Salicorne
+names:
+  en:
+    name: Salicornia
+    aliases:
+    - samphire
+    - glasswort
+  fr:
+    name: Salicorne
+    aliases:
+    - salicorne d’Europe
 serving_mode: weight
 food_group: vegetable
+foodex2: A00MS
 states:
   raw:
     portion_g: 80.0
@@ -10,11 +19,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- samphire
-- glasswort
-- sea bean
-aliases_fr:
-- salicorne d'Europe
-- haricot de mer
 display_unit: g

@@ -1,0 +1,12 @@
+source: crea
+source_id: '115370'
+label: Liver, swine, raw / Fegato di suini
+canonical_ingredient_id: pork_liver
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pork_liver
+  verdict: same_food
+  reason: Raw swine liver, counted raw; values fit.
+  reader: ai

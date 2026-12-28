@@ -1,6 +1,9 @@
 id: rice_wine_vinegar
-name_en: rice wine vinegar
-name_fr: vinaigre de riz
+names:
+  en:
+    name: rice wine vinegar
+  fr:
+    name: vinaigre de riz
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '973'
+label: Pork trotters raw
+meta:
+  foodex2: A021G
+  name_original: Gris fötter rå
+canonical_ingredient_id: pigs_feet
+confidence: 0.8
+match_method: foodex2

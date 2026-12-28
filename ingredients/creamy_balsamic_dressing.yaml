@@ -1,6 +1,9 @@
 id: creamy_balsamic_dressing
-name_en: creamy balsamic dressing
-name_fr: vinaigrette balsamique crémeuse
+names:
+  en:
+    name: creamy balsamic dressing
+  fr:
+    name: vinaigrette balsamique crémeuse
 serving_mode: measure
 food_group: sauce
 states:

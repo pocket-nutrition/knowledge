@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1138'
+label: Cream, for cooking
+meta:
+  foodex2: A02ML
+  name_original: RJÓMI, matreiðslurjómi
+canonical_ingredient_id: light_cream
+confidence: 0.8
+match_method: manual

@@ -1,0 +1,15 @@
+confidence: 0.85
+cooking_method: fried
+nutrient_retention:
+  iron_mg: 0.94
+  magnesium_mg: 0.91
+  niacin_mg: 0.8
+  phosphorus_mg: 0.84
+  potassium_mg: 0.84
+  sodium_mg: 0.93
+  vitamin_b12_ug: 0.75
+  vitamin_b6_mg: 0.64
+  vitamin_d_ug: 0.88
+  zinc_mg: 0.96
+raw_id: chicken_thigh
+source: bls_pair

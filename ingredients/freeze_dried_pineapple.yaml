@@ -1,6 +1,9 @@
 id: freeze_dried_pineapple
-name_en: freeze-dried pineapple
-name_fr: ananas lyophilisé
+names:
+  en:
+    name: freeze-dried pineapple
+  fr:
+    name: ananas lyophilisé
 serving_mode: weight
 food_group: fruit
 states:

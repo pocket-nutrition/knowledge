@@ -1,6 +1,9 @@
 id: mixed_asian_mushroom
-name_en: mixed asian mushroom
-name_fr: champignons asiatiques mélangés
+names:
+  en:
+    name: mixed asian mushroom
+  fr:
+    name: champignons asiatiques mélangés
 serving_mode: weight
 food_group: vegetable
 states:

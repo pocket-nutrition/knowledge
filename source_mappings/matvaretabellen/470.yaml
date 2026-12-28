@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '470'
+label: Surimi
+meta:
+  foodex2: A02KE
+  name_original: Surimi
+canonical_ingredient_id: surimi
+confidence: 0.8
+match_method: name_en_exact

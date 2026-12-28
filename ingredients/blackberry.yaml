@@ -1,12 +1,16 @@
 id: blackberry
-name_en: blackberry
-name_fr: mûre
-name_en_plural: Blackberries
+names:
+  en:
+    name: blackberry
+    plural: Blackberries
+  fr:
+    name: mûre
 food_group: fruit
+foodex2: A01EE
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.041
+    density_g_ml: 0.63
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

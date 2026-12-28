@@ -1,6 +1,9 @@
 id: crystallized_ginger
-name_en: crystallized ginger
-name_fr: gingembre confit
+names:
+  en:
+    name: crystallized ginger
+  fr:
+    name: gingembre confit
 serving_mode: weight
 food_group: sweetener
 states:

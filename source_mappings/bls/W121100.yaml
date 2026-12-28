@@ -1,0 +1,10 @@
+source: bls
+source_id: W121100
+label: Teewurst sausage finely/coarsely minced/Rügenwalder style, spreadable
+meta:
+  group: W
+  name_de: Teewurst fein/grob/Rügenwalder Art
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

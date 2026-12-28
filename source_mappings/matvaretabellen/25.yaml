@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '25'
+label: Cheese, goat milk, Feta
+meta:
+  foodex2: A02RC
+  name_original: Feta, ost med geitmelk
+canonical_ingredient_id: feta_cheese
+confidence: 0.8
+match_method: foodex2

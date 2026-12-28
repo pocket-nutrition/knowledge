@@ -1,0 +1,10 @@
+source: bls
+source_id: G761252
+label: Sugar pea deep-frozen, stewed
+meta:
+  group: G
+  name_de: Zuckererbse tiefgefroren, gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

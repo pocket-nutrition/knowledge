@@ -1,6 +1,14 @@
 id: worcestershire_sauce
-name_en: worcestershire sauce
-name_fr: sauce Worcestershire
+names:
+  en:
+    name: worcestershire sauce
+    aliases:
+    - Worcester sauce
+    - worcestershire
+  fr:
+    name: sauce Worcestershire
+    aliases:
+    - sauce anglaise
 serving_mode: measure
 food_group: sauce
 states:
@@ -11,10 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- Worcester sauce
-aliases_fr:
-- sauce anglaise
 serving_unit_types:
 - teaspoon
 - tablespoon

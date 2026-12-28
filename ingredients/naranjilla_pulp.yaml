@@ -1,6 +1,9 @@
 id: naranjilla_pulp
-name_en: Naranjilla pulp
-name_fr: pulpe de naranjilla
+names:
+  en:
+    name: Naranjilla pulp
+  fr:
+    name: pulpe de naranjilla
 food_group: fruit
 states:
   raw:

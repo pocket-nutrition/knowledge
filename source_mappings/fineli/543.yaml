@@ -1,0 +1,9 @@
+source: fineli
+source_id: '543'
+label: CORN OIL, MAIZE OIL
+meta:
+  foodex2: A036Y
+  name_original: MAISSIÖLJY
+canonical_ingredient_id: corn_oil
+confidence: 0.8
+match_method: foodex2

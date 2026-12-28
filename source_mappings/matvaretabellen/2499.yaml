@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2499'
+label: Potatoes, early, boiled / Potet, tidligpotet, kokt
+canonical_ingredient_id: new_potato
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: new_potato
+  verdict: same_food
+  reason: Early potato (new potato), boiled; values fit
+  reader: ai

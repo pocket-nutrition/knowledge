@@ -1,0 +1,10 @@
+source: bls
+source_id: S461000
+label: Nonpareil
+meta:
+  group: S
+  name_de: Nonpareille
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

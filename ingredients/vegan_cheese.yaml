@@ -1,6 +1,9 @@
 id: vegan_cheese
-name_en: vegan cheese
-name_fr: fromage végétalien
+names:
+  en:
+    name: vegan cheese
+  fr:
+    name: fromage végétalien
 serving_mode: weight
 food_group: other
 states:

@@ -1,6 +1,9 @@
 id: ginger_liqueur
-name_en: ginger liqueur
-name_fr: liqueur de gingembre
+names:
+  en:
+    name: ginger liqueur
+  fr:
+    name: liqueur de gingembre
 serving_mode: volume
 food_group: alcohol
 states:

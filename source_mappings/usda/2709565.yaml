@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709565'
-canonical_ingredient_id: yuca
+canonical_ingredient_id: null
 label: Yuca fries
 cooking_method: fried
 match_method: auto_ai

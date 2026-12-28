@@ -1,6 +1,9 @@
 id: cane_syrup
-name_en: cane syrup
-name_fr: sirop de canne
+names:
+  en:
+    name: cane syrup
+  fr:
+    name: sirop de canne
 serving_mode: volume
 food_group: sweetener
 states:

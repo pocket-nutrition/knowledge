@@ -1,0 +1,9 @@
+source: bls
+source_id: R172000
+label: Monosodium glutamate
+meta:
+  group: R
+  name_de: Glutamat/Mononatriumglutamat/Natriumglutamat
+canonical_ingredient_id: msg
+confidence: 0.95
+match_method: auto_precise

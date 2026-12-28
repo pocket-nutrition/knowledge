@@ -1,0 +1,10 @@
+source: bls
+source_id: C341000
+label: Maize raw
+meta:
+  group: C
+  name_de: Mais roh
+canonical_ingredient_id: maize
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '293'
+label: Radish
+meta:
+  foodex2: A00QV
+  name_original: Rädisa
+canonical_ingredient_id: radish
+confidence: 0.8
+match_method: name_en_exact

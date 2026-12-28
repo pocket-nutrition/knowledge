@@ -1,13 +1,17 @@
 id: beef_tendon
-name_en: beef tendon
-name_fr: tendon de bœuf
+names:
+  en:
+    name: beef tendon
+  fr:
+    name: tendon de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 150.0
     density_g_ml: 1.053
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

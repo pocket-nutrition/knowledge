@@ -1,6 +1,12 @@
 id: jaggery
-name_en: jaggery
-name_fr: jaggery
+names:
+  en:
+    name: jaggery
+  fr:
+    name: jaggery
+    aliases:
+    - sucre de canne complet
+    - gur
 serving_mode: weight
 food_group: sweetener
 states:
@@ -10,9 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- sucre de canne complet
-- gur
 serving_unit_types:
 - teaspoon
 - tablespoon

@@ -1,6 +1,9 @@
 id: peach_schnapp
-name_en: peach schnapp
-name_fr: eau-de-vie de pêche
+names:
+  en:
+    name: peach schnapp
+  fr:
+    name: eau-de-vie de pêche
 serving_mode: volume
 food_group: alcohol
 states:

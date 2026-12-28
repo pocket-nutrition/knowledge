@@ -1,6 +1,9 @@
 id: canned_black_bean
-name_en: canned black bean
-name_fr: haricot noir en conserve
+names:
+  en:
+    name: canned black bean
+  fr:
+    name: haricot noir en conserve
 food_group: legume
 states:
   raw:

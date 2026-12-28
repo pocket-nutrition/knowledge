@@ -1,0 +1,10 @@
+source: bls
+source_id: U109142
+label: Beef oxtail, braised without fat
+meta:
+  group: U
+  name_de: Rind Ochsenschwanz, geschmort ohne Fett
+canonical_ingredient_id: oxtail
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

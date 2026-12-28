@@ -1,6 +1,9 @@
 id: demi_glace
-name_en: demi-glace
-name_fr: demi-glace
+names:
+  en:
+    name: demi-glace
+  fr:
+    name: demi-glace
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,6 +1,9 @@
 id: fig_jam
-name_en: fig jam
-name_fr: confiture de figues
+names:
+  en:
+    name: fig jam
+  fr:
+    name: confiture de figues
 serving_mode: measure
 food_group: sweetener
 states:

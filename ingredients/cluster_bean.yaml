@@ -1,6 +1,9 @@
 id: cluster_bean
-name_en: cluster bean
-name_fr: haricot guar
+names:
+  en:
+    name: cluster bean
+  fr:
+    name: haricot guar
 serving_mode: weight
 food_group: vegetable
 states:

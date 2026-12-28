@@ -1,0 +1,14 @@
+source: fineli
+source_id: '29260'
+label: WHITE BREAD, NAAN BREAD
+meta:
+  foodex2: A004Y
+  name_original: VAALEA LEIPÄ, NAANLEIPÄ
+canonical_ingredient_id: naan
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: naan
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

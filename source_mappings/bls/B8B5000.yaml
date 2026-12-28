@@ -1,0 +1,10 @@
+source: bls
+source_id: B8B5000
+label: Wheat crackerbread (made with butter)
+meta:
+  group: B
+  name_de: Weizenknusperbrot (mit Butter)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

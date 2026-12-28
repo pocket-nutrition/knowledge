@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: whipped_cream
+confidence: 0.9
 label: Cream, whipped, cream topping, pressurized
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '170860'
+review:
+  ingredient: whipped_cream
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

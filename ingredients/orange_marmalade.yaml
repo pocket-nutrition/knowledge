@@ -1,8 +1,12 @@
 id: orange_marmalade
-name_en: orange marmalade
-name_fr: marmelade d'oranges
+names:
+  en:
+    name: orange marmalade
+  fr:
+    name: marmelade d’oranges
 serving_mode: measure
 food_group: sweetener
+foodex2: A01NK
 states:
   raw:
     portion_g: 20.0

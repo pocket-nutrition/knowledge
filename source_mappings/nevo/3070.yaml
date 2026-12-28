@@ -1,0 +1,12 @@
+source: nevo
+source_id: '3070'
+label: Tuna prepared wo fat / Tonijn bereid z vet
+canonical_ingredient_id: tuna
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: tuna
+  verdict: same_food
+  reason: Cooked tuna without added fat; values fit cooked range.
+  reader: ai

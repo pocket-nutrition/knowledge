@@ -1,0 +1,10 @@
+source: bls
+source_id: G263152
+label: Sorrel stewed
+meta:
+  group: G
+  name_de: Sauerampfer gedünstet
+canonical_ingredient_id: sorrel
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

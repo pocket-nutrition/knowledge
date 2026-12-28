@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '627'
+label: Bulgur, uncooked
+meta:
+  foodex2: A004G
+  name_original: Bulgurgryn, tørr
+canonical_ingredient_id: bulgur
+confidence: 0.8
+match_method: foodex2

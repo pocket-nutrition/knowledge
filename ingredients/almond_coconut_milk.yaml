@@ -1,6 +1,9 @@
 id: almond_coconut_milk
-name_en: almond-coconut milk
-name_fr: lait d'amande-coco
+names:
+  en:
+    name: almond-coconut milk
+  fr:
+    name: lait d’amande-coco
 serving_mode: volume
 food_group: nut_seed
 states:

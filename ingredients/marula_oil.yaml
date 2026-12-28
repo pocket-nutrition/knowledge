@@ -1,6 +1,9 @@
 id: marula_oil
-name_en: marula oil
-name_fr: huile de marula
+names:
+  en:
+    name: marula oil
+  fr:
+    name: huile de marula
 serving_mode: volume
 food_group: fat
 states:

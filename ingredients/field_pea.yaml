@@ -1,8 +1,14 @@
 id: field_pea
-name_en: field pea
-name_fr: pois des champs
+names:
+  en:
+    name: field pea
+  fr:
+    name: pois des champs
+    aliases:
+    - pois fourrager
 serving_mode: weight
 food_group: legume
+variant_of: split_pea
 states:
   cooked: {}
   raw:
@@ -10,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_fr:
-- pois fourrager
 display_unit: g

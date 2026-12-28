@@ -1,8 +1,12 @@
 id: fructose
-name_en: fructose
-name_fr: fructose
+names:
+  en:
+    name: fructose
+  fr:
+    name: fructose
 serving_mode: measure
 food_group: sweetener
+foodex2: A032T
 states:
   raw:
     portion_g: 5.0

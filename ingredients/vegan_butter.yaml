@@ -1,6 +1,9 @@
 id: vegan_butter
-name_en: vegan butter
-name_fr: beurre végétal
+names:
+  en:
+    name: vegan butter
+  fr:
+    name: beurre végétal
 serving_mode: measure
 food_group: other
 states:

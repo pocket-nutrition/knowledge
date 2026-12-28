@@ -1,6 +1,9 @@
 id: pickled_pepper
-name_en: pickled pepper
-name_fr: piment mariné
+names:
+  en:
+    name: pickled pepper
+  fr:
+    name: piment mariné
 serving_mode: weight
 food_group: vegetable
 states:

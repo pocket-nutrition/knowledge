@@ -1,0 +1,10 @@
+source: bls
+source_id: G345902
+label: Sauerkraut canned, drained
+meta:
+  group: G
+  name_de: Sauerkraut Konserve, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

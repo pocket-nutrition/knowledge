@@ -1,0 +1,9 @@
+source: frida
+source_id: '502'
+label: Carrot, frozen
+meta:
+  foodex2: A00QH
+  name_original: Gulerod, dybfrost
+canonical_ingredient_id: carrot
+confidence: 0.8
+match_method: foodex2

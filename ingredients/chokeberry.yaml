@@ -1,6 +1,9 @@
 id: chokeberry
-name_en: chokeberry
-name_fr: aronie
+names:
+  en:
+    name: chokeberry
+  fr:
+    name: aronie
 serving_mode: weight
 food_group: fruit
 states:

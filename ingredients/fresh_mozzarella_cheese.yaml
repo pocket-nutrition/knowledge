@@ -1,8 +1,17 @@
 id: fresh_mozzarella_cheese
-name_en: fresh mozzarella cheese
-name_fr: mozzarella
+names:
+  en:
+    name: fresh mozzarella cheese
+    aliases:
+    - mozzarella
+    - mozzarella cheese
+  fr:
+    name: mozzarella
+    aliases:
+    - mozza
 serving_mode: weight
 food_group: dairy
+foodex2: A02QJ
 states:
   raw:
     portion_g: 28.0

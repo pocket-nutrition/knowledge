@@ -1,0 +1,9 @@
+source: frida
+source_id: '313'
+label: Gin
+meta:
+  foodex2: A03PG
+  name_original: Gin
+canonical_ingredient_id: gin
+confidence: 0.8
+match_method: foodex2

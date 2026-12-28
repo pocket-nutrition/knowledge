@@ -1,0 +1,14 @@
+source: isgem
+source_id: '569'
+label: Egg, chicken, white, raw
+meta:
+  foodex2: A031T
+  name_original: EGGJAHVÍTUR, hænu-, hráar
+canonical_ingredient_id: egg_white
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg_white
+  verdict: same_food
+  reason: Raw chicken egg white; values match.
+  reader: ai

@@ -1,8 +1,14 @@
 id: chia_seeds
-name_en: chia seeds
-name_fr: graines de chia
+names:
+  en:
+    name: chia seeds
+    aliases:
+    - chia
+  fr:
+    name: graines de chia
 serving_mode: weight
 food_group: nut_seed
+foodex2: A16FZ
 states:
   raw:
     portion_g: 15.0

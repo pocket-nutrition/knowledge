@@ -1,8 +1,12 @@
 id: buffalo_milk
-name_en: buffalo milk
-name_fr: lait de bufflonne
+names:
+  en:
+    name: buffalo milk
+  fr:
+    name: lait de bufflonne
 serving_mode: volume
 food_group: dairy
+foodex2: A0CXC
 states:
   raw:
     portion_g: 200.0

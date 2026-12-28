@@ -1,6 +1,9 @@
 id: roasted_gram
-name_en: roasted gram
-name_fr: pois chiche grillé (chana)
+names:
+  en:
+    name: roasted gram
+  fr:
+    name: pois chiche grillé (chana)
 serving_mode: weight
 food_group: legume
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: C327032
+label: Buckwheat groats, boiled
+meta:
+  group: C
+  name_de: Buchweizen Grütze, gekocht
+canonical_ingredient_id: buckwheat_groats
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

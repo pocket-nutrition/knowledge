@@ -1,8 +1,12 @@
 id: salmon
-name_en: salmon
-name_fr: saumon
+names:
+  en:
+    name: salmon
+  fr:
+    name: saumon
 serving_mode: weight
 food_group: fish
+foodex2: A0C75
 states:
   cooked:
     portion_g: 122.0

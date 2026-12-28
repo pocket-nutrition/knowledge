@@ -1,8 +1,11 @@
 id: cereal_flake
-name_en: cereal flakes
-name_fr: pétales de céréales
-name_en_plural: cereal flakes
-name_fr_plural: pétales de céréales
+names:
+  en:
+    name: cereal flakes
+    plural: cereal flakes
+  fr:
+    name: pétales de céréales
+    plural: pétales de céréales
 serving_mode: weight
 food_group: cereal
 states:

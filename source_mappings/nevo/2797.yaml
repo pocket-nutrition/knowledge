@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2797'
+label: Wheat bread roll brown soft
+meta:
+  foodex2: A005E
+  name_original: Tarwebroodje bruin zacht
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

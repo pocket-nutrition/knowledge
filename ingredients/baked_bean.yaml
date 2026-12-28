@@ -1,6 +1,9 @@
 id: baked_bean
-name_en: baked bean
-name_fr: haricots à la sauce tomate
+names:
+  en:
+    name: baked bean
+  fr:
+    name: haricots à la sauce tomate
 serving_mode: weight
 food_group: legume
 states:

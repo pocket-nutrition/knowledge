@@ -1,6 +1,9 @@
 id: guar_gum
-name_en: guar gum
-name_fr: gomme de guar
+names:
+  en:
+    name: guar gum
+  fr:
+    name: gomme de guar
 serving_mode: measure
 food_group: other
 states:

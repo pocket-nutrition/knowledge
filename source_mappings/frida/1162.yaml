@@ -1,0 +1,9 @@
+source: frida
+source_id: '1162'
+label: Peanut butter
+meta:
+  foodex2: A01BN
+  name_original: Jordnøddesmør
+canonical_ingredient_id: peanut_butter
+confidence: 0.8
+match_method: foodex2

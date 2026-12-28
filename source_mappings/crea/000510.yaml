@@ -1,0 +1,9 @@
+source: crea
+source_id: '000510'
+label: Rye bread
+meta:
+  foodex2: A005G
+  name_original: Pane di segale
+canonical_ingredient_id: rye_bread
+confidence: 0.8
+match_method: name_en_exact

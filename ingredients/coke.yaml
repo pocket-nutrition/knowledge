@@ -1,8 +1,15 @@
 id: coke
-name_en: cola
-name_fr: coca
+names:
+  en:
+    name: cola
+    aliases:
+    - coke
+    - soda
+  fr:
+    name: coca
 serving_mode: volume
 food_group: beverage
+foodex2: A03FR
 states:
   raw:
     portion_g: 330.0
@@ -10,9 +17,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: processed
-aliases_en:
-- coke
-- soda
 serving_unit_types:
 - glass
 - cup

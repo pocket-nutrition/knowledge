@@ -1,8 +1,12 @@
 id: sangria
-name_en: sangria
-name_fr: sangria
+names:
+  en:
+    name: sangria
+  fr:
+    name: sangria
 serving_mode: volume
 food_group: beverage
+foodex2: A03PT
 states:
   raw:
     portion_g: 200.0

@@ -1,0 +1,10 @@
+source: bls
+source_id: F321152
+label: Red currant stewed
+meta:
+  group: F
+  name_de: Johannisbeere rot, gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

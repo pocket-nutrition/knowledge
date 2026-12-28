@@ -1,0 +1,9 @@
+source: crea
+source_id: '164810'
+label: Mozzarella, buffalo milk
+meta:
+  foodex2: A02QJ
+  name_original: Mozzarella di bufala
+canonical_ingredient_id: fresh_mozzarella_cheese
+confidence: 0.8
+match_method: foodex2

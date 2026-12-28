@@ -1,0 +1,10 @@
+source: bls
+source_id: W530052
+label: Pork loin chop raw cured, smoked, stewed
+meta:
+  group: W
+  name_de: Kasseler, Rohpökelware, geräuchert, gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

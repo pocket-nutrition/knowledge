@@ -1,8 +1,17 @@
 id: frog_meat
-name_en: frog meat
-name_fr: grenouille
+names:
+  en:
+    name: frog meat
+    aliases:
+    - frog legs
+    - frog leg
+  fr:
+    name: grenouille
+    aliases:
+    - cuisses de grenouille
 serving_mode: weight
 food_group: meat
+foodex2: A02KR
 states:
   raw:
     portion_g: 150.0
@@ -10,8 +19,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_en:
-- frog legs
-aliases_fr:
-- cuisses de grenouille
 display_unit: g

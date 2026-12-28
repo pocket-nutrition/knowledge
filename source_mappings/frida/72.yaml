@@ -1,0 +1,14 @@
+source: frida
+source_id: '72'
+label: Cod, fillet, raw
+meta:
+  foodex2: A02BX
+  name_original: Torsk, filet, rå
+canonical_ingredient_id: cod
+confidence: 0.8
+match_method: name_en_exact
+review:
+  ingredient: cod
+  verdict: variety
+  reason: Cod fillet, a cut that the cod name covers.
+  reader: ai

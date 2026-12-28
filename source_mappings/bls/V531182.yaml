@@ -1,0 +1,10 @@
+source: bls
+source_id: V531182
+label: Beef liver, fried without fat (pan)
+meta:
+  group: V
+  name_de: Rind Leber, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: beef_liver
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

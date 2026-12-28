@@ -1,6 +1,9 @@
 id: raw_cacao_powder
-name_en: raw cacao powder
-name_fr: poudre de cacao brut
+names:
+  en:
+    name: raw cacao powder
+  fr:
+    name: poudre de cacao brut
 serving_mode: measure
 food_group: sweetener
 states:

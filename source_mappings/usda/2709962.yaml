@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709962'
-canonical_ingredient_id: green_peas
+canonical_ingredient_id: null
 label: Green peas, NS as to form, cooked
 cooking_method: cooked
 match_method: auto_ai

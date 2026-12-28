@@ -1,10 +1,17 @@
 can_eat_cooked: true
 can_eat_raw: false
 food_group: meat
+foodex2: A01SP
 id: chicken_leg
-name_en: chicken leg
-name_fr: cuisse de poulet
+names:
+  en:
+    name: chicken leg
+    aliases:
+    - chicken quarter
+  fr:
+    name: cuisse de poulet
 states:
   cooked:
     portion_g: 150
+    density_g_ml: 0.57
 typical_state: fried

@@ -1,4 +1,4 @@
-canonical_ingredient_id: queso_dip
+canonical_ingredient_id: cheese_dip
 confidence: 0.65
 label: Dip, TOSTITOS, salsa con queso, medium
 match_method: auto_token

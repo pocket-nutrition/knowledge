@@ -1,0 +1,10 @@
+source: bls
+source_id: T061100
+label: Garfish raw
+meta:
+  group: T
+  name_de: Hornfisch/Hornhecht, roh
+canonical_ingredient_id: orphe_commune
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

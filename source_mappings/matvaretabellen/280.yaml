@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '280'
+label: Pollack, raw
+meta:
+  foodex2: A0FAM
+  name_original: Lyr, rå
+canonical_ingredient_id: pollack
+confidence: 0.8
+match_method: manual

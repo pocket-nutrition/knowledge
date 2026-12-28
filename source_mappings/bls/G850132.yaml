@@ -1,0 +1,10 @@
+source: bls
+source_id: G850132
+label: Cream of vegetable soup, made from instant powder and water
+meta:
+  group: G
+  name_de: Gemüsecremesuppe aus Instantpulver (mit Wasser zubereitet)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

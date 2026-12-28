@@ -1,6 +1,9 @@
 id: dijon_mustard
-name_en: dijon mustard
-name_fr: moutarde de Dijon
+names:
+  en:
+    name: dijon mustard
+  fr:
+    name: moutarde de Dijon
 serving_mode: measure
 food_group: sauce
 states:

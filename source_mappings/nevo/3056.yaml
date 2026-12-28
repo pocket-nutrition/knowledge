@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3056'
+label: Wheat bread brown low sodium
+meta:
+  foodex2: A005E
+  name_original: Tarwebrood bruin natriumarm
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

@@ -1,9 +1,12 @@
 id: daily_vitamin
-name_en: daily vitamin
-name_fr: complément multivitaminé
+names:
+  en:
+    name: daily vitamin
+    unit_label: tablet
+  fr:
+    name: complément multivitaminé
+    unit_label: comprimé
 serving_mode: item
-unit_label_en: tablet
-unit_label_fr: comprimé
 food_group: other
 states:
   processed:

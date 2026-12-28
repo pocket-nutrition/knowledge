@@ -1,0 +1,9 @@
+source: nevo
+source_id: '601'
+label: Oil olive
+meta:
+  foodex2: A036P
+  name_original: Olie olijf-
+canonical_ingredient_id: olive_oil
+confidence: 0.8
+match_method: foodex2

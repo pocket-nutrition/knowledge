@@ -1,17 +1,20 @@
 id: sisymbrium_sp_seeds
-name_en: sisymbrium seeds
-name_fr: graines de sisymbre
+names:
+  en:
+    name: sisymbrium seeds
+    aliases:
+    - khakshir
+  fr:
+    name: graines de sisymbre
 serving_mode: measure
 food_group: nut_seed
 states:
   raw:
     portion_g: 10.0
-    density_g_ml: 0.65
+    density_g_ml: 0.31
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- khakshir
 serving_unit_types:
 - teaspoon
 - tablespoon

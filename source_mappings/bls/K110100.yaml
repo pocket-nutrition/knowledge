@@ -1,0 +1,10 @@
+source: bls
+source_id: K110100
+label: Potatoe peeled, raw
+meta:
+  group: K
+  name_de: Kartoffel geschält, roh
+canonical_ingredient_id: potato
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

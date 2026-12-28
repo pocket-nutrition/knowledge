@@ -1,6 +1,9 @@
 id: honey_vinegar
-name_en: honey vinegar
-name_fr: vinaigre de miel
+names:
+  en:
+    name: honey vinegar
+  fr:
+    name: vinaigre de miel
 serving_mode: measure
 food_group: sauce
 states:

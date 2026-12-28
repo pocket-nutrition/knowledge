@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '773'
+label: Peas, sugar-snap, Norwegian, raw
+meta:
+  foodex2: A00QA
+  name_original: Sukkererter, norsk, rå
+canonical_ingredient_id: snap_pea
+confidence: 0.8
+match_method: manual

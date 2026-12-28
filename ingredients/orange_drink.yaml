@@ -1,6 +1,12 @@
 id: orange_drink
-name_en: orange drink
-name_fr: boisson à l'orange
+names:
+  en:
+    name: orange drink
+    aliases:
+    - breakfast drink
+    - Tang
+  fr:
+    name: boisson à l’orange
 serving_mode: volume
 food_group: beverage
 states:
@@ -10,9 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: processed
-aliases_en:
-- breakfast drink
-- Tang
 serving_unit_types:
 - glass
 - cup

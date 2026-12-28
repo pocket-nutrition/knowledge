@@ -1,8 +1,14 @@
 id: sheep_milk
-name_en: sheep milk
-name_fr: lait de brebis
+names:
+  en:
+    name: sheep milk
+    aliases:
+    - ewe's milk
+  fr:
+    name: lait de brebis
 serving_mode: volume
 food_group: dairy
+foodex2: A02MC
 states:
   raw:
     portion_g: 200.0
@@ -10,8 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- ewe's milk
 serving_unit_types:
 - glass
 - cup

@@ -1,6 +1,9 @@
 id: baby_carrot
-name_en: baby carrot
-name_fr: mini-carotte
+names:
+  en:
+    name: baby carrot
+  fr:
+    name: mini-carotte
 serving_mode: weight
 food_group: vegetable
 states:
@@ -10,3 +13,4 @@ can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
 display_unit: g
+extends: carrot

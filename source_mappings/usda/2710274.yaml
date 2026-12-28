@@ -1,4 +1,4 @@
-canonical_ingredient_id: corn_syrup
+canonical_ingredient_id: null
 confidence: 0.9
 label: Corn syrup
 match_method: name_en_exact

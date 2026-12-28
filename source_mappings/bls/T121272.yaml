@@ -1,0 +1,10 @@
+source: bls
+source_id: T121272
+label: Tuna deep-frozen, grilled
+meta:
+  group: T
+  name_de: Thunfisch tiefgefroren, gegrillt
+canonical_ingredient_id: tuna
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

@@ -1,8 +1,16 @@
 id: semolina
-name_en: semolina
-name_fr: semoule
+names:
+  en:
+    name: semolina
+    aliases:
+    - semolina flour
+  fr:
+    name: semoule
+    aliases:
+    - semoule de blé dur
 serving_mode: weight
 food_group: cereal
+foodex2: A004F
 states:
   raw:
     portion_g: 75.0

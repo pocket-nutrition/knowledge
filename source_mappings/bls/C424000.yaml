@@ -1,0 +1,10 @@
+source: bls
+source_id: C424000
+label: Buckwheat flour
+meta:
+  group: C
+  name_de: Buchweizen Mehl
+canonical_ingredient_id: buckwheat_flour
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

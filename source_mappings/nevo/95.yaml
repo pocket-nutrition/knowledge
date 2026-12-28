@@ -1,0 +1,9 @@
+source: nevo
+source_id: '95'
+label: Horse meat raw
+meta:
+  foodex2: A01RN
+  name_original: Paardenvlees rauw
+canonical_ingredient_id: horse_meat
+confidence: 0.8
+match_method: name_en_exact

@@ -1,5 +1,5 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: frozen_french_fries
+confidence: 0.9
 label: Frites de pommes de terre, surgelées, préfrites, pour cuisson micro-onde
 match_method: auto_name
 meta:

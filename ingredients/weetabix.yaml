@@ -1,9 +1,12 @@
 id: weetabix
-name_en: weetabix
-name_fr: weetabix
+names:
+  en:
+    name: weetabix
+    unit_label: biscuit
+  fr:
+    name: weetabix
+    unit_label: biscuit
 serving_mode: item
-unit_label_en: biscuit
-unit_label_fr: biscuit
 food_group: cereal
 states:
   processed:

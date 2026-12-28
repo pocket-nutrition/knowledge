@@ -1,0 +1,9 @@
+source: nevo
+source_id: '5579'
+label: Flour almond
+meta:
+  foodex2: A0F0N
+  name_original: Meel amandel-
+canonical_ingredient_id: almond_flour
+confidence: 0.8
+match_method: name_en_exact

@@ -1,9 +1,12 @@
 id: almond_cookie
-name_en: almond cookie
-name_fr: biscuit aux amandes
+names:
+  en:
+    name: almond cookie
+    unit_label: cookie
+  fr:
+    name: biscuit aux amandes
+    unit_label: biscuit
 serving_mode: item
-unit_label_en: cookie
-unit_label_fr: biscuit
 food_group: baked_good
 states:
   processed:

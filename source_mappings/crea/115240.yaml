@@ -1,0 +1,12 @@
+source: crea
+source_id: '115240'
+label: Heart, chicken, raw / Cuore di pollo
+canonical_ingredient_id: chicken_heart
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_heart
+  verdict: same_food
+  reason: Chicken heart raw; protein fits, fat lower but plausible.
+  reader: ai

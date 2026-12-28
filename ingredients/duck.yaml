@@ -1,12 +1,16 @@
 id: duck
-name_en: duck
-name_fr: canard
+names:
+  en:
+    name: duck
+  fr:
+    name: canard
 serving_mode: weight
 food_group: meat
+foodex2: A01SR
 states:
   cooked:
     portion_g: 150.0
-    density_g_ml: 1.083
+    density_g_ml: 0.59
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted

@@ -1,6 +1,9 @@
 id: salmon_burger_meat
-name_en: salmon burger meat
-name_fr: steak haché de saumon
+names:
+  en:
+    name: salmon burger meat
+  fr:
+    name: steak haché de saumon
 serving_mode: weight
 food_group: fish
 states:

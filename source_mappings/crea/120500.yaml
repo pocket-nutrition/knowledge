@@ -1,0 +1,9 @@
+source: crea
+source_id: '120500'
+label: Carp
+meta:
+  foodex2: A027C
+  name_original: Carpa
+canonical_ingredient_id: carp
+confidence: 0.8
+match_method: name_en_exact

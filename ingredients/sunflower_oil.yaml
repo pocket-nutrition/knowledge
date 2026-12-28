@@ -1,8 +1,12 @@
 id: sunflower_oil
-name_en: sunflower oil
-name_fr: huile de tournesol
+names:
+  en:
+    name: sunflower oil
+  fr:
+    name: huile de tournesol
 serving_mode: measure
 food_group: fat
+foodex2: A037D
 states:
   raw:
     portion_g: 14.0

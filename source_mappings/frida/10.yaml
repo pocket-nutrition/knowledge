@@ -1,0 +1,9 @@
+source: frida
+source_id: '10'
+label: Rhubarb, raw
+meta:
+  foodex2: A00SD
+  name_original: Rabarber, rå
+canonical_ingredient_id: rhubarb
+confidence: 0.8
+match_method: foodex2

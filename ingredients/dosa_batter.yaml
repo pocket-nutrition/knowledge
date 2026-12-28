@@ -1,6 +1,9 @@
 id: dosa_batter
-name_en: dosa batter
-name_fr: pâte à dosa
+names:
+  en:
+    name: dosa batter
+  fr:
+    name: pâte à dosa
 serving_mode: weight
 food_group: cereal
 states:

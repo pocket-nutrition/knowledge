@@ -1,0 +1,9 @@
+source: frida
+source_id: '1699'
+label: Tahini
+meta:
+  foodex2: A01BM
+  name_original: Tahin, lys
+canonical_ingredient_id: tahini
+confidence: 0.8
+match_method: foodex2

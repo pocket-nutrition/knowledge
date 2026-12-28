@@ -1,6 +1,9 @@
 id: whole_grain_oat
-name_en: whole-grain oat
-name_fr: avoine complète
+names:
+  en:
+    name: whole-grain oat
+  fr:
+    name: avoine complète
 food_group: cereal
 states:
   raw:

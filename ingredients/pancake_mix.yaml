@@ -1,6 +1,9 @@
 id: pancake_mix
-name_en: pancake mix
-name_fr: préparation pour pancakes
+names:
+  en:
+    name: pancake mix
+  fr:
+    name: préparation pour pancakes
 serving_mode: weight
 food_group: cereal
 states:

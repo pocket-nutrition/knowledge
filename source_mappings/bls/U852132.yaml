@@ -1,0 +1,10 @@
+source: bls
+source_id: U852132
+label: Sheep breast, medium fat, boiled
+meta:
+  group: U
+  name_de: Schaf Brust, mittelfett, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

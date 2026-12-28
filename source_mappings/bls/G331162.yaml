@@ -1,0 +1,10 @@
+source: bls
+source_id: G331162
+label: Kohlrabi baked
+meta:
+  group: G
+  name_de: Kohlrabi gebacken
+canonical_ingredient_id: kohl_rabi
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

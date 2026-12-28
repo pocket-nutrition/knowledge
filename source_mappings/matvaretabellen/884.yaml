@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '884'
+label: Baby corn, canned
+meta:
+  foodex2: A0ETQ
+  name_original: Babymais, minimais, hermetisk
+canonical_ingredient_id: baby_corn
+confidence: 0.8
+match_method: manual

@@ -1,0 +1,15 @@
+source: bls
+source_id: E401000
+label: Pasta egg-free, raw
+meta:
+  group: E
+  name_de: Teigwaren eifrei, roh
+canonical_ingredient_id: pasta
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw
+review:
+  ingredient: pasta
+  verdict: same_food
+  reason: Raw egg-free pasta, values fit.
+  reader: ai

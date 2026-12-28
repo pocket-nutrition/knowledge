@@ -1,8 +1,12 @@
 id: cerise_acelora_juice
-name_en: acerola juice
-name_fr: jus d'acérola
+names:
+  en:
+    name: acerola juice
+  fr:
+    name: jus d’acérola
 serving_mode: volume
 food_group: beverage
+foodex2: A0BY4
 states:
   raw:
     portion_g: 200.0

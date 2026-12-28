@@ -1,0 +1,9 @@
+source: nevo
+source_id: '712'
+label: Rice brown raw
+meta:
+  foodex2: A001E
+  name_original: Rijst zilvervlies- rauw
+canonical_ingredient_id: brown_rice
+confidence: 0.8
+match_method: foodex2

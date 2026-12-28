@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '34'
+label: Corn oil
+meta:
+  foodex2: A036Y
+  name_original: Majsolja
+canonical_ingredient_id: corn_oil
+confidence: 0.8
+match_method: foodex2

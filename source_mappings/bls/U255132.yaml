@@ -1,0 +1,10 @@
+source: bls
+source_id: U255132
+label: Beef brisket/centre cut, boiled
+meta:
+  group: U
+  name_de: Rind Brustkern/Mittelbrust, gekocht
+canonical_ingredient_id: beef_brisket
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

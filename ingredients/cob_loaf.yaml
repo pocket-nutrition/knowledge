@@ -1,9 +1,12 @@
 id: cob_loaf
-name_en: cob loaf
-name_fr: miche de pain
+names:
+  en:
+    name: cob loaf
+    unit_label: slice
+  fr:
+    name: miche de pain
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: baked_good
 states:
   raw:

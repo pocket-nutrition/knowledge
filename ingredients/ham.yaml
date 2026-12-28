@@ -1,15 +1,21 @@
 id: ham
-name_en: ham
-name_fr: jambon
+names:
+  en:
+    name: ham
+    aliases:
+    - gammon
+  fr:
+    name: jambon
 serving_mode: weight
 food_group: processed_meat
+foodex2: A022T
 states:
   raw:
     portion_g: 55.0
     density_g_ml: 1.072
+  cooked:
+    density_g_ml: 0.58
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- gammon
 display_unit: g

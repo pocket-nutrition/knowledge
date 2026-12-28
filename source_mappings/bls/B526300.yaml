@@ -1,0 +1,10 @@
+source: bls
+source_id: B526300
+label: Rye roll with sesame seeds
+meta:
+  group: B
+  name_de: Roggenbrötchen mit Sesam
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

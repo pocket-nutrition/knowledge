@@ -1,8 +1,13 @@
 id: cockle
-name_en: cockle
-name_fr: coque
-name_en_plural: cockles
-name_fr_plural: coques
+names:
+  en:
+    name: cockle
+    plural: cockles
+  fr:
+    name: coque
+    plural: coques
+    aliases:
+    - bucarde
 serving_mode: weight
 food_group: shellfish
 states:
@@ -11,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_fr:
-- bucarde
 display_unit: g

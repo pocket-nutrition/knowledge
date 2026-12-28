@@ -1,0 +1,9 @@
+source: crea
+source_id: '404010'
+label: Beer, light colour
+meta:
+  foodex2: A03MB
+  name_original: Birra chiara
+canonical_ingredient_id: beer
+confidence: 0.8
+match_method: foodex2

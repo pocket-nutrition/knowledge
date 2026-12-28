@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '891'
+label: Pepper, cayenne, red
+meta:
+  foodex2: A019K
+  name_original: Pepper, cayenne, rød
+canonical_ingredient_id: cayenne_pepper
+confidence: 0.8
+match_method: foodex2

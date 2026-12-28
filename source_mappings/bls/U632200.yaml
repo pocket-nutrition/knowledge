@@ -1,0 +1,10 @@
+source: bls
+source_id: U632200
+label: Pork neck, deep-frozen
+meta:
+  group: U
+  name_de: Schwein Kamm, tiefgefroren
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

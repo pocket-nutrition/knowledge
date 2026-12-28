@@ -1,0 +1,10 @@
+source: bls
+source_id: F032600
+label: Smoothie of purple fruits
+meta:
+  group: F
+  name_de: Smoothie purpur (Früchte)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

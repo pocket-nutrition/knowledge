@@ -1,6 +1,9 @@
 id: chocolate_extract
-name_en: chocolate extract
-name_fr: extrait de chocolat
+names:
+  en:
+    name: chocolate extract
+  fr:
+    name: extrait de chocolat
 serving_mode: measure
 food_group: spice_herb
 states:

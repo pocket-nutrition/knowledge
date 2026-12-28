@@ -1,6 +1,9 @@
 id: smoked_duck_breast
-name_en: smoked duck breast
-name_fr: magret de canard fumé
+names:
+  en:
+    name: smoked duck breast
+  fr:
+    name: magret de canard fumé
 serving_mode: weight
 food_group: processed_meat
 states:

@@ -1,12 +1,16 @@
 id: shallot
-name_en: shallot
-name_fr: échalote
+names:
+  en:
+    name: shallot
+  fr:
+    name: échalote
 serving_mode: weight
 food_group: vegetable
+foodex2: A00HF
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 0.96
+    density_g_ml: 0.68
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

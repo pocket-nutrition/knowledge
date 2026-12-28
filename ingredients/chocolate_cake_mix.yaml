@@ -1,6 +1,9 @@
 id: chocolate_cake_mix
-name_en: chocolate cake mix
-name_fr: préparation pour gâteau au chocolat
+names:
+  en:
+    name: chocolate cake mix
+  fr:
+    name: préparation pour gâteau au chocolat
 food_group: cereal
 states:
   cooked:

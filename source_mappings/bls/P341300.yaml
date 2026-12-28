@@ -1,0 +1,9 @@
+source: bls
+source_id: P341300
+label: Vermouth dry
+meta:
+  group: P
+  name_de: Wermutwein trocken
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

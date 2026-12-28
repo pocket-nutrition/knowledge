@@ -1,6 +1,9 @@
 id: butter_lettuce
-name_en: butter lettuce
-name_fr: laitue beurre
+names:
+  en:
+    name: butter lettuce
+  fr:
+    name: laitue beurre
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,13 +1,16 @@
 id: chocolate_muffin
-name_en: chocolate muffin
-name_fr: muffin au chocolat
+names:
+  en:
+    name: chocolate muffin
+    unit_label: muffin
+  fr:
+    name: muffin au chocolat
+    unit_label: muffin
 serving_mode: item
-unit_label_en: muffin
-unit_label_fr: muffin
 food_group: baked_good
 states:
   raw:
     portion_g: 60.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed

@@ -1,6 +1,9 @@
 id: havarti_cheese
-name_en: havarti cheese
-name_fr: fromage Havarti
+names:
+  en:
+    name: havarti cheese
+  fr:
+    name: fromage Havarti
 serving_mode: weight
 food_group: dairy
 states:

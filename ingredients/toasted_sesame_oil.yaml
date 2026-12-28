@@ -1,6 +1,9 @@
 id: toasted_sesame_oil
-name_en: toasted sesame oil
-name_fr: huile de sésame grillé
+names:
+  en:
+    name: toasted sesame oil
+  fr:
+    name: huile de sésame grillé
 serving_mode: measure
 food_group: fat
 states:

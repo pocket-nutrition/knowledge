@@ -1,9 +1,15 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: broccoli
+confidence: 0.9
 cooking_method: boiled
 label: Broccoli, green, boiled in salted water
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   group: DG
 source: mccance
 source_id: 13-583
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

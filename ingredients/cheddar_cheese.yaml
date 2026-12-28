@@ -1,8 +1,12 @@
 id: cheddar_cheese
-name_en: cheddar cheese
-name_fr: cheddar
+names:
+  en:
+    name: cheddar cheese
+  fr:
+    name: cheddar
 serving_mode: weight
 food_group: dairy
+foodex2: A02YK
 states:
   raw:
     portion_g: 28.0

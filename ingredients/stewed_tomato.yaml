@@ -1,6 +1,9 @@
 id: stewed_tomato
-name_en: stewed tomato
-name_fr: tomate à l'étuvée
+names:
+  en:
+    name: stewed tomato
+  fr:
+    name: tomate à l’étuvée
 serving_mode: weight
 food_group: vegetable
 states:

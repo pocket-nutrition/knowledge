@@ -1,6 +1,9 @@
 id: pork_skin
-name_en: pork skin
-name_fr: peau de porc
+names:
+  en:
+    name: pork skin
+  fr:
+    name: peau de porc
 serving_mode: weight
 food_group: meat
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 28.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

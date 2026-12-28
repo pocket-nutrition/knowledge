@@ -1,0 +1,9 @@
+source: frida
+source_id: '904'
+label: Tuna, raw
+meta:
+  foodex2: A02DX
+  name_original: Tun, rå
+canonical_ingredient_id: tuna
+confidence: 0.8
+match_method: foodex2

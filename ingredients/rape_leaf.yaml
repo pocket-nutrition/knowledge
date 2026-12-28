@@ -1,6 +1,13 @@
 id: rape_leaf
-name_en: rapeseed leaf
-name_fr: feuille de colza
+names:
+  en:
+    name: rapeseed leaf
+    aliases:
+    - rape greens
+  fr:
+    name: feuille de colza
+    aliases:
+    - feuilles de colza
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,8 +16,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- rape greens
-aliases_fr:
-- feuilles de colza
 display_unit: g

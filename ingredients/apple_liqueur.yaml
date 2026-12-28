@@ -1,6 +1,9 @@
 id: apple_liqueur
-name_en: apple liqueur
-name_fr: liqueur de pomme
+names:
+  en:
+    name: apple liqueur
+  fr:
+    name: liqueur de pomme
 serving_mode: volume
 food_group: alcohol
 states:

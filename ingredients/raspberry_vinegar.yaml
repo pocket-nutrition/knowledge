@@ -1,6 +1,9 @@
 id: raspberry_vinegar
-name_en: raspberry vinegar
-name_fr: vinaigre de framboise
+names:
+  en:
+    name: raspberry vinegar
+  fr:
+    name: vinaigre de framboise
 serving_mode: measure
 food_group: sauce
 states:

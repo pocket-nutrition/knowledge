@@ -1,10 +1,15 @@
 id: dried_fig
-name_en: dried fig
-name_fr: figue séchée
+names:
+  en:
+    name: dried fig
+  fr:
+    name: figue séchée
 food_group: fruit
+foodex2: A01MG
 states:
   raw:
     portion_g: 120.0
+    density_g_ml: 0.68
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

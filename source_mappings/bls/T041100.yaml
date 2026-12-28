@@ -1,0 +1,10 @@
+source: bls
+source_id: T041100
+label: Eel raw
+meta:
+  group: T
+  name_de: Aal roh
+canonical_ingredient_id: eel
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

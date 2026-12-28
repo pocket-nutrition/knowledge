@@ -1,6 +1,9 @@
 id: old_bay_seasoning
-name_en: old bay seasoning
-name_fr: mélange d'épices old bay
+names:
+  en:
+    name: old bay seasoning
+  fr:
+    name: mélange d’épices old bay
 serving_mode: measure
 food_group: spice_herb
 states:

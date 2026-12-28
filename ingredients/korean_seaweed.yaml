@@ -1,6 +1,9 @@
 id: korean_seaweed
-name_en: korean seaweed
-name_fr: algue coréenne
+names:
+  en:
+    name: korean seaweed
+  fr:
+    name: algue coréenne
 serving_mode: weight
 food_group: seaweed
 states:

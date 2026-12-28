@@ -1,9 +1,12 @@
 id: vegan_sausage
-name_en: vegan sausage
-name_fr: saucisse végétalienne
+names:
+  en:
+    name: vegan sausage
+    unit_label: sausage
+  fr:
+    name: saucisse végétalienne
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
 states:
   cooked:
@@ -12,5 +15,5 @@ states:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

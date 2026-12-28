@@ -1,6 +1,9 @@
 id: salt_pork
-name_en: salt pork
-name_fr: petit salé
+names:
+  en:
+    name: salt pork
+  fr:
+    name: petit salé
 serving_mode: weight
 food_group: processed_meat
 states:

@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '2612'
+label: Leek pan-fried or stir-fried / Purjolök stekt el. wokad
+canonical_ingredient_id: leek
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: leek
+  verdict: added_fat
+  reason: Pan- or stir-fried leek; 4.7 g fat, clearly added.
+  reader: ai
+  rechecked_by: ai

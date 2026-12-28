@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '178'
+label: Turkey, without skin, raw / Kalkun, kjøtt uten skinn, rå
+canonical_ingredient_id: turkey
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: turkey
+  verdict: variety
+  reason: Turkey without skin, raw; skin removed.
+  reader: ai

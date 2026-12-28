@@ -1,6 +1,9 @@
 id: root_beer_extract
-name_en: root beer extract
-name_fr: extrait de root beer
+names:
+  en:
+    name: root beer extract
+  fr:
+    name: extrait de root beer
 serving_mode: measure
 food_group: other
 states:

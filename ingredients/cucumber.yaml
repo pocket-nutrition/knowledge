@@ -1,11 +1,17 @@
 id: cucumber
-name_en: cucumber
-name_fr: concombre
+names:
+  en:
+    name: cucumber
+  fr:
+    name: concombre
 food_group: vegetable
+foodex2: A00JM
 states:
   raw:
     portion_g: 301.0
-    density_g_ml: 1.01
+    density_g_ml: 0.51
+  cooked:
+    density_g_ml: 0.78
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

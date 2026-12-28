@@ -1,0 +1,9 @@
+source: bls
+source_id: M6A5700
+label: Soft cheese made from sheep's milk, min. 45 % fat in dry matter
+meta:
+  group: M
+  name_de: Weichkäse aus Schafmilch, mind. 45 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

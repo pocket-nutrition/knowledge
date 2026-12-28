@@ -1,6 +1,9 @@
 id: milkfat
-name_en: milkfat
-name_fr: matière grasse laitière
+names:
+  en:
+    name: milkfat
+  fr:
+    name: matière grasse laitière
 serving_mode: measure
 food_group: fat
 states:

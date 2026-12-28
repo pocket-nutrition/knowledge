@@ -1,0 +1,26 @@
+id: sugar_free_energy_drink
+names:
+  en:
+    name: sugar free energy drink
+    aliases:
+    - diet energy drink
+    - zero sugar energy drink
+    - low calorie energy drink
+  fr:
+    name: boisson énergétique sans sucre
+    aliases:
+    - boisson énergisante sans sucre
+    - energy drink sans sucre
+serving_mode: volume
+food_group: beverage
+states:
+  raw:
+    portion_g: 480.0
+    density_g_ml: 1.04
+can_eat_raw: true
+can_eat_cooked: false
+typical_state: raw
+serving_unit_types:
+- glass
+- cup
+display_unit: ml

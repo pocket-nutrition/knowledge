@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '179'
+label: Turkey, without skin, roasted / Kalkun, kjøtt uten skinn, ovnsstekt
+canonical_ingredient_id: turkey
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: turkey
+  verdict: variety
+  reason: Roasted turkey without skin; skin removed.
+  reader: ai

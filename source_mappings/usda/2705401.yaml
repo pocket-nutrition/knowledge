@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705401'
-canonical_ingredient_id: evaporated_milk
+canonical_ingredient_id: null
 label: Milk, evaporated, fat free (skim)
 cooking_method: cooked
 match_method: ai_review

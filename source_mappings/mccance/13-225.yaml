@@ -1,9 +1,16 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: belgian_endive
 confidence: 0.9
 label: Chicory, pale variety, raw
-match_method: auto_ai
+match_method: ai_review
 meta:
   description: Cichorium intybus.Stem and inner leaves
   food_group: DG
 source: mccance
 source_id: 13-225
+cooking_method: raw
+review:
+  ingredient: belgian_endive
+  verdict: same_food
+  reader: ai
+  reason: 'Witloof, the pale chicory: Belgian endive.'
+  rechecked_by: ai

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705880'
-canonical_ingredient_id: ham
+canonical_ingredient_id: null
 label: Ham, canned
 cooking_method: cooked
 match_method: auto_before_comma

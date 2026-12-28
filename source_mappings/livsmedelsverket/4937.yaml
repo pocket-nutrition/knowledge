@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4937'
+label: Tomato red cherry tomato
+meta:
+  foodex2: A00HY
+  name_original: Tomat körsbärstomat röd
+canonical_ingredient_id: cherry_tomato
+confidence: 0.8
+match_method: foodex2

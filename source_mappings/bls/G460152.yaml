@@ -1,0 +1,10 @@
+source: bls
+source_id: G460152
+label: Purslane stewed
+meta:
+  group: G
+  name_de: Portulak gedünstet
+canonical_ingredient_id: purslane
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

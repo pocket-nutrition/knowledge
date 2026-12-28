@@ -1,6 +1,9 @@
 id: cream_of_coconut
-name_en: cream of coconut
-name_fr: crème de noix de coco
+names:
+  en:
+    name: cream of coconut
+  fr:
+    name: crème de noix de coco
 serving_mode: volume
 food_group: other
 states:

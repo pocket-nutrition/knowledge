@@ -1,6 +1,9 @@
 id: thai_sweet_chili_sauce
-name_en: thai sweet chili sauce
-name_fr: sauce chili douce thaï
+names:
+  en:
+    name: thai sweet chili sauce
+  fr:
+    name: sauce chili douce thaï
 serving_mode: measure
 food_group: sauce
 states:

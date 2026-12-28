@@ -1,4 +1,4 @@
-canonical_ingredient_id: flour
+canonical_ingredient_id: whole_wheat_flour
 confidence: 0.8
 label: Flour, whole wheat, unenriched
 match_method: auto_before_comma

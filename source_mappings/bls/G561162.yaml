@@ -1,0 +1,10 @@
+source: bls
+source_id: G561162
+label: Tomato baked
+meta:
+  group: G
+  name_de: Tomate gebacken
+canonical_ingredient_id: tomato
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

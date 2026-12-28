@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor -25 % for "Chicken" (Stewed, Steam baked)
+raw_id: chicken_breast
+source: fsanz_npc
+yield_factor: 0.75

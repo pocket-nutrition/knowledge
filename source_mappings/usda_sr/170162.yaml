@@ -1,8 +1,15 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: cashews
 confidence: 0.9
 label: Nuts, cashew nuts, raw
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '170162'
+cooking_method: raw
+review:
+  ingredient: cashews
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

@@ -1,0 +1,10 @@
+source: bls
+source_id: T420172
+label: Trout grilled
+meta:
+  group: T
+  name_de: Forelle gegrillt
+canonical_ingredient_id: trout
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

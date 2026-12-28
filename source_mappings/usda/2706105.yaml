@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706105'
-canonical_ingredient_id: turkey_breast
+canonical_ingredient_id: null
 label: Turkey, light meat, skin not eaten
 cooking_method: cooked
 match_method: auto_ai

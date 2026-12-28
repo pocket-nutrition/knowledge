@@ -1,10 +1,20 @@
 id: black_gram
-name_en: black gram
-name_fr: haricot urd
+names:
+  en:
+    name: black gram
+    aliases:
+    - mungo beans
+  fr:
+    name: haricot urd
 food_group: legume
+variant_of: black_eyed_pea
 states:
   cooked:
+    portion_g: 165.0
+    density_g_ml: 0.76
+  raw:
     portion_g: 60.0
+    density_g_ml: 0.87
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: raw
+typical_state: boiled

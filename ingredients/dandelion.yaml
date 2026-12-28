@@ -1,7 +1,15 @@
 id: dandelion
-name_en: dandelion
-name_fr: pissenlit
+names:
+  en:
+    name: dandelion
+    aliases:
+    - dandelion greens
+  fr:
+    name: pissenlit
+    aliases:
+    - feuilles de pissenlit
 food_group: vegetable
+foodex2: A00MD
 states:
   raw:
     portion_g: 80.0
@@ -9,6 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- dandelion greens
 display_unit: g

@@ -1,8 +1,12 @@
 id: soy_protein
-name_en: soy protein
-name_fr: protéine de soja
+names:
+  en:
+    name: soy protein
+  fr:
+    name: protéine de soja
 serving_mode: weight
 food_group: legume
+foodex2: A03TF
 states:
   raw:
     portion_g: 100.0

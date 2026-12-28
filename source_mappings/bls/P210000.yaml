@@ -1,0 +1,9 @@
+source: bls
+source_id: P210000
+label: White wine dry
+meta:
+  group: P
+  name_de: Weißwein trocken
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '3071'
+label: Pine nuts
+meta:
+  foodex2: A01BV
+  name_original: Pinjefrö
+canonical_ingredient_id: pine_nut
+confidence: 0.8
+match_method: foodex2

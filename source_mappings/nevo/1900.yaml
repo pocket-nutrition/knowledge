@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1900'
+label: Goat meat raw av
+meta:
+  foodex2: A01RL
+  name_original: Geitenvlees rauw gem
+canonical_ingredient_id: goat_meat
+confidence: 0.8
+match_method: name_en_exact

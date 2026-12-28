@@ -1,6 +1,9 @@
 id: cbd_oil
-name_en: CBD oil
-name_fr: huile de CBD
+names:
+  en:
+    name: CBD oil
+  fr:
+    name: huile de CBD
 serving_mode: measure
 food_group: other
 states:

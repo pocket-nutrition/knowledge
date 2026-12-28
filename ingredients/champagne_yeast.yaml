@@ -1,6 +1,9 @@
 id: champagne_yeast
-name_en: champagne yeast
-name_fr: levure de champagne
+names:
+  en:
+    name: champagne yeast
+  fr:
+    name: levure de champagne
 serving_mode: measure
 food_group: other
 states:

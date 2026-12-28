@@ -1,0 +1,10 @@
+source: bls
+source_id: S352000
+label: Fondant confectionery covered with bittersweet chocolate
+meta:
+  group: S
+  name_de: Fondantkonfekt mit Zartbitterschokolade überzogen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

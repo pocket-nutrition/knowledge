@@ -1,0 +1,9 @@
+source: isgem
+source_id: '438'
+label: Potato flour
+meta:
+  foodex2: A011G
+  name_original: KARTÖFLUMJÖL
+canonical_ingredient_id: potato_flour
+confidence: 0.8
+match_method: name_en_exact

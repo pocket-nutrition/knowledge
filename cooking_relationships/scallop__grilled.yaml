@@ -1,0 +1,8 @@
+confidence: 0.85
+cooking_method: grilled
+nutrient_retention:
+  iron_mg: 0.93
+  vitamin_b12_ug: 0.8
+  zinc_mg: 0.92
+raw_id: scallop
+source: bls_pair

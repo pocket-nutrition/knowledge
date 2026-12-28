@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31211'
+label: PUMPKIN SEED
+meta:
+  foodex2: A015X
+  name_original: KURPITSANSIEMEN
+canonical_ingredient_id: pumpkin_seed
+confidence: 0.8
+match_method: foodex2

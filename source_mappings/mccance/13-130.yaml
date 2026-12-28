@@ -1,6 +1,6 @@
 source: mccance
 source_id: 13-130
-canonical_ingredient_id: dry_peas
+canonical_ingredient_id: dried_pea
 label: Peas, dried, raw
 cooking_method: dry
 match_method: auto_ai

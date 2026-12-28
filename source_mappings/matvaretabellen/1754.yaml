@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '1754'
+label: Barley, cooked / Byggryn, kokt
+canonical_ingredient_id: barley
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: barley
+  verdict: same_food
+  reason: Cooked barley counted as boiled; values fit.
+  reader: ai

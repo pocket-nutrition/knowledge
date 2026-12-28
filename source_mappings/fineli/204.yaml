@@ -1,0 +1,9 @@
+source: fineli
+source_id: '204'
+label: POTATO, NEW
+meta:
+  foodex2: A00ZV
+  name_original: PERUNA, UUSI
+canonical_ingredient_id: new_potato
+confidence: 0.8
+match_method: foodex2

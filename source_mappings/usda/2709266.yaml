@@ -1,4 +1,4 @@
-canonical_ingredient_id: plum
+canonical_ingredient_id: null
 confidence: 0.8
 label: Plum, canned
 match_method: auto_before_comma

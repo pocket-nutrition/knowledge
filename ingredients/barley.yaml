@@ -1,8 +1,12 @@
 id: barley
-name_en: barley
-name_fr: orge
+names:
+  en:
+    name: barley
+  fr:
+    name: orge
 serving_mode: weight
 food_group: cereal
+foodex2: A000P
 states:
   raw:
     portion_g: 70.0

@@ -1,6 +1,9 @@
 id: essential_oil
-name_en: essential oil
-name_fr: huile essentielle
+names:
+  en:
+    name: essential oil
+  fr:
+    name: huile essentielle
 serving_mode: measure
 food_group: other
 states:

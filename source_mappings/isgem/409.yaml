@@ -1,0 +1,9 @@
+source: isgem
+source_id: '409'
+label: Vinegar
+meta:
+  foodex2: A044L
+  name_original: EDIK
+canonical_ingredient_id: vinegar
+confidence: 0.8
+match_method: foodex2

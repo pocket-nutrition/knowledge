@@ -1,12 +1,18 @@
 id: tahini
-name_en: tahini
-name_fr: Tahin ou purée de sésame
+names:
+  en:
+    name: tahini
+  fr:
+    name: Tahin ou purée de sésame
 serving_mode: measure
 food_group: nut_seed
+foodex2: A01BM
 states:
   raw:
     portion_g: 15.0
     density_g_ml: 1.11
+  cooked:
+    density_g_ml: 1.01
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

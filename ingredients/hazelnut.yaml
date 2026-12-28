@@ -1,8 +1,12 @@
 id: hazelnut
-name_en: hazelnut
-name_fr: noisette
+names:
+  en:
+    name: hazelnut
+  fr:
+    name: noisette
 serving_mode: weight
 food_group: nut_seed
+foodex2: A014L
 states:
   raw:
     portion_g: 30.0

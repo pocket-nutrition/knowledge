@@ -1,6 +1,9 @@
 id: licorice
-name_en: licorice
-name_fr: réglisse
+names:
+  en:
+    name: licorice
+  fr:
+    name: réglisse
 serving_mode: measure
 food_group: spice_herb
 states:

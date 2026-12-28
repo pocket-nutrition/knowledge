@@ -1,10 +1,15 @@
 id: white_asparagus
-name_en: white asparagus
-name_fr: asperge blanche
+names:
+  en:
+    name: white asparagus
+    unit_label: spear
+  fr:
+    name: asperge blanche
+    unit_label: asperge
 serving_mode: item
-unit_label_en: spear
-unit_label_fr: asperge
 food_group: vegetable
+foodex2: A00RT
+variant_of: asparagus
 states:
   raw:
     portion_g: 30.0

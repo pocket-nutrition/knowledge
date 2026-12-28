@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1795'
+label: Pearled spelt
+meta:
+  foodex2: A001R
+  name_original: Perlespelt
+canonical_ingredient_id: spelt
+confidence: 0.8
+match_method: foodex2

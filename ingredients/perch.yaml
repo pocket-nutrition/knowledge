@@ -1,8 +1,12 @@
 id: perch
-name_en: perch
-name_fr: perche
+names:
+  en:
+    name: perch
+  fr:
+    name: perche
 serving_mode: weight
 food_group: fish
+foodex2: A027Q
 states:
   cooked:
     portion_g: 130.0

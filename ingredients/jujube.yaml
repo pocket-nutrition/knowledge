@@ -1,6 +1,9 @@
 id: jujube
-name_en: jujube
-name_fr: jujube
+names:
+  en:
+    name: jujube
+  fr:
+    name: jujube
 serving_mode: weight
 food_group: fruit
 states:

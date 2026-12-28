@@ -1,11 +1,17 @@
 id: eggplant
-name_en: eggplant
-name_fr: aubergine
+names:
+  en:
+    name: eggplant
+  fr:
+    name: aubergine
 food_group: vegetable
+foodex2: A00JD
 states:
   raw:
     portion_g: 458.0
-    density_g_ml: 1.038
+    density_g_ml: 0.34
+  cooked:
+    density_g_ml: 0.42
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried

@@ -1,8 +1,12 @@
 id: bitter_orange
-name_en: bitter orange
-name_fr: orange amère
+names:
+  en:
+    name: bitter orange
+  fr:
+    name: orange amère
 serving_mode: weight
 food_group: fruit
+foodex2: A01CT
 states:
   raw:
     portion_g: 120.0

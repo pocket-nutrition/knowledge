@@ -1,8 +1,17 @@
 id: brown_rice
-name_en: brown rice
-name_fr: riz complet
+names:
+  en:
+    name: brown rice
+    aliases:
+    - wholegrain rice
+    - whole grain rice
+  fr:
+    name: riz complet
+    aliases:
+    - riz brun
 serving_mode: weight
 food_group: cereal
+foodex2: A001E
 states:
   raw:
     portion_g: 75.0
@@ -10,9 +19,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- wholegrain rice
-- whole grain rice
-aliases_fr:
-- riz brun
 display_unit: g

@@ -1,13 +1,19 @@
 id: capelin
-name_en: capelin
-name_fr: capelan
+names:
+  en:
+    name: capelin
+    aliases:
+    - capelan
+  fr:
+    name: capelan
 serving_mode: weight
 food_group: fish
+foodex2: A02BP
 states:
   raw:
     portion_g: 130.0
     density_g_ml: 1.052
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

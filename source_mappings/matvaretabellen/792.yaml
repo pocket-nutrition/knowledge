@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '792'
+label: Onion, Norwegian, raw
+meta:
+  foodex2: A00HC
+  name_original: Løk, gul, norsk, rå
+canonical_ingredient_id: onion
+confidence: 0.8
+match_method: foodex2

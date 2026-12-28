@@ -1,0 +1,14 @@
+source: crea
+source_id: 000850
+label: Pasta, wholemeal durum wheat, raw
+meta:
+  foodex2: A04LC
+  name_original: Pasta di semola, integrale
+canonical_ingredient_id: whole_wheat_pasta
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: whole_wheat_pasta
+  verdict: same_food
+  reason: Raw wholemeal durum pasta, values fit.
+  reader: ai

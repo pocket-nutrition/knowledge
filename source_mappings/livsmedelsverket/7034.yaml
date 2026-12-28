@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '7034'
+label: Shiitake mushroom
+meta:
+  foodex2: A00TS
+  name_original: Shiitakesvamp
+canonical_ingredient_id: shiitake_mushroom
+confidence: 0.8
+match_method: foodex2

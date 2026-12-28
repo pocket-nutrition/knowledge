@@ -1,0 +1,15 @@
+source: bls
+source_id: F545182
+label: Plantain fried without fat (pan)
+meta:
+  group: F
+  name_de: Kochbanane gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: plantain
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried
+review:
+  ingredient: plantain
+  verdict: same_food
+  reason: Pan-fried without added fat; fried state fits.
+  reader: ai

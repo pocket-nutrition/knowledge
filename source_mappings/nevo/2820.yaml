@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2820'
+label: Waffle syrup w butter
+meta:
+  foodex2: A00CQ
+  name_original: Wafel stroop- m roomboter
+canonical_ingredient_id: waffle
+confidence: 0.8
+match_method: foodex2

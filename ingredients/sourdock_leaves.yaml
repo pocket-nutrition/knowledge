@@ -1,6 +1,14 @@
 id: sourdock_leaves
-name_en: sourdock leaves
-name_fr: feuilles d'oseille crépue
+names:
+  en:
+    name: sourdock leaves
+    aliases:
+    - dock leaves
+  fr:
+    name: feuilles d’oseille crépue
+    aliases:
+    - feuilles de patience
+    - patience crépue
 serving_mode: weight
 food_group: vegetable
 states:
@@ -10,9 +18,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- dock leaves
-aliases_fr:
-- feuilles de patience
-- patience crépue
 display_unit: g

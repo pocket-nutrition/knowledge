@@ -1,6 +1,9 @@
 id: creamed_corn
-name_en: creamed corn
-name_fr: maïs à la crème
+names:
+  en:
+    name: creamed corn
+  fr:
+    name: maïs à la crème
 serving_mode: weight
 food_group: vegetable
 states:

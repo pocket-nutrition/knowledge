@@ -1,0 +1,9 @@
+source: crea
+source_id: '000050'
+label: Buckwheat, grain
+meta:
+  foodex2: A000N
+  name_original: Grano saraceno
+canonical_ingredient_id: buckwheat
+confidence: 0.8
+match_method: foodex2

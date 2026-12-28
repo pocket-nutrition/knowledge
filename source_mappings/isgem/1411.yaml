@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1411'
+label: Almond butter
+meta:
+  foodex2: A0F0M
+  name_original: MÖNDLUSMJÖR
+canonical_ingredient_id: almond_butter
+confidence: 0.8
+match_method: name_en_exact

@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '5866'
+label: Brown beans boiled w/ salt / Bruna bönor torkade kokta m. salt
+canonical_ingredient_id: brown_bean
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brown_bean
+  verdict: same_food
+  reason: Boiled brown beans; salt is only seasoning.
+  reader: ai

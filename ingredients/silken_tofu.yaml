@@ -1,8 +1,14 @@
 id: silken_tofu
-name_en: silken tofu
-name_fr: tofu soyeux
+names:
+  en:
+    name: silken tofu
+    aliases:
+    - soft tofu
+  fr:
+    name: tofu soyeux
 serving_mode: weight
 food_group: legume
+foodex2: A03TT
 states:
   processed:
     portion_g: 100.0
@@ -11,6 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- soft tofu
 display_unit: g

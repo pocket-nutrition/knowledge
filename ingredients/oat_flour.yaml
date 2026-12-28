@@ -1,8 +1,12 @@
 id: oat_flour
-name_en: oat flour
-name_fr: farine d'avoine
+names:
+  en:
+    name: oat flour
+  fr:
+    name: farine d’avoine
 serving_mode: weight
 food_group: cereal
+foodex2: A002Y
 states:
   cooked: {}
   processed:

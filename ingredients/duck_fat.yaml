@@ -1,8 +1,12 @@
 id: duck_fat
-name_en: duck fat
-name_fr: graisse de canard
+names:
+  en:
+    name: duck fat
+  fr:
+    name: graisse de canard
 serving_mode: measure
 food_group: fat
+foodex2: A038G
 states:
   raw:
     portion_g: 15.0

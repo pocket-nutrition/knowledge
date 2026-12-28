@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '332'
+label: Skate (ray), raw
+meta:
+  foodex2: A02DQ
+  name_original: Skate, rå
+canonical_ingredient_id: skate
+confidence: 0.8
+match_method: foodex2

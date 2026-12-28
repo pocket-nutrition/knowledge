@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1008'
+label: Apple, Granny Smith, Golden Delicious, raw
+meta:
+  foodex2: A01DJ
+  name_original: Eple, Granny Smith, Golden Delicious, rå
+canonical_ingredient_id: apple
+confidence: 0.8
+match_method: foodex2

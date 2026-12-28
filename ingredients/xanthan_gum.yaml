@@ -1,6 +1,9 @@
 id: xanthan_gum
-name_en: xanthan gum
-name_fr: gomme xanthane
+names:
+  en:
+    name: xanthan gum
+  fr:
+    name: gomme xanthane
 serving_mode: measure
 food_group: other
 states:

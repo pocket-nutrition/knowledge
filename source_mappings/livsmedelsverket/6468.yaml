@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '6468'
+label: Oat flour wholegrain
+meta:
+  foodex2: A002Y
+  name_original: Havremjöl fullkorn
+canonical_ingredient_id: oat_flour
+confidence: 0.8
+match_method: foodex2

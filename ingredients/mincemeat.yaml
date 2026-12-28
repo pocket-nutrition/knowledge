@@ -1,6 +1,9 @@
 id: mincemeat
-name_en: mincemeat
-name_fr: mincemeat (garniture)
+names:
+  en:
+    name: mincemeat
+  fr:
+    name: mincemeat (garniture)
 serving_mode: weight
 food_group: sweetener
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: E438032
+label: Fresh egg pasta boiled
+meta:
+  group: E
+  name_de: Eier-Frischteigwaren gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

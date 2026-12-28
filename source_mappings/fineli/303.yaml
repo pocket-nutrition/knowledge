@@ -1,0 +1,12 @@
+source: fineli
+source_id: '303'
+label: SWEDE, RUTABAGA / LANTTU
+canonical_ingredient_id: rutabaga
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: rutabaga
+  verdict: same_food
+  reason: Raw swede/rutabaga; values fit.
+  reader: ai

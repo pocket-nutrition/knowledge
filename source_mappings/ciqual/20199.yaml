@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20199'
-canonical_ingredient_id: cress
+canonical_ingredient_id: watercress
 label: Cresson alénois, cru
 cooking_method: raw
 match_method: name_fr_partial

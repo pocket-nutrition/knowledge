@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: fried
+notes: Livsmedelsverket weight yield factor, recipe "Chicken liver fried" (1457)
+raw_id: chicken_liver
+source: livsmedelsverket_yield
+yield_factor: 0.7681

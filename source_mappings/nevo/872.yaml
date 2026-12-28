@@ -1,0 +1,9 @@
+source: nevo
+source_id: '872'
+label: Sunflower seeds
+meta:
+  foodex2: A015L
+  name_original: Zonnebloempitten
+canonical_ingredient_id: sunflower_seed
+confidence: 0.8
+match_method: foodex2

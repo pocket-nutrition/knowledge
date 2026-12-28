@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706210'
-canonical_ingredient_id: ham
+canonical_ingredient_id: null
 label: Ham luncheon meat, loaf type
 cooking_method: cooked
 match_method: name_en_partial

@@ -1,0 +1,10 @@
+source: bls
+source_id: V614200
+label: Chicken heart, deep-frozen
+meta:
+  group: V
+  name_de: Hähnchen Herz, tiefgefroren
+canonical_ingredient_id: chicken_heart
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

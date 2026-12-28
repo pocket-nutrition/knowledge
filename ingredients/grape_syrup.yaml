@@ -1,8 +1,12 @@
 id: grape_syrup
-name_en: Grape syrup
-name_fr: sirop de raisin
+names:
+  en:
+    name: Grape syrup
+  fr:
+    name: sirop de raisin
 serving_mode: measure
 food_group: sweetener
+foodex2: A03BY
 states:
   raw:
     portion_g: 20.0

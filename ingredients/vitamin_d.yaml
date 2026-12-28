@@ -1,6 +1,9 @@
 id: vitamin_d
-name_en: vitamin d
-name_fr: vitamine D
+names:
+  en:
+    name: vitamin d
+  fr:
+    name: vitamine D
 serving_mode: measure
 food_group: other
 states:

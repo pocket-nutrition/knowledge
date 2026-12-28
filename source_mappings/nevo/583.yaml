@@ -1,0 +1,9 @@
+source: nevo
+source_id: '583'
+label: Ketchup hot chilli
+meta:
+  foodex2: A044P
+  name_original: Ketchup hot chilli
+canonical_ingredient_id: ketchup
+confidence: 0.8
+match_method: foodex2

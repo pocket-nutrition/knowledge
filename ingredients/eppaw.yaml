@@ -1,10 +1,14 @@
 id: eppaw
-name_en: Eppaw
-name_fr: Eppaw
+names:
+  en:
+    name: Eppaw
+  fr:
+    name: Eppaw
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.42
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

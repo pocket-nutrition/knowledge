@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '171079'
-canonical_ingredient_id: squab
+canonical_ingredient_id: pigeon
 label: Squab, (pigeon), meat only, raw
 cooking_method: raw
 match_method: auto_ai

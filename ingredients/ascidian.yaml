@@ -1,6 +1,14 @@
 id: ascidian
-name_en: ascidian
-name_fr: ascidien
+names:
+  en:
+    name: ascidian
+    aliases:
+    - sea squirt
+  fr:
+    name: ascidien
+    aliases:
+    - violet
+    - figue de mer
 serving_mode: weight
 food_group: shellfish
 states:
@@ -9,9 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- sea squirt
-aliases_fr:
-- violet
-- figue de mer
 display_unit: g

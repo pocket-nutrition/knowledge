@@ -1,6 +1,9 @@
 id: white_truffle_oil
-name_en: white truffle oil
-name_fr: huile de truffe blanche
+names:
+  en:
+    name: white truffle oil
+  fr:
+    name: huile de truffe blanche
 serving_mode: volume
 food_group: fat
 states:

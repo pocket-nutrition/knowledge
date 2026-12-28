@@ -1,0 +1,10 @@
+source: bls
+source_id: F515600
+label: Lychee juice
+meta:
+  group: F
+  name_de: Litschisaft
+canonical_ingredient_id: lychee_juice
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

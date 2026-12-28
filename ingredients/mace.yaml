@@ -1,6 +1,9 @@
 id: mace
-name_en: mace
-name_fr: Macis
+names:
+  en:
+    name: mace
+  fr:
+    name: Macis
 serving_mode: measure
 food_group: spice_herb
 states:

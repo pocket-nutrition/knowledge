@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: boiled
+notes: Livsmedelsverket weight yield factor, recipe "Millet boiled w/ salt wholegrain" (834)
+raw_id: millet
+source: livsmedelsverket_yield
+yield_factor: 3.604

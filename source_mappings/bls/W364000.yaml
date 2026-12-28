@@ -1,0 +1,10 @@
+source: bls
+source_id: W364000
+label: Franconian pork brawn
+meta:
+  group: W
+  name_de: Fränkischer Fleischpresssack
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

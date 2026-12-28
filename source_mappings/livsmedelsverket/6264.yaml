@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '6264'
+label: Plant-based bits soy protein chilled or frozen product e.g. Tzay
+meta:
+  foodex2: A03TF
+  name_original: Sojaprotein bitar kylvara el. frysvara typ Tzay®
+canonical_ingredient_id: soy_protein
+confidence: 0.8
+match_method: foodex2

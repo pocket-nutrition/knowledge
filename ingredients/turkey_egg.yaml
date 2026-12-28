@@ -1,10 +1,14 @@
 id: turkey_egg
-name_en: turkey egg
-name_fr: œuf de dinde
+names:
+  en:
+    name: turkey egg
+    unit_label: egg
+  fr:
+    name: œuf de dinde
+    unit_label: œuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: œuf
 food_group: egg
+foodex2: A031M
 states:
   raw:
     portion_g: 85.0

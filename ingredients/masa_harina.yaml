@@ -1,6 +1,9 @@
 id: masa_harina
-name_en: masa harina
-name_fr: masa harina
+names:
+  en:
+    name: masa harina
+  fr:
+    name: masa harina
 serving_mode: weight
 food_group: cereal
 states:

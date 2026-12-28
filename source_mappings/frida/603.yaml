@@ -1,0 +1,9 @@
+source: frida
+source_id: '603'
+label: Redfish, ocean perch, raw
+meta:
+  foodex2: A02AM
+  name_original: Rødfisk, rå
+canonical_ingredient_id: redfish
+confidence: 0.8
+match_method: foodex2

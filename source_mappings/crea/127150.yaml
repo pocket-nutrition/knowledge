@@ -1,0 +1,9 @@
+source: crea
+source_id: '127150'
+label: Octopus, fresh
+meta:
+  foodex2: A02JE
+  name_original: Polpo
+canonical_ingredient_id: octopus
+confidence: 0.8
+match_method: foodex2

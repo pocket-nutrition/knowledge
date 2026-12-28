@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705941'
-canonical_ingredient_id: chicken
+canonical_ingredient_id: null
 label: Chicken, NS as to part, grilled without sauce, NS as to skin eaten
 cooking_method: grilled
 match_method: auto_before_comma

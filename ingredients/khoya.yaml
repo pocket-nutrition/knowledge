@@ -1,6 +1,9 @@
 id: khoya
-name_en: khoya
-name_fr: khoya
+names:
+  en:
+    name: khoya
+  fr:
+    name: khoya
 serving_mode: weight
 food_group: dairy
 states:

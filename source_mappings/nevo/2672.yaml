@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2672'
+label: Energy drink Red Bull
+meta:
+  foodex2: A03GA
+  name_original: Energydrink Red Bull
+canonical_ingredient_id: energy_drink
+confidence: 0.8
+match_method: foodex2

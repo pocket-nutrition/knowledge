@@ -1,8 +1,12 @@
 id: red_quinoa
-name_en: red quinoa
-name_fr: quinoa rouge
+names:
+  en:
+    name: red quinoa
+  fr:
+    name: quinoa rouge
 serving_mode: weight
 food_group: cereal
+variant_of: quinoa
 states:
   raw:
     portion_g: 75.0

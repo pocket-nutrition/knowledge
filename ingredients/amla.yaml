@@ -1,6 +1,11 @@
 id: amla
-name_en: amla
-name_fr: groseille à maquereau indienne
+names:
+  en:
+    name: amla
+    aliases:
+    - indian gooseberry
+  fr:
+    name: groseille à maquereau indienne
 serving_mode: weight
 food_group: fruit
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- indian gooseberry
 display_unit: g

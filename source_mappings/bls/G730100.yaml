@@ -1,0 +1,10 @@
+source: bls
+source_id: G730100
+label: Broad bean immature, raw
+meta:
+  group: G
+  name_de: Dicke Bohne unreif, roh
+canonical_ingredient_id: broad_bean
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: ube_flavoring
-name_en: ube flavoring
-name_fr: arôme d'ube
+names:
+  en:
+    name: ube flavoring
+  fr:
+    name: arôme d’ube
 serving_mode: measure
 food_group: spice_herb
 states:

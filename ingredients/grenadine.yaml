@@ -1,6 +1,9 @@
 id: grenadine
-name_en: grenadine
-name_fr: grenadine
+names:
+  en:
+    name: grenadine
+  fr:
+    name: grenadine
 serving_mode: measure
 food_group: sweetener
 states:

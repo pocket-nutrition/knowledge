@@ -1,7 +1,11 @@
 id: corned_beef
-name_en: corned beef
-name_fr: corned beef
+names:
+  en:
+    name: corned beef
+  fr:
+    name: corned beef
 food_group: processed_meat
+foodex2: A0B9G
 states:
   raw:
     portion_g: 28.0

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11701'
+label: PALM KERNEL OIL
+meta:
+  foodex2: A037P
+  name_original: PALMUYDINÖLJY
+canonical_ingredient_id: palm_kernel_oil
+confidence: 0.8
+match_method: name_en_exact

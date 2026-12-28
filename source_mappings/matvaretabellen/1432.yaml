@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1432'
+label: Milk, semi-skimmed, 0,5 % fat, unspecified
+meta:
+  foodex2: A02LZ
+  name_original: Lettmelk, 0,5 % fett, vitamin D, uspesifisert
+canonical_ingredient_id: semi_skimmed_milk
+confidence: 0.8
+match_method: foodex2

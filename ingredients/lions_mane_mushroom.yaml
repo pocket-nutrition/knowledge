@@ -1,7 +1,11 @@
 id: lions_mane_mushroom
-name_en: lion’s mane mushroom
-name_fr: hydne hérisson
+names:
+  en:
+    name: lion’s mane mushroom
+  fr:
+    name: hydne hérisson
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked: {}
   raw:

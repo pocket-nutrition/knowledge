@@ -1,6 +1,9 @@
 id: vanilla_syrup
-name_en: vanilla syrup
-name_fr: sirop de vanille
+names:
+  en:
+    name: vanilla syrup
+  fr:
+    name: sirop de vanille
 serving_mode: measure
 food_group: sweetener
 states:

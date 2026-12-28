@@ -1,0 +1,9 @@
+source: isgem
+source_id: '141'
+label: Butter
+meta:
+  foodex2: A039C
+  name_original: SMJÖR
+canonical_ingredient_id: butter
+confidence: 0.8
+match_method: foodex2

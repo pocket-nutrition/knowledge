@@ -1,4 +1,4 @@
-canonical_ingredient_id: dessert_wine
+canonical_ingredient_id: null
 confidence: 0.65
 label: Wine, dessert, sweet
 match_method: auto_token

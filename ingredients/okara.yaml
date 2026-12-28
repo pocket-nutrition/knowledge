@@ -1,6 +1,9 @@
 id: okara
-name_en: okara
-name_fr: okara
+names:
+  en:
+    name: okara
+  fr:
+    name: okara
 food_group: legume
 states:
   raw:

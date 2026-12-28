@@ -1,7 +1,11 @@
 id: yeast
-name_en: yeast
-name_fr: levure
+names:
+  en:
+    name: yeast
+  fr:
+    name: levure
 food_group: other
+foodex2: A049A
 states:
   cooked:
     portion_g: 60.0

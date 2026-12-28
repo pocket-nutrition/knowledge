@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '2255'
+label: Mozzarella cheese 18% fat
+meta:
+  foodex2: A02QJ
+  name_original: Ost mozzarella fett 18%
+canonical_ingredient_id: fresh_mozzarella_cheese
+confidence: 0.8
+match_method: foodex2

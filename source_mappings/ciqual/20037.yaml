@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20037'
-canonical_ingredient_id: pea
+canonical_ingredient_id: green_peas
 label: Petits pois, cuits
 cooking_method: boiled
 match_method: auto_ai

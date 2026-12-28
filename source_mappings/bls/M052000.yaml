@@ -1,0 +1,9 @@
+source: bls
+source_id: M052000
+label: Brine cheese made from cow's milk, min. 45 % fat in dry matter
+meta:
+  group: M
+  name_de: Salzlakenkäse aus Kuhmilch, Hirtenkäse, mind. 45 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,6 +1,9 @@
 id: canned_tomato
-name_en: canned tomato
-name_fr: tomate en conserve
+names:
+  en:
+    name: canned tomato
+  fr:
+    name: tomate en conserve
 food_group: vegetable
 states:
   raw:

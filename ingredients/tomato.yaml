@@ -1,17 +1,23 @@
 id: tomato
-name_en: tomato
-name_fr: tomate
+names:
+  en:
+    name: tomato
+    aliases:
+    - tomatoes
+    unit_label: tomato
+  fr:
+    name: tomate
+    unit_label: tomate
 serving_mode: item
-unit_label_en: tomato
-unit_label_fr: tomate
 food_group: vegetable
+foodex2: A0DMX
 states:
   raw:
     portion_g: 120.0
-    density_g_ml: 1.022
+    density_g_ml: 0.76
+  cooked:
+    density_g_ml: 1.01
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- tomatoes
 display_unit: g

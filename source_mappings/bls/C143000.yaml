@@ -1,0 +1,10 @@
+source: bls
+source_id: C143000
+label: Barley flakes
+meta:
+  group: C
+  name_de: Gerste Flocken
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

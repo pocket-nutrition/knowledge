@@ -1,0 +1,10 @@
+source: bls
+source_id: V112142
+label: Horse meat, braised without fat
+meta:
+  group: V
+  name_de: Pferd Fleisch, geschmort ohne Fett
+canonical_ingredient_id: horse_meat
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

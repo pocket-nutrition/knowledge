@@ -1,0 +1,9 @@
+source: crea
+source_id: '122300'
+label: Turbot, fresh
+meta:
+  foodex2: A02BG
+  name_original: Rombo
+canonical_ingredient_id: turbot
+confidence: 0.8
+match_method: foodex2

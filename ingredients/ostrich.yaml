@@ -1,8 +1,12 @@
 id: ostrich
-name_en: ostrich
-name_fr: autruche
+names:
+  en:
+    name: ostrich
+  fr:
+    name: autruche
 serving_mode: weight
 food_group: meat
+foodex2: A01ST
 states:
   cooked:
     portion_g: 85.0

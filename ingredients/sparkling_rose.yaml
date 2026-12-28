@@ -1,6 +1,9 @@
 id: sparkling_rose
-name_en: sparkling rosé
-name_fr: vin pétillant rosé
+names:
+  en:
+    name: sparkling rosé
+  fr:
+    name: vin pétillant rosé
 serving_mode: volume
 food_group: alcohol
 states:

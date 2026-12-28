@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '382'
+label: Bell pepper green red frozen product
+meta:
+  foodex2: A00JA
+  name_original: Paprika grön röd frysvara
+canonical_ingredient_id: red_bell_pepper
+confidence: 0.8
+match_method: foodex2

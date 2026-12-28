@@ -1,6 +1,9 @@
 id: chevda
-name_en: chevda
-name_fr: chevda
+names:
+  en:
+    name: chevda
+  fr:
+    name: chevda
 serving_mode: weight
 food_group: other
 states:

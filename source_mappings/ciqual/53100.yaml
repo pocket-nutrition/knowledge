@@ -5,3 +5,8 @@ label: Banane plantain, crue
 cooking_method: raw
 match_method: manual
 confidence: 1.0
+review:
+  ingredient: plantain
+  verdict: same_food
+  reason: Raw plantain; values match raw cooking banana.
+  reader: ai

@@ -1,0 +1,11 @@
+source: bls
+source_id: M8B2100
+label: Quark preparation < 10 % fat in dry matter, with fruit preparation, sugar and
+  artificial sweeteners
+meta:
+  group: M
+  name_de: Speisequarkzubereitung < 10 % Fett i. Tr., mit Fruchtzubereitung, Zucker
+    und Süßungsmitteln
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

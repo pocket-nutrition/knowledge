@@ -1,7 +1,11 @@
 id: orange_roughy
-name_en: orange roughy
-name_fr: empereur
+names:
+  en:
+    name: orange roughy
+  fr:
+    name: empereur
 food_group: fish
+foodex2: A02AG
 states:
   cooked: {}
   raw:

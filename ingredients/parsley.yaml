@@ -1,8 +1,12 @@
 id: parsley
-name_en: parsley
-name_fr: persil
+names:
+  en:
+    name: parsley
+  fr:
+    name: persil
 serving_mode: weight
 food_group: spice_herb
+foodex2: A00YE
 states:
   raw:
     portion_g: 5.0

@@ -1,0 +1,10 @@
+source: bls
+source_id: U065100
+label: Pork sausage meat, raw
+meta:
+  group: U
+  name_de: Schwein Brät, roh
+canonical_ingredient_id: ground_sausage
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

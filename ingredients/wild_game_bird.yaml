@@ -1,6 +1,9 @@
 id: wild_game_bird
-name_en: wild game bird
-name_fr: gibier à plumes sauvage
+names:
+  en:
+    name: wild game bird
+  fr:
+    name: gibier à plumes sauvage
 serving_mode: weight
 food_group: meat
 states:
@@ -9,5 +12,5 @@ states:
     density_g_ml: 1.05
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

@@ -1,0 +1,10 @@
+source: bls
+source_id: V513282
+label: Pork heart, deep-frozen, fried without fat (pan)
+meta:
+  group: V
+  name_de: Schwein Herz, tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: pork_heart
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

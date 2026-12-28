@@ -1,6 +1,9 @@
 id: quick_cooking_oat
-name_en: quick-cooking oat
-name_fr: avoine à cuisson rapide
+names:
+  en:
+    name: quick-cooking oat
+  fr:
+    name: avoine à cuisson rapide
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,8 +1,12 @@
 id: bone_in_ham
-name_en: bone-in ham
-name_fr: jambon à l'os
+names:
+  en:
+    name: bone-in ham
+  fr:
+    name: jambon à l’os
 serving_mode: weight
 food_group: processed_meat
+variant_of: ham
 states:
   processed:
     portion_g: 50.0

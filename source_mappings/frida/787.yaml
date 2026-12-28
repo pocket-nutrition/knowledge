@@ -1,0 +1,9 @@
+source: frida
+source_id: '787'
+label: Marzipan
+meta:
+  foodex2: A034Y
+  name_original: Marcipan
+canonical_ingredient_id: marzipan
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,12 @@
+source: crea
+source_id: '006006'
+label: Mushrooms, prataioli, pan-fried, no salt, no fat added / Funghi coltivati, prataioli, cotti, in padella
+canonical_ingredient_id: button_mushroom
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Pan-fried mushroom without added fat; fat 0.4 g.
+  reader: ai

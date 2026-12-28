@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '20508'
-canonical_ingredient_id: flageolet_bean
+canonical_ingredient_id: flageolet
 label: Haricot flageolet, appertisé, égoutté
 cooking_method: cooked
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: flageolet
+  verdict: prepared_form
+  reason: Canned, drained flageolets; the name does not mean canned.
+  reader: ai
+  rechecked_by: ai

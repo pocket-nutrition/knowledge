@@ -1,6 +1,9 @@
 id: cheeto
-name_en: cheeto
-name_fr: cheeto
+names:
+  en:
+    name: cheeto
+  fr:
+    name: cheeto
 serving_mode: weight
 food_group: other
 states:

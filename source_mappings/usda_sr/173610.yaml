@@ -1,9 +1,14 @@
-canonical_ingredient_id: fish_oil
+canonical_ingredient_id: null
 confidence: 0.65
 label: Margarine-like spread, SMART BALANCE Omega Plus Spread (with plant sterols
   & fish oil)
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '173610'
+review:
+  ingredient: fish_oil
+  verdict: other_food
+  reader: ai
+  reason: margarine-like spread

@@ -1,6 +1,9 @@
 id: tonkatsu_sauce
-name_en: tonkatsu sauce
-name_fr: sauce tonkatsu
+names:
+  en:
+    name: tonkatsu sauce
+  fr:
+    name: sauce tonkatsu
 serving_mode: measure
 food_group: sauce
 states:

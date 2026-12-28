@@ -1,0 +1,9 @@
+source: isgem
+source_id: '104'
+label: Liver, lamb, raw
+meta:
+  foodex2: A01XK
+  name_original: LAMBALIFUR, hrá
+canonical_ingredient_id: lamb_liver
+confidence: 0.8
+match_method: foodex2

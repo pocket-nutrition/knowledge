@@ -1,8 +1,12 @@
 id: creme_fraiche
-name_en: creme fraiche
-name_fr: crème fraîche
+names:
+  en:
+    name: creme fraiche
+  fr:
+    name: crème fraîche
 serving_mode: measure
 food_group: dairy
+foodex2: A02NC
 states:
   raw:
     portion_g: 30.0

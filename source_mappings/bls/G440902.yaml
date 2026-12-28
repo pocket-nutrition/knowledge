@@ -1,0 +1,10 @@
+source: bls
+source_id: G440902
+label: Palm heart, canned, drained
+meta:
+  group: G
+  name_de: Palmenherz Konserve, abgetropft
+canonical_ingredient_id: hearts_of_palm
+confidence: 0.92
+match_method: auto_precise
+cooking_method: raw

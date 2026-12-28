@@ -1,6 +1,9 @@
 id: glycerine
-name_en: glycerine
-name_fr: glycérine
+names:
+  en:
+    name: glycerine
+  fr:
+    name: glycérine
 serving_mode: measure
 food_group: other
 states:

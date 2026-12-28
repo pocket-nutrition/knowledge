@@ -1,0 +1,10 @@
+source: bls
+source_id: G660132
+label: Celeriac boiled
+meta:
+  group: G
+  name_de: Knollensellerie gekocht
+canonical_ingredient_id: celeriac
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

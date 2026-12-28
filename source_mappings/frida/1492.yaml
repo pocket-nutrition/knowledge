@@ -1,0 +1,9 @@
+source: frida
+source_id: '1492'
+label: Arugula, rocket, raw
+meta:
+  foodex2: A00LN
+  name_original: Rucola, rå
+canonical_ingredient_id: arugula
+confidence: 0.8
+match_method: foodex2

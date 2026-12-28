@@ -1,0 +1,10 @@
+source: bls
+source_id: G470042
+label: Leek braised without fat
+meta:
+  group: G
+  name_de: Porree/Lauch, geschmort ohne Fett
+canonical_ingredient_id: leek
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

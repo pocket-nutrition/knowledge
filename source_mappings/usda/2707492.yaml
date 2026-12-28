@@ -1,4 +1,4 @@
-canonical_ingredient_id: brazil_nut
+canonical_ingredient_id: null
 confidence: 0.9
 label: Brazil nuts
 match_method: auto_ai

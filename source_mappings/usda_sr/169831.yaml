@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '169831'
-canonical_ingredient_id: sirloin_steak
+canonical_ingredient_id: beef_sirloin
 label: APPLEBEE'S, 9 oz house sirloin steak
 cooking_method: grilled
 match_method: auto_token

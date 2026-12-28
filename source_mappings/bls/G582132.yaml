@@ -1,0 +1,10 @@
+source: bls
+source_id: G582132
+label: Courgette boiled
+meta:
+  group: G
+  name_de: Zucchini gekocht
+canonical_ingredient_id: zucchini
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

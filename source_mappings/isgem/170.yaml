@@ -1,0 +1,9 @@
+source: isgem
+source_id: '170'
+label: Ice cream, fat 10%
+meta:
+  foodex2: A02QA
+  name_original: ÍS, rjómaís, 10% fita
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: cinnamon_sugar_butter_spread
-name_en: cinnamon sugar butter spread
-name_fr: beurre sucré à la cannelle à tartiner
+names:
+  en:
+    name: cinnamon sugar butter spread
+  fr:
+    name: beurre sucré à la cannelle à tartiner
 food_group: dairy
 states:
   raw:

@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Boiled in water, counted boiled; values plausible.
+  reader: ai

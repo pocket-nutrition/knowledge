@@ -1,0 +1,12 @@
+source: crea
+source_id: '006500'
+label: Potatoes, raw / Patate, crude
+canonical_ingredient_id: potato
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: potato
+  verdict: same_food
+  reason: Raw potatoes; values fit raw potato
+  reader: ai

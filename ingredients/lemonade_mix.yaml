@@ -1,6 +1,9 @@
 id: lemonade_mix
-name_en: lemonade mix
-name_fr: préparation pour limonade
+names:
+  en:
+    name: lemonade mix
+  fr:
+    name: préparation pour limonade
 serving_mode: measure
 food_group: beverage
 states:

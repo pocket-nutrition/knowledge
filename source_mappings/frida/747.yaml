@@ -1,0 +1,9 @@
+source: frida
+source_id: '747'
+label: Liver, duck, raw
+meta:
+  foodex2: A01YB
+  name_original: Lever, ande, rå
+canonical_ingredient_id: duck_liver
+confidence: 0.8
+match_method: foodex2

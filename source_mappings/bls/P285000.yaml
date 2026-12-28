@@ -1,0 +1,9 @@
+source: bls
+source_id: P285000
+label: White wine spritzer with mineral water
+meta:
+  group: P
+  name_de: Weißwein-Schorle mit Mineralwasser
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

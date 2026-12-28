@@ -1,6 +1,9 @@
 id: bread_butter_pickle
-name_en: bread & butter pickle
-name_fr: cornichons aigres-doux
+names:
+  en:
+    name: bread & butter pickle
+  fr:
+    name: cornichons aigres-doux
 serving_mode: weight
 food_group: vegetable
 states:

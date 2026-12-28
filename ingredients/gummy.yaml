@@ -1,9 +1,12 @@
 id: gummy
-name_en: gummy
-name_fr: bonbon gélifié
+names:
+  en:
+    name: gummy
+    unit_label: gummy
+  fr:
+    name: bonbon gélifié
+    unit_label: bonbon
 serving_mode: item
-unit_label_en: gummy
-unit_label_fr: bonbon
 food_group: sweetener
 states:
   raw:

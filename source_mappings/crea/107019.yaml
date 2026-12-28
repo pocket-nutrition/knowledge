@@ -1,0 +1,12 @@
+source: crea
+source_id: '107019'
+label: Rabbit, whole, cooked / Coniglio, intero, cotto
+canonical_ingredient_id: rabbit
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: rabbit
+  verdict: same_food
+  reason: Cooked whole rabbit; values fit cooked meat.
+  reader: ai

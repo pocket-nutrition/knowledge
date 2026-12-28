@@ -1,6 +1,9 @@
 id: rice_krispie_cereal
-name_en: Rice Krispie Cereal
-name_fr: céréales de riz soufflé
+names:
+  en:
+    name: Rice Krispie Cereal
+  fr:
+    name: céréales de riz soufflé
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: V250232
+label: Wild boar meat, deep-frozen, boiled
+meta:
+  group: V
+  name_de: Wildschwein Fleisch, tiefgefroren, gekocht
+canonical_ingredient_id: wild_boar
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

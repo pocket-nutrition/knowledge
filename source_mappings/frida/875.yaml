@@ -1,0 +1,9 @@
+source: frida
+source_id: '875'
+label: Egg, goose, whole, raw
+meta:
+  foodex2: A031J
+  name_original: Æg, gås, rå
+canonical_ingredient_id: goose_egg
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '906'
+label: SPIRIT, VODKA, GIN
+meta:
+  foodex2: A03PH
+  name_original: VIINA, KIRKAS, VODKA, GINI
+canonical_ingredient_id: vodka
+confidence: 0.8
+match_method: foodex2

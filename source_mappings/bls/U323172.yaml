@@ -1,0 +1,10 @@
+source: bls
+source_id: U323172
+label: Veal chop (loin) grilled
+meta:
+  group: U
+  name_de: Kalb Kotelett (Rücken) gegrillt
+canonical_ingredient_id: veal_chop
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

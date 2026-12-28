@@ -1,0 +1,10 @@
+source: bls
+source_id: D079000
+label: Pizza dough with yeast, raw
+meta:
+  group: D
+  name_de: Pizzateig (mit Hefe) roh
+canonical_ingredient_id: pizza_dough
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

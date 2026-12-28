@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: fried
+ignored: 'cooked with an added ingredient: the cooked weight includes it'
+notes: Livsmedelsverket weight yield factor, recipe "Celeriac pan-fried or stir-fried" (2613), with food 5303
+raw_id: celeriac
+source: livsmedelsverket_yield
+yield_factor: 0.73

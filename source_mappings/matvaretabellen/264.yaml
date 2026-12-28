@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '264'
+label: Chicken, thigh (leg without drumstick), without skin, roasted / Kylling, overlår (lår uten lårklubbe), uten skinn, ovnsstekt
+canonical_ingredient_id: chicken_thigh
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_thigh
+  verdict: variety
+  reason: Roasted thigh without skin; skin removed.
+  reader: ai

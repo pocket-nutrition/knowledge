@@ -1,6 +1,9 @@
 id: kasseri_cheese
-name_en: kasseri cheese
-name_fr: fromage kasseri
+names:
+  en:
+    name: kasseri cheese
+  fr:
+    name: fromage kasseri
 serving_mode: weight
 food_group: dairy
 states:

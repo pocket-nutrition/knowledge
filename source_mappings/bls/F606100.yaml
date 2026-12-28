@@ -1,0 +1,10 @@
+source: bls
+source_id: F606100
+label: Mandarin raw
+meta:
+  group: F
+  name_de: Mandarine roh
+canonical_ingredient_id: mandarin
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

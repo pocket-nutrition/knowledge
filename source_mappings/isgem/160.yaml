@@ -1,0 +1,9 @@
+source: isgem
+source_id: '160'
+label: Cream, whipping
+meta:
+  foodex2: A02ML
+  name_original: RJÓMI, þeytirjómi
+canonical_ingredient_id: heavy_cream
+confidence: 0.8
+match_method: manual

@@ -1,0 +1,9 @@
+source: frida
+source_id: '24'
+label: Carrot, raw
+meta:
+  foodex2: A00QH
+  name_original: Gulerod, uspec., rå
+canonical_ingredient_id: carrot
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709210'
-canonical_ingredient_id: pineapple
+canonical_ingredient_id: null
 label: Pineapple, dried
 cooking_method: dry
 match_method: name_en_before_comma

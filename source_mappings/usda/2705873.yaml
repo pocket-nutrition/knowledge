@@ -1,4 +1,4 @@
-canonical_ingredient_id: pork
+canonical_ingredient_id: null
 confidence: 0.8
 label: Pork, steak, NS as to fat eaten
 match_method: auto_before_comma

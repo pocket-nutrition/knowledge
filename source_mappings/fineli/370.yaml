@@ -1,0 +1,9 @@
+source: fineli
+source_id: '370'
+label: PEA, GREEN
+meta:
+  foodex2: A012J
+  name_original: HERNE, VIHREÄ, TUORE
+canonical_ingredient_id: green_peas
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: turkey_bone
-name_en: turkey bone
-name_fr: os de dinde
+names:
+  en:
+    name: turkey bone
+  fr:
+    name: os de dinde
 serving_mode: weight
 food_group: meat
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 150.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

@@ -1,6 +1,14 @@
 id: onion_seed
-name_en: onion seed
-name_fr: graine d'oignon
+names:
+  en:
+    name: onion seed
+    aliases:
+    - nigella
+    - kalonji
+  fr:
+    name: graine d’oignon
+    aliases:
+    - nigelle
 serving_mode: measure
 food_group: spice_herb
 states:
@@ -10,11 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- nigella
-- kalonji
-aliases_fr:
-- nigelle
 serving_unit_types:
 - pinch
 - teaspoon

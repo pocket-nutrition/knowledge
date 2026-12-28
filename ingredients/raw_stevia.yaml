@@ -1,6 +1,9 @@
 id: raw_stevia
-name_en: raw stevia
-name_fr: feuille de stévia brute
+names:
+  en:
+    name: raw stevia
+  fr:
+    name: feuille de stévia brute
 serving_mode: measure
 food_group: sweetener
 states:

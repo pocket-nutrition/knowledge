@@ -1,6 +1,9 @@
 id: white_pizza_sauce
-name_en: white pizza sauce
-name_fr: sauce blanche pour pizza
+names:
+  en:
+    name: white pizza sauce
+  fr:
+    name: sauce blanche pour pizza
 serving_mode: weight
 food_group: sauce
 states:

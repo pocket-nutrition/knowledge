@@ -1,12 +1,16 @@
 id: ground_sausage
-name_en: ground sausage
-name_fr: saucisse hachée
+names:
+  en:
+    name: ground sausage
+  fr:
+    name: saucisse hachée
 serving_mode: weight
 food_group: processed_meat
+foodex2: A024K
 states:
   raw:
     portion_g: 125.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

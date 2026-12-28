@@ -1,0 +1,10 @@
+source: bls
+source_id: G101162
+label: Witloof chicory baked
+meta:
+  group: G
+  name_de: Chicoree gebacken
+canonical_ingredient_id: belgian_endive
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted

@@ -1,0 +1,10 @@
+source: bls
+source_id: T720232
+label: Spiny lobster/rock lobster/crawfish, deep-frozen, boiled
+meta:
+  group: T
+  name_de: Languste tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

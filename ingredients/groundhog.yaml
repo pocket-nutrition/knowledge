@@ -1,6 +1,9 @@
 id: groundhog
-name_en: groundhog
-name_fr: marmotte
+names:
+  en:
+    name: groundhog
+  fr:
+    name: marmotte
 food_group: meat
 states:
   raw:
@@ -9,3 +12,4 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

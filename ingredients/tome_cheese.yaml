@@ -1,8 +1,12 @@
 id: tome_cheese
-name_en: low-fat tome cheese
-name_fr: tomme allégée
+names:
+  en:
+    name: low-fat tome cheese
+  fr:
+    name: tomme allégée
 serving_mode: weight
 food_group: dairy
+foodex2: A02SV
 states:
   raw:
     portion_g: 30.0

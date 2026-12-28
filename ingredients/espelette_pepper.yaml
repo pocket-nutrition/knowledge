@@ -1,6 +1,9 @@
 id: espelette_pepper
-name_en: espelette pepper
-name_fr: piment d'Espelette
+names:
+  en:
+    name: espelette pepper
+  fr:
+    name: piment d’Espelette
 serving_mode: measure
 food_group: spice_herb
 states:

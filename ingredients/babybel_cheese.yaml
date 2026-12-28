@@ -1,9 +1,12 @@
 id: babybel_cheese
-name_en: babybel cheese
-name_fr: fromage babybel
+names:
+  en:
+    name: babybel cheese
+    unit_label: piece
+  fr:
+    name: fromage babybel
+    unit_label: portion
 serving_mode: item
-unit_label_en: piece
-unit_label_fr: portion
 food_group: dairy
 states:
   processed:

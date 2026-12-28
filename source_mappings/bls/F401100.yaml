@@ -1,0 +1,10 @@
+source: bls
+source_id: F401100
+label: Lingonberry raw
+meta:
+  group: F
+  name_de: Preiselbeere roh
+canonical_ingredient_id: lingonberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

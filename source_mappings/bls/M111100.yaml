@@ -1,0 +1,9 @@
+source: bls
+source_id: M111100
+label: Milk skimmed, fresh, max. 0.1 % fat, pasteurised
+meta:
+  group: M
+  name_de: Milch entrahmt, frisch, höchstens 0,1 % Fett, pasteurisiert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

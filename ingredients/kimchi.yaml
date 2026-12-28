@@ -1,6 +1,9 @@
 id: kimchi
-name_en: kimchi
-name_fr: kimchi
+names:
+  en:
+    name: kimchi
+  fr:
+    name: kimchi
 food_group: vegetable
 states:
   raw:

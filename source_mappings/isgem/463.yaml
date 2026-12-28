@@ -1,0 +1,9 @@
+source: isgem
+source_id: '463'
+label: Tomato paste, concentrated
+meta:
+  foodex2: A00ZF
+  name_original: TÓMATÞYKKNI
+canonical_ingredient_id: tomato_paste
+confidence: 0.8
+match_method: foodex2

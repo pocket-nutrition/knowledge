@@ -1,0 +1,10 @@
+source: bls
+source_id: U022232
+label: Pork mince, deep-frozen, boiled
+meta:
+  group: U
+  name_de: Schwein Hackfleisch, tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

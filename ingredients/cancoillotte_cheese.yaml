@@ -1,8 +1,12 @@
 id: cancoillotte_cheese
-name_en: cancoillotte cheese
-name_fr: Cancoillotte
+names:
+  en:
+    name: cancoillotte cheese
+  fr:
+    name: Cancoillotte
 serving_mode: weight
 food_group: dairy
+foodex2: A031C
 states:
   raw:
     portion_g: 30.0

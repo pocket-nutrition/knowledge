@@ -1,0 +1,9 @@
+source: fineli
+source_id: '158'
+label: RICE, WHOLEGRAIN
+meta:
+  foodex2: A001E
+  name_original: TÄYSJYVÄRIISI
+canonical_ingredient_id: brown_rice
+confidence: 0.8
+match_method: foodex2

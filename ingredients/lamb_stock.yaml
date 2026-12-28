@@ -1,6 +1,9 @@
 id: lamb_stock
-name_en: lamb stock
-name_fr: fond d'agneau
+names:
+  en:
+    name: lamb stock
+  fr:
+    name: fond d’agneau
 serving_mode: volume
 food_group: sauce
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 1.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

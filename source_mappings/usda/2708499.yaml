@@ -1,4 +1,4 @@
-canonical_ingredient_id: rice_cereal
+canonical_ingredient_id: null
 confidence: 0.65
 label: Baby Toddler cereal, rice, ready-to-eat
 match_method: auto_token

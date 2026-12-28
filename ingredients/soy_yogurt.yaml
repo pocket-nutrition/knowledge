@@ -1,6 +1,11 @@
 id: soy_yogurt
-name_en: soy yogurt
-name_fr: yaourt au lait de soja
+names:
+  en:
+    name: soy yogurt
+  fr:
+    name: yaourt au lait de soja
+    aliases:
+    - yaourt de soja
 serving_mode: weight
 food_group: legume
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- yaourt de soja
 display_unit: g

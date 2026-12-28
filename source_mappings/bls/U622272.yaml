@@ -1,0 +1,10 @@
+source: bls
+source_id: U622272
+label: Pork loin (cranial part) deep-frozen, grilled
+meta:
+  group: U
+  name_de: Schwein Kotelett (Rücken/cranial) tiefgefroren, gegrillt
+canonical_ingredient_id: pork_loin
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

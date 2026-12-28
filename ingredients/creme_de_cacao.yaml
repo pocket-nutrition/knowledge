@@ -1,6 +1,9 @@
 id: creme_de_cacao
-name_en: creme de cacao
-name_fr: crème de cacao
+names:
+  en:
+    name: creme de cacao
+  fr:
+    name: crème de cacao
 serving_mode: volume
 food_group: alcohol
 states:

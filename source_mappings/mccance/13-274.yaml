@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Flesh only, seeds removed
   food_group: DG
+review:
+  ingredient: marrow
+  verdict: same_food
+  reason: Raw flesh of vegetable marrow; values fit.
+  reader: ai

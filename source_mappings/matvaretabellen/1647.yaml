@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1647'
+label: Milk, semi-skimmed, 0,7 % fat, organic
+meta:
+  foodex2: A02LZ
+  name_original: Lettmelk, 0,7 % fett, økologisk
+canonical_ingredient_id: semi_skimmed_milk
+confidence: 0.8
+match_method: foodex2

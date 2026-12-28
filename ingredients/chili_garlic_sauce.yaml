@@ -1,6 +1,9 @@
 id: chili_garlic_sauce
-name_en: chili-garlic sauce
-name_fr: sauce chili-ail
+names:
+  en:
+    name: chili-garlic sauce
+  fr:
+    name: sauce chili-ail
 serving_mode: measure
 food_group: sauce
 states:

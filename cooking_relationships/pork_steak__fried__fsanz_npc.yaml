@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: fried
+notes: FSANZ NPC 2026 weight change factor -17 % for "Pork, steak" (Pan-fried)
+raw_id: pork_steak
+source: fsanz_npc
+yield_factor: 0.83

@@ -1,7 +1,12 @@
 id: partridge
-name_en: partridge
-name_fr: perdrix
+names:
+  en:
+    name: partridge
+  fr:
+    name: perdrix
 food_group: meat
+foodex2: A01SY
 states:
   raw:
     portion_g: 150.0
+typical_state: roasted

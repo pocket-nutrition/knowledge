@@ -1,8 +1,12 @@
 id: pork_tenderloin
-name_en: pork tenderloin
-name_fr: filet mignon de porc
+names:
+  en:
+    name: pork tenderloin
+  fr:
+    name: filet mignon de porc
 serving_mode: weight
 food_group: meat
+foodex2: A01RG
 states:
   raw:
     portion_g: 150.0

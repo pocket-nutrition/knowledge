@@ -1,0 +1,11 @@
+source: bls
+source_id: T603132
+label: Pike-perch poached
+meta:
+  group: T
+  name_de: Zander pochiert
+canonical_ingredient_id: zander
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled
+ignored: "BLS gives fish and seafood cooked in water a weight gain (11 % at the median against its own raw row); measured yields and the other tables show a loss"

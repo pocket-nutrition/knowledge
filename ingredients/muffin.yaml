@@ -1,10 +1,14 @@
 id: muffin
-name_en: muffin
-name_fr: muffin
+names:
+  en:
+    name: muffin
+    unit_label: muffin
+  fr:
+    name: muffin
+    unit_label: muffin
 serving_mode: item
-unit_label_en: muffin
-unit_label_fr: muffin
 food_group: baked_good
+foodex2: A00BC
 states:
   raw:
     portion_g: 65.0

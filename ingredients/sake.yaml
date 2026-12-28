@@ -1,6 +1,9 @@
 id: sake
-name_en: sake
-name_fr: saké
+names:
+  en:
+    name: sake
+  fr:
+    name: saké
 serving_mode: volume
 food_group: alcohol
 states:

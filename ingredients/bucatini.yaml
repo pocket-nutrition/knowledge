@@ -1,6 +1,9 @@
 id: bucatini
-name_en: bucatini
-name_fr: bucatini
+names:
+  en:
+    name: bucatini
+  fr:
+    name: bucatini
 serving_mode: weight
 food_group: cereal
 states:

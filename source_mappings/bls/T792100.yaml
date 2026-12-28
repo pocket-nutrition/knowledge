@@ -1,0 +1,10 @@
+source: bls
+source_id: T792100
+label: Common mussel raw
+meta:
+  group: T
+  name_de: Miesmuschel roh
+canonical_ingredient_id: mussel
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

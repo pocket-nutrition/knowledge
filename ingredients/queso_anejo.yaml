@@ -1,11 +1,15 @@
 id: queso_anejo
-name_en: queso añejo
-name_fr: queso añejo
+names:
+  en:
+    name: queso añejo
+  fr:
+    name: queso añejo
 serving_mode: weight
 food_group: dairy
 states:
   raw:
     portion_g: 30.0
+    density_g_ml: 0.56
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

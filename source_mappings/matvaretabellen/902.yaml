@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '902'
+label: Chayote, raw
+meta:
+  foodex2: A010N
+  name_original: Chayote, rå
+canonical_ingredient_id: chayote
+confidence: 0.8
+match_method: name_en_exact

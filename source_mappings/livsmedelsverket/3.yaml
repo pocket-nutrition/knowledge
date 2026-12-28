@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '3'
+label: Pork leaf lard 100% fat
+meta:
+  foodex2: A037V
+  name_original: Gris ister
+canonical_ingredient_id: lard
+confidence: 0.8
+match_method: foodex2

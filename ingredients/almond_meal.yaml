@@ -1,6 +1,9 @@
 id: almond_meal
-name_en: almond meal
-name_fr: poudre d'amande
+names:
+  en:
+    name: almond meal
+  fr:
+    name: poudre d’amande
 serving_mode: weight
 food_group: nut_seed
 states:

@@ -1,6 +1,11 @@
 id: sea_bream
-name_en: sea bream
-name_fr: daurade
+names:
+  en:
+    name: sea bream
+  fr:
+    name: daurade
+    aliases:
+    - dorade
 food_group: fish
 states:
   cooked:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- dorade
 display_unit: g

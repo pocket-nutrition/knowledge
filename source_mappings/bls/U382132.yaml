@@ -1,0 +1,10 @@
+source: bls
+source_id: U382132
+label: Veal meat for boiling (breast) boiled
+meta:
+  group: U
+  name_de: Kalb Kochfleisch (Brust) gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

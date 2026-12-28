@@ -1,6 +1,9 @@
 id: walrus_oil
-name_en: walrus oil
-name_fr: huile de morse
+names:
+  en:
+    name: walrus oil
+  fr:
+    name: huile de morse
 serving_mode: volume
 food_group: fat
 states:

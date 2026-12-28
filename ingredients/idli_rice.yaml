@@ -1,8 +1,12 @@
 id: idli_rice
-name_en: idli rice
-name_fr: riz à idli
+names:
+  en:
+    name: idli rice
+  fr:
+    name: riz à idli
 serving_mode: weight
 food_group: cereal
+variant_of: rice_white
 states:
   raw:
     portion_g: 75.0

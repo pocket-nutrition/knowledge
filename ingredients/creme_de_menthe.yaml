@@ -1,6 +1,9 @@
 id: creme_de_menthe
-name_en: creme de menthe
-name_fr: crème de menthe
+names:
+  en:
+    name: creme de menthe
+  fr:
+    name: crème de menthe
 serving_mode: volume
 food_group: alcohol
 states:

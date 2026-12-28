@@ -1,0 +1,10 @@
+source: bls
+source_id: U331100
+label: Veal steak (loin) raw
+meta:
+  group: U
+  name_de: Kalb Steak (Rücken) roh
+canonical_ingredient_id: veal_steak
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

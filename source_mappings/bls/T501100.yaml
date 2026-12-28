@@ -1,0 +1,10 @@
+source: bls
+source_id: T501100
+label: Carp raw
+meta:
+  group: T
+  name_de: Karpfen roh
+canonical_ingredient_id: carp
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

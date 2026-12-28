@@ -1,6 +1,9 @@
 id: allulose
-name_en: allulose
-name_fr: allulose
+names:
+  en:
+    name: allulose
+  fr:
+    name: allulose
 serving_mode: weight
 food_group: sweetener
 states:

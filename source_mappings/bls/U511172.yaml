@@ -1,0 +1,10 @@
+source: bls
+source_id: U511172
+label: Pork fillet medaillon, grilled
+meta:
+  group: U
+  name_de: Schwein Filetmedaillon, gegrillt
+canonical_ingredient_id: pork_fillet
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

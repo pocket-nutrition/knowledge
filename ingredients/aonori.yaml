@@ -1,6 +1,9 @@
 id: aonori
-name_en: aonori
-name_fr: algue Aonori
+names:
+  en:
+    name: aonori
+  fr:
+    name: algue Aonori
 serving_mode: measure
 food_group: seaweed
 states:

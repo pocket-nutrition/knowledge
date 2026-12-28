@@ -1,10 +1,14 @@
 id: hot_italian_sausage
-name_en: hot italian sausage
-name_fr: saucisse italienne piquante
+names:
+  en:
+    name: hot italian sausage
+    unit_label: sausage
+  fr:
+    name: saucisse italienne piquante
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
+variant_of: sausage
 states:
   raw:
     portion_g: 75.0

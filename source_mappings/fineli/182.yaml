@@ -1,0 +1,9 @@
+source: fineli
+source_id: '182'
+label: FLOUR, RICE FLOUR, RICE FLAKE
+meta:
+  foodex2: A003F
+  name_original: JAUHO, RIISIJAUHO, RIISIHIUTALE
+canonical_ingredient_id: rice_flour
+confidence: 0.8
+match_method: foodex2

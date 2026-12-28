@@ -1,6 +1,9 @@
 id: misua
-name_en: misua
-name_fr: misua
+names:
+  en:
+    name: misua
+  fr:
+    name: misua
 serving_mode: weight
 food_group: cereal
 states:

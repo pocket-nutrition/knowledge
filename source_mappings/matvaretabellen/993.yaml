@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '993'
+label: Melon, honeydew, raw
+meta:
+  foodex2: A00KF
+  name_original: Honningmelon, rå
+canonical_ingredient_id: honeydew_melon
+confidence: 0.8
+match_method: name_en_exact

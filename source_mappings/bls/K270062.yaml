@@ -1,0 +1,10 @@
+source: bls
+source_id: K270062
+label: Gnocchi boiled, baked
+meta:
+  group: K
+  name_de: Gnocchi gekocht, gebacken
+canonical_ingredient_id: gnocchi
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

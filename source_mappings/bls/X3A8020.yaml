@@ -1,0 +1,14 @@
+source: bls
+source_id: X3A8020
+label: Mustard-honey dressing for salad
+meta:
+  group: X
+  name_de: Senf-Honig-Dressing für Salat
+canonical_ingredient_id: honey_mustard_dressing
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: honey_mustard_dressing
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

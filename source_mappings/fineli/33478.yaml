@@ -1,0 +1,12 @@
+source: fineli
+source_id: '33478'
+label: COD, OVEN-BAKED / TURSKA, UUNISSA
+canonical_ingredient_id: cod
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Oven-baked cod; values fit roasted fish
+  reader: ai

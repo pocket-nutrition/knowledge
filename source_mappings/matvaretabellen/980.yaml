@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '980'
+label: Pecan nuts
+meta:
+  foodex2: A014N
+  name_original: Pekannøtter
+canonical_ingredient_id: pecan
+confidence: 0.8
+match_method: foodex2

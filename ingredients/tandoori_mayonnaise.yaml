@@ -1,6 +1,9 @@
 id: tandoori_mayonnaise
-name_en: tandoori mayonnaise
-name_fr: mayonnaise tandoori
+names:
+  en:
+    name: tandoori mayonnaise
+  fr:
+    name: mayonnaise tandoori
 serving_mode: measure
 food_group: sauce
 states:

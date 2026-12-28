@@ -1,0 +1,9 @@
+source: crea
+source_id: '007410'
+label: Raisin
+meta:
+  foodex2: A01ME
+  name_original: Uva, secca
+canonical_ingredient_id: dried_raisin
+confidence: 0.8
+match_method: name_en_exact

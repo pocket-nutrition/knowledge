@@ -1,6 +1,9 @@
 id: schezwan_chutney
-name_en: schezwan chutney
-name_fr: chutney schezwan
+names:
+  en:
+    name: schezwan chutney
+  fr:
+    name: chutney schezwan
 serving_mode: measure
 food_group: sauce
 states:

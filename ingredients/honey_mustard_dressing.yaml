@@ -1,6 +1,9 @@
 id: honey_mustard_dressing
-name_en: honey mustard dressing
-name_fr: sauce miel-moutarde
+names:
+  en:
+    name: honey mustard dressing
+  fr:
+    name: sauce miel-moutarde
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,8 +1,12 @@
 id: cod_liver
-name_en: cod liver
-name_fr: foie de morue
+names:
+  en:
+    name: cod liver
+  fr:
+    name: foie de morue
 serving_mode: weight
 food_group: fish
+foodex2: A02EL
 states:
   raw:
     portion_g: 130.0

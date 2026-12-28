@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1388'
+label: Frog leg raw frozen product
+meta:
+  foodex2: A02KR
+  name_original: Groda lår rått frysvara
+canonical_ingredient_id: frog_meat
+confidence: 0.8
+match_method: foodex2

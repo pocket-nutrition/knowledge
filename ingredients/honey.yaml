@@ -1,8 +1,12 @@
 id: honey
-name_en: honey
-name_fr: miel
+names:
+  en:
+    name: honey
+  fr:
+    name: miel
 serving_mode: measure
 food_group: sweetener
+foodex2: A033J
 states:
   raw:
     portion_g: 20.0

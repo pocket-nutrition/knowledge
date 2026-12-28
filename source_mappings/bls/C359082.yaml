@@ -1,0 +1,10 @@
+source: bls
+source_id: C359082
+label: Rice parboiled, boiled, fried without fat (pan)
+meta:
+  group: C
+  name_de: Reis parboiled, poliert, gekocht, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

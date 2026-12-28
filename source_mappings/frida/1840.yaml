@@ -1,0 +1,14 @@
+source: frida
+source_id: '1840'
+label: Sweet potato fries, frozen
+meta:
+  foodex2: A010C
+  name_original: Søde kartoffel fritter, dybfrost
+canonical_ingredient_id: sweet_potato_fry
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: sweet_potato_fry
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

@@ -1,0 +1,10 @@
+source: bls
+source_id: W254062
+label: Jagdwurst sausage/ham bologna coarsely minced, fried without fat (oven)
+meta:
+  group: W
+  name_de: Jagdwurst/Schinkenwurst grob, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

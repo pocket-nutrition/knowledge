@@ -1,6 +1,9 @@
 id: sword_bean
-name_en: sword bean
-name_fr: haricot sabre
+names:
+  en:
+    name: sword bean
+  fr:
+    name: haricot sabre
 serving_mode: weight
 food_group: legume
 states:

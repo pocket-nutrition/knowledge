@@ -1,8 +1,12 @@
 id: fine_semolina
-name_en: fine semolina
-name_fr: semoule fine
+names:
+  en:
+    name: fine semolina
+  fr:
+    name: semoule fine
 serving_mode: weight
 food_group: cereal
+variant_of: semolina
 states:
   processed:
     portion_g: 30.0

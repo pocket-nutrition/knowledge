@@ -1,6 +1,9 @@
 id: lemon_herb_seasoning
-name_en: lemon & herb seasoning
-name_fr: assaisonnement citron et herbes
+names:
+  en:
+    name: lemon & herb seasoning
+  fr:
+    name: assaisonnement citron et herbes
 serving_mode: measure
 food_group: spice_herb
 states:

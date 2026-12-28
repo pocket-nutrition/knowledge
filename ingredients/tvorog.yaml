@@ -1,6 +1,9 @@
 id: tvorog
-name_en: tvorog
-name_fr: tvorog
+names:
+  en:
+    name: tvorog
+  fr:
+    name: tvorog
 serving_mode: weight
 food_group: dairy
 states:

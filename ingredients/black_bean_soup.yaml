@@ -1,6 +1,9 @@
 id: black_bean_soup
-name_en: black bean soup
-name_fr: soupe de haricots noirs
+names:
+  en:
+    name: black bean soup
+  fr:
+    name: soupe de haricots noirs
 serving_mode: volume
 food_group: legume
 states:

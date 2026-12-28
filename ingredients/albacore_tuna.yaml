@@ -1,12 +1,16 @@
 id: albacore_tuna
-name_en: albacore tuna
-name_fr: thon albacore
+names:
+  en:
+    name: albacore tuna
+  fr:
+    name: thon albacore
 serving_mode: weight
 food_group: fish
+foodex2: A02DY
 states:
   raw:
     portion_g: 130.0
-    density_g_ml: 1.089
+    density_g_ml: 0.57
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

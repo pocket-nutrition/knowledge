@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1446'
+label: Beef kidney raw
+meta:
+  foodex2: A01YK
+  name_original: Nöt njure rå
+canonical_ingredient_id: beef_kidney
+confidence: 0.8
+match_method: foodex2

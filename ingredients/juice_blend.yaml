@@ -1,6 +1,9 @@
 id: juice_blend
-name_en: juice blend
-name_fr: mélange de jus
+names:
+  en:
+    name: juice blend
+  fr:
+    name: mélange de jus
 serving_mode: volume
 food_group: beverage
 states:

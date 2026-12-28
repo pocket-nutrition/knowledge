@@ -1,9 +1,12 @@
 id: smoked_sausage
-name_en: smoked sausage
-name_fr: saucisse fumée
+names:
+  en:
+    name: smoked sausage
+    unit_label: sausage
+  fr:
+    name: saucisse fumée
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
 states:
   processed:

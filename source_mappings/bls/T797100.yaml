@@ -1,0 +1,10 @@
+source: bls
+source_id: T797100
+label: Venus clam raw
+meta:
+  group: T
+  name_de: Venusmuschel roh
+canonical_ingredient_id: clam
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

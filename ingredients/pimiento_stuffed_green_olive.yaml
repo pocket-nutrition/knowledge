@@ -1,9 +1,12 @@
 id: pimiento_stuffed_green_olive
-name_en: pimiento-stuffed green olive
-name_fr: olive verte farcie au piment
+names:
+  en:
+    name: pimiento-stuffed green olive
+    unit_label: olive
+  fr:
+    name: olive verte farcie au piment
+    unit_label: olive
 serving_mode: item
-unit_label_en: olive
-unit_label_fr: olive
 food_group: fruit
 states:
   raw:

@@ -1,0 +1,14 @@
+source: frida
+source_id: '1665'
+label: Eggs, chicken, organic farming, raw
+meta:
+  foodex2: A031G
+  name_original: Æg, høne, økologisk drift, rå
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: variety
+  reason: Organic egg, a rearing variety.
+  reader: ai

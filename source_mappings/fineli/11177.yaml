@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11177'
+label: PEPPER, BLACK PEPPER
+meta:
+  foodex2: A019C
+  name_original: MUSTAPIPPURI
+canonical_ingredient_id: black_pepper
+confidence: 0.8
+match_method: foodex2

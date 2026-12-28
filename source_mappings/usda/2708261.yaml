@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708261'
-canonical_ingredient_id: chocolate_coated_pretzel
+canonical_ingredient_id: null
 label: Pretzels, hard, white chocolate coated
 match_method: ai_review
 confidence: 0.9

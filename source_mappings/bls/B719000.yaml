@@ -1,0 +1,10 @@
+source: bls
+source_id: B719000
+label: Raisin bread gluten-free
+meta:
+  group: B
+  name_de: Rosinenbrot glutenfrei
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

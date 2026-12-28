@@ -1,6 +1,9 @@
 id: butter_puff_pastry
-name_en: butter puff pastry
-name_fr: pâte feuilletée au beurre
+names:
+  en:
+    name: butter puff pastry
+  fr:
+    name: pâte feuilletée au beurre
 serving_mode: weight
 food_group: baked_good
 states:

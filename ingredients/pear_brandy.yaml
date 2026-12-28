@@ -1,6 +1,9 @@
 id: pear_brandy
-name_en: pear brandy
-name_fr: eau-de-vie de poire
+names:
+  en:
+    name: pear brandy
+  fr:
+    name: eau-de-vie de poire
 serving_mode: volume
 food_group: alcohol
 states:

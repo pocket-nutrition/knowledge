@@ -1,0 +1,16 @@
+source: bls
+source_id: G322142
+label: Curly kale steamed
+meta:
+  group: G
+  name_de: Grünkohl gedämpft
+canonical_ingredient_id: kale
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed
+review:
+  ingredient: kale
+  verdict: same_food
+  reason: Gedämpft means steamed; plain curly kale, values fit.
+  reader: ai
+  rechecked_by: ai

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '414'
+label: Grapefruit, raw
+meta:
+  foodex2: A01CY
+  name_original: GREIPALDIN
+canonical_ingredient_id: grapefruit
+confidence: 0.8
+match_method: foodex2

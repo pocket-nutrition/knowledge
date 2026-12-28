@@ -1,0 +1,10 @@
+source: bls
+source_id: V465182
+label: Duck leg, with skin, fried without fat (pan)
+meta:
+  group: V
+  name_de: Ente Schenkel, mit Haut, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

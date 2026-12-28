@@ -1,8 +1,12 @@
 id: virgin_coconut_oil
-name_en: virgin coconut oil
-name_fr: huile de coco vierge
+names:
+  en:
+    name: virgin coconut oil
+  fr:
+    name: huile de coco vierge
 serving_mode: volume
 food_group: fat
+foodex2: A037M
 states:
   processed:
     portion_g: 15.0

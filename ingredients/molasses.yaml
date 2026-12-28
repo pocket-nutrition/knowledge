@@ -1,8 +1,17 @@
 id: molasses
-name_en: molasses
-name_fr: mélasse
+names:
+  en:
+    name: molasses
+    aliases:
+    - treacle
+    - black treacle
+  fr:
+    name: mélasse
+    aliases:
+    - mélasse noire
 serving_mode: measure
 food_group: sweetener
+foodex2: A033Y
 states:
   raw:
     portion_g: 20.0

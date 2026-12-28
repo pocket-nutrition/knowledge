@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709620'
-canonical_ingredient_id: spinach
+canonical_ingredient_id: null
 label: Spinach, NS as to form, cooked
 cooking_method: cooked
 match_method: auto_before_comma

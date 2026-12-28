@@ -1,0 +1,10 @@
+source: bls
+source_id: T118100
+label: Atlantic horse mackerel raw
+meta:
+  group: T
+  name_de: Schildmakrele/Stöcker, roh
+canonical_ingredient_id: chinchard
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

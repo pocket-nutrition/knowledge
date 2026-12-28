@@ -1,4 +1,4 @@
-canonical_ingredient_id: steak_sauce
+canonical_ingredient_id: null
 confidence: 0.9
 label: Steak sauce
 match_method: name_en_exact

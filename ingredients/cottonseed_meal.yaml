@@ -1,6 +1,9 @@
 id: cottonseed_meal
-name_en: cottonseed meal
-name_fr: tourteau de coton
+names:
+  en:
+    name: cottonseed meal
+  fr:
+    name: tourteau de coton
 serving_mode: weight
 food_group: cereal
 states:

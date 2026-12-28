@@ -1,0 +1,10 @@
+source: bls
+source_id: D2A1000
+label: Raspberry tartlet (shortcrust pastry) with whipped cream and almond flakes
+meta:
+  group: D
+  name_de: Himbeertörtchen (Mürbeteig) mit Sahne und Mandelblättchen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

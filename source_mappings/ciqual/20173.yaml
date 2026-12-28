@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20173'
-canonical_ingredient_id: pea
+canonical_ingredient_id: snow_pea
 label: Pois mange-tout ou pois gourmand, cru
 cooking_method: raw
 match_method: name_fr_partial

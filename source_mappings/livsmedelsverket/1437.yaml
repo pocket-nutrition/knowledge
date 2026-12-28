@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1437'
+label: Lamb kidney raw
+meta:
+  foodex2: A01YN
+  name_original: Lamm njure rå
+canonical_ingredient_id: lamb_kidney
+confidence: 0.8
+match_method: foodex2

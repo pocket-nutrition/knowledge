@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20072'
-canonical_ingredient_id: pea
+canonical_ingredient_id: green_peas
 label: Petits pois, crus
 cooking_method: raw
 match_method: auto_ai

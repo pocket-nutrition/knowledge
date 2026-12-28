@@ -1,6 +1,9 @@
 id: avocado_oil_mayonnaise
-name_en: avocado oil mayonnaise
-name_fr: mayonnaise à l'huile d'avocat
+names:
+  en:
+    name: avocado oil mayonnaise
+  fr:
+    name: mayonnaise à l’huile d’avocat
 serving_mode: measure
 food_group: sauce
 states:

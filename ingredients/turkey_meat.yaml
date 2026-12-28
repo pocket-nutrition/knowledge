@@ -1,11 +1,15 @@
 id: turkey_meat
-name_en: turkey meat
-name_fr: viande de dinde
+names:
+  en:
+    name: turkey meat
+  fr:
+    name: viande de dinde
 food_group: meat
+foodex2: A01SQ
 states:
   cooked:
     portion_g: 150.0
-    density_g_ml: 1.057
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

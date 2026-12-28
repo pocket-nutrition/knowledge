@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709624'
-canonical_ingredient_id: spinach
+canonical_ingredient_id: null
 label: Spinach, frozen, cooked with oil
 cooking_method: cooked
 match_method: auto_before_comma

@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '145'
+label: Turkey, breast, without skin, raw / Kalkun, bryst, filet, uten skinn, rå
+canonical_ingredient_id: turkey_breast
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: turkey_breast
+  verdict: same_food
+  reason: Raw turkey breast without skin; values match raw rows
+  reader: ai

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '117'
+label: Cod liver oil
+meta:
+  foodex2: A038Q
+  name_original: ÞORSKALÝSI
+canonical_ingredient_id: cod_liver_oil
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,15 @@
 id: better_than_bouillon
-name_en: better than bouillon
-name_fr: pâte de bouillon concentré
+names:
+  en:
+    name: better than bouillon
+    aliases:
+    - Better Than Bouillon
+    - bouillon paste
+  fr:
+    name: pâte de bouillon concentré
+    aliases:
+    - Better Than Bouillon
+    - base de bouillon
 serving_mode: measure
 food_group: sauce
 states:
@@ -11,12 +20,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- Better Than Bouillon
-- bouillon paste
-aliases_fr:
-- Better Than Bouillon
-- base de bouillon
 serving_unit_types:
 - teaspoon
 - tablespoon

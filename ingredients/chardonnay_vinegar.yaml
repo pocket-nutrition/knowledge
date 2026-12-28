@@ -1,6 +1,9 @@
 id: chardonnay_vinegar
-name_en: chardonnay vinegar
-name_fr: vinaigre de chardonnay
+names:
+  en:
+    name: chardonnay vinegar
+  fr:
+    name: vinaigre de chardonnay
 serving_mode: measure
 food_group: sauce
 states:

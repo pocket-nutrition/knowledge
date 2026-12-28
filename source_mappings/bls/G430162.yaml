@@ -1,0 +1,10 @@
+source: bls
+source_id: G430162
+label: Fennel/Florence fennel, baked
+meta:
+  group: G
+  name_de: Gemüsefenchel gebacken
+canonical_ingredient_id: fennel
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted

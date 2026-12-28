@@ -1,6 +1,9 @@
 id: baking_mix
-name_en: baking mix
-name_fr: préparation pour pâtisserie
+names:
+  en:
+    name: baking mix
+  fr:
+    name: préparation pour pâtisserie
 serving_mode: weight
 food_group: cereal
 states:

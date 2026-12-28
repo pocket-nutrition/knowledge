@@ -1,6 +1,9 @@
 id: pompano
-name_en: pompano
-name_fr: pompaneau
+names:
+  en:
+    name: pompano
+  fr:
+    name: pompaneau
 serving_mode: weight
 food_group: fish
 states:

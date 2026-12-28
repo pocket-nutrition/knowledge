@@ -1,6 +1,9 @@
 id: broccoli_cheese_soup
-name_en: broccoli-cheese soup
-name_fr: soupe brocoli-fromage
+names:
+  en:
+    name: broccoli-cheese soup
+  fr:
+    name: soupe brocoli-fromage
 serving_mode: volume
 food_group: prepared_dish
 states:

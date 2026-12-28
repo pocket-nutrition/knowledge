@@ -1,0 +1,10 @@
+source: bls
+source_id: B111200
+label: Wholemeal wheat toast
+meta:
+  group: B
+  name_de: Weizenvollkorntoastbrot
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

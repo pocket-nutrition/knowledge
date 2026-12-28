@@ -1,5 +1,11 @@
 confidence: 0.9
 cooking_method: cooked
+nutrient_retention:
+  magnesium_mg: 0.78
+  niacin_mg: 0.78
+  phosphorus_mg: 0.78
+  potassium_mg: 0.75
+  vitamin_b6_mg: 0.68
+  vitamin_c_mg: 0.6
 raw_id: red_rice
 source: ciqual_pair
-yield_factor: 2.3101

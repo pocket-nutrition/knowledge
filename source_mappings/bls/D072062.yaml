@@ -1,0 +1,10 @@
+source: bls
+source_id: D072062
+label: Puff pastry egg-free, baked
+meta:
+  group: D
+  name_de: Blätterteig eifrei, gebacken
+canonical_ingredient_id: puff_pastry
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted

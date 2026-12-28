@@ -1,0 +1,10 @@
+source: bls
+source_id: G543032
+label: Sweet pepper red, boiled
+meta:
+  group: G
+  name_de: Gemüsepaprika rot, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

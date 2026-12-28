@@ -1,0 +1,9 @@
+source: bls
+source_id: M713700
+label: Quark 50 % fat in dry matter
+meta:
+  group: M
+  name_de: Speisequark Rahmstufe, 50 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

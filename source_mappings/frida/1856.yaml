@@ -1,0 +1,9 @@
+source: frida
+source_id: '1856'
+label: Grapefruit, raw
+meta:
+  foodex2: A01CY
+  name_original: Grapefrugt, rå
+canonical_ingredient_id: grapefruit
+confidence: 0.8
+match_method: foodex2

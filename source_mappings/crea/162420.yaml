@@ -1,0 +1,9 @@
+source: crea
+source_id: '162420'
+label: Cheese, gruyere
+meta:
+  foodex2: A02YP
+  name_original: Groviera
+canonical_ingredient_id: gruyere_cheese
+confidence: 0.8
+match_method: foodex2

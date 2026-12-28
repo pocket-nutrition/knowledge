@@ -1,0 +1,14 @@
+source: matvaretabellen
+source_id: '777'
+label: Kale, raw
+meta:
+  foodex2: A00GM
+  name_original: Grønnkål, rå
+canonical_ingredient_id: kale
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: kale
+  verdict: same_food
+  reason: Raw kale; values fit.
+  reader: ai

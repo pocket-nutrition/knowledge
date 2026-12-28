@@ -1,6 +1,9 @@
 id: sloppy_joe_sauce
-name_en: sloppy joe sauce
-name_fr: sauce sloppy joe
+names:
+  en:
+    name: sloppy joe sauce
+  fr:
+    name: sauce sloppy joe
 serving_mode: measure
 food_group: sauce
 states:

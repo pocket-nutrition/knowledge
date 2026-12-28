@@ -1,6 +1,9 @@
 id: black_soybean
-name_en: black soybean
-name_fr: soja noir
+names:
+  en:
+    name: black soybean
+  fr:
+    name: soja noir
 serving_mode: weight
 food_group: legume
 states:

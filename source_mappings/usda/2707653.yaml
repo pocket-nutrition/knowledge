@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707653'
-canonical_ingredient_id: bread
+canonical_ingredient_id: null
 label: Bread, dough, fried
 cooking_method: fried
 match_method: auto_before_comma

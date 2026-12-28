@@ -1,6 +1,9 @@
 id: cinnamon_chip
-name_en: cinnamon chip
-name_fr: pépites de cannelle
+names:
+  en:
+    name: cinnamon chip
+  fr:
+    name: pépites de cannelle
 serving_mode: measure
 food_group: sweetener
 states:

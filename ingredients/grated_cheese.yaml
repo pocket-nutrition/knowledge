@@ -1,0 +1,24 @@
+id: grated_cheese
+names:
+  en:
+    name: grated cheese
+    aliases:
+    - shredded cheese
+  fr:
+    name: fromage râpé
+    aliases:
+    - emmental râpé
+    - gruyère râpé
+serving_mode: weight
+food_group: dairy
+states:
+  raw:
+    portion_g: 28.0
+    density_g_ml: 0.48
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: raw
+serving_unit_types:
+- tablespoon
+- handful
+display_unit: g

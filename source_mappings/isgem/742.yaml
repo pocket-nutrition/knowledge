@@ -1,0 +1,9 @@
+source: isgem
+source_id: '742'
+label: Lemon, raw
+meta:
+  foodex2: A01BY
+  name_original: SÍTRÓNUR
+canonical_ingredient_id: lemon
+confidence: 0.8
+match_method: foodex2

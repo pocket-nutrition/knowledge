@@ -1,0 +1,9 @@
+source: frida
+source_id: '1380'
+label: Peanut oil
+meta:
+  foodex2: A037A
+  name_original: Jordnøddeolie
+canonical_ingredient_id: peanut_oil
+confidence: 0.8
+match_method: foodex2

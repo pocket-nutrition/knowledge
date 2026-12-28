@@ -1,6 +1,9 @@
 id: malt_syrup
-name_en: malt syrup
-name_fr: sirop de malt
+names:
+  en:
+    name: malt syrup
+  fr:
+    name: sirop de malt
 serving_mode: volume
 food_group: sweetener
 states:

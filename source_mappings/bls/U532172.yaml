@@ -1,0 +1,10 @@
+source: bls
+source_id: U532172
+label: Pork steak (neck) grilled
+meta:
+  group: U
+  name_de: Schwein Kammsteak, gegrillt
+canonical_ingredient_id: pork_steak
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

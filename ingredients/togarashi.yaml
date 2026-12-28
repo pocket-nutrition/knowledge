@@ -1,6 +1,9 @@
 id: togarashi
-name_en: togarashi
-name_fr: togarashi
+names:
+  en:
+    name: togarashi
+  fr:
+    name: togarashi
 serving_mode: measure
 food_group: spice_herb
 states:

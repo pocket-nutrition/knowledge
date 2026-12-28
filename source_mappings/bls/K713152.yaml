@@ -1,0 +1,10 @@
+source: bls
+source_id: K713152
+label: Chanterelle stewed
+meta:
+  group: K
+  name_de: Pfifferling gedünstet
+canonical_ingredient_id: chanterelle
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

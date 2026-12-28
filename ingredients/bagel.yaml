@@ -1,11 +1,14 @@
 id: bagel
-name_en: bagel
-name_fr: bagel
-name_en_plural: bagels
-name_fr_plural: bagels
+names:
+  en:
+    name: bagel
+    plural: bagels
+    unit_label: bagel
+  fr:
+    name: bagel
+    plural: bagels
+    unit_label: bagel
 serving_mode: item
-unit_label_en: bagel
-unit_label_fr: bagel
 food_group: baked_good
 states:
   processed:

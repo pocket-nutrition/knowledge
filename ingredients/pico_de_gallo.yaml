@@ -1,6 +1,9 @@
 id: pico_de_gallo
-name_en: pico de gallo
-name_fr: pico de gallo
+names:
+  en:
+    name: pico de gallo
+  fr:
+    name: pico de gallo
 serving_mode: measure
 food_group: sauce
 states:

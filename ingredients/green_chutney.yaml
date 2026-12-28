@@ -1,6 +1,9 @@
 id: green_chutney
-name_en: Green chutney
-name_fr: chutney vert
+names:
+  en:
+    name: Green chutney
+  fr:
+    name: chutney vert
 serving_mode: measure
 food_group: sauce
 states:

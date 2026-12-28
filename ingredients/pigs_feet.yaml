@@ -1,20 +1,27 @@
 id: pigs_feet
-name_en: pig's feet
-name_fr: pieds de porc
+names:
+  en:
+    name: pig's feet
+    aliases:
+    - pork trotters
+    - trotters
+    - pig trotters
+    - pig's trotters
+    - pigs trotters
+  fr:
+    name: pieds de porc
+    aliases:
+    - pieds de cochon
+    - pied de porc
+    - trotters
 serving_mode: weight
 food_group: meat
+foodex2: A021G
 states:
   raw:
     portion_g: 100.0
+    density_g_ml: 0.34
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- pork trotters
-- trotters
-- pig trotters
-aliases_fr:
-- pieds de cochon
-- pied de porc
-- trotters
+typical_state: boiled
 display_unit: g

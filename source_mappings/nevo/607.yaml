@@ -1,0 +1,9 @@
+source: nevo
+source_id: '607'
+label: Oil safflower
+meta:
+  foodex2: A037B
+  name_original: Olie saffloer-
+canonical_ingredient_id: safflower_oil
+confidence: 0.8
+match_method: foodex2

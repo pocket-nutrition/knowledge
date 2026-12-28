@@ -1,0 +1,10 @@
+source: bls
+source_id: K718100
+label: Porcini mushroom raw
+meta:
+  group: K
+  name_de: Steinpilz roh
+canonical_ingredient_id: porcini
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

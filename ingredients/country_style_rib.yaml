@@ -1,6 +1,9 @@
 id: country_style_rib
-name_en: country style rib
-name_fr: travers de porc country
+names:
+  en:
+    name: country style rib
+  fr:
+    name: travers de porc country
 serving_mode: weight
 food_group: meat
 states:

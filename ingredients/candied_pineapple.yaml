@@ -1,6 +1,9 @@
 id: candied_pineapple
-name_en: candied pineapple
-name_fr: ananas confit
+names:
+  en:
+    name: candied pineapple
+  fr:
+    name: ananas confit
 serving_mode: weight
 food_group: fruit
 states:

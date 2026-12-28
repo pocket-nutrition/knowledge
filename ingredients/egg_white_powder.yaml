@@ -1,8 +1,12 @@
 id: egg_white_powder
-name_en: egg white powder
-name_fr: Poudre de blanc d'oeuf
+names:
+  en:
+    name: egg white powder
+  fr:
+    name: Poudre de blanc d’oeuf
 serving_mode: measure
 food_group: egg
+foodex2: A031Z
 states:
   raw:
     portion_g: 100.0

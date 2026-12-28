@@ -1,0 +1,9 @@
+source: isgem
+source_id: '824'
+label: Beef, minced, fat 12-20%, raw
+meta:
+  foodex2: A049S
+  name_original: NAUTAHAKK, nautgripir, 12-20% fita, hrátt
+canonical_ingredient_id: ground_beef_20pct
+confidence: 0.8
+match_method: name_en_exact

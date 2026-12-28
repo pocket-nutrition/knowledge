@@ -1,6 +1,13 @@
 id: canned_pork
-name_en: canned pork
-name_fr: porc en conserve
+names:
+  en:
+    name: canned pork
+    aliases:
+    - spam
+  fr:
+    name: porc en conserve
+    aliases:
+    - spam
 food_group: processed_meat
 states:
   raw:

@@ -1,6 +1,9 @@
 id: rumchata_liqueur
-name_en: rumchata liqueur
-name_fr: liqueur RumChata
+names:
+  en:
+    name: rumchata liqueur
+  fr:
+    name: liqueur RumChata
 serving_mode: volume
 food_group: alcohol
 states:

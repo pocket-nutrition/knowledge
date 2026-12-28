@@ -1,6 +1,9 @@
 id: puffed_rice
-name_en: puffed rice
-name_fr: riz soufflé
+names:
+  en:
+    name: puffed rice
+  fr:
+    name: riz soufflé
 serving_mode: weight
 food_group: cereal
 states:

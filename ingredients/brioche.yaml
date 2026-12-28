@@ -1,7 +1,11 @@
 id: brioche
-name_en: brioche
-name_fr: brioche
+names:
+  en:
+    name: brioche
+  fr:
+    name: brioche
 food_group: baked_good
+foodex2: A00BT
 states:
   raw:
     portion_g: 100.0

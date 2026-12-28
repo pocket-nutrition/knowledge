@@ -1,0 +1,10 @@
+source: bls
+source_id: M524562
+label: Halloumi cheese baked
+meta:
+  group: M
+  name_de: Halloumi Grillkäse, gebacken
+canonical_ingredient_id: halloumi_cheese
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

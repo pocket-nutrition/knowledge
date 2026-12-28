@@ -1,9 +1,12 @@
 id: tostada_shell
-name_en: tostada shell
-name_fr: coque de tostada
+names:
+  en:
+    name: tostada shell
+    unit_label: shell
+  fr:
+    name: coque de tostada
+    unit_label: coque
 serving_mode: item
-unit_label_en: shell
-unit_label_fr: coque
 food_group: baked_good
 states:
   processed:

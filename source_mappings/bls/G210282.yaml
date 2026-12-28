@@ -1,0 +1,10 @@
+source: bls
+source_id: G210282
+label: Spinach deep-frozen, fried without fat (pan)
+meta:
+  group: G
+  name_de: Spinat tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: spinach
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

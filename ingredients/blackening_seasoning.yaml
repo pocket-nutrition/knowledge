@@ -1,6 +1,9 @@
 id: blackening_seasoning
-name_en: blackening seasoning
-name_fr: épices cajun blackening
+names:
+  en:
+    name: blackening seasoning
+  fr:
+    name: épices cajun blackening
 serving_mode: measure
 food_group: spice_herb
 states:

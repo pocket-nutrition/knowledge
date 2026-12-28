@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2290'
+label: Coconut milk
+meta:
+  foodex2: A01BK
+  name_original: Kokosmelk
+canonical_ingredient_id: coconut_milk
+confidence: 0.8
+match_method: foodex2

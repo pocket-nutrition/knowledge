@@ -1,6 +1,9 @@
 id: cream_of_tartar
-name_en: cream of tartar
-name_fr: crème de tartre
+names:
+  en:
+    name: cream of tartar
+  fr:
+    name: crème de tartre
 serving_mode: measure
 food_group: other
 states:

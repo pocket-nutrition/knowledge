@@ -1,0 +1,10 @@
+source: bls
+source_id: C351032
+label: Brown rice boiled
+meta:
+  group: C
+  name_de: Reis unpoliert, gekocht
+canonical_ingredient_id: brown_rice
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

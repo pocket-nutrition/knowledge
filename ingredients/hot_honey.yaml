@@ -1,6 +1,9 @@
 id: hot_honey
-name_en: hot honey
-name_fr: miel épicé
+names:
+  en:
+    name: hot honey
+  fr:
+    name: miel épicé
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,11 +1,14 @@
 id: ground_bison
-name_en: ground bison
-name_fr: bison haché
+names:
+  en:
+    name: ground bison
+  fr:
+    name: bison haché
 food_group: meat
 states:
   raw:
     portion_g: 57.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

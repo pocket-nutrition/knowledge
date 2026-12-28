@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '5926'
+label: Halibut farmed Atlantic ocean raw
+meta:
+  foodex2: A02AZ
+  name_original: Hälleflundra odlad Atlanten rå
+canonical_ingredient_id: halibut
+confidence: 0.8
+match_method: foodex2

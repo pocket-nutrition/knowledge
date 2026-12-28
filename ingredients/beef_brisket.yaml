@@ -1,8 +1,14 @@
 id: beef_brisket
-name_en: beef brisket
-name_fr: poitrine de bœuf
+names:
+  en:
+    name: beef brisket
+    aliases:
+    - brisket
+  fr:
+    name: poitrine de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 150.0

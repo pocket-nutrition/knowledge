@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '466'
+label: Cod, fillet, simmered / Torsk, filet, kokt
+canonical_ingredient_id: cod
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Simmered cod fillet; values fit
+  reader: ai

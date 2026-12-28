@@ -1,6 +1,9 @@
 id: camu_powder
-name_en: camu powder
-name_fr: poudre de camu camu
+names:
+  en:
+    name: camu powder
+  fr:
+    name: poudre de camu camu
 serving_mode: measure
 food_group: fruit
 states:

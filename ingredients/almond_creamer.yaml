@@ -1,6 +1,9 @@
 id: almond_creamer
-name_en: almond creamer
-name_fr: crème végétale d'amande
+names:
+  en:
+    name: almond creamer
+  fr:
+    name: crème végétale d’amande
 serving_mode: volume
 food_group: beverage
 states:

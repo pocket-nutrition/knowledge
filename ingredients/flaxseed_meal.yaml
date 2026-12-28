@@ -1,6 +1,9 @@
 id: flaxseed_meal
-name_en: flaxseed meal
-name_fr: graines de lin moulues
+names:
+  en:
+    name: flaxseed meal
+  fr:
+    name: graines de lin moulues
 serving_mode: measure
 food_group: nut_seed
 states:

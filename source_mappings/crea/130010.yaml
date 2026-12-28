@@ -1,0 +1,9 @@
+source: crea
+source_id: '130010'
+label: Milk, goat
+meta:
+  foodex2: A02MB
+  name_original: Latte di capra
+canonical_ingredient_id: goat_milk
+confidence: 0.8
+match_method: foodex2

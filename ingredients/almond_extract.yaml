@@ -1,6 +1,9 @@
 id: almond_extract
-name_en: almond extract
-name_fr: extrait d'amande
+names:
+  en:
+    name: almond extract
+  fr:
+    name: extrait d’amande
 serving_mode: measure
 food_group: spice_herb
 states:

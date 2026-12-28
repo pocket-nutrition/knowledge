@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '10'
+label: Cheese, hard, Cheddar
+meta:
+  foodex2: A02YK
+  name_original: Cheddar, gulost
+canonical_ingredient_id: cheddar_cheese
+confidence: 0.8
+match_method: foodex2

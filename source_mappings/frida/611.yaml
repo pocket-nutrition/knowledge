@@ -1,0 +1,9 @@
+source: frida
+source_id: '611'
+label: Pike, raw
+meta:
+  foodex2: A027T
+  name_original: Gedde, rå
+canonical_ingredient_id: pike
+confidence: 0.8
+match_method: foodex2

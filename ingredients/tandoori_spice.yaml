@@ -1,6 +1,9 @@
 id: tandoori_spice
-name_en: tandoori spice
-name_fr: épice tandoori
+names:
+  en:
+    name: tandoori spice
+  fr:
+    name: épice tandoori
 serving_mode: measure
 food_group: spice_herb
 states:

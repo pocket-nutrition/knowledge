@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '899'
+label: Lotus root, raw
+meta:
+  foodex2: A0DPD
+  name_original: Lotusrot, rå
+canonical_ingredient_id: lotus_root
+confidence: 0.8
+match_method: manual

@@ -1,7 +1,11 @@
 id: dante_gourd
-name_en: common dentex
-name_fr: denté commun
+names:
+  en:
+    name: common dentex
+  fr:
+    name: denté commun
 food_group: fish
+foodex2: A0FAX
 states:
   raw:
     portion_g: 130.0

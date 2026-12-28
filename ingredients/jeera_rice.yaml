@@ -1,6 +1,9 @@
 id: jeera_rice
-name_en: jeera rice
-name_fr: riz au cumin
+names:
+  en:
+    name: jeera rice
+  fr:
+    name: riz au cumin
 serving_mode: weight
 food_group: prepared_dish
 states:
@@ -8,7 +11,7 @@ states:
     portion_g: 150.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

@@ -1,6 +1,9 @@
 id: okra_pickle
-name_en: okra pickle
-name_fr: pickle de gombo
+names:
+  en:
+    name: okra pickle
+  fr:
+    name: pickle de gombo
 serving_mode: weight
 food_group: vegetable
 states:

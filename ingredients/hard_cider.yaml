@@ -1,6 +1,9 @@
 id: hard_cider
-name_en: hard cider
-name_fr: cidre de pomme fort
+names:
+  en:
+    name: hard cider
+  fr:
+    name: cidre de pomme fort
 serving_mode: volume
 food_group: alcohol
 states:

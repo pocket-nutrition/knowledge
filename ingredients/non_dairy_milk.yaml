@@ -1,6 +1,9 @@
 id: non_dairy_milk
-name_en: non-dairy milk
-name_fr: lait végétal
+names:
+  en:
+    name: non-dairy milk
+  fr:
+    name: lait végétal
 serving_mode: volume
 food_group: beverage
 states:

@@ -1,6 +1,9 @@
 id: shallot_oil
-name_en: shallot oil
-name_fr: huile d'échalote
+names:
+  en:
+    name: shallot oil
+  fr:
+    name: huile d’échalote
 serving_mode: volume
 food_group: fat
 states:

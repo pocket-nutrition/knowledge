@@ -1,6 +1,14 @@
 id: mamey
-name_en: mamey sapote
-name_fr: sapote
+names:
+  en:
+    name: mamey sapote
+    aliases:
+    - mamey
+    - sapote
+  fr:
+    name: sapote
+    aliases:
+    - mamey
 serving_mode: weight
 food_group: fruit
 states:
@@ -10,10 +18,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw
-aliases_en:
-- mamey
-- sapote
-aliases_fr:
-- mamey
-- sapotille
 display_unit: g

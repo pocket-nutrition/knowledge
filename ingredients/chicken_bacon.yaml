@@ -1,6 +1,9 @@
 id: chicken_bacon
-name_en: chicken bacon
-name_fr: bacon de poulet
+names:
+  en:
+    name: chicken bacon
+  fr:
+    name: bacon de poulet
 serving_mode: weight
 food_group: processed_meat
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 30.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

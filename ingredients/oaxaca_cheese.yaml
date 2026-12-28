@@ -1,6 +1,11 @@
 id: oaxaca_cheese
-name_en: oaxaca cheese
-name_fr: fromage oaxaca
+names:
+  en:
+    name: oaxaca cheese
+    aliases:
+    - quesillo
+  fr:
+    name: fromage oaxaca
 serving_mode: weight
 food_group: dairy
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- quesillo
 display_unit: g

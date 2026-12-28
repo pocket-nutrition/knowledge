@@ -1,8 +1,17 @@
 id: greek_yogurt
-name_en: greek yogurt
-name_fr: yaourt grec
+names:
+  en:
+    name: greek yogurt
+    aliases:
+    - greek-style yogurt
+    - strained yogurt
+  fr:
+    name: yaourt grec
+    aliases:
+    - yaourt à la grecque
 serving_mode: weight
 food_group: dairy
+foodex2: A16GH
 states:
   raw:
     portion_g: 125.0
@@ -10,11 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- greek-style yogurt
-- strained yogurt
-aliases_fr:
-- yaourt à la grecque
 serving_unit_types:
 - tablespoon
 - cup

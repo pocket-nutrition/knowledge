@@ -1,6 +1,9 @@
 id: canned_kidney_bean
-name_en: canned kidney bean
-name_fr: haricot rouge en conserve
+names:
+  en:
+    name: canned kidney bean
+  fr:
+    name: haricot rouge en conserve
 food_group: legume
 states:
   raw:

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '116'
+label: WHEAT BRAN
+meta:
+  foodex2: A004P
+  name_original: LESE, VEHNÄLESE
+canonical_ingredient_id: wheat_bran
+confidence: 0.8
+match_method: foodex2

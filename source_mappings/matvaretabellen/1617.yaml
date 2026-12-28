@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1617'
+label: Kiwi fruit, raw
+meta:
+  foodex2: A01JT
+  name_original: Kiwi, rå
+canonical_ingredient_id: kiwi
+confidence: 0.8
+match_method: name_en_exact

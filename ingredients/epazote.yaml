@@ -1,11 +1,15 @@
 id: epazote
-name_en: Epazote
-name_fr: épazote
+names:
+  en:
+    name: Epazote
+  fr:
+    name: épazote
 serving_mode: weight
 food_group: spice_herb
 states:
   raw:
     portion_g: 5.0
+    density_g_ml: 0.05
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

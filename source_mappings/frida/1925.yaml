@@ -1,0 +1,9 @@
+source: frida
+source_id: '1925'
+label: Caramel ice cream
+meta:
+  foodex2: A02QA
+  name_original: Karamelis af mælk/fløde
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

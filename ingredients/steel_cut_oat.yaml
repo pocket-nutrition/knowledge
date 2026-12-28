@@ -1,6 +1,9 @@
 id: steel_cut_oat
-name_en: steel cut oat
-name_fr: flocons d'avoine épais (steel-cut)
+names:
+  en:
+    name: steel cut oat
+  fr:
+    name: flocons d’avoine épais (steel-cut)
 serving_mode: weight
 food_group: cereal
 states:

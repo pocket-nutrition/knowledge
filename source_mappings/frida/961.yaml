@@ -1,0 +1,9 @@
+source: frida
+source_id: '961'
+label: Mushroom, raw
+meta:
+  foodex2: A00TQ
+  name_original: Champignon, rå
+canonical_ingredient_id: mushroom
+confidence: 0.8
+match_method: name_en_exact

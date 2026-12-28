@@ -1,6 +1,9 @@
 id: pumpkin_butter
-name_en: pumpkin butter
-name_fr: beurre de citrouille
+names:
+  en:
+    name: pumpkin butter
+  fr:
+    name: beurre de citrouille
 serving_mode: measure
 food_group: fruit
 states:

@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.0
+canonical_ingredient_id: corn_dog
+confidence: 0.9
 label: Corn dogs, frozen, prepared
-match_method: auto_name
+match_method: ai_review
 meta:
   category: Meals, Entrees, and Side Dishes
 source: usda_sr
 source_id: '173345'
+review:
+  ingredient: corn_dog
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

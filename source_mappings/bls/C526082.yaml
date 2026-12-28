@@ -1,0 +1,12 @@
+source: bls
+source_id: C526082
+label: Polenta (Maize semolina prepared with water, fat and salt) boiled, fried without
+  fat (pan)
+meta:
+  group: C
+  name_de: Polenta (Maisgrieß mit Wasser, Fett und Salz) gekocht, gebraten ohne Fett
+    (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

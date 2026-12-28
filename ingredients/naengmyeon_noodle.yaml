@@ -1,8 +1,12 @@
 id: naengmyeon_noodle
-name_en: naengmyeon noodle
-name_fr: nouilles naengmyeon
+names:
+  en:
+    name: naengmyeon noodle
+  fr:
+    name: nouilles naengmyeon
 serving_mode: weight
 food_group: cereal
+variant_of: noodle
 states:
   raw:
     portion_g: 80.0

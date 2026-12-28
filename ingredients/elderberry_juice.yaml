@@ -1,8 +1,12 @@
 id: elderberry_juice
-name_en: elderberry juice
-name_fr: jus de sureau
+names:
+  en:
+    name: elderberry juice
+  fr:
+    name: jus de sureau
 serving_mode: volume
 food_group: beverage
+foodex2: A039V
 states:
   raw:
     portion_g: 200.0

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '28910'
+label: RICE, BROWN
+meta:
+  foodex2: A001E
+  name_original: RIISI TUMMA
+canonical_ingredient_id: brown_rice
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: G220152
+label: Stalk celery stewed
+meta:
+  group: G
+  name_de: Bleichsellerie gedünstet
+canonical_ingredient_id: celery
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed

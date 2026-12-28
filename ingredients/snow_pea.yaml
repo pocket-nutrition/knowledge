@@ -1,11 +1,23 @@
 id: snow_pea
-name_en: snow pea
-name_fr: pois gourmand
+names:
+  en:
+    name: snow pea
+    aliases:
+    - snowpea
+    - mangetout
+  fr:
+    name: pois gourmand
+    aliases:
+    - pois mange-tout
 serving_mode: weight
 food_group: vegetable
+foodex2: A00PY
 states:
   cooked:
     portion_g: 60.0
+    density_g_ml: 0.7
+  raw:
+    density_g_ml: 0.27
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

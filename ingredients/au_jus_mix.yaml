@@ -1,6 +1,9 @@
 id: au_jus_mix
-name_en: au jus mix
-name_fr: préparation pour jus de viande
+names:
+  en:
+    name: au jus mix
+  fr:
+    name: préparation pour jus de viande
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,6 +1,11 @@
 id: peanut_butter_powder
-name_en: peanut butter powder
-name_fr: beurre de cacahuète en poudre
+names:
+  en:
+    name: peanut butter powder
+    aliases:
+    - powdered peanut butter
+  fr:
+    name: beurre de cacahuète en poudre
 serving_mode: measure
 food_group: nut_seed
 states:
@@ -11,8 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- powdered peanut butter
 serving_unit_types:
 - tablespoon
 - scoop

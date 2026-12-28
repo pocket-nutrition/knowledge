@@ -1,6 +1,9 @@
 id: latik
-name_en: latik
-name_fr: latik
+names:
+  en:
+    name: latik
+  fr:
+    name: latik
 serving_mode: measure
 food_group: other
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 0.6
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - tablespoon
 display_unit: g

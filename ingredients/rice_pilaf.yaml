@@ -1,10 +1,13 @@
 id: rice_pilaf
-name_en: rice pilaf
-name_fr: riz pilaf
+names:
+  en:
+    name: rice pilaf
+  fr:
+    name: riz pilaf
 food_group: prepared_dish
 states:
   raw:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed

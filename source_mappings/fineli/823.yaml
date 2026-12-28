@@ -1,0 +1,9 @@
+source: fineli
+source_id: '823'
+label: TROUT
+meta:
+  foodex2: A029F
+  name_original: TAIMEN
+canonical_ingredient_id: trout
+confidence: 0.8
+match_method: foodex2

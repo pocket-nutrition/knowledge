@@ -1,0 +1,16 @@
+confidence: 0.8
+cooking_method: roasted
+notes: 'USDA Agriculture Handbook 102 (1975), item 380: Bluefish, Dressed, raw, baked
+  or broiled, yield 69 %'
+nutrient_retention:
+  iron_mg: 0.94
+  niacin_mg: 0.8
+  phosphorus_mg: 0.87
+  potassium_mg: 0.8
+  vitamin_b12_ug: 0.78
+  vitamin_b6_mg: 0.73
+  vitamin_d_ug: 0.85
+  zinc_mg: 0.94
+raw_id: bluefish
+source: usda_ah102
+yield_factor: 0.69

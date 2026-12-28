@@ -1,0 +1,15 @@
+source: bls
+source_id: E112162
+label: Chicken egg yolk, baked
+meta:
+  group: E
+  name_de: Hühnerei Eigelb, gebacken
+canonical_ingredient_id: egg_yolk
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Baked yolk, no added fat; higher fat from moisture loss.
+  reader: ai

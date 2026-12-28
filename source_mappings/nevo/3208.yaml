@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3208'
+label: Glasswort raw
+meta:
+  foodex2: A00MS
+  name_original: Zeekraal rauw
+canonical_ingredient_id: salicornia
+confidence: 0.8
+match_method: foodex2

@@ -1,4 +1,4 @@
-canonical_ingredient_id: cheese
+canonical_ingredient_id: null
 confidence: 0.75
 label: Cheese, Mozzarella, part skim
 match_method: name_en_before_comma

@@ -1,6 +1,11 @@
 id: garlic_mayonnaise
-name_en: garlic mayonnaise
-name_fr: mayonnaise à l'ail
+names:
+  en:
+    name: garlic mayonnaise
+  fr:
+    name: mayonnaise à l’ail
+    aliases:
+    - aïoli
 serving_mode: measure
 food_group: sauce
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- aïoli
 serving_unit_types:
 - teaspoon
 - tablespoon

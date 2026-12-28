@@ -1,6 +1,9 @@
 id: kombucha_starter
-name_en: kombucha starter
-name_fr: mère de kombucha (SCOBY)
+names:
+  en:
+    name: kombucha starter
+  fr:
+    name: mère de kombucha (SCOBY)
 serving_mode: weight
 food_group: other
 states:

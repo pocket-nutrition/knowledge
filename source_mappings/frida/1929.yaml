@@ -1,0 +1,9 @@
+source: frida
+source_id: '1929'
+label: Vanilla ice cream, 50% cream
+meta:
+  foodex2: A02QA
+  name_original: Vanilje is, 50% fløde
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

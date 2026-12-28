@@ -2,8 +2,14 @@ source: usda_foundation
 source_id: '746952'
 canonical_ingredient_id: ham
 label: Ham, sliced, restaurant
-cooking_method: cooked
-match_method: auto_before_comma
-confidence: 0.8
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
 meta:
   category: Pork Products
+review:
+  ingredient: ham
+  verdict: same_food
+  reader: ai
+  reason: 'Sliced ham as sold: the ham of the catalogue.'
+  rechecked_by: ai

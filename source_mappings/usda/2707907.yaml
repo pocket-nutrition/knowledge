@@ -1,4 +1,4 @@
-canonical_ingredient_id: cookie
+canonical_ingredient_id: null
 confidence: 0.75
 label: Cookie, butterscotch, brownie
 match_method: name_en_before_comma

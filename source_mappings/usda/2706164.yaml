@@ -1,4 +1,4 @@
-canonical_ingredient_id: hog_maw
+canonical_ingredient_id: null
 confidence: 0.9
 label: Hog maws
 match_method: auto_ai

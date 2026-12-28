@@ -1,6 +1,9 @@
 id: soy_butter
-name_en: soy butter
-name_fr: beurre de soja
+names:
+  en:
+    name: soy butter
+  fr:
+    name: beurre de soja
 serving_mode: measure
 food_group: nut_seed
 states:

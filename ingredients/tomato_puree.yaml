@@ -1,8 +1,12 @@
 id: tomato_puree
-name_en: tomato puree
-name_fr: purée de tomate
+names:
+  en:
+    name: tomato puree
+  fr:
+    name: purée de tomate
 serving_mode: measure
 food_group: vegetable
+foodex2: A00ZD
 states:
   raw:
     portion_g: 120.0

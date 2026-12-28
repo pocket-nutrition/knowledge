@@ -6,3 +6,9 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: CA
+cooking_method: fried
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Fried egg calculated without added fat.
+  reader: ai

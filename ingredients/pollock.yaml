@@ -1,7 +1,13 @@
 id: pollock
-name_en: pollock
-name_fr: lieu noir
+names:
+  en:
+    name: pollock
+    aliases:
+    - coley
+  fr:
+    name: lieu noir
 food_group: fish
+foodex2: A02CE
 states:
   cooked:
     portion_g: 130.0

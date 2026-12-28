@@ -1,0 +1,9 @@
+source: crea
+source_id: '162020'
+label: Cheese, fontina
+meta:
+  foodex2: A02TY
+  name_original: Fontina
+canonical_ingredient_id: fontina_cheese
+confidence: 0.8
+match_method: foodex2

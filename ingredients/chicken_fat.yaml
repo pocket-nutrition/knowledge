@@ -1,8 +1,14 @@
 id: chicken_fat
-name_en: chicken fat
-name_fr: graisse de poulet
+names:
+  en:
+    name: chicken fat
+    aliases:
+    - chicken dripping
+  fr:
+    name: graisse de poulet
 serving_mode: measure
 food_group: fat
+foodex2: A038F
 states:
   raw:
     portion_g: 15.0

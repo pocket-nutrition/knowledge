@@ -1,6 +1,9 @@
 id: galliano
-name_en: galliano
-name_fr: galliano
+names:
+  en:
+    name: galliano
+  fr:
+    name: galliano
 serving_mode: volume
 food_group: alcohol
 states:

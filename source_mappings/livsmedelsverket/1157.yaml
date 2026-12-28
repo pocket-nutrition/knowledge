@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1157'
+label: Pheasant raw w/ skin
+meta:
+  foodex2: A01SZ
+  name_original: Fasan rå m. skinn
+canonical_ingredient_id: pheasant
+confidence: 0.8
+match_method: foodex2

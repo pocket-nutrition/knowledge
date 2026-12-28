@@ -1,6 +1,9 @@
 id: maple_almond_butter
-name_en: maple almond butter
-name_fr: beurre d'amande et d'érable
+names:
+  en:
+    name: maple almond butter
+  fr:
+    name: beurre d’amande et d’érable
 serving_mode: measure
 food_group: nut_seed
 states:

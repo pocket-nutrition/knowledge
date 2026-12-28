@@ -1,0 +1,10 @@
+source: bls
+source_id: T060182
+label: Pike fried without fat (pan)
+meta:
+  group: T
+  name_de: Hecht gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: pike
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

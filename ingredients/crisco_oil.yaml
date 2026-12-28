@@ -1,6 +1,9 @@
 id: crisco_oil
-name_en: crisco oil
-name_fr: huile Crisco
+names:
+  en:
+    name: crisco oil
+  fr:
+    name: huile Crisco
 serving_mode: measure
 food_group: fat
 states:

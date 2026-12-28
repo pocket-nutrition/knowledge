@@ -1,7 +1,13 @@
 id: grouper
-name_en: spotted wolffish
-name_fr: loup tacheté
+names:
+  en:
+    name: spotted wolffish
+    aliases:
+    - spotted grouper
+  fr:
+    name: loup tacheté
 food_group: fish
+foodex2: A029Z
 states:
   cooked: {}
   raw:

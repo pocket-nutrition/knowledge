@@ -1,6 +1,9 @@
 id: cooking_spray
-name_en: cooking spray
-name_fr: spray de cuisson
+names:
+  en:
+    name: cooking spray
+  fr:
+    name: spray de cuisson
 serving_mode: measure
 food_group: fat
 states:

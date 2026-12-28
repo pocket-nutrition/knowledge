@@ -1,0 +1,10 @@
+source: bls
+source_id: T311100
+label: Flounder raw
+meta:
+  group: T
+  name_de: Flunder roh
+canonical_ingredient_id: flounder
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

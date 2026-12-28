@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710120'
-canonical_ingredient_id: baby_squash
+canonical_ingredient_id: null
 label: Baby Toddler squash, Stage 1
 cooking_method: cooked
 match_method: auto_ai

@@ -1,6 +1,9 @@
 id: creole_seasoning
-name_en: creole seasoning
-name_fr: assaisonnement créole
+names:
+  en:
+    name: creole seasoning
+  fr:
+    name: assaisonnement créole
 serving_mode: measure
 food_group: spice_herb
 states:

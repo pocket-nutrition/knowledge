@@ -1,0 +1,10 @@
+source: bls
+source_id: U080182
+label: Beef liver mince, fried without fat (pan)
+meta:
+  group: U
+  name_de: Rind Leberhack, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

@@ -1,0 +1,10 @@
+source: bls
+source_id: T305272
+label: Plaice deep-frozen, grilled
+meta:
+  group: T
+  name_de: Goldbutt/Scholle, tiefgefroren, gegrillt
+canonical_ingredient_id: plaice
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

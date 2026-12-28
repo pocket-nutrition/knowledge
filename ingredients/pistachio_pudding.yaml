@@ -1,6 +1,9 @@
 id: pistachio_pudding
-name_en: pistachio pudding
-name_fr: pudding aux pistaches
+names:
+  en:
+    name: pistachio pudding
+  fr:
+    name: pudding aux pistaches
 serving_mode: weight
 food_group: other
 states:

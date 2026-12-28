@@ -1,0 +1,9 @@
+source: isgem
+source_id: '874'
+label: Cheese, Parmesan
+meta:
+  foodex2: A02ZS
+  name_original: OSTUR, Parmesan, rifinn
+canonical_ingredient_id: parmesan_cheese
+confidence: 0.8
+match_method: foodex2

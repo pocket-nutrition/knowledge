@@ -1,0 +1,10 @@
+source: bls
+source_id: S730000
+label: Beverage powder containing malt, fortified with vitamins and minerals
+meta:
+  group: S
+  name_de: Getränkepulver malzhaltig, angereichert mit Vitaminen und Mineralstoffen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

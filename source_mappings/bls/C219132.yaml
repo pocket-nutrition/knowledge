@@ -1,0 +1,10 @@
+source: bls
+source_id: C219132
+label: Durum wheat wholemeal semolina, boiled
+meta:
+  group: C
+  name_de: Hartweizen Vollkorngrieß, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

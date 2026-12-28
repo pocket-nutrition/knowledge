@@ -1,4 +1,4 @@
-canonical_ingredient_id: turkey_neck
+canonical_ingredient_id: null
 confidence: 0.9
 label: Turkey, neck
 match_method: auto_ai

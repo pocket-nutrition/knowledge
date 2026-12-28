@@ -1,6 +1,9 @@
 id: white_chia
-name_en: white chia
-name_fr: chia blanc
+names:
+  en:
+    name: white chia
+  fr:
+    name: chia blanc
 serving_mode: measure
 food_group: nut_seed
 states:

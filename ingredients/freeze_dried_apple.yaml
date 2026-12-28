@@ -1,6 +1,9 @@
 id: freeze_dried_apple
-name_en: freeze-dried apple
-name_fr: pomme lyophilisée
+names:
+  en:
+    name: freeze-dried apple
+  fr:
+    name: pomme lyophilisée
 food_group: fruit
 states:
   raw:

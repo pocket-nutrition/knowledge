@@ -1,6 +1,9 @@
 id: candied_ginger
-name_en: candied ginger
-name_fr: gingembre confit
+names:
+  en:
+    name: candied ginger
+  fr:
+    name: gingembre confit
 serving_mode: weight
 food_group: sweetener
 states:

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '317'
+label: Oil sunflower seed
+meta:
+  foodex2: A037D
+  name_original: Olie zonnebloem-
+canonical_ingredient_id: sunflower_oil
+confidence: 0.8
+match_method: foodex2

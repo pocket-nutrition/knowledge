@@ -1,6 +1,9 @@
 id: stuffing_mix
-name_en: stuffing mix
-name_fr: préparation pour farce
+names:
+  en:
+    name: stuffing mix
+  fr:
+    name: préparation pour farce
 serving_mode: weight
 food_group: baked_good
 states:

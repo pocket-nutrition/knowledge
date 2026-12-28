@@ -1,6 +1,12 @@
 id: black_cumin
-name_en: black cumin
-name_fr: cumin noir
+names:
+  en:
+    name: black cumin
+    aliases:
+    - nigella
+    - kalonji
+  fr:
+    name: cumin noir
 serving_mode: measure
 food_group: spice_herb
 states:
@@ -11,9 +17,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- nigella
-- kalonji
 serving_unit_types:
 - pinch
 - teaspoon

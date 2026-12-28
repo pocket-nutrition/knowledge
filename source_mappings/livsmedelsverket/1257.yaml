@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1257'
+label: Burbot raw
+meta:
+  foodex2: A02BT
+  name_original: Lake rå
+canonical_ingredient_id: burbot
+confidence: 0.8
+match_method: name_en_exact

@@ -1,0 +1,10 @@
+source: bls
+source_id: Q310000
+label: Walnut oil
+meta:
+  group: Q
+  name_de: Walnussöl
+canonical_ingredient_id: walnut_oil
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

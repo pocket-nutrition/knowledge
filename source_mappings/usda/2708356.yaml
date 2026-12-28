@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708356'
-canonical_ingredient_id: rice_noodle
+canonical_ingredient_id: null
 label: Rice noodles, cooked
 cooking_method: boiled
 match_method: ai_review

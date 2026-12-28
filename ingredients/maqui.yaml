@@ -1,6 +1,11 @@
 id: maqui
-name_en: maqui
-name_fr: baie de maqui
+names:
+  en:
+    name: maqui
+    aliases:
+    - maqui berry
+  fr:
+    name: baie de maqui
 serving_mode: measure
 food_group: fruit
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- maqui berry
 serving_unit_types:
 - teaspoon
 display_unit: g

@@ -1,18 +1,23 @@
 id: jalapeno
-name_en: jalapeño
-name_fr: jalapeño
+names:
+  en:
+    name: jalapeño
+    aliases:
+    - jalapeno
+    - jalapeno pepper
+  fr:
+    name: jalapeño
+    aliases:
+    - piment jalapeño
+    - jalapeno
 serving_mode: weight
 food_group: vegetable
+foodex2: A0DMM
 states:
   raw:
     portion_g: 14.0
+    density_g_ml: 0.63
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- jalapeno
-- jalapeno pepper
-aliases_fr:
-- piment jalapeño
-- jalapeno
 display_unit: g

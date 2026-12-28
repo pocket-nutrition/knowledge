@@ -1,12 +1,16 @@
 id: coconut_milk
-name_en: coconut milk
-name_fr: lait de coco
+names:
+  en:
+    name: coconut milk
+  fr:
+    name: lait de coco
 serving_mode: volume
 food_group: other
+foodex2: A01BK
 states:
   raw:
     portion_g: 100.0
-    density_g_ml: 1.011
+    density_g_ml: 1.01
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

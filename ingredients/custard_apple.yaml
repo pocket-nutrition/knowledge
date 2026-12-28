@@ -1,6 +1,9 @@
 id: custard_apple
-name_en: custard-apple
-name_fr: pomme-cannelle
+names:
+  en:
+    name: custard-apple
+  fr:
+    name: cachiman
 serving_mode: weight
 food_group: fruit
 states:
@@ -9,7 +12,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw
-aliases_en:
-- sugar apple
-- sweetsop
 display_unit: g

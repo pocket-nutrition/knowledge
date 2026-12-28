@@ -1,0 +1,10 @@
+source: bls
+source_id: U024172
+label: Pork mince, grilled
+meta:
+  group: U
+  name_de: Schwein Hackfleisch, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

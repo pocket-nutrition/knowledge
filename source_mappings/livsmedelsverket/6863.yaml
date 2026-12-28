@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '6863'
+label: Granola breakfast cereal muesli gluten free
+meta:
+  foodex2: A00EJ
+  name_original: Frukostflingor granola glutenfri
+canonical_ingredient_id: muesli
+confidence: 0.8
+match_method: foodex2

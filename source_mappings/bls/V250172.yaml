@@ -1,0 +1,10 @@
+source: bls
+source_id: V250172
+label: Wild boar meat, grilled
+meta:
+  group: V
+  name_de: Wildschwein Fleisch, gegrillt
+canonical_ingredient_id: wild_boar
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

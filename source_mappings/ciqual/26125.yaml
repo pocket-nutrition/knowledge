@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '26125'
-canonical_ingredient_id: cod
+canonical_ingredient_id: null
 label: Cabillaud ou morue du Pacifique, cru
 cooking_method: raw
 match_method: auto_ai
@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: cod
+  verdict: other_food
+  reason: Label and values match raw Pacific cod, a separate sibling.
+  reader: ai
+  rechecked_by: ai

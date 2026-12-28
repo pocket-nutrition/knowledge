@@ -1,8 +1,12 @@
 id: goose_fat
-name_en: goose fat
-name_fr: graisse d'oie
+names:
+  en:
+    name: goose fat
+  fr:
+    name: graisse d’oie
 serving_mode: measure
 food_group: fat
+foodex2: A038H
 states:
   raw:
     portion_g: 15.0

@@ -1,6 +1,9 @@
 id: meatless_bacon
-name_en: meatless bacon
-name_fr: bacon végétal
+names:
+  en:
+    name: meatless bacon
+  fr:
+    name: bacon végétal
 serving_mode: weight
 food_group: other
 states:

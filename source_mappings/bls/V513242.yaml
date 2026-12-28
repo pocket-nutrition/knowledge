@@ -1,0 +1,10 @@
+source: bls
+source_id: V513242
+label: Pork heart, deep-frozen, braised without fat
+meta:
+  group: V
+  name_de: Schwein Herz, tiefgefroren, geschmort ohne Fett
+canonical_ingredient_id: pork_heart
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

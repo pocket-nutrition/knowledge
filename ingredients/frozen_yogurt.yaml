@@ -1,6 +1,9 @@
 id: frozen_yogurt
-name_en: frozen yogurt
-name_fr: yaourt glacé
+names:
+  en:
+    name: frozen yogurt
+  fr:
+    name: yaourt glacé
 serving_mode: weight
 food_group: dairy
 states:

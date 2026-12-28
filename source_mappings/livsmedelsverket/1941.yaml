@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1941'
+label: Wheat flour
+meta:
+  foodex2: A003X
+  name_original: Vetemjöl
+canonical_ingredient_id: wheat_flour
+confidence: 0.8
+match_method: name_en_exact

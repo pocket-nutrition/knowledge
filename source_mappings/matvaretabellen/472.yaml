@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '472'
+label: Barley, uncooked / Byggryn
+canonical_ingredient_id: barley
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: barley
+  verdict: same_food
+  reason: Uncooked pearled barley counted as raw; values fit.
+  reader: ai

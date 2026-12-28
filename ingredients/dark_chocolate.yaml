@@ -1,8 +1,12 @@
 id: dark_chocolate
-name_en: dark chocolate
-name_fr: chocolat noir
+names:
+  en:
+    name: dark chocolate
+  fr:
+    name: chocolat noir
 serving_mode: weight
 food_group: sweetener
+foodex2: A034G
 states:
   raw:
     portion_g: 40.0

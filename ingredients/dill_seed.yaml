@@ -1,13 +1,16 @@
 id: dill_seed
-name_en: dill seed
-name_fr: graine d'aneth
-name_en_plural: dill seeds
+names:
+  en:
+    name: dill seed
+    plural: dill seeds
+  fr:
+    name: graine d’aneth
 serving_mode: measure
 food_group: spice_herb
 states:
   raw:
     portion_g: 2.0
-    density_g_ml: 0.446
+    density_g_ml: 0.44
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

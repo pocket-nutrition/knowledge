@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: dried_currant
 confidence: 0.9
 label: Currants, zante, dried
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '171724'
+review:
+  ingredient: dried_currant
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

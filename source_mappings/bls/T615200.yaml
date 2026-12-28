@@ -1,0 +1,10 @@
+source: bls
+source_id: T615200
+label: Ocean perch/redfish, deep-frozen
+meta:
+  group: T
+  name_de: Rotbarsch/Goldbarsch, tiefgefroren
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

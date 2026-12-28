@@ -1,0 +1,12 @@
+source: crea
+source_id: '005165'
+label: Cauliflower, boiled in distilled water, no salt, drained / Cavolfiore, cotto, bollito
+canonical_ingredient_id: cauliflower
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cauliflower
+  verdict: same_food
+  reason: Boiled in water without salt, drained; values fit
+  reader: ai

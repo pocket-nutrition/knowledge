@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2240'
+label: Milk goats- full fat
+meta:
+  foodex2: A02MB
+  name_original: Melk geiten- volle
+canonical_ingredient_id: goat_milk
+confidence: 0.8
+match_method: foodex2

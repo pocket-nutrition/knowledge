@@ -1,6 +1,9 @@
 id: kielbasa
-name_en: kielbasa
-name_fr: kielbasa
+names:
+  en:
+    name: kielbasa
+  fr:
+    name: kielbasa
 serving_mode: weight
 food_group: processed_meat
 states:

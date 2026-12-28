@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1424'
+label: Pork loin chop raw
+meta:
+  foodex2: A01RG
+  name_original: Varkenshaaskarbonade rauw
+canonical_ingredient_id: pork_loin_chops
+confidence: 0.8
+match_method: name_en_exact

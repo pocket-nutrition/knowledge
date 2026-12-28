@@ -1,8 +1,12 @@
 id: corn_oil
-name_en: corn oil
-name_fr: Huile de maïs
+names:
+  en:
+    name: corn oil
+  fr:
+    name: Huile de maïs
 serving_mode: volume
 food_group: fat
+foodex2: A036Y
 states:
   raw:
     portion_g: 14.0

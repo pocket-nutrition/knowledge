@@ -1,11 +1,14 @@
 id: fresno_chile
-name_en: fresno chile
-name_fr: piment fresno
-name_en_plural: fresno chiles
-name_fr_plural: piments fresno
+names:
+  en:
+    name: fresno chile
+    plural: fresno chiles
+    unit_label: chile
+  fr:
+    name: piment fresno
+    plural: piments fresno
+    unit_label: piment
 serving_mode: item
-unit_label_en: chile
-unit_label_fr: piment
 food_group: vegetable
 states:
   raw:

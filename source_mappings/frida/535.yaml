@@ -1,0 +1,9 @@
+source: frida
+source_id: '535'
+label: Ice cream, dairy, three coloured
+meta:
+  foodex2: A02QA
+  name_original: Is, tre-farvet
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

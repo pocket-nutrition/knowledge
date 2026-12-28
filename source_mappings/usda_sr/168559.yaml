@@ -1,8 +1,7 @@
 source: usda_sr
 source_id: '168559'
-canonical_ingredient_id: pimiento_pepper
+canonical_ingredient_id: pimiento
 label: Pimento, canned
-cooking_method: cooked
 match_method: auto_ai
 confidence: 0.9
 meta:

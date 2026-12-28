@@ -1,8 +1,12 @@
 id: field_mushroom
-name_en: field mushroom
-name_fr: agaric champêtre
+names:
+  en:
+    name: field mushroom
+  fr:
+    name: agaric champêtre
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked: {}
   raw:

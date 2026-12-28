@@ -1,6 +1,9 @@
 id: cuajada
-name_en: cuajada
-name_fr: cuajada
+names:
+  en:
+    name: cuajada
+  fr:
+    name: cuajada
 serving_mode: weight
 food_group: dairy
 states:

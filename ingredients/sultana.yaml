@@ -1,6 +1,9 @@
 id: sultana
-name_en: sultana
-name_fr: raisin sec blond (sultanine)
+names:
+  en:
+    name: sultana
+  fr:
+    name: raisin sec blond (sultanine)
 serving_mode: weight
 food_group: fruit
 states:

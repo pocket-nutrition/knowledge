@@ -1,6 +1,9 @@
 id: kataifi
-name_en: kataifi
-name_fr: kataïfi
+names:
+  en:
+    name: kataifi
+  fr:
+    name: kataïfi
 serving_mode: weight
 food_group: baked_good
 states:

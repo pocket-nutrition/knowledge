@@ -1,0 +1,10 @@
+source: bls
+source_id: C241132
+label: Einkorn wheat whole grain, boiled
+meta:
+  group: C
+  name_de: Einkorn ganzes Korn, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

@@ -1,6 +1,9 @@
 id: lamb_saddle
-name_en: lamb saddle
-name_fr: selle d'agneau
+names:
+  en:
+    name: lamb saddle
+  fr:
+    name: selle d’agneau
 serving_mode: weight
 food_group: meat
 states:
@@ -9,5 +12,5 @@ states:
     density_g_ml: 1.05
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

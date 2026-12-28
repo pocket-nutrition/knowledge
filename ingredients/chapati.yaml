@@ -1,9 +1,16 @@
 id: chapati
-name_en: chapati
-name_fr: chapati
+names:
+  en:
+    name: chapati
+    aliases:
+    - roti bread
+    unit_label: flatbread
+  fr:
+    name: chapati
+    aliases:
+    - pain roti
+    unit_label: galette
 serving_mode: item
-unit_label_en: flatbread
-unit_label_fr: galette
 food_group: baked_good
 states:
   processed:

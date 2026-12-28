@@ -1,6 +1,9 @@
 id: goji_berry_powder
-name_en: goji berry powder
-name_fr: poudre de baies de goji
+names:
+  en:
+    name: goji berry powder
+  fr:
+    name: poudre de baies de goji
 serving_mode: measure
 food_group: fruit
 states:

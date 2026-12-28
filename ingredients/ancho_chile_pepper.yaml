@@ -1,6 +1,9 @@
 id: ancho_chile_pepper
-name_en: ancho chile pepper
-name_fr: piment ancho
+names:
+  en:
+    name: ancho chile pepper
+  fr:
+    name: piment ancho
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: G992252
+label: Mixed vegetables peas and carrots, deep-frozen, stewed
+meta:
+  group: G
+  name_de: Gemüsemischung Erbsen-Karotten, tiefgefroren, gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

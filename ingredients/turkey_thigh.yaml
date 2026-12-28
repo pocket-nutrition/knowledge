@@ -1,11 +1,15 @@
 id: turkey_thigh
-name_en: turkey thigh
-name_fr: cuisse de dinde
+names:
+  en:
+    name: turkey thigh
+  fr:
+    name: haut de cuisse de dinde
 food_group: meat
+foodex2: A01SQ
 states:
   cooked:
     portion_g: 314.0
-    density_g_ml: 1.133
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted

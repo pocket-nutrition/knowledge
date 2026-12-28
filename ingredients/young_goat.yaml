@@ -1,8 +1,12 @@
 id: young_goat
-name_en: young goat
-name_fr: chevreau
+names:
+  en:
+    name: young goat
+  fr:
+    name: chevreau
 serving_mode: weight
 food_group: meat
+foodex2: A01RL
 states:
   raw:
     portion_g: 150.0

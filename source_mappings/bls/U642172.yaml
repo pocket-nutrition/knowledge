@@ -1,0 +1,10 @@
+source: bls
+source_id: U642172
+label: Pork belly (untrimmed) grilled
+meta:
+  group: U
+  name_de: Schwein Bauch (wie gewachsen) gegrillt
+canonical_ingredient_id: pork_belly
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

@@ -1,4 +1,4 @@
-canonical_ingredient_id: blackeye_peas
+canonical_ingredient_id: null
 confidence: 0.9
 label: Blackeyed peas, NFS
 match_method: auto_ai
@@ -6,3 +6,4 @@ meta:
   wweia_category: Beans, peas, legumes
 source: usda
 source_id: '2707412'
+cooking_method: cooked

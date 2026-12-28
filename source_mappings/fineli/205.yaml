@@ -1,0 +1,9 @@
+source: fineli
+source_id: '205'
+label: POTATO, PEELED
+meta:
+  foodex2: A00ZT
+  name_original: PERUNA, VANHA, KUORITTU
+canonical_ingredient_id: potato
+confidence: 0.8
+match_method: foodex2

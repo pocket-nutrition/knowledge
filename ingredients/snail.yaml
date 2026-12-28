@@ -1,13 +1,17 @@
 id: snail
-name_en: snail
-name_fr: escargot
+names:
+  en:
+    name: snail
+  fr:
+    name: escargot
 serving_mode: weight
 food_group: shellfish
+foodex2: A02LK
 states:
   raw:
     portion_g: 85.0
     density_g_ml: 1.058
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

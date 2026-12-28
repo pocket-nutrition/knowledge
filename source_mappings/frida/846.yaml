@@ -1,0 +1,9 @@
+source: frida
+source_id: '846'
+label: Potato, new (May to September), raw
+meta:
+  foodex2: A00ZV
+  name_original: Kartoffel, ny (maj til september), rå
+canonical_ingredient_id: new_potato
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1425'
+label: Milk, whole, 3,5 % fat, lactose free
+meta:
+  foodex2: A02LY
+  name_original: Helmelk, 3,5 % fett, laktosefri
+canonical_ingredient_id: whole_milk
+confidence: 0.8
+match_method: foodex2

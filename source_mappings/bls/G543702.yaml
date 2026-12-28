@@ -1,0 +1,10 @@
+source: bls
+source_id: G543702
+label: Sweet pepper red, grilled, in oil, canned, drained
+meta:
+  group: G
+  name_de: Gemüsepaprika rot, gegrillt, in Öl, Konserve, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

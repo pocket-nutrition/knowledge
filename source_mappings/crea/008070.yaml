@@ -1,0 +1,9 @@
+source: crea
+source_id: 008070
+label: Grapefruit, fresh
+meta:
+  foodex2: A01CY
+  name_original: Pompelmo, fresco
+canonical_ingredient_id: grapefruit
+confidence: 0.8
+match_method: foodex2

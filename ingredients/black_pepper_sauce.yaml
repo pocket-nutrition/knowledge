@@ -1,6 +1,9 @@
 id: black_pepper_sauce
-name_en: black pepper sauce
-name_fr: sauce au poivre noir
+names:
+  en:
+    name: black pepper sauce
+  fr:
+    name: sauce au poivre noir
 serving_mode: measure
 food_group: sauce
 states:

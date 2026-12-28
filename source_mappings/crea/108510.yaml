@@ -1,0 +1,9 @@
+source: crea
+source_id: '108510'
+label: Pheasant,
+meta:
+  foodex2: A01SZ
+  name_original: Fagiano, crudo
+canonical_ingredient_id: pheasant
+confidence: 0.8
+match_method: foodex2

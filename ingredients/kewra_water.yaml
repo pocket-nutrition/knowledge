@@ -1,6 +1,9 @@
 id: kewra_water
-name_en: kewra water
-name_fr: eau de kewra
+names:
+  en:
+    name: kewra water
+  fr:
+    name: eau de kewra
 serving_mode: measure
 food_group: other
 states:

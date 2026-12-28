@@ -1,6 +1,9 @@
 id: kaniwa
-name_en: kañiwa
-name_fr: kañiwa
+names:
+  en:
+    name: kañiwa
+  fr:
+    name: kañiwa
 serving_mode: weight
 food_group: cereal
 states:

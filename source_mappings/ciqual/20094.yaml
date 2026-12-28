@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20094'
-canonical_ingredient_id: kohlrabi
+canonical_ingredient_id: kohl_rabi
 label: Chou-rave, bouilli/cuit à l'eau
 cooking_method: boiled
 match_method: auto_before_comma

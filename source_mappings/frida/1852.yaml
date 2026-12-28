@@ -1,0 +1,9 @@
+source: frida
+source_id: '1852'
+label: Plum, raw
+meta:
+  foodex2: A01GQ
+  name_original: Blomme, rå
+canonical_ingredient_id: plum
+confidence: 0.8
+match_method: foodex2

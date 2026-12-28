@@ -1,8 +1,12 @@
 id: veal_breast
-name_en: veal breast
-name_fr: poitrine de veau
+names:
+  en:
+    name: veal breast
+  fr:
+    name: poitrine de veau
 serving_mode: weight
 food_group: meat
+foodex2: A01QY
 states:
   raw:
     portion_g: 150.0

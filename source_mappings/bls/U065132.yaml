@@ -1,0 +1,10 @@
+source: bls
+source_id: U065132
+label: Pork sausage meat, boiled
+meta:
+  group: U
+  name_de: Schwein Brät, gekocht
+canonical_ingredient_id: ground_sausage
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

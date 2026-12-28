@@ -1,0 +1,10 @@
+source: bls
+source_id: V112162
+label: Horse meat, fried without fat (oven)
+meta:
+  group: V
+  name_de: Pferd Fleisch, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: horse_meat
+confidence: 0.92
+match_method: auto_precise
+cooking_method: roasted

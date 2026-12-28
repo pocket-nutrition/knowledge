@@ -1,17 +1,20 @@
 id: nance
-name_en: nance
-name_fr: nance
+names:
+  en:
+    name: nance
+    aliases:
+    - nanche
+  fr:
+    name: nance
+    aliases:
+    - nanche
 serving_mode: weight
 food_group: fruit
 states:
   raw:
     portion_g: 112.0
-    density_g_ml: 0.9
+    density_g_ml: 0.47
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- nanche
-aliases_fr:
-- nanche
 display_unit: g

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709981'
-canonical_ingredient_id: salsify
+canonical_ingredient_id: null
 label: Salsify, cooked
 cooking_method: cooked
 match_method: auto_before_comma

@@ -1,6 +1,9 @@
 id: tapioca_starch
-name_en: tapioca starch
-name_fr: amidon de tapioca
+names:
+  en:
+    name: tapioca starch
+  fr:
+    name: amidon de tapioca
 serving_mode: weight
 food_group: cereal
 states:

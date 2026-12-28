@@ -1,0 +1,10 @@
+source: bls
+source_id: B723100
+label: Pretzel (visible salt removed)
+meta:
+  group: B
+  name_de: Laugengebäck (Hagelsalz entfernt)
+canonical_ingredient_id: pretzel
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

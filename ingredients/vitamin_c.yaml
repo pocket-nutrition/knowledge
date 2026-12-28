@@ -1,6 +1,9 @@
 id: vitamin_c
-name_en: vitamin c
-name_fr: vitamine C
+names:
+  en:
+    name: vitamin c
+  fr:
+    name: vitamine C
 serving_mode: measure
 food_group: other
 states:

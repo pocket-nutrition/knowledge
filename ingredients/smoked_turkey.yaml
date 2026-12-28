@@ -1,6 +1,9 @@
 id: smoked_turkey
-name_en: smoked turkey
-name_fr: dinde fumée
+names:
+  en:
+    name: smoked turkey
+  fr:
+    name: dinde fumée
 serving_mode: weight
 food_group: processed_meat
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 60.0
 can_eat_raw: true
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

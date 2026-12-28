@@ -1,6 +1,9 @@
 id: pina_colada_mix
-name_en: piña colada mix
-name_fr: préparation pour piña colada
+names:
+  en:
+    name: piña colada mix
+  fr:
+    name: préparation pour piña colada
 serving_mode: volume
 food_group: beverage
 states:
@@ -13,3 +16,4 @@ typical_state: processed
 serving_unit_types:
 - shot
 display_unit: ml
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

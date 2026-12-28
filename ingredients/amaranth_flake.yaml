@@ -1,6 +1,9 @@
 id: amaranth_flake
-name_en: amaranth flake
-name_fr: flocons d'amarante
+names:
+  en:
+    name: amaranth flake
+  fr:
+    name: flocons d’amarante
 serving_mode: weight
 food_group: cereal
 states:

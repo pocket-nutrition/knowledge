@@ -1,7 +1,11 @@
 food_group: vegetable
 id: khadhi
-name_en: Khadhi
-name_fr: Khadhi
+names:
+  en:
+    name: Khadhi
+  fr:
+    name: Khadhi
 states:
   raw:
     portion_g: 80
+typical_state: processed

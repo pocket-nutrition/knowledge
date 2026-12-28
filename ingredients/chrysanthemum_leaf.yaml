@@ -1,10 +1,16 @@
 id: chrysanthemum_leaf
-name_en: chrysanthemum leaf
-name_fr: feuilles de chrysanthème
+names:
+  en:
+    name: chrysanthemum leaf
+  fr:
+    name: feuilles de chrysanthème
 food_group: vegetable
 states:
   raw:
     portion_g: 34.0
+    density_g_ml: 0.17
+  cooked:
+    density_g_ml: 0.42
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

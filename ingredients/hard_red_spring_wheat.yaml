@@ -1,6 +1,9 @@
 id: hard_red_spring_wheat
-name_en: hard red spring wheat
-name_fr: blé roux de printemps
+names:
+  en:
+    name: hard red spring wheat
+  fr:
+    name: blé roux de printemps
 serving_mode: weight
 food_group: cereal
 states:

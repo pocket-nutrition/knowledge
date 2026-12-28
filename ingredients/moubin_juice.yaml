@@ -1,8 +1,12 @@
 id: moubin_juice
-name_en: moubin juice
-name_fr: Jus de moubin
+names:
+  en:
+    name: moubin juice
+  fr:
+    name: Jus de moubin
 serving_mode: volume
 food_group: beverage
+foodex2: A0BY4
 states:
   raw:
     portion_g: 200.0

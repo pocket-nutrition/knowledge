@@ -1,0 +1,9 @@
+source: frida
+source_id: '1061'
+label: Sugar pea (Snow pea, Mangetout) raw
+meta:
+  foodex2: A00QA
+  name_original: Sukkerært (mangetout), rå
+canonical_ingredient_id: snow_pea
+confidence: 0.8
+match_method: manual

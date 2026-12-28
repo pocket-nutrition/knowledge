@@ -1,8 +1,12 @@
 id: balsamic_vinegar
-name_en: balsamic vinegar
-name_fr: vinaigre balsamique
+names:
+  en:
+    name: balsamic vinegar
+  fr:
+    name: vinaigre balsamique
 serving_mode: measure
 food_group: sauce
+foodex2: A04JG
 states:
   raw:
     portion_g: 15.0

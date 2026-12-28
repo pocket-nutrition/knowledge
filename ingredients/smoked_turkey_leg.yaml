@@ -1,9 +1,12 @@
 id: smoked_turkey_leg
-name_en: smoked turkey leg
-name_fr: cuisse de dinde fumée
+names:
+  en:
+    name: smoked turkey leg
+    unit_label: leg
+  fr:
+    name: cuisse de dinde fumée
+    unit_label: cuisse
 serving_mode: item
-unit_label_en: leg
-unit_label_fr: cuisse
 food_group: meat
 states:
   cooked:

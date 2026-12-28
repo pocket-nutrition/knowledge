@@ -1,6 +1,9 @@
 id: chicken_taco_seasoning
-name_en: chicken taco seasoning
-name_fr: assaisonnement pour tacos au poulet
+names:
+  en:
+    name: chicken taco seasoning
+  fr:
+    name: assaisonnement pour tacos au poulet
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,8 +1,12 @@
 id: chicken_heart
-name_en: chicken heart
-name_fr: cœur de poulet
+names:
+  en:
+    name: chicken heart
+  fr:
+    name: cœur de poulet
 serving_mode: weight
 food_group: meat
+foodex2: A022B
 states:
   raw:
     portion_g: 150.0

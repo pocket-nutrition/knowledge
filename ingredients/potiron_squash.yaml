@@ -1,6 +1,9 @@
 id: potiron_squash
-name_en: pumpkin squash
-name_fr: potiron
+names:
+  en:
+    name: pumpkin squash
+  fr:
+    name: potiron
 serving_mode: weight
 food_group: vegetable
 states:

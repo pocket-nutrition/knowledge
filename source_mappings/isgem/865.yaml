@@ -1,0 +1,12 @@
+source: isgem
+source_id: '865'
+label: Pasta, dried / PASTA, þurrkað
+canonical_ingredient_id: pasta
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pasta
+  verdict: same_food
+  reason: Dried pasta counted as raw; values fit.
+  reader: ai

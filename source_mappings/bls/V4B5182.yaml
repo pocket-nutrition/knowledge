@@ -1,0 +1,10 @@
+source: bls
+source_id: V4B5182
+label: Chicken drumstick, with skin, fried without fat (pan)
+meta:
+  group: V
+  name_de: Hähnchen Unterschenkel, mit Haut, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: chicken_drumstick
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

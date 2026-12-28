@@ -1,0 +1,9 @@
+source: crea
+source_id: '007750'
+label: Blackberry, wild
+meta:
+  foodex2: A01EE
+  name_original: Mora di rovo
+canonical_ingredient_id: blackberry
+confidence: 0.8
+match_method: foodex2

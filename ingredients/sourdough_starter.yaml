@@ -1,6 +1,9 @@
 id: sourdough_starter
-name_en: sourdough starter
-name_fr: levain
+names:
+  en:
+    name: sourdough starter
+  fr:
+    name: levain
 serving_mode: measure
 food_group: other
 states:

@@ -1,6 +1,9 @@
 id: dried_mushroom
-name_en: dried mushroom
-name_fr: champignon séché
+names:
+  en:
+    name: dried mushroom
+  fr:
+    name: champignon séché
 food_group: vegetable
 states:
   raw:

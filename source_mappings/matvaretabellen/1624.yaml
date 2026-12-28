@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1624'
+label: Raisins
+meta:
+  foodex2: A01ME
+  name_original: Rosiner
+canonical_ingredient_id: dried_raisin
+confidence: 0.8
+match_method: name_en_exact

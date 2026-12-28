@@ -1,6 +1,9 @@
 id: pumpkin_ale
-name_en: pumpkin ale
-name_fr: bière à la citrouille
+names:
+  en:
+    name: pumpkin ale
+  fr:
+    name: bière à la citrouille
 serving_mode: volume
 food_group: alcohol
 states:

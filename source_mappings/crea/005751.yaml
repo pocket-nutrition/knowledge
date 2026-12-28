@@ -1,0 +1,12 @@
+source: crea
+source_id: '005751'
+label: Zucchini Squash (dark green), steaming, no salt / Zucchine, scure, cotte, al vapore
+canonical_ingredient_id: zucchini
+cooking_method: steamed
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: zucchini
+  verdict: same_food
+  reason: Dark green zucchini steamed; values fit.
+  reader: ai

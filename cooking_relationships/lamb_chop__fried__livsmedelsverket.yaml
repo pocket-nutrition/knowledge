@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: fried
+notes: Livsmedelsverket weight yield factor, recipe "Lamb chops fried" (1036)
+raw_id: lamb_chop
+source: livsmedelsverket_yield
+yield_factor: 0.8593

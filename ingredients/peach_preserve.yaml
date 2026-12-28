@@ -1,6 +1,9 @@
 id: peach_preserve
-name_en: peach preserve
-name_fr: confiture de pêche
+names:
+  en:
+    name: peach preserve
+  fr:
+    name: confiture de pêche
 serving_mode: measure
 food_group: sweetener
 states:

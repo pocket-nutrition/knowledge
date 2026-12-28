@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31175'
+label: QUINOA
+meta:
+  foodex2: A000R
+  name_original: KVINOA, SIEMEN
+canonical_ingredient_id: quinoa
+confidence: 0.8
+match_method: foodex2

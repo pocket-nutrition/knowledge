@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '9683'
-canonical_ingredient_id: semolina_couscous
+canonical_ingredient_id: couscous
 label: Semoule ou graine de couscous, cuite, sans sel ajouté
 cooking_method: cooked
 match_method: auto_ai

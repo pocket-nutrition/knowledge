@@ -1,20 +1,24 @@
 id: cannellini_bean
-name_en: cannellini bean
-name_fr: haricot cannellini
-name_en_plural: cannellini beans
-name_fr_plural: haricots cannellini
+names:
+  en:
+    name: cannellini bean
+    plural: cannellini beans
+    aliases:
+    - white kidney bean
+  fr:
+    name: haricot cannellini
+    plural: haricots cannellini
+    aliases:
+    - haricot blanc d’Italie
 serving_mode: weight
 food_group: legume
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 225.0
   raw:
     portion_g: 80.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- white kidney bean
-aliases_fr:
-- haricot blanc d'Italie
 display_unit: g
+extends: white_bean

@@ -1,6 +1,9 @@
 id: tartar_sauce
-name_en: Tartar sauce
-name_fr: Sauce tartare
+names:
+  en:
+    name: Tartar sauce
+  fr:
+    name: Sauce tartare
 serving_mode: measure
 food_group: sauce
 states:

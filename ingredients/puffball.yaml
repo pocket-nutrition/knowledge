@@ -1,6 +1,9 @@
 id: puffball
-name_en: puffball
-name_fr: vesse-de-loup
+names:
+  en:
+    name: puffball
+  fr:
+    name: vesse-de-loup
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,5 +12,5 @@ states:
     density_g_ml: 0.4
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

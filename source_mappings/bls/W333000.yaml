@@ -1,0 +1,10 @@
+source: bls
+source_id: W333000
+label: Hanoverian white sausage
+meta:
+  group: W
+  name_de: Hannoversche Weißwurst
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

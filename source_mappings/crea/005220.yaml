@@ -1,0 +1,9 @@
+source: crea
+source_id: '005220'
+label: Cucumbers, fresh
+meta:
+  foodex2: A00JM
+  name_original: Cetrioli, freschi
+canonical_ingredient_id: cucumber
+confidence: 0.8
+match_method: foodex2

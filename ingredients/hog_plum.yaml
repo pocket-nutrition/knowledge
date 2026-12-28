@@ -1,9 +1,12 @@
 id: hog_plum
-name_en: hog plum
-name_fr: mombin
+names:
+  en:
+    name: hog plum
+    unit_label: plum
+  fr:
+    name: mombin
+    unit_label: mombin
 serving_mode: item
-unit_label_en: plum
-unit_label_fr: mombin
 food_group: fruit
 states:
   raw:

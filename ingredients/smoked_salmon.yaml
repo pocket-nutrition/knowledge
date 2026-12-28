@@ -1,13 +1,17 @@
 id: smoked_salmon
-name_en: smoked salmon
-name_fr: saumon fumé
+names:
+  en:
+    name: smoked salmon
+  fr:
+    name: saumon fumé
 serving_mode: weight
 food_group: fish
+foodex2: A02KF
 states:
   cooked:
     portion_g: 130.0
     density_g_ml: 1.05
 can_eat_raw: true
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

@@ -1,5 +1,5 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: seed_bread
+confidence: 0.9
 label: Pain aux céréales et/ou aux graines, préemballé
 match_method: auto_name
 meta:

@@ -1,0 +1,10 @@
+source: bls
+source_id: T793282
+label: Scallop deep-frozen, fried without fat (pan)
+meta:
+  group: T
+  name_de: Pilgermuschel/Jakobsmuschel, tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: scallop
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

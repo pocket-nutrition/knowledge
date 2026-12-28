@@ -1,8 +1,12 @@
 id: veal_steak
-name_en: veal steak
-name_fr: steak de veau
+names:
+  en:
+    name: veal steak
+  fr:
+    name: steak de veau
 serving_mode: weight
 food_group: meat
+foodex2: A01QY
 states:
   raw:
     portion_g: 150.0

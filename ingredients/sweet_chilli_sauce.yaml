@@ -1,6 +1,9 @@
 id: sweet_chilli_sauce
-name_en: sweet chilli sauce
-name_fr: sauce chili douce
+names:
+  en:
+    name: sweet chilli sauce
+  fr:
+    name: sauce chili douce
 serving_mode: measure
 food_group: sauce
 states:

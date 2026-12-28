@@ -1,0 +1,9 @@
+source: fineli
+source_id: '35102'
+label: AROMA RYE MALT
+meta:
+  foodex2: A001K
+  name_original: AROMIRUISMALLAS, VAALEA MALLAS
+canonical_ingredient_id: rye
+confidence: 0.8
+match_method: foodex2

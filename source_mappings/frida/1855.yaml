@@ -1,0 +1,9 @@
+source: frida
+source_id: '1855'
+label: Pineapple, raw
+meta:
+  foodex2: A01LP
+  name_original: Ananas, rå
+canonical_ingredient_id: pineapple
+confidence: 0.8
+match_method: foodex2

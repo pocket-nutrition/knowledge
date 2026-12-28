@@ -1,0 +1,9 @@
+source: nevo
+source_id: '171'
+label: Orange
+meta:
+  foodex2: A0DZB
+  name_original: Sinaasappel
+canonical_ingredient_id: orange
+confidence: 0.8
+match_method: foodex2

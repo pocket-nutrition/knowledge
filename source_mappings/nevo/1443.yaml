@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1443'
+label: Lamb leg raw / Lamsbout rauw
+canonical_ingredient_id: leg_of_lamb
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: leg_of_lamb
+  verdict: same_food
+  reason: Raw leg of lamb with fat; values fit.
+  reader: ai

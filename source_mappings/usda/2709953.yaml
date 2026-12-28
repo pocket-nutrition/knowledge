@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709953'
-canonical_ingredient_id: onion
+canonical_ingredient_id: null
 label: Onions, green, cooked
 cooking_method: cooked
 match_method: auto_ai

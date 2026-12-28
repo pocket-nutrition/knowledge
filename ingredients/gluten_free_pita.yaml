@@ -1,9 +1,12 @@
 id: gluten_free_pita
-name_en: gluten-free pita
-name_fr: pita sans gluten
+names:
+  en:
+    name: gluten-free pita
+    unit_label: pita
+  fr:
+    name: pita sans gluten
+    unit_label: pita
 serving_mode: item
-unit_label_en: pita
-unit_label_fr: pita
 food_group: baked_good
 states:
   raw:

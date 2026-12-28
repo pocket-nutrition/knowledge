@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705886'
-canonical_ingredient_id: bacon
+canonical_ingredient_id: null
 label: Bacon, NS as to type of meat, reduced sodium, cooked
 cooking_method: cooked
 match_method: auto_before_comma

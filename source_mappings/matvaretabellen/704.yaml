@@ -1,0 +1,13 @@
+source: matvaretabellen
+source_id: '704'
+label: Rice, wild rice, uncooked / Ris, villris, tørr
+canonical_ingredient_id: wild_rice
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: wild_rice
+  verdict: same_food
+  reason: Uncooked dry wild rice; values match the other raw rows.
+  reader: ai
+  rechecked_by: ai

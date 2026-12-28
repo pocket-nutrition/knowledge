@@ -1,6 +1,9 @@
 id: chocolate_bitter
-name_en: chocolate bitter
-name_fr: bitter au chocolat
+names:
+  en:
+    name: chocolate bitter
+  fr:
+    name: bitter au chocolat
 serving_mode: measure
 food_group: alcohol
 states:

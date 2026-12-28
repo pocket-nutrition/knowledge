@@ -1,6 +1,9 @@
 id: ginger_paste
-name_en: ginger paste
-name_fr: pâte de gingembre
+names:
+  en:
+    name: ginger paste
+  fr:
+    name: pâte de gingembre
 serving_mode: measure
 food_group: spice_herb
 states:

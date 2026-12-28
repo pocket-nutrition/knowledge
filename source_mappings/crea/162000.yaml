@@ -1,0 +1,9 @@
+source: crea
+source_id: '162000'
+label: Cheese, feta
+meta:
+  foodex2: A02RC
+  name_original: Feta
+canonical_ingredient_id: feta_cheese
+confidence: 0.8
+match_method: foodex2

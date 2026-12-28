@@ -1,0 +1,10 @@
+source: bls
+source_id: D480200
+label: Cheesecake (shortcrust pastry)
+meta:
+  group: D
+  name_de: Käsekuchen/Quarkkuchen (Mürbeteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

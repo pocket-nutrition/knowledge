@@ -1,4 +1,4 @@
-canonical_ingredient_id: sports_drink
+canonical_ingredient_id: null
 confidence: 0.9
 label: Sports drink (Gatorade G)
 match_method: name_en_exact

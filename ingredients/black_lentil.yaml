@@ -1,8 +1,14 @@
 id: black_lentil
-name_en: black lentil
-name_fr: lentille noire
+names:
+  en:
+    name: black lentil
+    aliases:
+    - beluga lentil
+  fr:
+    name: lentille noire
 serving_mode: weight
 food_group: legume
+variant_of: lentil
 states:
   cooked: {}
   raw:
@@ -10,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- beluga lentil
 display_unit: g

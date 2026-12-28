@@ -1,0 +1,10 @@
+source: bls
+source_id: H230172
+label: Sweet chestnut grilled
+meta:
+  group: H
+  name_de: Edelkastanie/Marone, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

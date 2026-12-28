@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1608'
+label: Mushroom, oyster, raw
+meta:
+  foodex2: A0DDN
+  name_original: Østerssopp, rå
+canonical_ingredient_id: oyster_mushroom
+confidence: 0.8
+match_method: name_en_exact

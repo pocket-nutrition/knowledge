@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31971'
+label: ICE CREAM, LIGHT, 4,5% FAT
+meta:
+  foodex2: A02QA
+  name_original: JÄÄTELÖ, KEVYT, RASVAA 4,5 %
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

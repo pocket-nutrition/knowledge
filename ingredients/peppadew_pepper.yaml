@@ -1,9 +1,12 @@
 id: peppadew_pepper
-name_en: peppadew pepper
-name_fr: piment peppadew
+names:
+  en:
+    name: peppadew pepper
+    unit_label: pepper
+  fr:
+    name: piment peppadew
+    unit_label: piment
 serving_mode: item
-unit_label_en: pepper
-unit_label_fr: piment
 food_group: vegetable
 states:
   processed:

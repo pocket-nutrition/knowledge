@@ -1,0 +1,12 @@
+source: nevo
+source_id: '2113'
+label: Pumpkin boiled / Pompoen gekookt
+canonical_ingredient_id: pumpkin
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pumpkin
+  verdict: same_food
+  reason: Boiled pumpkin; values fit.
+  reader: ai

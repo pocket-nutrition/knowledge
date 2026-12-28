@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20202'
-canonical_ingredient_id: black_fungu
+canonical_ingredient_id: cloud_ear_fungus
 label: Champignon noir, séché
 cooking_method: dry
 match_method: auto_before_comma

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '722'
+label: BEEF SIRLOIN
+meta:
+  foodex2: A01QX
+  name_original: NAUDANFILEE, ULKOFILEE
+canonical_ingredient_id: beef_sirloin
+confidence: 0.8
+match_method: name_en_exact

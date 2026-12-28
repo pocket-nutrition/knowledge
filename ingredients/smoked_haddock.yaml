@@ -1,18 +1,22 @@
 id: smoked_haddock
-name_en: smoked haddock
-name_fr: haddock fumé
+names:
+  en:
+    name: smoked haddock
+    aliases:
+    - finnan haddie
+  fr:
+    name: haddock fumé
+    aliases:
+    - églefin fumé
+    - haddock
 serving_mode: weight
 food_group: fish
+foodex2: A0EYS
 states:
   cooked:
     portion_g: 130.0
     density_g_ml: 1.068
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- finnan haddie
-aliases_fr:
-- églefin fumé
-- haddock
+typical_state: boiled
 display_unit: g

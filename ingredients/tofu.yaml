@@ -1,7 +1,11 @@
 id: tofu
-name_en: tofu
-name_fr: tofu
+names:
+  en:
+    name: tofu
+  fr:
+    name: tofu
 food_group: legume
+foodex2: A03TT
 states:
   raw:
     portion_g: 85.0

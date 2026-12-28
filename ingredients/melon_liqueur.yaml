@@ -1,6 +1,9 @@
 id: melon_liqueur
-name_en: melon liqueur
-name_fr: liqueur de melon
+names:
+  en:
+    name: melon liqueur
+  fr:
+    name: liqueur de melon
 serving_mode: volume
 food_group: alcohol
 states:

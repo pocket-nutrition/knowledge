@@ -1,6 +1,9 @@
 id: champagne_vinegar
-name_en: champagne vinegar
-name_fr: vinaigre de champagne
+names:
+  en:
+    name: champagne vinegar
+  fr:
+    name: vinaigre de champagne
 serving_mode: measure
 food_group: sauce
 states:

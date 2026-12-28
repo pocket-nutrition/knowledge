@@ -1,6 +1,9 @@
 id: canned_cherry
-name_en: canned cherry
-name_fr: cerise en conserve
+names:
+  en:
+    name: canned cherry
+  fr:
+    name: cerise en conserve
 serving_mode: weight
 food_group: fruit
 states:

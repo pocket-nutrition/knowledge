@@ -1,10 +1,14 @@
 id: rambutan
-name_en: rambutan
-name_fr: ramboutan
+names:
+  en:
+    name: rambutan
+    unit_label: rambutan
+  fr:
+    name: ramboutan
+    unit_label: ramboutan
 serving_mode: item
-unit_label_en: rambutan
-unit_label_fr: ramboutan
 food_group: fruit
+foodex2: A01KA
 states:
   raw:
     portion_g: 20.0

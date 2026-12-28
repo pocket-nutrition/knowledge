@@ -1,8 +1,12 @@
 id: millet_flour
-name_en: millet flour
-name_fr: farine de millet
+names:
+  en:
+    name: millet flour
+  fr:
+    name: farine de millet
 serving_mode: weight
 food_group: cereal
+foodex2: A002T
 states:
   cooked: {}
   processed:

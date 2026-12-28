@@ -1,0 +1,12 @@
+source: fineli
+source_id: '32938'
+label: EGG YOLK, FRIED, WITHOUT FAT AND SALT / KANANMUNAN KELTUAINEN, PAISTETTU ILMAN RASVAA, SUOLATON
+canonical_ingredient_id: egg_yolk
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Fried without added fat or salt; yolk's own fat only
+  reader: ai

@@ -1,8 +1,12 @@
 id: alcohol
-name_en: alcohol
-name_fr: alcool
+names:
+  en:
+    name: alcohol
+  fr:
+    name: alcool
 serving_mode: volume
 food_group: alcohol
+foodex2: A16RG
 states:
   raw:
     portion_g: 100.0

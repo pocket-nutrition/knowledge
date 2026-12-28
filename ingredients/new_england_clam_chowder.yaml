@@ -1,6 +1,9 @@
 id: new_england_clam_chowder
-name_en: new england clam chowder
-name_fr: chaudrée de palourdes Nouvelle-Angleterre
+names:
+  en:
+    name: new england clam chowder
+  fr:
+    name: chaudrée de palourdes Nouvelle-Angleterre
 serving_mode: volume
 food_group: prepared_dish
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 1.061
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

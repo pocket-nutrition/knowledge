@@ -1,6 +1,9 @@
 id: greens_powder
-name_en: greens powder
-name_fr: poudre de légumes verts
+names:
+  en:
+    name: greens powder
+  fr:
+    name: poudre de légumes verts
 serving_mode: measure
 food_group: other
 states:

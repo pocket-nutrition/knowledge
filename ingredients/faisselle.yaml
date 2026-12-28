@@ -1,8 +1,12 @@
 id: faisselle
-name_en: faisselle cheese
-name_fr: faisselle
+names:
+  en:
+    name: faisselle cheese
+  fr:
+    name: faisselle
 serving_mode: weight
 food_group: dairy
+foodex2: A02QK
 states:
   raw:
     portion_g: 100.0

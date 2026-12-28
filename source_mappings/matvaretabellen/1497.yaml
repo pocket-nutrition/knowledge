@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1497'
+label: Cottage cheese
+meta:
+  foodex2: A02QG
+  name_original: Cottage cheese
+canonical_ingredient_id: cottage_cheese
+confidence: 0.8
+match_method: foodex2

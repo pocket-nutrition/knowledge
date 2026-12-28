@@ -1,12 +1,18 @@
 id: castelluccio_lentil
-name_en: castelluccio lentil
-name_fr: lentille de Castelluccio
+names:
+  en:
+    name: castelluccio lentil
+  fr:
+    name: lentille de Castelluccio
 serving_mode: weight
 food_group: legume
+variant_of: lentil
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 170.0
     density_g_ml: 0.85
+  raw:
+    portion_g: 60.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

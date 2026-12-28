@@ -1,8 +1,18 @@
 id: beef_topside
-name_en: beef topside
-name_fr: tende de tranche de bœuf
+names:
+  en:
+    name: beef topside
+    aliases:
+    - top round beef
+    - beef top round
+  fr:
+    name: tende de tranche de bœuf
+    aliases:
+    - rond de tranche
+    - tranche grasse
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 150.0

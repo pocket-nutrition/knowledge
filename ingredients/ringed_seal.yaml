@@ -1,6 +1,11 @@
 id: ringed_seal
-name_en: ringed seal
-name_fr: phoque annelé
+names:
+  en:
+    name: ringed seal
+  fr:
+    name: phoque annelé
+    aliases:
+    - phoque
 serving_mode: weight
 food_group: meat
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- phoque
 display_unit: g

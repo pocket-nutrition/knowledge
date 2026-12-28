@@ -1,6 +1,11 @@
 id: pickled_hot_pepper
-name_en: pickled hot pepper
-name_fr: piment au vinaigre
+names:
+  en:
+    name: pickled hot pepper
+  fr:
+    name: piment au vinaigre
+    aliases:
+    - piments marinés
 serving_mode: weight
 food_group: vegetable
 states:
@@ -11,6 +16,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- piments marinés
 display_unit: g

@@ -1,6 +1,9 @@
 id: raspberry_lemonade
-name_en: raspberry lemonade
-name_fr: limonade aux framboises
+names:
+  en:
+    name: raspberry lemonade
+  fr:
+    name: limonade aux framboises
 serving_mode: volume
 food_group: beverage
 states:

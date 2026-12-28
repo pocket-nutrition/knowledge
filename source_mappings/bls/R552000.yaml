@@ -1,0 +1,9 @@
+source: bls
+source_id: R552000
+label: Citric acid (E 330)
+meta:
+  group: R
+  name_de: Citronensäure/Zitronensäure (E 330)
+canonical_ingredient_id: citric_acid
+confidence: 0.95
+match_method: auto_precise

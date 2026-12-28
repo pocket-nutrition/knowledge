@@ -1,0 +1,10 @@
+source: bls
+source_id: U461132
+label: Veal shoulder, boiled
+meta:
+  group: U
+  name_de: Kalb Bug/Schulter, gekocht
+canonical_ingredient_id: veal_shoulder
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

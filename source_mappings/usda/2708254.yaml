@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708254'
-canonical_ingredient_id: pretzel
+canonical_ingredient_id: null
 label: Pretzels, hard, plain, gluten free
 match_method: ai_review
 confidence: 0.9

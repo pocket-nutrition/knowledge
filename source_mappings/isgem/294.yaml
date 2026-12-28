@@ -1,0 +1,9 @@
+source: isgem
+source_id: '294'
+label: Whale, blubber, raw
+meta:
+  foodex2: A038L
+  name_original: HVALSPIK
+canonical_ingredient_id: whale_blubber
+confidence: 0.8
+match_method: foodex2

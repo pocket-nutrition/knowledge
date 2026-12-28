@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '155'
+label: Liver, beef, raw
+meta:
+  foodex2: A01XF
+  name_original: Lever, storfe, rå
+canonical_ingredient_id: beef_liver
+confidence: 0.8
+match_method: name_en_exact

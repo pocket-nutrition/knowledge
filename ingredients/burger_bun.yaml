@@ -1,0 +1,27 @@
+id: burger_bun
+names:
+  en:
+    name: burger bun
+    aliases:
+    - hamburger bun
+    - hot dog bun
+    - bun
+    unit_label: bun
+  fr:
+    name: pain burger
+    aliases:
+    - pain à burger
+    - pain hamburger
+    - pain hot dog
+    - bun
+    unit_label: pain
+serving_mode: item
+food_group: baked_good
+foodex2: A0BB2
+states:
+  raw:
+    portion_g: 50.0
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: processed
+display_unit: g

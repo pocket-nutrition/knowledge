@@ -1,0 +1,9 @@
+source: crea
+source_id: '007610'
+label: Passion Fruit, fresh
+meta:
+  foodex2: A01KC
+  name_original: Passiflora, fresca
+canonical_ingredient_id: passion_fruit
+confidence: 0.8
+match_method: foodex2

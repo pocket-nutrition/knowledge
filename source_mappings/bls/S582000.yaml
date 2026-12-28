@@ -1,0 +1,10 @@
+source: bls
+source_id: S582000
+label: Crispy praline with milk chocolate, cornflakes and almond bits
+meta:
+  group: S
+  name_de: Knusperpraline mit Milchschokolade, Cornflakes und Mandelstückchen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

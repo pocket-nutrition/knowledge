@@ -1,7 +1,11 @@
 id: sole
-name_en: sole
-name_fr: sole
+names:
+  en:
+    name: sole
+  fr:
+    name: sole
 food_group: fish
+foodex2: A02BF
 states:
   cooked:
     portion_g: 130.0

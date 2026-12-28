@@ -1,8 +1,12 @@
 id: black_truffle
-name_en: black truffle
-name_fr: truffe noire
+names:
+  en:
+    name: black truffle
+  fr:
+    name: truffe noire
 serving_mode: weight
 food_group: vegetable
+foodex2: A00TJ
 states:
   cooked: {}
   raw:

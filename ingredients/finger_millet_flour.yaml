@@ -1,6 +1,11 @@
 id: finger_millet_flour
-name_en: finger millet flour
-name_fr: farine d'éleusine
+names:
+  en:
+    name: finger millet flour
+    aliases:
+    - ragi flour
+  fr:
+    name: farine d’éleusine
 serving_mode: weight
 food_group: cereal
 states:
@@ -11,8 +16,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- ragi flour
 serving_unit_types:
 - tablespoon
 - cup

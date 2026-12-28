@@ -1,6 +1,9 @@
 id: cajun_seasoning
-name_en: cajun seasoning
-name_fr: mélange d'épices cajun
+names:
+  en:
+    name: cajun seasoning
+  fr:
+    name: mélange d’épices cajun
 serving_mode: measure
 food_group: spice_herb
 states:

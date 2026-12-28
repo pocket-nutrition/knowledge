@@ -1,0 +1,10 @@
+source: bls
+source_id: K410162
+label: Manioc/cassava, baked
+meta:
+  group: K
+  name_de: Maniok/Cassava, gebacken
+canonical_ingredient_id: cassava
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted

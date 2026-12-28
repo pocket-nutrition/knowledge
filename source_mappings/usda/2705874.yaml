@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705874'
-canonical_ingredient_id: pork_steak
+canonical_ingredient_id: null
 label: Pork, steak, lean and fat eaten
 cooking_method: cooked
 match_method: auto_ai

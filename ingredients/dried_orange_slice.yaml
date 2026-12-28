@@ -1,9 +1,12 @@
 id: dried_orange_slice
-name_en: dried orange slice
-name_fr: tranche d'orange séchée
+names:
+  en:
+    name: dried orange slice
+    unit_label: slice
+  fr:
+    name: tranche d’orange séchée
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: fruit
 states:
   processed:

@@ -1,13 +1,17 @@
 id: red_lentil_pasta
-name_en: red lentil pasta
-name_fr: pâtes de lentilles corail
+names:
+  en:
+    name: red lentil pasta
+  fr:
+    name: pâtes de lentilles corail
 serving_mode: weight
 food_group: legume
+foodex2: A008B
 states:
   cooked:
     portion_g: 60.0
     density_g_ml: 0.85
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2297'
+label: Tuna raw
+meta:
+  foodex2: A02DX
+  name_original: Tonijn rauw
+canonical_ingredient_id: tuna
+confidence: 0.8
+match_method: foodex2

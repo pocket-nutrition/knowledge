@@ -1,0 +1,12 @@
+source: crea
+source_id: '108901'
+label: Ostrich, lean only, baked in oven, no salt, no fat added, dripped / Struzzo, solo tessuto muscolare, cotto, al forno
+canonical_ingredient_id: ostrich
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: ostrich
+  verdict: variety
+  reason: Lean-only, oven-baked, no fat added; fat-level variety.
+  reader: ai

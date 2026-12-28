@@ -1,6 +1,9 @@
 id: beef_rib_roast
-name_en: beef rib roast
-name_fr: côtes de bœuf
+names:
+  en:
+    name: beef rib roast
+  fr:
+    name: côtes de bœuf
 serving_mode: weight
 food_group: meat
 states:

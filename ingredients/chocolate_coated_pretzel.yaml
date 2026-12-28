@@ -1,6 +1,9 @@
 id: chocolate_coated_pretzel
-name_en: chocolate-coated pretzel
-name_fr: bretzel enrobé de chocolat
+names:
+  en:
+    name: chocolate-coated pretzel
+  fr:
+    name: bretzel enrobé de chocolat
 serving_mode: weight
 food_group: baked_good
 states:

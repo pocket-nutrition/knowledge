@@ -1,6 +1,9 @@
 id: pearled_sorghum
-name_en: pearled sorghum
-name_fr: sorgho perlé
+names:
+  en:
+    name: pearled sorghum
+  fr:
+    name: sorgho perlé
 serving_mode: weight
 food_group: cereal
 states:

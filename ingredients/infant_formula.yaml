@@ -1,8 +1,16 @@
 id: infant_formula
-name_en: infant formula
-name_fr: préparation pour nourrissons
+names:
+  en:
+    name: infant formula
+    aliases:
+    - infant milk
+  fr:
+    name: préparation pour nourrissons
+    aliases:
+    - lait 1er âge
 serving_mode: volume
 food_group: dairy
+foodex2: A03PZ
 states:
   raw:
     portion_g: 246.0

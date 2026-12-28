@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1962'
+label: Tea brewed
+meta:
+  foodex2: A03LB
+  name_original: Te bryggt
+canonical_ingredient_id: tea
+confidence: 0.8
+match_method: foodex2

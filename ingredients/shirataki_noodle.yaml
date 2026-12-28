@@ -1,6 +1,9 @@
 id: shirataki_noodle
-name_en: shirataki noodle
-name_fr: nouille shirataki
+names:
+  en:
+    name: shirataki noodle
+  fr:
+    name: nouille shirataki
 serving_mode: weight
 food_group: other
 states:

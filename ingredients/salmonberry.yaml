@@ -1,6 +1,9 @@
 id: salmonberry
-name_en: salmonberry
-name_fr: baie de saumon
+names:
+  en:
+    name: salmonberry
+  fr:
+    name: baie de saumon
 serving_mode: weight
 food_group: fruit
 states:

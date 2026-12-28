@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709240'
-canonical_ingredient_id: lychee
+canonical_ingredient_id: null
 label: Lychee
 cooking_method: raw
 match_method: name_en_exact

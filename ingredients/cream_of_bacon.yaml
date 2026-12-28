@@ -1,6 +1,9 @@
 id: cream_of_bacon
-name_en: cream of bacon
-name_fr: velouté au bacon
+names:
+  en:
+    name: cream of bacon
+  fr:
+    name: velouté au bacon
 serving_mode: volume
 food_group: prepared_dish
 states:

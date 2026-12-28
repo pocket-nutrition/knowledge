@@ -1,0 +1,9 @@
+source: fineli
+source_id: '114'
+label: WHEAT FLAKES
+meta:
+  foodex2: A00EB
+  name_original: VEHNÄHIUTALE
+canonical_ingredient_id: wheat_flakes
+confidence: 0.8
+match_method: foodex2

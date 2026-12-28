@@ -1,0 +1,10 @@
+source: bls
+source_id: T501182
+label: Carp fried without fat (pan)
+meta:
+  group: T
+  name_de: Karpfen gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: carp
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

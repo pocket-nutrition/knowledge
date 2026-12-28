@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '473'
+label: Barley flour
+meta:
+  foodex2: A002L
+  name_original: Byggmel
+canonical_ingredient_id: barley_flour
+confidence: 0.8
+match_method: foodex2

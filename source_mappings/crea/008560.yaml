@@ -1,0 +1,9 @@
+source: crea
+source_id: 008560
+label: Walnuts
+meta:
+  foodex2: A014R
+  name_original: Noci
+canonical_ingredient_id: walnut
+confidence: 0.8
+match_method: name_en_exact

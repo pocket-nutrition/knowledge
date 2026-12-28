@@ -1,15 +1,19 @@
 id: rump_steak
-name_en: Rump steak
-name_fr: Rumsteck
+names:
+  en:
+    name: Rump steak
+  fr:
+    name: Rumsteck
+    aliases:
+    - rumsteak
+    - steak de hanche de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 150.0
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- rumsteak
-- steak de hanche de bœuf
 display_unit: g

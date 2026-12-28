@@ -1,0 +1,9 @@
+source: fineli
+source_id: '628'
+label: CREME FRAICHE, 28% FAT
+meta:
+  foodex2: A02NC
+  name_original: CREME FRAICHE, RANSKANKERMA, RASVAA 28 %
+canonical_ingredient_id: creme_fraiche
+confidence: 0.8
+match_method: foodex2

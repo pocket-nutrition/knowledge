@@ -1,6 +1,9 @@
 id: ashwagandha
-name_en: ashwagandha
-name_fr: ashwagandha
+names:
+  en:
+    name: ashwagandha
+  fr:
+    name: ashwagandha
 serving_mode: measure
 food_group: spice_herb
 states:

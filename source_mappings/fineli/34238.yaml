@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34238'
+label: CORIANDER, FRESH
+meta:
+  foodex2: A00XF
+  name_original: KORIANTERI, TUORE
+canonical_ingredient_id: cilantro
+confidence: 0.8
+match_method: foodex2

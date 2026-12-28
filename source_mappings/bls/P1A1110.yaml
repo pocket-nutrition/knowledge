@@ -1,0 +1,9 @@
+source: bls
+source_id: P1A1110
+label: Wheat beer with fruit nectar
+meta:
+  group: P
+  name_de: Weizenbier mit Fruchtnektar
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

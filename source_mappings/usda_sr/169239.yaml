@@ -6,3 +6,9 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169239'
+review:
+  ingredient: kale
+  verdict: same_food
+  reason: Plain frozen unprepared kale; values close to fresh.
+  reader: ai
+  rechecked_by: ai

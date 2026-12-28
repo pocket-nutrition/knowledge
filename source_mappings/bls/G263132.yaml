@@ -1,0 +1,10 @@
+source: bls
+source_id: G263132
+label: Sorrel boiled
+meta:
+  group: G
+  name_de: Sauerampfer gekocht
+canonical_ingredient_id: sorrel
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

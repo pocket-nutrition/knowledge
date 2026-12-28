@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '2068'
+label: Plant-based mince soy protein chilled or frozen product
+meta:
+  foodex2: A03TF
+  name_original: Sojaprotein färs kylvara el. frysvara
+canonical_ingredient_id: soy_protein
+confidence: 0.8
+match_method: foodex2

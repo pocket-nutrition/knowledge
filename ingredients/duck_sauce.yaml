@@ -1,6 +1,9 @@
 id: duck_sauce
-name_en: duck sauce
-name_fr: sauce canard
+names:
+  en:
+    name: duck sauce
+  fr:
+    name: sauce canard
 serving_mode: measure
 food_group: sauce
 states:

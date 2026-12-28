@@ -1,0 +1,10 @@
+source: bls
+source_id: G561132
+label: Tomato boiled
+meta:
+  group: G
+  name_de: Tomate gekocht
+canonical_ingredient_id: tomato
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

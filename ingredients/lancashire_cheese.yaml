@@ -1,6 +1,9 @@
 id: lancashire_cheese
-name_en: lancashire cheese
-name_fr: fromage lancashire
+names:
+  en:
+    name: lancashire cheese
+  fr:
+    name: fromage lancashire
 serving_mode: weight
 food_group: dairy
 states:

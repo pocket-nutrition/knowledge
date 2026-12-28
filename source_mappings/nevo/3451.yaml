@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3451'
+label: Oil palm
+meta:
+  foodex2: A037N
+  name_original: Olie palm-
+canonical_ingredient_id: palm_oil
+confidence: 0.8
+match_method: name_en_exact

@@ -1,8 +1,12 @@
 id: carioca_bean
-name_en: carioca bean
-name_fr: haricot carioca
+names:
+  en:
+    name: carioca bean
+  fr:
+    name: haricot carioca
 serving_mode: weight
 food_group: legume
+variant_of: kidney_bean
 states:
   raw:
     portion_g: 60.0

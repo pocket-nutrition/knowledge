@@ -1,6 +1,9 @@
 id: eel_sauce
-name_en: eel sauce
-name_fr: sauce kabayaki
+names:
+  en:
+    name: eel sauce
+  fr:
+    name: sauce kabayaki
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,6 +1,9 @@
 id: chili_sauce
-name_en: chili sauce
-name_fr: sauce chili
+names:
+  en:
+    name: chili sauce
+  fr:
+    name: sauce chili
 serving_mode: measure
 food_group: sauce
 states:

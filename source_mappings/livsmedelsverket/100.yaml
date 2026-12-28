@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '100'
+label: Halloumi cheese 22% fat
+meta:
+  foodex2: A065R
+  name_original: Ost halloumi rå fett 22%
+canonical_ingredient_id: halloumi_cheese
+confidence: 0.8
+match_method: foodex2

@@ -1,4 +1,4 @@
-canonical_ingredient_id: jam
+canonical_ingredient_id: null
 confidence: 0.65
 label: Jam or jelly, fruit juice sweetened
 match_method: name_en_partial

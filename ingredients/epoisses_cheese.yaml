@@ -1,6 +1,9 @@
 id: epoisses_cheese
-name_en: epoisses cheese
-name_fr: époisses
+names:
+  en:
+    name: epoisses cheese
+  fr:
+    name: époisses
 serving_mode: weight
 food_group: dairy
 states:

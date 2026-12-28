@@ -1,12 +1,18 @@
 id: oyster_mushroom
-name_en: oyster mushroom
-name_fr: pleurote en huître
+names:
+  en:
+    name: oyster mushroom
+  fr:
+    name: pleurote en huître
 serving_mode: weight
 food_group: vegetable
+foodex2: A00TR
 states:
   cooked:
     portion_g: 148.0
+  raw:
+    density_g_ml: 0.36
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

@@ -1,6 +1,15 @@
 id: berry_juice
-name_en: berry juice
-name_fr: jus de baies
+names:
+  en:
+    name: berry juice
+    aliases:
+    - mixed berry juice
+    - berry blend juice
+  fr:
+    name: jus de baies
+    aliases:
+    - jus de fruits rouges
+    - jus de baies mélangées
 serving_mode: volume
 food_group: beverage
 states:
@@ -10,12 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw
-aliases_en:
-- mixed berry juice
-- berry blend juice
-aliases_fr:
-- jus de fruits rouges
-- jus de baies mélangées
 serving_unit_types:
 - glass
 - cup

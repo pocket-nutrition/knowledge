@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '875'
+label: Brown beans dried / Bruna bönor torkade
+canonical_ingredient_id: brown_bean
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brown_bean
+  verdict: same_food
+  reason: Dried brown beans, uncooked; values fit dry state.
+  reader: ai

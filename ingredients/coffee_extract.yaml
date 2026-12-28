@@ -1,6 +1,9 @@
 id: coffee_extract
-name_en: coffee extract
-name_fr: extrait de café
+names:
+  en:
+    name: coffee extract
+  fr:
+    name: extrait de café
 serving_mode: measure
 food_group: spice_herb
 states:

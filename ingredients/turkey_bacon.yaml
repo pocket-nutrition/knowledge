@@ -1,9 +1,12 @@
 id: turkey_bacon
-name_en: turkey bacon
-name_fr: bacon de dinde
+names:
+  en:
+    name: turkey bacon
+    unit_label: slice
+  fr:
+    name: bacon de dinde
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: processed_meat
 states:
   cooked:

@@ -1,7 +1,19 @@
 id: pomelo
-name_en: pomelo
-name_fr: Pomelo
+names:
+  en:
+    name: pomelo
+    aliases:
+    - pummelo
+    - pumelo
+    - shaddock
+  fr:
+    name: Pomelo
+    aliases:
+    - pamplemousse chinois
+    - pomélo
+    - chadèque
 food_group: fruit
+foodex2: A01DB
 states:
   raw:
     portion_g: 120.0

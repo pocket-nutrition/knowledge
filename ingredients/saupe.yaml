@@ -1,8 +1,16 @@
 id: saupe
-name_en: salema porgy
-name_fr: saupe
+names:
+  en:
+    name: salema porgy
+    aliases:
+    - salema
+  fr:
+    name: saupe
+    aliases:
+    - saupe commune
 serving_mode: weight
 food_group: fish
+foodex2: A029Y
 states:
   raw:
     portion_g: 130.0
@@ -10,8 +18,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_en:
-- salema
-aliases_fr:
-- saupe commune
 display_unit: g

@@ -1,6 +1,9 @@
 id: capon
-name_en: capon
-name_fr: chapon
+names:
+  en:
+    name: capon
+  fr:
+    name: chapon
 serving_mode: weight
 food_group: meat
 states:
@@ -9,5 +12,5 @@ states:
     density_g_ml: 1.069
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

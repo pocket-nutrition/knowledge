@@ -1,0 +1,9 @@
+source: bls
+source_id: N420100
+label: Coffee (infusion) made from instant powder
+meta:
+  group: N
+  name_de: Kaffee (Getränk) aus Instantpulver
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,6 +1,9 @@
 id: maltodextrin
-name_en: maltodextrin
-name_fr: maltodextrine
+names:
+  en:
+    name: maltodextrin
+  fr:
+    name: maltodextrine
 serving_mode: measure
 food_group: other
 states:

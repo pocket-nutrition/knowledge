@@ -1,7 +1,11 @@
 id: meloukhia
-name_en: Meloukhia
-name_fr: Meloukhia
+names:
+  en:
+    name: Meloukhia
+  fr:
+    name: Meloukhia
 food_group: vegetable
+foodex2: A016T
 states:
   raw:
     portion_g: 80.0

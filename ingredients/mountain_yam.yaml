@@ -1,11 +1,17 @@
 id: mountain_yam
-name_en: mountain yam
-name_fr: igname de montagne
+names:
+  en:
+    name: mountain yam
+  fr:
+    name: igname de montagne
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 145.0
+    density_g_ml: 0.57
+  cooked:
+    density_g_ml: 0.61
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

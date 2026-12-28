@@ -1,6 +1,9 @@
 id: brown_sugar_substitute
-name_en: brown sugar substitute
-name_fr: substitut de sucre brun
+names:
+  en:
+    name: brown sugar substitute
+  fr:
+    name: substitut de sucre brun
 serving_mode: measure
 food_group: sweetener
 states:

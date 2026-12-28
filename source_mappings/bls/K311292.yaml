@@ -1,0 +1,10 @@
+source: bls
+source_id: K311292
+label: Potato pockets with cream cheese filling, deep-frozen, deep-fried
+meta:
+  group: K
+  name_de: Kartoffeltaschen mit Frischkäsefüllung tiefgefroren, frittiert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

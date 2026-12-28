@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707885'
-canonical_ingredient_id: spice_cake
+canonical_ingredient_id: null
 label: Cake or cupcake, spice
 cooking_method: cooked
 match_method: ai_review

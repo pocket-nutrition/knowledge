@@ -1,6 +1,9 @@
 id: mustard_oil
-name_en: mustard oil
-name_fr: huile de moutarde
+names:
+  en:
+    name: mustard oil
+  fr:
+    name: huile de moutarde
 serving_mode: volume
 food_group: fat
 states:

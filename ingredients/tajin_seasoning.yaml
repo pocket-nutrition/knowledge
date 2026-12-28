@@ -1,6 +1,9 @@
 id: tajin_seasoning
-name_en: tajin seasoning
-name_fr: assaisonnement chili-citron vert (Tajín)
+names:
+  en:
+    name: tajin seasoning
+  fr:
+    name: assaisonnement chili-citron vert (Tajín)
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,0 +1,9 @@
+source: frida
+source_id: '643'
+label: Pak choi (bok choy), raw
+meta:
+  foodex2: A00GJ
+  name_original: Pak choi (bok choy), rå
+canonical_ingredient_id: bok_choy
+confidence: 0.8
+match_method: foodex2

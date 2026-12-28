@@ -1,4 +1,4 @@
-canonical_ingredient_id: goat_cheese
+canonical_ingredient_id: null
 confidence: 0.9
 label: Fromage de chèvre bûche, allégé en matière grasse
 match_method: auto_ai

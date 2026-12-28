@@ -1,7 +1,7 @@
-canonical_ingredient_id: cream
+canonical_ingredient_id: light_cream
 confidence: 0.9
 label: Crème 12 à 25% MG, légère, semi-épaisse, UHT
-match_method: auto_ai
+match_method: manual
 meta:
   group: produits laitiers
 source: ciqual

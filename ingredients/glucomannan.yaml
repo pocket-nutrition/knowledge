@@ -1,6 +1,9 @@
 id: glucomannan
-name_en: glucomannan
-name_fr: glucomannane
+names:
+  en:
+    name: glucomannan
+  fr:
+    name: glucomannane
 serving_mode: measure
 food_group: other
 states:

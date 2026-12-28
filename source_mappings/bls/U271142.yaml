@@ -1,0 +1,10 @@
+source: bls
+source_id: U271142
+label: Beef shin/foreshank, braised without fat
+meta:
+  group: U
+  name_de: Rind Vorderhesse, geschmort ohne Fett
+canonical_ingredient_id: beef_shank
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: DG
+review:
+  ingredient: button_mushroom
+  verdict: added_fat
+  reader: ai
+  reason: 'weight only: fried in rapeseed oil.'
+  rechecked_by: ai
+ignored: 'weight only: fried in rapeseed oil.'

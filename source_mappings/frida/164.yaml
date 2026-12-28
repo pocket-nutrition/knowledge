@@ -1,0 +1,9 @@
+source: frida
+source_id: '164'
+label: Wine, white, dry
+meta:
+  foodex2: A03MV
+  name_original: Hvidvin, tør
+canonical_ingredient_id: white_wine
+confidence: 0.8
+match_method: foodex2

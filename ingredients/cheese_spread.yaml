@@ -1,6 +1,9 @@
 id: cheese_spread
-name_en: cheese spread
-name_fr: fromage à tartiner
+names:
+  en:
+    name: cheese spread
+  fr:
+    name: fromage à tartiner
 serving_mode: weight
 food_group: dairy
 states:

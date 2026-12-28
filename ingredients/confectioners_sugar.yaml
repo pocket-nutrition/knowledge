@@ -1,18 +1,21 @@
 id: confectioners_sugar
-name_en: confectioners sugar
-name_fr: sucre glace
+names:
+  en:
+    name: confectioners sugar
+    aliases:
+    - icing sugar
+    - powdered sugar
+  fr:
+    name: sucre glace
 serving_mode: measure
 food_group: sweetener
 states:
   raw:
     portion_g: 8.0
-    density_g_ml: 0.55
+    density_g_ml: 0.51
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- icing sugar
-- powdered sugar
 serving_unit_types:
 - teaspoon
 - tablespoon

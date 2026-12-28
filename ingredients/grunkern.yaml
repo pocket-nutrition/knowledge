@@ -1,6 +1,9 @@
 id: grunkern
-name_en: grünkern
-name_fr: épeautre vert
+names:
+  en:
+    name: grünkern
+  fr:
+    name: épeautre vert
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,8 +1,12 @@
 id: mango_juice
-name_en: mango juice
-name_fr: jus de mangue
+names:
+  en:
+    name: mango juice
+  fr:
+    name: jus de mangue
 serving_mode: volume
 food_group: beverage
+foodex2: A039Y
 states:
   raw:
     portion_g: 243.0

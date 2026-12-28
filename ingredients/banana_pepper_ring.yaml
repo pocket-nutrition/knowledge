@@ -1,12 +1,15 @@
 id: banana_pepper_ring
-name_en: banana pepper ring
-name_fr: piment banane (en rondelles)
+names:
+  en:
+    name: banana pepper ring
+  fr:
+    name: piment banane (en rondelles)
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 46.0
-    density_g_ml: 0.524
+    density_g_ml: 0.52
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

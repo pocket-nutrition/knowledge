@@ -1,0 +1,9 @@
+source: fineli
+source_id: '2'
+label: FRUCTOSE
+meta:
+  foodex2: A032T
+  name_original: FRUKTOOSI, HEDELMÄSOKERI
+canonical_ingredient_id: fructose
+confidence: 0.8
+match_method: foodex2

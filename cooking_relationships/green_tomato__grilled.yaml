@@ -1,0 +1,11 @@
+confidence: 0.72
+cooking_method: grilled
+notes: 'Inherited from tomato (fsanz_npc): variant_of in ingredients/green_tomato.yaml'
+nutrient_retention:
+  niacin_mg: 0.85
+  potassium_mg: 0.85
+  vitamin_b6_mg: 0.75
+  vitamin_c_mg: 0.65
+raw_id: green_tomato
+source: variant
+yield_factor: 0.8

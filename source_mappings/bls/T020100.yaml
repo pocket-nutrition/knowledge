@@ -1,0 +1,10 @@
+source: bls
+source_id: T020100
+label: Common cuttlefish raw
+meta:
+  group: T
+  name_de: Tintenfisch roh
+canonical_ingredient_id: cuttlefish
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

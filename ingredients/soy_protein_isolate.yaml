@@ -1,8 +1,17 @@
 id: soy_protein_isolate
-name_en: Soy protein isolate
-name_fr: Isolat de protéines de soja
+names:
+  en:
+    name: Soy protein isolate
+    aliases:
+    - soy isolate
+  fr:
+    name: Isolat de protéines de soja
+    aliases:
+    - isolat de soja
+    - protéine de soja isolée
 serving_mode: weight
 food_group: legume
+foodex2: A01BG
 states:
   raw:
     portion_g: 100.0

@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: canned_mushroom
 confidence: 0.9
 label: Mushrooms, canned, drained solids
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169254'
+review:
+  ingredient: canned_mushroom
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

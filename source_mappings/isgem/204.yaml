@@ -1,0 +1,12 @@
+source: isgem
+source_id: '204'
+label: Potatoes, raw / KARTÖFLUR, hráar
+canonical_ingredient_id: potato
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: potato
+  verdict: same_food
+  reason: Raw potatoes; values fit
+  reader: ai

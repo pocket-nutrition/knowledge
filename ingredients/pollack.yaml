@@ -1,8 +1,14 @@
 id: pollack
-name_en: pollack
-name_fr: lieu jaune
+names:
+  en:
+    name: pollack
+  fr:
+    name: lieu jaune
+    aliases:
+    - colin jaune
 serving_mode: weight
 food_group: fish
+foodex2: A0FAM
 states:
   cooked:
     portion_g: 130.0
@@ -10,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_fr:
-- colin jaune
 display_unit: g

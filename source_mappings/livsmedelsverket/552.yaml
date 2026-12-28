@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '552'
+label: Apricot
+meta:
+  foodex2: A01GF
+  name_original: Aprikos
+canonical_ingredient_id: apricot
+confidence: 0.8
+match_method: foodex2

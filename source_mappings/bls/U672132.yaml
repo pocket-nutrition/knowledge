@@ -1,0 +1,10 @@
+source: bls
+source_id: U672132
+label: Pork foreshank (hock) boiled
+meta:
+  group: U
+  name_de: Schwein Vordereisbein/Vorderhaxe, gekocht
+canonical_ingredient_id: ham_hock
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

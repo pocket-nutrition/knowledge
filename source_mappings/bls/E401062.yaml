@@ -1,0 +1,16 @@
+source: bls
+source_id: E401062
+label: Pasta egg-free, boiled, baked
+meta:
+  group: E
+  name_de: Teigwaren eifrei, gekocht, gebacken
+canonical_ingredient_id: pasta
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted
+review:
+  ingredient: pasta
+  verdict: same_food
+  reason: Plain pasta boiled then baked; fat 0.8 g, nothing added.
+  reader: ai
+  rechecked_by: ai

@@ -1,6 +1,9 @@
 id: dairy_free_ice_cream
-name_en: dairy-free ice-cream
-name_fr: crème glacée végétale
+names:
+  en:
+    name: dairy-free ice-cream
+  fr:
+    name: crème glacée végétale
 food_group: other
 states:
   raw:

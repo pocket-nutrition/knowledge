@@ -1,6 +1,9 @@
 id: whale_oil
-name_en: whale oil
-name_fr: huile de baleine
+names:
+  en:
+    name: whale oil
+  fr:
+    name: huile de baleine
 serving_mode: volume
 food_group: fat
 states:

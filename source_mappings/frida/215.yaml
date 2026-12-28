@@ -1,0 +1,14 @@
+source: frida
+source_id: '215'
+label: Eggs, chicken, egg white, raw
+meta:
+  foodex2: A031T
+  name_original: Æg, høne, æggehvide, rå
+canonical_ingredient_id: egg_white
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg_white
+  verdict: same_food
+  reason: Raw chicken egg white; values match.
+  reader: ai

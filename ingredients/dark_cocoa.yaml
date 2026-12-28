@@ -1,6 +1,9 @@
 id: dark_cocoa
-name_en: dark cocoa
-name_fr: cacao noir
+names:
+  en:
+    name: dark cocoa
+  fr:
+    name: cacao noir
 serving_mode: measure
 food_group: sweetener
 states:

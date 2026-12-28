@@ -1,9 +1,12 @@
 id: bresaola
-name_en: bresaola
-name_fr: bresaola
+names:
+  en:
+    name: bresaola
+    unit_label: slice
+  fr:
+    name: bresaola
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: processed_meat
 states:
   processed:

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '922'
+label: Lamb shank raw
+meta:
+  foodex2: A01RK
+  name_original: Lamm lägg rå
+canonical_ingredient_id: lamb_shank
+confidence: 0.8
+match_method: name_en_exact

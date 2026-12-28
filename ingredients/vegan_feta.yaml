@@ -1,6 +1,9 @@
 id: vegan_feta
-name_en: vegan feta
-name_fr: feta végan
+names:
+  en:
+    name: vegan feta
+  fr:
+    name: feta végan
 serving_mode: weight
 food_group: other
 states:

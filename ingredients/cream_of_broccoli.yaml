@@ -1,6 +1,9 @@
 id: cream_of_broccoli
-name_en: cream of broccoli
-name_fr: crème de brocoli
+names:
+  en:
+    name: cream of broccoli
+  fr:
+    name: crème de brocoli
 serving_mode: volume
 food_group: prepared_dish
 states:

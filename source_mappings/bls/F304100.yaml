@@ -1,0 +1,10 @@
+source: bls
+source_id: F304100
+label: Blueberry raw
+meta:
+  group: F
+  name_de: Heidelbeere roh
+canonical_ingredient_id: blueberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

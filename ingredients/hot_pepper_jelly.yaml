@@ -1,6 +1,9 @@
 id: hot_pepper_jelly
-name_en: hot pepper jelly
-name_fr: gelée de piment
+names:
+  en:
+    name: hot pepper jelly
+  fr:
+    name: gelée de piment
 serving_mode: measure
 food_group: sweetener
 states:

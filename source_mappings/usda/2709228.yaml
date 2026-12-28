@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709228'
-canonical_ingredient_id: carambola
+canonical_ingredient_id: null
 label: Starfruit, raw
 cooking_method: raw
 match_method: ai_review

@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1560'
+label: Liver pork prepared / Lever varkens- bereid
+canonical_ingredient_id: pork_liver
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pork_liver
+  verdict: same_food
+  reason: Prepared pork liver, cooked; no clear added fat.
+  reader: ai

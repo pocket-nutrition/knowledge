@@ -1,6 +1,9 @@
 id: yogurt_drink
-name_en: yogurt drink
-name_fr: boisson au yaourt
+names:
+  en:
+    name: yogurt drink
+  fr:
+    name: boisson au yaourt
 serving_mode: volume
 food_group: dairy
 states:

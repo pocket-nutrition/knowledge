@@ -1,0 +1,9 @@
+source: frida
+source_id: '1726'
+label: Quinoa, black, raw
+meta:
+  foodex2: A000R
+  name_original: Quinoa, sort, rå
+canonical_ingredient_id: quinoa
+confidence: 0.8
+match_method: foodex2

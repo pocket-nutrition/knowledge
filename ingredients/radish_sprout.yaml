@@ -1,17 +1,21 @@
 id: radish_sprout
-name_en: radish sprout
-name_fr: radis germé
+names:
+  en:
+    name: radish sprout
+    aliases:
+    - sprouted radish seeds
+  fr:
+    name: radis germé
+    aliases:
+    - pousses de radis
+    - graines germées de radis
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 25.0
+    density_g_ml: 0.16
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- sprouted radish seeds
-aliases_fr:
-- pousses de radis
-- graines germées de radis
 display_unit: g

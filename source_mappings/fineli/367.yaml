@@ -1,0 +1,9 @@
+source: fineli
+source_id: '367'
+label: CHANTERELLE, RAW
+meta:
+  foodex2: A00TE
+  name_original: KANTARELLI
+canonical_ingredient_id: chanterelle
+confidence: 0.8
+match_method: foodex2

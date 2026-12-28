@@ -1,0 +1,9 @@
+source: crea
+source_id: '007500'
+label: Babaco, fresh
+meta:
+  foodex2: A01LX
+  name_original: Babaco, fresco
+canonical_ingredient_id: babaco
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: vitamin_e
-name_en: vitamin e
-name_fr: vitamine E
+names:
+  en:
+    name: vitamin e
+  fr:
+    name: vitamine E
 serving_mode: measure
 food_group: other
 states:

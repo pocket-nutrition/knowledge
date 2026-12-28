@@ -1,0 +1,9 @@
+source: frida
+source_id: '793'
+label: Fennel seed
+meta:
+  foodex2: A018G
+  name_original: Fennikel, frø
+canonical_ingredient_id: fennel_seed
+confidence: 0.8
+match_method: foodex2

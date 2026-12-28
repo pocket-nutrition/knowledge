@@ -1,6 +1,9 @@
 id: amul_butter
-name_en: amul butter
-name_fr: beurre amul
+names:
+  en:
+    name: amul butter
+  fr:
+    name: beurre amul
 serving_mode: weight
 food_group: dairy
 states:

@@ -1,6 +1,9 @@
 id: canned_pineapple
-name_en: canned pineapple
-name_fr: ananas en conserve
+names:
+  en:
+    name: canned pineapple
+  fr:
+    name: ananas en conserve
 serving_mode: weight
 food_group: fruit
 states:

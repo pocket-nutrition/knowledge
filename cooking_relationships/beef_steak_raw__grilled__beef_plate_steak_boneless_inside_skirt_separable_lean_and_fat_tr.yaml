@@ -4,13 +4,18 @@ notes: USDA Cooking Yields for Meat and Poultry, Release 2 (2014) — Beef, plat
   boneless, inside skirt, separable lean and fat, trimmed to 0" fat, all grades /
   Grilled
 nutrient_retention:
-  iron_mg: 0.93
+  calcium_mg: 0.94
+  iron_mg: 0.92
+  magnesium_mg: 0.94
   niacin_mg: 0.8
-  phosphorus_mg: 0.85
-  potassium_mg: 0.8
-  vitamin_b12_ug: 0.84
-  vitamin_b6_mg: 0.73
-  zinc_mg: 0.93
+  phosphorus_mg: 0.86
+  potassium_mg: 0.82
+  sodium_mg: 0.94
+  vitamin_b12_ug: 0.83
+  vitamin_b6_mg: 0.68
+  vitamin_c_mg: 0.9
+  vitamin_d_ug: 0.86
+  zinc_mg: 0.97
 raw_id: beef_steak_raw
 source: usda_yield_mp_r2
 yield_factor: 0.729

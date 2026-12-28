@@ -1,0 +1,12 @@
+source: nevo
+source_id: '8'
+label: Endive boiled / Andijvie gekookt
+canonical_ingredient_id: endive
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: endive
+  verdict: same_food
+  reason: Boiled endive; values fit the cooked state.
+  reader: ai

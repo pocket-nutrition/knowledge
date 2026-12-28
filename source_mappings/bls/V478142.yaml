@@ -1,0 +1,10 @@
+source: bls
+source_id: V478142
+label: Goose giblets, braised without fat
+meta:
+  group: V
+  name_de: Gans Innereien, geschmort ohne Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

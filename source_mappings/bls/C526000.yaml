@@ -1,0 +1,10 @@
+source: bls
+source_id: C526000
+label: Polenta (Maize semolina prepared with water, fat and salt) boiled
+meta:
+  group: C
+  name_de: Polenta (Maisgrieß mit Wasser, Fett und Salz) gekocht
+canonical_ingredient_id: cornmeal
+confidence: 0.95
+match_method: manual
+cooking_method: boiled

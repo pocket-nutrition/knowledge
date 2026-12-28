@@ -1,6 +1,9 @@
 id: mirin
-name_en: mirin
-name_fr: mirin
+names:
+  en:
+    name: mirin
+  fr:
+    name: mirin
 serving_mode: measure
 food_group: alcohol
 states:

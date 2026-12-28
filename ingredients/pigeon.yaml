@@ -1,8 +1,16 @@
 id: pigeon
-name_en: pigeon
-name_fr: pigeon
+names:
+  en:
+    name: pigeon
+    aliases:
+    - squab
+  fr:
+    name: pigeon
+    aliases:
+    - pigeonneau
 serving_mode: weight
 food_group: meat
+foodex2: A01TA
 states:
   cooked:
     portion_g: 150.0
@@ -10,6 +18,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted
-aliases_en:
-- squab
 display_unit: g

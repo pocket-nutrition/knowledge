@@ -1,8 +1,12 @@
 id: ghee
-name_en: ghee
-name_fr: ghi
+names:
+  en:
+    name: ghee
+  fr:
+    name: ghi
 serving_mode: measure
 food_group: dairy
+foodex2: A038Y
 states:
   raw:
     portion_g: 14.0

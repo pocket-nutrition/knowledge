@@ -1,0 +1,9 @@
+source: nevo
+source_id: '5584'
+label: Flour rice wholemeal
+meta:
+  foodex2: A003F
+  name_original: Meel rijst- volkoren
+canonical_ingredient_id: rice_flour
+confidence: 0.8
+match_method: foodex2

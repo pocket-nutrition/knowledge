@@ -1,8 +1,15 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: sweet_potato
+confidence: 0.9
 label: Sweet potato, flesh only, boiled in unsalted water
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   group: DG
 source: mccance
 source_id: 13-646
+cooking_method: boiled
+review:
+  ingredient: sweet_potato
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

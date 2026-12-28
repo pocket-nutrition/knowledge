@@ -1,12 +1,18 @@
 id: quinoa
-name_en: quinoa
-name_fr: quinoa
+names:
+  en:
+    name: quinoa
+  fr:
+    name: quinoa
 serving_mode: weight
 food_group: cereal
+foodex2: A000R
 states:
   raw:
     portion_g: 70.0
-    density_g_ml: 0.85
+    density_g_ml: 0.72
+  cooked:
+    density_g_ml: 0.72
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

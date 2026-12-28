@@ -1,6 +1,9 @@
 id: canned_baby_corn
-name_en: canned baby corn
-name_fr: maïs miniature en conserve
+names:
+  en:
+    name: canned baby corn
+  fr:
+    name: maïs miniature en conserve
 food_group: vegetable
 states:
   raw:

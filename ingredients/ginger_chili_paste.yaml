@@ -1,6 +1,9 @@
 id: ginger_chili_paste
-name_en: ginger chili paste
-name_fr: pâte de gingembre et piment
+names:
+  en:
+    name: ginger chili paste
+  fr:
+    name: pâte de gingembre et piment
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: G570282
+label: Sweetcorn deep-frozen, fried without fat (pan)
+meta:
+  group: G
+  name_de: Zuckermais tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: sweet_corn
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

@@ -1,4 +1,4 @@
-canonical_ingredient_id: cherry
+canonical_ingredient_id: null
 confidence: 0.9
 label: Cherries, raw
 match_method: auto_ai

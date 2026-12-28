@@ -1,0 +1,19 @@
+confidence: 0.72
+cooking_method: boiled
+notes: 'Inherited from egg (fsanz_npc): variant_of in ingredients/guinea_fowl_egg.yaml'
+nutrient_retention:
+  calcium_mg: 0.97
+  iron_mg: 0.97
+  magnesium_mg: 0.97
+  niacin_mg: 0.79
+  phosphorus_mg: 0.97
+  potassium_mg: 0.97
+  sodium_mg: 0.97
+  vitamin_b12_ug: 0.81
+  vitamin_b6_mg: 0.76
+  vitamin_c_mg: 0.9
+  vitamin_d_ug: 0.97
+  zinc_mg: 0.97
+raw_id: guinea_fowl_egg
+source: variant
+yield_factor: 0.88

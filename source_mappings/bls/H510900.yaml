@@ -1,0 +1,10 @@
+source: bls
+source_id: H510900
+label: Olives green, filled with sweet pepper paste, pickled, drained
+meta:
+  group: H
+  name_de: Oliven grün, gefüllt mit Paprikapaste, gesäuert, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

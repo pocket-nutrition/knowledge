@@ -1,8 +1,12 @@
 id: peanut_brittle
-name_en: peanut brittle
-name_fr: croquant de cacahouète
+names:
+  en:
+    name: peanut brittle
+  fr:
+    name: croquant de cacahouète
 serving_mode: weight
 food_group: sweetener
+foodex2: A035Y
 states:
   raw:
     portion_g: 28.0

@@ -7,3 +7,4 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+ignored: "Ciqual gives fried sole a weight gain (21 % against its own raw rows: 83 g of water for 80 g raw); fish loses weight when fried"

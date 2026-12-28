@@ -1,16 +1,22 @@
 id: wild_rice
-name_en: wild rice
-name_fr: riz sauvage
+names:
+  en:
+    name: wild rice
+    aliases:
+    - Canada rice
+    - Indian rice
+  fr:
+    name: riz sauvage
 serving_mode: weight
 food_group: cereal
+foodex2: A001J
 states:
   raw:
     portion_g: 75.0
-    density_g_ml: 0.8
+    density_g_ml: 0.68
+  cooked:
+    density_g_ml: 0.69
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- Canada rice
-- Indian rice
 display_unit: g

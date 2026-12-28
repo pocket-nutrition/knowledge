@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709878'
-canonical_ingredient_id: bitter_melon
+canonical_ingredient_id: null
 label: Bitter melon, cooked
 cooking_method: cooked
 match_method: auto_before_comma

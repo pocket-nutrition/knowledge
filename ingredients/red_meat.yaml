@@ -1,8 +1,12 @@
 id: red_meat
-name_en: red meat
-name_fr: viande rouge
+names:
+  en:
+    name: red meat
+  fr:
+    name: viande rouge
 serving_mode: weight
 food_group: meat
+foodex2: A0EYH
 states:
   raw:
     portion_g: 150.0

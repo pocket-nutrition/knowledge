@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2632'
+label: Shrimps, raw
+meta:
+  foodex2: A02GB
+  name_original: Reker, rå
+canonical_ingredient_id: shrimp
+confidence: 0.8
+match_method: foodex2

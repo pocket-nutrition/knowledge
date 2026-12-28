@@ -1,0 +1,12 @@
+source: isgem
+source_id: '811'
+label: Broccoli, raw / SPERGILKÁL, hrátt
+canonical_ingredient_id: broccoli
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Icelandic broccoli, raw; values plausible.
+  reader: ai

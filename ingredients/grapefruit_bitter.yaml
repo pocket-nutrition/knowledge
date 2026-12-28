@@ -1,6 +1,9 @@
 id: grapefruit_bitter
-name_en: Grapefruit bitter
-name_fr: bitter au pamplemousse
+names:
+  en:
+    name: Grapefruit bitter
+  fr:
+    name: bitter au pamplemousse
 serving_mode: measure
 food_group: alcohol
 states:

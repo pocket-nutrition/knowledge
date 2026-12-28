@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '935'
+label: Apricots, canned, in syrup
+meta:
+  foodex2: A01NS
+  name_original: Aprikos, hermetisk, med sukkerlake
+canonical_ingredient_id: canned_apricot
+confidence: 0.8
+match_method: manual

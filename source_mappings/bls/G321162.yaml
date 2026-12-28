@@ -1,0 +1,10 @@
+source: bls
+source_id: G321162
+label: Chinese white cabbage baked
+meta:
+  group: G
+  name_de: Chinakohl gebacken
+canonical_ingredient_id: napa_cabbage
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted

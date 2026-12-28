@@ -1,0 +1,9 @@
+source: bls
+source_id: P288600
+label: Red wine punch
+meta:
+  group: P
+  name_de: Rotweinpunsch
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

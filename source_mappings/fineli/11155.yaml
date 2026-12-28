@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11155'
+label: COTTAGE CHEESE, 2-5% FAT, LOW-LACTOSE
+meta:
+  foodex2: A02QG
+  name_original: RAEJUUSTO, RASVAA 2-5 %, VL
+canonical_ingredient_id: cottage_cheese
+confidence: 0.8
+match_method: foodex2

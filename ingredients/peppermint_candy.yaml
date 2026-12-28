@@ -1,9 +1,12 @@
 id: peppermint_candy
-name_en: peppermint candy
-name_fr: bonbon à la menthe poivrée
+names:
+  en:
+    name: peppermint candy
+    unit_label: candy
+  fr:
+    name: bonbon à la menthe poivrée
+    unit_label: bonbon
 serving_mode: item
-unit_label_en: candy
-unit_label_fr: bonbon
 food_group: sweetener
 states:
   raw:

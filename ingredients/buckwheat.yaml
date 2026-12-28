@@ -1,8 +1,12 @@
 id: buckwheat
-name_en: buckwheat
-name_fr: sarrasin
+names:
+  en:
+    name: buckwheat
+  fr:
+    name: sarrasin
 serving_mode: weight
 food_group: cereal
+foodex2: A000N
 states:
   raw:
     portion_g: 70.0

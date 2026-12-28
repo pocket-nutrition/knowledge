@@ -1,0 +1,9 @@
+source: bls
+source_id: M516700
+label: Danish Blue cheese min. 50 % fat in dry matter
+meta:
+  group: M
+  name_de: Danablu mind. 50 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

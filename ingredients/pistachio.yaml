@@ -1,12 +1,20 @@
 id: pistachio
-name_en: pistachio
-name_fr: pistache
+names:
+  en:
+    name: pistachio
+    aliases:
+    - pistachio nut
+  fr:
+    name: pistache
 serving_mode: weight
 food_group: nut_seed
+foodex2: A014Q
 states:
   raw:
     portion_g: 30.0
     density_g_ml: 0.55
+  cooked:
+    density_g_ml: 0.25
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

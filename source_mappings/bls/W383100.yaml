@@ -1,0 +1,10 @@
+source: bls
+source_id: W383100
+label: Blood sausage with oat groats
+meta:
+  group: W
+  name_de: Grützblutwurst
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

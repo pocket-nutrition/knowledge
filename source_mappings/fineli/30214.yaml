@@ -1,0 +1,9 @@
+source: fineli
+source_id: '30214'
+label: WATER CHESTNUT
+meta:
+  foodex2: A16FL
+  name_original: VESIKASTANJA
+canonical_ingredient_id: water_chestnut
+confidence: 0.8
+match_method: foodex2

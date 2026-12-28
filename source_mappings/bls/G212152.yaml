@@ -1,0 +1,10 @@
+source: bls
+source_id: G212152
+label: Chinese spinach stewed
+meta:
+  group: G
+  name_de: Gemüseamaranth gedünstet
+canonical_ingredient_id: amaranth_leaves
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed

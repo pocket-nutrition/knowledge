@@ -1,0 +1,10 @@
+source: bls
+source_id: T506100
+label: European catfish raw
+meta:
+  group: T
+  name_de: Wels roh
+canonical_ingredient_id: catfish
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

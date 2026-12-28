@@ -1,0 +1,10 @@
+source: bls
+source_id: C114000
+label: Wheat germ
+meta:
+  group: C
+  name_de: Weizen Keim
+canonical_ingredient_id: wheat_germ
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

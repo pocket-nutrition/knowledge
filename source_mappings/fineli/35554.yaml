@@ -1,0 +1,9 @@
+source: fineli
+source_id: '35554'
+label: CORN TORTILLA
+meta:
+  foodex2: A006V
+  name_original: TORTILLA, MAISSITORTILLA, GLUTEENITON
+canonical_ingredient_id: corn_tortilla
+confidence: 0.8
+match_method: name_en_exact

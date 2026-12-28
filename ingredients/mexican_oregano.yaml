@@ -1,6 +1,9 @@
 id: mexican_oregano
-name_en: mexican oregano
-name_fr: origan mexicain
+names:
+  en:
+    name: mexican oregano
+  fr:
+    name: origan mexicain
 serving_mode: measure
 food_group: spice_herb
 states:

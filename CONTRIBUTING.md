@@ -14,9 +14,13 @@ recipes/                         multi-ingredient dishes composed of existing in
 source_mappings/
   ciqual/                        Ciqual (ANSES, France) alim_code -> canonical ingredient_id
   mccance/                       McCance & Widdowson (UK) food_code -> canonical ingredient_id
-  usda/                          USDA FNDDS fdc_id -> canonical ingredient_id
+  usda/                          USDA FNDDS rows, never linked: computed recipes, not measured foods
   usda_foundation/                USDA Foundation Foods fdc_id -> canonical ingredient_id
   usda_sr/                        USDA SR Legacy fdc_id -> canonical ingredient_id
+  bls/                            BLS (Germany) code -> canonical ingredient_id
+  nevo/ matvaretabellen/ livsmedelsverket/ frida/ fineli/ isgem/ crea/
+                                  national tables from the EFSA database -> canonical ingredient_id
+review/                          verdicts still missing on links, and open decisions
 schemas/                         JSON Schema definitions for every YAML type above
 scripts/                         validation and gap-analysis tools
 ```
@@ -30,61 +34,17 @@ Each contribution is a single new (or edited) YAML file. Do not batch unrelated 
 mappings into one file — one canonical entity per file, one file per PR is the norm for small
 contributions.
 
-### Add a new ingredient
+### Add an ingredient, a link or a cooking relationship
 
-Create `ingredients/{id}.yaml` where `id` matches `^[a-z0-9_]{1,128}$`:
+The README shows one complete file of each kind, all about the chicken breast:
 
-```yaml
-id: sweet_potato
-name_en: sweet potato
-name_fr: patate douce
-food_group: vegetable   # meat | fish | shellfish | vegetable | cereal | dairy | beverage | egg
-                        # fat | fruit | legume | nut_seed | spice_herb | sweetener | baked_good
-                        # sauce | processed_meat | prepared_dish | seaweed | alcohol | other
-states:
-  raw:
-    portion_g: 180
-  cooked:
-    portion_g: 150
-can_eat_raw: false
-can_eat_cooked: true
-typical_state: boiled
-```
+- [an ingredient](README.md#add-a-new-ingredient), with its names per language, aliases and states;
+- [a link to a row of a food table](README.md#link-an-external-source-entry), with its `review`;
+- [a cooking relationship](README.md#add-a-cooking-relationship), with its measured weight change.
 
-`states` is required and keyed by preparation state (`raw`, `cooked`, `processed`); each entry
-may carry `portion_g` and/or `density_g_ml`. See `schemas/ingredient.schema.json` for every
-optional field (`aliases_en`/`aliases_fr`, `serving_mode`, `absorption_factors`, etc.).
-
-### Link an external source entry
-
-Create `source_mappings/{source}/{source_id}.yaml`, where `source` is one of `ciqual`,
-`mccance`, `usda`, `usda_foundation`, `usda_sr`, `reference`:
-
-```yaml
-source: ciqual
-source_id: '20001'
-canonical_ingredient_id: sweet_potato
-label: Patate douce, crue
-match_method: manual
-confidence: 1.0
-```
-
-If the source row describes a cooked item (label contains "cuit", "cooked", "boiled", etc.),
-set `cooking_method` explicitly (`boiled`, `steamed`, `grilled`, `roasted`, `fried`, `cooked`,
-or `dry` for dehydrated foods) — `scripts/validate.py --warn-cooked` flags mismatches.
-
-### Add a cooking relationship
-
-Create `cooking_relationships/{raw_id}__{cooking_method}.yaml`:
-
-```yaml
-raw_id: sweet_potato
-cooking_method: boiled   # boiled | steamed | grilled | roasted | fried | cooked
-yield_factor: 0.97       # cooked weight / raw weight (0.1-5.0; >1 for water-absorbing foods)
-confidence: 0.85
-source: manual           # ciqual_pair | mccance_pair | usda_pair | usda_sr_pair
-                         # usda_foundation_pair | usda_yield | usda_yield_mp_r2 | manual
-```
+`raw` is the default `cooking_method` of a link. When the row describes a cooked food (its label contains "cuit",
+"cooked", "boiled"…), set it: `boiled`, `steamed`, `grilled`, `roasted`, `fried`, `cooked`, or `dry` for a dried food.
+`python scripts/validate.py --warn-cooked` lists the ones that look wrong.
 
 ### Add a recipe
 
@@ -93,8 +53,11 @@ exist as `ingredients/{ingredient_id}.yaml` — `scripts/validate.py` checks thi
 
 ```yaml
 id: sweet_potato_mash
-name_en: sweet potato mash
-name_fr: purée de patate douce
+names:
+  en:
+    name: sweet potato mash
+  fr:
+    name: purée de patate douce
 components:
 - ingredient_id: sweet_potato
   weight_g: 200
@@ -116,7 +79,7 @@ Then run the schema validator (offline, reads local YAML only):
 
 ```bash
 python scripts/validate.py
-# OK — 24123 files validated successfully.
+# OK — 31924 files validated successfully.
 ```
 
 `scripts/validate.py` fails the build (non-zero exit code) if any YAML file does not match its

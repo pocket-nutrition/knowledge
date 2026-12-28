@@ -1,0 +1,10 @@
+source: bls
+source_id: V438132
+label: Boiling fowl giblets, boiled
+meta:
+  group: V
+  name_de: Suppenhuhn Innereien, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

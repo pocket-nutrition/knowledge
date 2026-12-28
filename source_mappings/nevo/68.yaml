@@ -1,0 +1,12 @@
+source: nevo
+source_id: '68'
+label: Chicory boiled / Witlof gekookt
+canonical_ingredient_id: belgian_endive
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: belgian_endive
+  verdict: same_food
+  reason: Boiled chicory; values fit.
+  reader: ai

@@ -1,0 +1,9 @@
+source: bls
+source_id: N265000
+label: Fruit juice beverage ACE fortified
+meta:
+  group: N
+  name_de: ACE-Frucht-Vitamingetränk angereichert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,10 +1,14 @@
 id: flour_tortilla
-name_en: flour tortilla
-name_fr: tortilla de farine
+names:
+  en:
+    name: flour tortilla
+    unit_label: tortilla
+  fr:
+    name: tortilla de farine
+    unit_label: tortilla
 serving_mode: item
-unit_label_en: tortilla
-unit_label_fr: tortilla
 food_group: baked_good
+foodex2: A006V
 states:
   raw:
     portion_g: 100.0

@@ -1,6 +1,9 @@
 id: cannabis_milk
-name_en: cannabis milk
-name_fr: lait au cannabis
+names:
+  en:
+    name: cannabis milk
+  fr:
+    name: lait au cannabis
 serving_mode: volume
 food_group: other
 states:

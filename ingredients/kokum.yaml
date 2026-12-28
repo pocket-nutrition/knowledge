@@ -1,6 +1,9 @@
 id: kokum
-name_en: kokum
-name_fr: kokum
+names:
+  en:
+    name: kokum
+  fr:
+    name: kokum
 serving_mode: weight
 food_group: fruit
 states:

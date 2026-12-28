@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1136'
+label: Oil, peanut
+meta:
+  foodex2: A037A
+  name_original: Peanøttolje
+canonical_ingredient_id: peanut_oil
+confidence: 0.8
+match_method: foodex2

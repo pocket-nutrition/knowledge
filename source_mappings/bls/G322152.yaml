@@ -1,0 +1,15 @@
+source: bls
+source_id: G322152
+label: Curly kale stewed
+meta:
+  group: G
+  name_de: Grünkohl gedünstet
+canonical_ingredient_id: kale
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed
+review:
+  ingredient: kale
+  verdict: variety
+  reason: Curly kale stewed, counted steamed; state fits.
+  reader: ai

@@ -1,15 +1,23 @@
 id: lettuce
-name_en: lettuce
-name_fr: laitue
+names:
+  en:
+    name: lettuce
+    aliases:
+    - salad
+  fr:
+    name: laitue
+    aliases:
+    - salade
 food_group: vegetable
+foodex2: A0DLB
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.013
+    density_g_ml: 0.11
+  cooked:
+    density_g_ml: 0.36
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- salad
-aliases_fr:
-- salade
+serving_unit_types:
+- leaf_handful

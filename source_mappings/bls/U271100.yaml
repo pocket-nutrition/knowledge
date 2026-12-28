@@ -1,0 +1,10 @@
+source: bls
+source_id: U271100
+label: Beef shin/foreshank, raw
+meta:
+  group: U
+  name_de: Rind Vorderhesse, roh
+canonical_ingredient_id: beef_shank
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

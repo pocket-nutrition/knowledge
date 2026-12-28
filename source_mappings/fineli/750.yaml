@@ -1,0 +1,9 @@
+source: fineli
+source_id: '750'
+label: CHICKEN
+meta:
+  foodex2: A01SP
+  name_original: KANA
+canonical_ingredient_id: chicken
+confidence: 0.8
+match_method: name_en_exact

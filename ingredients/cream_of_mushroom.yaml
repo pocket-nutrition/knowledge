@@ -1,6 +1,9 @@
 id: cream_of_mushroom
-name_en: cream of mushroom
-name_fr: velouté de champignons
+names:
+  en:
+    name: cream of mushroom
+  fr:
+    name: velouté de champignons
 serving_mode: volume
 food_group: prepared_dish
 states:

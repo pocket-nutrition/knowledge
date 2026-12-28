@@ -1,6 +1,9 @@
 id: cracked_pepper
-name_en: cracked pepper
-name_fr: poivre concassé
+names:
+  en:
+    name: cracked pepper
+  fr:
+    name: poivre concassé
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,12 +1,17 @@
 id: dried_apple
-name_en: dried apple
-name_fr: pomme séchée
-name_en_plural: dried apples
-name_fr_plural: pommes séchées
+names:
+  en:
+    name: dried apple
+    plural: dried apples
+  fr:
+    name: pomme séchée
+    plural: pommes séchées
 food_group: fruit
+foodex2: A01MC
 states:
   raw:
     portion_g: 30.0
+    density_g_ml: 0.38
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

@@ -1,6 +1,13 @@
 id: bow_tie_pasta
-name_en: bow-tie pasta
-name_fr: farfalle
+names:
+  en:
+    name: bow-tie pasta
+    aliases:
+    - farfalle
+  fr:
+    name: farfalle
+    aliases:
+    - pâtes papillon
 serving_mode: weight
 food_group: cereal
 states:
@@ -9,8 +16,5 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- farfalle
-aliases_fr:
-- pâtes papillon
 display_unit: g
+extends: pasta

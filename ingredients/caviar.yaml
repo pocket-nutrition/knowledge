@@ -1,8 +1,12 @@
 id: caviar
-name_en: caviar
-name_fr: caviar
+names:
+  en:
+    name: caviar
+  fr:
+    name: caviar
 serving_mode: measure
 food_group: fish
+foodex2: A02FA
 states:
   cooked:
     portion_g: 28.0

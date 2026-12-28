@@ -1,13 +1,17 @@
 id: surimi
-name_en: surimi
-name_fr: surimi
+names:
+  en:
+    name: surimi
+  fr:
+    name: surimi
 serving_mode: weight
 food_group: fish
+foodex2: A02KE
 states:
   cooked:
     portion_g: 60.0
     density_g_ml: 1.059
 can_eat_raw: true
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

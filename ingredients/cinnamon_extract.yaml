@@ -1,6 +1,9 @@
 id: cinnamon_extract
-name_en: cinnamon extract
-name_fr: extrait de cannelle
+names:
+  en:
+    name: cinnamon extract
+  fr:
+    name: extrait de cannelle
 serving_mode: measure
 food_group: spice_herb
 states:

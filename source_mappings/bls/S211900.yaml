@@ -1,0 +1,10 @@
+source: bls
+source_id: S211900
+label: Ice cream mixed (fruit, nut) in waffle cone
+meta:
+  group: S
+  name_de: Speiseeis (Frucht, Nuss) gemischt, in Waffeltüte
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

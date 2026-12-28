@@ -1,6 +1,9 @@
 id: creamy_dressing
-name_en: creamy dressing
-name_fr: vinaigrette crémeuse
+names:
+  en:
+    name: creamy dressing
+  fr:
+    name: vinaigrette crémeuse
 serving_mode: measure
 food_group: sauce
 states:

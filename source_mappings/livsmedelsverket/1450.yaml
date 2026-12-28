@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1450'
+label: Pork kidney raw
+meta:
+  foodex2: A01YM
+  name_original: Gris njure rå
+canonical_ingredient_id: pork_kidney
+confidence: 0.8
+match_method: name_en_exact

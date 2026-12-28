@@ -1,6 +1,9 @@
 id: raspberry_liqueur
-name_en: raspberry liqueur
-name_fr: liqueur de framboises
+names:
+  en:
+    name: raspberry liqueur
+  fr:
+    name: liqueur de framboises
 serving_mode: volume
 food_group: alcohol
 states:

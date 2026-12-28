@@ -1,6 +1,9 @@
 id: beluga_whale_liver
-name_en: beluga whale liver
-name_fr: foie de béluga
+names:
+  en:
+    name: beluga whale liver
+  fr:
+    name: foie de béluga
 serving_mode: weight
 food_group: meat
 states:

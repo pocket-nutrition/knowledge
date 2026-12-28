@@ -1,0 +1,9 @@
+source: frida
+source_id: '860'
+label: Squab (pigeon), flesh, raw
+meta:
+  foodex2: A01TA
+  name_original: Due, vildt, kød, rå
+canonical_ingredient_id: pigeon
+confidence: 0.8
+match_method: foodex2

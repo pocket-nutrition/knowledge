@@ -1,10 +1,14 @@
 id: dried_blueberry
-name_en: dried blueberry
-name_fr: myrtille séchée
+names:
+  en:
+    name: dried blueberry
+  fr:
+    name: myrtille séchée
 food_group: fruit
 states:
   raw:
     portion_g: 30.0
+    density_g_ml: 0.68
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

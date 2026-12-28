@@ -1,6 +1,5 @@
-canonical_ingredient_id: potato
+canonical_ingredient_id: frozen_french_fries
 confidence: 0.9
-cooking_method: roasted
 label: Frites de pommes de terre, surgelées, préfrites, pour cuisson au four
 match_method: auto_ai
 meta:

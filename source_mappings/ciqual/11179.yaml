@@ -1,8 +1,13 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: pesto
+confidence: 0.9
 label: Sauce pesto, préemballée
-match_method: auto_name
+match_method: ai_review
 meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11179'
+review:
+  ingredient: pesto
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

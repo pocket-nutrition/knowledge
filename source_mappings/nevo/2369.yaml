@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2369'
+label: Breadsticks
+meta:
+  foodex2: A005Y
+  name_original: Soepstengel
+canonical_ingredient_id: breadstick
+confidence: 0.8
+match_method: name_en_exact

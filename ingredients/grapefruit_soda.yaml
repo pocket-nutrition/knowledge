@@ -1,6 +1,9 @@
 id: grapefruit_soda
-name_en: Grapefruit soda
-name_fr: soda au pamplemousse
+names:
+  en:
+    name: Grapefruit soda
+  fr:
+    name: soda au pamplemousse
 serving_mode: volume
 food_group: beverage
 states:

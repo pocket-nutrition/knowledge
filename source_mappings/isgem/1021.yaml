@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1021'
+label: Pork tenderloin, raw
+meta:
+  foodex2: A01RG
+  name_original: SVÍNALUNDIR, hráar
+canonical_ingredient_id: pork_tenderloin
+confidence: 0.8
+match_method: name_en_exact

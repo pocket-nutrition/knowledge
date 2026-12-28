@@ -1,6 +1,9 @@
 id: freekeh
-name_en: freekeh
-name_fr: freekeh
+names:
+  en:
+    name: freekeh
+  fr:
+    name: freekeh
 serving_mode: weight
 food_group: cereal
 states:

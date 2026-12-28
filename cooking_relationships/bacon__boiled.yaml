@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor -20 % for "Bacon, mild cure" (Boiled)
+raw_id: bacon
+source: fsanz_npc
+yield_factor: 0.8

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708462'
-canonical_ingredient_id: oat
+canonical_ingredient_id: null
 label: Cereal, oat bunches
 cooking_method: dry
 match_method: auto_ai

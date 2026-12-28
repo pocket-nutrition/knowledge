@@ -1,0 +1,12 @@
+source: crea
+source_id: '000110'
+label: Rice, whole, raw / Riso, integrale
+canonical_ingredient_id: brown_rice
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brown_rice
+  verdict: same_food
+  reason: Raw whole rice; values fit brown rice raw.
+  reader: ai

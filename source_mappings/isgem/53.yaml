@@ -1,0 +1,9 @@
+source: isgem
+source_id: '53'
+label: Bagels
+meta:
+  foodex2: A004Y
+  name_original: BEYGLUR
+canonical_ingredient_id: bagel
+confidence: 0.8
+match_method: name_en_exact

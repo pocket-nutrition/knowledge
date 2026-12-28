@@ -1,0 +1,9 @@
+source: bls
+source_id: N002000
+label: Nearwater/Aqua Plus beverage, flavoured, sweetened
+meta:
+  group: N
+  name_de: Nearwater/Aqua Plus Getränk, aromatisiert, gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

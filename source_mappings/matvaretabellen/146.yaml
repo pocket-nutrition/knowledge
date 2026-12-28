@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '146'
+label: Chicken, fillet, without skin, raw / Kylling, filet, uten skinn, rå
+canonical_ingredient_id: chicken_breast
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Skinless fillet, raw; values fit raw breast.
+  reader: ai

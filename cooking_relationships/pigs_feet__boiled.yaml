@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: boiled
+notes: Livsmedelsverket weight yield factor, recipe "Pork trotters boiled w/ salt" (1030)
+raw_id: pigs_feet
+source: livsmedelsverket_yield
+yield_factor: 0.861

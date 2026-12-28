@@ -1,6 +1,9 @@
 id: canned_apple
-name_en: canned apple
-name_fr: pomme en conserve
+names:
+  en:
+    name: canned apple
+  fr:
+    name: pomme en conserve
 serving_mode: weight
 food_group: fruit
 states:

@@ -1,8 +1,12 @@
 id: turkey_fat
-name_en: turkey fat
-name_fr: graisse de dinde
+names:
+  en:
+    name: turkey fat
+  fr:
+    name: graisse de dinde
 serving_mode: measure
 food_group: fat
+foodex2: A038J
 states:
   processed:
     portion_g: 15.0

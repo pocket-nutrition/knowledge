@@ -1,6 +1,9 @@
 id: unsalted_butter_oil
-name_en: unsalted butter oil
-name_fr: beurre clarifié non salé
+names:
+  en:
+    name: unsalted butter oil
+  fr:
+    name: beurre clarifié non salé
 serving_mode: measure
 food_group: fat
 states:

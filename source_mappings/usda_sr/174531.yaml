@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.65
+canonical_ingredient_id: fish_sauce
+confidence: 0.9
 label: Sauce, fish, ready-to-serve
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Soups, Sauces, and Gravies
 source: usda_sr
 source_id: '174531'
+review:
+  ingredient: fish_sauce
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

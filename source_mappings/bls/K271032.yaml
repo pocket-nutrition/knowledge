@@ -1,0 +1,10 @@
+source: bls
+source_id: K271032
+label: Gnocchi deep-frozen, boiled
+meta:
+  group: K
+  name_de: Gnocchi tiefgefroren, gekocht
+canonical_ingredient_id: gnocchi
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

@@ -1,6 +1,9 @@
 id: blackstrap_molass
-name_en: blackstrap molasses
-name_fr: mélasse blackstrap
+names:
+  en:
+    name: blackstrap molasses
+  fr:
+    name: mélasse blackstrap
 serving_mode: measure
 food_group: sweetener
 states:

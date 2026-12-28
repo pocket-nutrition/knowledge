@@ -1,6 +1,9 @@
 id: garam_masala
-name_en: garam masala
-name_fr: garam masala
+names:
+  en:
+    name: garam masala
+  fr:
+    name: garam masala
 serving_mode: measure
 food_group: spice_herb
 states:

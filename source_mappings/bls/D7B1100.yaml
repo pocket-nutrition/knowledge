@@ -1,0 +1,10 @@
+source: bls
+source_id: D7B1100
+label: Butter biscuits containing cocoa (shortcrust pastry)
+meta:
+  group: D
+  name_de: Buttergebäck kakaohaltig (Mürbeteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

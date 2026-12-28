@@ -1,6 +1,9 @@
 id: almond_milk_yogurt
-name_en: almond-milk yogurt
-name_fr: yaourt au lait d'amande
+names:
+  en:
+    name: almond-milk yogurt
+  fr:
+    name: yaourt au lait d’amande
 serving_mode: weight
 food_group: nut_seed
 states:

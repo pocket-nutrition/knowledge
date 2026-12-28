@@ -1,8 +1,12 @@
 id: wheat_germ_oil
-name_en: wheat germ oil
-name_fr: Huile de germe de blé
+names:
+  en:
+    name: wheat germ oil
+  fr:
+    name: Huile de germe de blé
 serving_mode: volume
 food_group: fat
+foodex2: A037Q
 states:
   raw:
     portion_g: 14.0

@@ -1,0 +1,9 @@
+source: crea
+source_id: '192010'
+label: Tallow
+meta:
+  foodex2: A037X
+  name_original: Sego di bue
+canonical_ingredient_id: tallow
+confidence: 0.8
+match_method: name_en_exact

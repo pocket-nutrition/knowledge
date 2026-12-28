@@ -1,0 +1,9 @@
+source: isgem
+source_id: '214'
+label: Mushroom, raw
+meta:
+  foodex2: A00TQ
+  name_original: SVEPPIR, hráir
+canonical_ingredient_id: mushroom
+confidence: 0.8
+match_method: name_en_exact

@@ -1,9 +1,12 @@
 id: poblano_pepper
-name_en: poblano pepper
-name_fr: piment poblano
+names:
+  en:
+    name: poblano pepper
+    unit_label: pepper
+  fr:
+    name: piment poblano
+    unit_label: piment
 serving_mode: item
-unit_label_en: pepper
-unit_label_fr: piment
 food_group: vegetable
 states:
   raw:

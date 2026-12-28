@@ -1,0 +1,9 @@
+source: bls
+source_id: R146100
+label: Chilli sauce (Sambal Oelek)
+meta:
+  group: R
+  name_de: Sambal Oelek, Würzpaste
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

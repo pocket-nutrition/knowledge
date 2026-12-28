@@ -1,6 +1,9 @@
 id: candied_cherry
-name_en: candied cherry
-name_fr: cerise confite
+names:
+  en:
+    name: candied cherry
+  fr:
+    name: cerise confite
 serving_mode: weight
 food_group: fruit
 states:

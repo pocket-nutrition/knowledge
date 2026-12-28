@@ -1,6 +1,9 @@
 id: dr_pepper
-name_en: dr pepper
-name_fr: dr pepper
+names:
+  en:
+    name: dr pepper
+  fr:
+    name: dr pepper
 serving_mode: volume
 food_group: beverage
 states:

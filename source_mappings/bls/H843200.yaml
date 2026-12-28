@@ -1,0 +1,10 @@
+source: bls
+source_id: H843200
+label: Plant-based dessert/pudding alternative
+meta:
+  group: H
+  name_de: Dessert/Puddingalternative, pflanzlich
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,8 +1,12 @@
 id: lychee_juice
-name_en: lychee juice
-name_fr: jus de litchi
+names:
+  en:
+    name: lychee juice
+  fr:
+    name: jus de litchi
 serving_mode: volume
 food_group: beverage
+foodex2: A0BY4
 states:
   raw:
     portion_g: 200.0

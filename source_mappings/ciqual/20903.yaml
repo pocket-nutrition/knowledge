@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20903'
-canonical_ingredient_id: soy_isolate
+canonical_ingredient_id: soy_protein_isolate
 label: Isolat de soja
 cooking_method: dry
 match_method: auto_ai

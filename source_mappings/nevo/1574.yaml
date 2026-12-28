@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1574'
+label: Veal shank prepared / Kalfsschenkel bereid
+canonical_ingredient_id: veal_shank
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: veal_shank
+  verdict: same_food
+  reason: Prepared (cooked) veal shank; values fit cooked rows.
+  reader: ai

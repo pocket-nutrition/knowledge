@@ -1,6 +1,9 @@
 id: cattail_shoot
-name_en: cattail shoot
-name_fr: pousse de massette
+names:
+  en:
+    name: cattail shoot
+  fr:
+    name: pousse de massette
 serving_mode: weight
 food_group: vegetable
 states:

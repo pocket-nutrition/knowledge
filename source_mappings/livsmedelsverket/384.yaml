@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '384'
+label: Lentil sprouts
+meta:
+  foodex2: A00SP
+  name_original: Linsgroddar
+canonical_ingredient_id: lentil_sprout
+confidence: 0.8
+match_method: name_en_exact

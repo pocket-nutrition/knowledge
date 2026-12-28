@@ -1,0 +1,9 @@
+source: crea
+source_id: '166810'
+label: Whey cheese, ricotta, sheep milk
+meta:
+  foodex2: A02QL
+  name_original: Ricotta di pecora
+canonical_ingredient_id: ricotta
+confidence: 0.8
+match_method: foodex2

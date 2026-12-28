@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705910'
-canonical_ingredient_id: veal_ground
+canonical_ingredient_id: null
 label: Veal, ground
 cooking_method: raw
 match_method: auto_ai

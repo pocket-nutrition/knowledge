@@ -1,6 +1,9 @@
 id: chicken_neck
-name_en: chicken neck
-name_fr: cou de poulet
+names:
+  en:
+    name: chicken neck
+  fr:
+    name: cou de poulet
 serving_mode: weight
 food_group: meat
 states:

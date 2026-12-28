@@ -1,0 +1,9 @@
+source: bls
+source_id: M6A3700
+label: Semi-hard cheese made from goat's milk, min. 50 % fat in dry matter
+meta:
+  group: M
+  name_de: Schnittkäse aus Ziegenmilch, mind. 50 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

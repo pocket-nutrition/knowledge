@@ -1,0 +1,10 @@
+source: bls
+source_id: C335000
+label: Amaranth raw
+meta:
+  group: C
+  name_de: Amaranth roh
+canonical_ingredient_id: amaranth
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

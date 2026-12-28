@@ -1,0 +1,10 @@
+source: bls
+source_id: H480100
+label: Chia seeds
+meta:
+  group: H
+  name_de: Chia-Samen
+canonical_ingredient_id: chia_seeds
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

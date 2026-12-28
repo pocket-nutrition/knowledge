@@ -1,0 +1,9 @@
+source: isgem
+source_id: '429'
+label: Wheat bran
+meta:
+  foodex2: A004P
+  name_original: HVEITIKLÍÐ
+canonical_ingredient_id: wheat_bran
+confidence: 0.8
+match_method: foodex2

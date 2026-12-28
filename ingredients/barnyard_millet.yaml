@@ -1,8 +1,12 @@
 id: barnyard_millet
-name_en: barnyard millet
-name_fr: millet des oiseaux
+names:
+  en:
+    name: barnyard millet
+  fr:
+    name: millet des oiseaux
 serving_mode: weight
 food_group: cereal
+variant_of: millet
 states:
   raw:
     portion_g: 75.0

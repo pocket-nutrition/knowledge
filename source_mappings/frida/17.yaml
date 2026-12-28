@@ -1,0 +1,9 @@
+source: frida
+source_id: '17'
+label: Broccoli, raw
+meta:
+  foodex2: A00FN
+  name_original: Broccoli, rå
+canonical_ingredient_id: broccoli
+confidence: 0.8
+match_method: foodex2

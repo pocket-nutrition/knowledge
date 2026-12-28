@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '260'
+label: Chicken, skin, raw
+meta:
+  foodex2: A01SP
+  name_original: Kyllingskinn, rå
+canonical_ingredient_id: chicken_skin
+confidence: 0.8
+match_method: name_en_exact

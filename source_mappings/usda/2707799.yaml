@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707799'
-canonical_ingredient_id: breadstick
+canonical_ingredient_id: null
 label: Breadsticks, hard, gluten free
 match_method: ai_review
 confidence: 0.9

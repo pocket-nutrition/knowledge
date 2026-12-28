@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1896'
+label: Honey
+meta:
+  foodex2: A033J
+  name_original: Honung
+canonical_ingredient_id: honey
+confidence: 0.8
+match_method: foodex2

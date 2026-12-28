@@ -1,6 +1,9 @@
 id: thai_peanut_sauce
-name_en: thai peanut sauce
-name_fr: sauce satay (cacahuète)
+names:
+  en:
+    name: thai peanut sauce
+  fr:
+    name: sauce satay (cacahuète)
 serving_mode: measure
 food_group: sauce
 states:

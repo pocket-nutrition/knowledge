@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2142'
+label: Wine white sweet
+meta:
+  foodex2: A03MV
+  name_original: Wijn witte zoete
+canonical_ingredient_id: white_wine
+confidence: 0.8
+match_method: foodex2

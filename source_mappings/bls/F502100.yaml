@@ -1,0 +1,10 @@
+source: bls
+source_id: F502100
+label: Avocado raw
+meta:
+  group: F
+  name_de: Avocado roh
+canonical_ingredient_id: avocado
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

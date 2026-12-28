@@ -1,4 +1,4 @@
-canonical_ingredient_id: asparagus
+canonical_ingredient_id: canned_asparagus
 confidence: 0.8
 label: Asperge, appertisée, égouttée
 match_method: auto_before_comma

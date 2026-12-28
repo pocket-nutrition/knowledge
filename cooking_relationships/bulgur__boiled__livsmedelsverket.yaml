@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: boiled
+notes: Livsmedelsverket weight yield factor, recipe "Bulgur boiled w/ salt" (3136)
+raw_id: bulgur
+source: livsmedelsverket_yield
+yield_factor: 2.737

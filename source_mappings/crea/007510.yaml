@@ -1,0 +1,14 @@
+source: crea
+source_id: '007510'
+label: Bananas, fresh
+meta:
+  foodex2: A01LC
+  name_original: Banane, fresche
+canonical_ingredient_id: banana
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: banana
+  verdict: same_food
+  reason: Fresh banana, values fit.
+  reader: ai

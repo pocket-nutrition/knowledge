@@ -1,6 +1,9 @@
 id: margarita_mix
-name_en: margarita mix
-name_fr: préparation pour margarita
+names:
+  en:
+    name: margarita mix
+  fr:
+    name: préparation pour margarita
 serving_mode: volume
 food_group: beverage
 states:
@@ -13,3 +16,4 @@ typical_state: processed
 serving_unit_types:
 - shot
 display_unit: ml
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

@@ -1,6 +1,9 @@
 id: vermouth
-name_en: vermouth
-name_fr: vermouth
+names:
+  en:
+    name: vermouth
+  fr:
+    name: vermouth
 serving_mode: volume
 food_group: alcohol
 states:

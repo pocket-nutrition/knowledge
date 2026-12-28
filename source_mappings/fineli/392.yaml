@@ -1,0 +1,9 @@
+source: fineli
+source_id: '392'
+label: CHIVES
+meta:
+  foodex2: A00XD
+  name_original: RUOHOSIPULI
+canonical_ingredient_id: chive
+confidence: 0.8
+match_method: foodex2

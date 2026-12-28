@@ -1,8 +1,12 @@
 id: canadian_bacon
-name_en: canadian bacon
-name_fr: bacon canadien
+names:
+  en:
+    name: canadian bacon
+  fr:
+    name: bacon canadien
 serving_mode: weight
 food_group: processed_meat
+variant_of: bacon
 states:
   raw:
     portion_g: 126.0

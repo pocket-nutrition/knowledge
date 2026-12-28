@@ -1,8 +1,12 @@
 id: brewer_s_yeast
-name_en: brewer's yeast
-name_fr: levure de bière
+names:
+  en:
+    name: brewer's yeast
+  fr:
+    name: levure de bière
 serving_mode: measure
 food_group: other
+foodex2: A03TB
 states:
   raw:
     portion_g: 10.0

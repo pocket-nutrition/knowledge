@@ -1,0 +1,12 @@
+source: fineli
+source_id: '60157'
+label: CHICKEN BREAST WITHOUT SKIN, FRIED WITHOUT ADDED FAT AND SALT / BROILERI, RINTAFILEE, PAISTETTU ILMAN RASVAA JA SUOLAA, NAHATON
+canonical_ingredient_id: chicken_breast
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Skinless breast fried without fat; values fit.
+  reader: ai

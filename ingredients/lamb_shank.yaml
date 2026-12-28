@@ -1,6 +1,9 @@
 id: lamb_shank
-name_en: lamb shank
-name_fr: jarret d'agneau
+names:
+  en:
+    name: lamb shank
+  fr:
+    name: jarret d’agneau
 serving_mode: weight
 food_group: meat
 states:
@@ -9,5 +12,5 @@ states:
     density_g_ml: 1.05
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

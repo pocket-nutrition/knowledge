@@ -1,6 +1,9 @@
 id: anardana
-name_en: anardana
-name_fr: graines de grenade séchées
+names:
+  en:
+    name: anardana
+  fr:
+    name: graines de grenade séchées
 serving_mode: measure
 food_group: spice_herb
 states:

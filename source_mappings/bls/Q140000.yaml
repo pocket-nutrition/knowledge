@@ -1,0 +1,10 @@
+source: bls
+source_id: Q140000
+label: Hazelnut oil
+meta:
+  group: Q
+  name_de: Haselnussöl
+canonical_ingredient_id: hazelnut_oil
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

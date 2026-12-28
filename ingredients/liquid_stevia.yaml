@@ -1,6 +1,9 @@
 id: liquid_stevia
-name_en: liquid stevia
-name_fr: stévia liquide
+names:
+  en:
+    name: liquid stevia
+  fr:
+    name: stévia liquide
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,6 +1,12 @@
 id: curd
-name_en: curd
-name_fr: caillé
+names:
+  en:
+    name: curd
+  fr:
+    name: caillé
+    aliases:
+    - lait caillé
+    - caillé frais
 serving_mode: weight
 food_group: dairy
 states:
@@ -10,7 +16,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- lait caillé
-- caillé frais
 display_unit: g

@@ -1,0 +1,18 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor +5 % for "Sweet potato" (Boiled)
+nutrient_retention:
+  calcium_mg: 0.93
+  iron_mg: 0.92
+  magnesium_mg: 0.82
+  niacin_mg: 0.75
+  phosphorus_mg: 0.84
+  potassium_mg: 0.75
+  sodium_mg: 0.78
+  vitamin_b12_ug: 0.88
+  vitamin_b6_mg: 0.7
+  vitamin_c_mg: 0.62
+  zinc_mg: 0.9
+raw_id: sweet_potato
+source: fsanz_npc
+yield_factor: 1.05

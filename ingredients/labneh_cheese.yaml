@@ -1,6 +1,11 @@
 id: labneh_cheese
-name_en: labneh cheese
-name_fr: fromage labneh
+names:
+  en:
+    name: labneh cheese
+  fr:
+    name: fromage labneh
+    aliases:
+    - labné
 serving_mode: measure
 food_group: dairy
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- labné
 serving_unit_types:
 - tablespoon
 display_unit: g

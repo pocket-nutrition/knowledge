@@ -1,0 +1,12 @@
+source: nevo
+source_id: '885'
+label: Sweet pepper red boiled / Paprika rode gekookt
+canonical_ingredient_id: red_bell_pepper
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: red_bell_pepper
+  verdict: same_food
+  reason: Boiled red sweet pepper; values fit.
+  reader: ai

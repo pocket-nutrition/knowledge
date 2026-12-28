@@ -1,16 +1,24 @@
 id: apple
-name_en: apple
-name_fr: pomme
-name_en_plural: apples
-name_fr_plural: pommes
+names:
+  de:
+    name: Apfel
+  en:
+    name: apple
+    plural: apples
+    unit_label: apple
+  fr:
+    name: pomme
+    plural: pommes
+    unit_label: pomme
 serving_mode: item
-unit_label_en: apple
-unit_label_fr: pomme
 food_group: fruit
+foodex2: A01DJ
 states:
   raw:
     portion_g: 167.0
-    density_g_ml: 1.051
+    density_g_ml: 0.53
+  cooked:
+    density_g_ml: 0.8
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707178'
-canonical_ingredient_id: quail_egg
+canonical_ingredient_id: null
 label: Quail egg, canned
 cooking_method: cooked
 match_method: auto_before_comma

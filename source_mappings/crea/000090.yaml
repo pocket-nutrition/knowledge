@@ -1,0 +1,12 @@
+source: crea
+source_id: 000090
+label: Pearled barley, grain / Orzo perlato
+canonical_ingredient_id: pearl_barley
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pearl_barley
+  verdict: same_food
+  reason: Uncooked pearl barley grain; values match dry barley.
+  reader: ai

@@ -1,6 +1,9 @@
 id: sweet_pickle_relish
-name_en: sweet pickle relish
-name_fr: relish sucrée
+names:
+  en:
+    name: sweet pickle relish
+  fr:
+    name: relish sucrée
 serving_mode: measure
 food_group: sauce
 states:

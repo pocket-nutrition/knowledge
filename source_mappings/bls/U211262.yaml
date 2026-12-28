@@ -1,0 +1,10 @@
+source: bls
+source_id: U211262
+label: Beef fillet (tenderloin) deep-frozen, fried without fat (oven)
+meta:
+  group: U
+  name_de: Rind Filet/Lende, tiefgefroren, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: beef_fillet
+confidence: 0.92
+match_method: auto_precise
+cooking_method: roasted

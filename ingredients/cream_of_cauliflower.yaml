@@ -1,6 +1,9 @@
 id: cream_of_cauliflower
-name_en: cream of cauliflower
-name_fr: crème de chou-fleur
+names:
+  en:
+    name: cream of cauliflower
+  fr:
+    name: crème de chou-fleur
 serving_mode: volume
 food_group: prepared_dish
 states:

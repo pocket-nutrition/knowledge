@@ -1,0 +1,14 @@
+source: nevo
+source_id: '820'
+label: Cod raw
+meta:
+  foodex2: A02BV
+  name_original: Kabeljauw rauw
+canonical_ingredient_id: cod
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Dutch raw cod (Kabeljauw rauw); values fit.
+  reader: ai

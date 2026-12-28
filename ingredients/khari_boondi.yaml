@@ -1,6 +1,9 @@
 id: khari_boondi
-name_en: khari boondi
-name_fr: khari boondi
+names:
+  en:
+    name: khari boondi
+  fr:
+    name: khari boondi
 serving_mode: weight
 food_group: other
 states:

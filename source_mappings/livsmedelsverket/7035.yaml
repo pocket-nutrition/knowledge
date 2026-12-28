@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '7035'
+label: Oyster mushroom
+meta:
+  foodex2: A0DDN
+  name_original: Ostronskivling
+canonical_ingredient_id: oyster_mushroom
+confidence: 0.8
+match_method: name_en_exact

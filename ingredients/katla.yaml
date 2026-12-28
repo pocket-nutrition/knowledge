@@ -1,6 +1,9 @@
 id: katla
-name_en: katla
-name_fr: katla
+names:
+  en:
+    name: katla
+  fr:
+    name: katla
 food_group: fish
 states:
   raw:

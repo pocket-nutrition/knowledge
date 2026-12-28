@@ -1,6 +1,9 @@
 id: boneless_ham
-name_en: boneless ham
-name_fr: jambon désossé
+names:
+  en:
+    name: boneless ham
+  fr:
+    name: jambon désossé
 food_group: processed_meat
 states:
   raw:
@@ -9,3 +12,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
+extends: ham

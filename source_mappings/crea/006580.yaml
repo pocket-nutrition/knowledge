@@ -1,0 +1,12 @@
+source: crea
+source_id: 006580
+label: Potatoes, new or earlies, raw / Patate novelle, crude
+canonical_ingredient_id: new_potato
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: new_potato
+  verdict: same_food
+  reason: Raw new potatoes; values fit
+  reader: ai

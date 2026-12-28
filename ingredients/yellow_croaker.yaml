@@ -1,6 +1,9 @@
 id: yellow_croaker
-name_en: yellow croaker
-name_fr: tambour jaune
+names:
+  en:
+    name: yellow croaker
+  fr:
+    name: tambour jaune
 serving_mode: weight
 food_group: fish
 states:

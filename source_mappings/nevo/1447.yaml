@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1447'
+label: Lamb shoulder raw / Lamsschouder rauw
+canonical_ingredient_id: lamb_shoulder
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lamb_shoulder
+  verdict: same_food
+  reason: Raw lamb shoulder with fat; values fit.
+  reader: ai

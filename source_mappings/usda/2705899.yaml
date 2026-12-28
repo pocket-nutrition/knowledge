@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705899'
-canonical_ingredient_id: pork
+canonical_ingredient_id: null
 label: Pork, pig's feet, pickled
 cooking_method: cooked
 match_method: auto_before_comma

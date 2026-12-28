@@ -1,6 +1,9 @@
 id: pepsi
-name_en: pepsi
-name_fr: pepsi
+names:
+  en:
+    name: pepsi
+  fr:
+    name: pepsi
 serving_mode: volume
 food_group: beverage
 states:

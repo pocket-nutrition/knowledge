@@ -1,6 +1,9 @@
 id: mixed_seed
-name_en: mixed seed
-name_fr: graines mélangées
+names:
+  en:
+    name: mixed seed
+  fr:
+    name: graines mélangées
 serving_mode: weight
 food_group: nut_seed
 states:

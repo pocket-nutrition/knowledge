@@ -1,6 +1,9 @@
 id: coconut_rum
-name_en: coconut rum
-name_fr: rhum arrangé à la noix de coco
+names:
+  en:
+    name: coconut rum
+  fr:
+    name: rhum arrangé à la noix de coco
 serving_mode: volume
 food_group: alcohol
 states:

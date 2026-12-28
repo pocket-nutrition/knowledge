@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31620'
+label: CHOCOLATE CHIP COOKIE
+meta:
+  foodex2: A009Z
+  name_original: KEKSI, COOKIE, SUKLAINEN KEKSI
+canonical_ingredient_id: chocolate_chip_cookie
+confidence: 0.8
+match_method: foodex2

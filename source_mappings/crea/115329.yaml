@@ -1,0 +1,12 @@
+source: crea
+source_id: '115329'
+label: Liver, bovine, cooked / Fegato di bovini, cotto
+canonical_ingredient_id: beef_liver
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: beef_liver
+  verdict: same_food
+  reason: Cooked bovine liver; values fit.
+  reader: ai

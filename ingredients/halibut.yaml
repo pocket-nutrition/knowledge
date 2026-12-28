@@ -1,8 +1,12 @@
 id: halibut
-name_en: halibut
-name_fr: flétan
+names:
+  en:
+    name: halibut
+  fr:
+    name: flétan
 serving_mode: weight
 food_group: fish
+foodex2: A02AZ
 states:
   cooked:
     portion_g: 130.0

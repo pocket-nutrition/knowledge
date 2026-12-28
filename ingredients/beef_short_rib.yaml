@@ -1,6 +1,9 @@
 id: beef_short_rib
-name_en: beef short rib
-name_fr: plat-de-côtes
+names:
+  en:
+    name: beef short rib
+  fr:
+    name: plat-de-côtes
 serving_mode: weight
 food_group: meat
 states:

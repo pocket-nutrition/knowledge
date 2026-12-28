@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '921'
+label: Lamb chops raw
+meta:
+  foodex2: A01RK
+  name_original: Lamm kotlett rå
+canonical_ingredient_id: lamb_chop
+confidence: 0.8
+match_method: name_en_exact

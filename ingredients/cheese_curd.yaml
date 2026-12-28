@@ -1,6 +1,9 @@
 id: cheese_curd
-name_en: cheese curd
-name_fr: fromage en grains
+names:
+  en:
+    name: cheese curd
+  fr:
+    name: fromage en grains
 serving_mode: weight
 food_group: dairy
 states:

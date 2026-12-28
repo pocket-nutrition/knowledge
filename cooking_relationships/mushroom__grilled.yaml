@@ -1,0 +1,12 @@
+confidence: 0.8
+cooking_method: grilled
+notes: FSANZ NPC 2026 weight change factor -33 % for "Mushrooms, fresh, frozen or
+  canned" (Boiled, Pan-fried, Grilled)
+nutrient_retention:
+  niacin_mg: 0.85
+  potassium_mg: 0.85
+  vitamin_b6_mg: 0.75
+  vitamin_c_mg: 0.65
+raw_id: mushroom
+source: fsanz_npc
+yield_factor: 0.67

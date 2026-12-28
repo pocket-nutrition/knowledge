@@ -1,8 +1,12 @@
 id: skim_milk
-name_en: skim milk
-name_fr: lait écrémé
+names:
+  en:
+    name: skim milk
+  fr:
+    name: lait écrémé
 serving_mode: volume
 food_group: dairy
+foodex2: A02MA
 states:
   raw:
     portion_g: 200.0

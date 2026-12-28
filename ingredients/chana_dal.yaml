@@ -1,11 +1,15 @@
 id: chana_dal
-name_en: chana dal
-name_fr: pois chiche cassé
+names:
+  en:
+    name: chana dal
+  fr:
+    name: pois chiche cassé
 serving_mode: weight
 food_group: legume
+variant_of: chickpea
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 200.0
   raw:
     portion_g: 70.0
 can_eat_raw: false

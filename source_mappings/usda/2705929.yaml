@@ -1,4 +1,4 @@
-canonical_ingredient_id: chicken
+canonical_ingredient_id: null
 confidence: 0.9
 label: Chicken, NS as to part and cooking method, NS as to skin eaten
 match_method: auto_ai

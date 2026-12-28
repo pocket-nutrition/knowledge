@@ -1,0 +1,10 @@
+source: bls
+source_id: B254072
+label: Mixed wheat toast toasted
+meta:
+  group: B
+  name_de: Weizenmischtoastbrot getoastet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

@@ -1,6 +1,9 @@
 id: ham_flavored_concentrate
-name_en: ham-flavored concentrate
-name_fr: concentré arôme jambon
+names:
+  en:
+    name: ham-flavored concentrate
+  fr:
+    name: concentré arôme jambon
 serving_mode: measure
 food_group: sauce
 states:

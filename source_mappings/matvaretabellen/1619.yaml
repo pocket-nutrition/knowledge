@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1619'
+label: Prickly pear, raw
+meta:
+  foodex2: A01KD
+  name_original: Kaktusfiken, rå
+canonical_ingredient_id: prickly_pear
+confidence: 0.8
+match_method: foodex2

@@ -1,9 +1,12 @@
 id: green_ume_plum
-name_en: green ume plum
-name_fr: prune ume verte
+names:
+  en:
+    name: green ume plum
+    unit_label: plum
+  fr:
+    name: prune ume verte
+    unit_label: prune
 serving_mode: item
-unit_label_en: plum
-unit_label_fr: prune
 food_group: fruit
 states:
   raw:

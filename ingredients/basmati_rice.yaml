@@ -1,8 +1,12 @@
 id: basmati_rice
-name_en: basmati rice
-name_fr: riz basmati
+names:
+  en:
+    name: basmati rice
+  fr:
+    name: riz basmati
 serving_mode: weight
 food_group: cereal
+foodex2: A001F
 states:
   raw:
     portion_g: 75.0

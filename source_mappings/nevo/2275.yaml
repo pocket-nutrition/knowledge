@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2275'
+label: Cream cooking
+meta:
+  foodex2: A02ML
+  name_original: Room kook-
+canonical_ingredient_id: light_cream
+confidence: 0.8
+match_method: manual

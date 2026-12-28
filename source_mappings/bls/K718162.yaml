@@ -1,0 +1,10 @@
+source: bls
+source_id: K718162
+label: Porcini mushroom baked
+meta:
+  group: K
+  name_de: Steinpilz gebacken
+canonical_ingredient_id: porcini
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted

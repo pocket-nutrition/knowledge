@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709804'
-canonical_ingredient_id: rutabaga
+canonical_ingredient_id: null
 label: Rutabaga, raw
 cooking_method: raw
 match_method: name_en_before_comma

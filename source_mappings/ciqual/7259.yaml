@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '7259'
-canonical_ingredient_id: bread
+canonical_ingredient_id: burger_bun
 label: Pain pour burger ou hot dog (bun), préemballé
 match_method: ai_review
 confidence: 0.9

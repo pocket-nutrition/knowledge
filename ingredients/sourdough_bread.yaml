@@ -1,9 +1,12 @@
 id: sourdough_bread
-name_en: sourdough bread
-name_fr: pain au levain
+names:
+  en:
+    name: sourdough bread
+    unit_label: slice
+  fr:
+    name: pain au levain
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: baked_good
 states:
   cooked:
@@ -12,5 +15,5 @@ states:
   raw: {}
 can_eat_raw: true
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

@@ -1,0 +1,10 @@
+source: bls
+source_id: G510162
+label: Aubergine baked
+meta:
+  group: G
+  name_de: Aubergine gebacken
+canonical_ingredient_id: eggplant
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

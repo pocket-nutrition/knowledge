@@ -1,8 +1,12 @@
 id: chorizo
-name_en: chorizo
-name_fr: chorizo
+names:
+  en:
+    name: chorizo
+  fr:
+    name: chorizo
 serving_mode: weight
 food_group: processed_meat
+foodex2: A025C
 states:
   raw:
     portion_g: 100.0

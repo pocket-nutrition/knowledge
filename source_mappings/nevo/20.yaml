@@ -1,0 +1,12 @@
+source: nevo
+source_id: '20'
+label: Mushroom boiled / Champignon gekookt
+canonical_ingredient_id: button_mushroom
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Boiled mushroom without fat; values fit.
+  reader: ai

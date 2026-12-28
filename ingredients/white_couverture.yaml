@@ -1,6 +1,9 @@
 id: white_couverture
-name_en: white couverture
-name_fr: chocolat blanc de couverture
+names:
+  en:
+    name: white couverture
+  fr:
+    name: chocolat blanc de couverture
 serving_mode: weight
 food_group: sweetener
 states:

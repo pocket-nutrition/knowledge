@@ -1,6 +1,9 @@
 id: fruit_salt
-name_en: fruit salt
-name_fr: sel de fruits
+names:
+  en:
+    name: fruit salt
+  fr:
+    name: sel de fruits
 serving_mode: measure
 food_group: other
 states:

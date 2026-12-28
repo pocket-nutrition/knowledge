@@ -1,0 +1,9 @@
+source: isgem
+source_id: '480'
+label: Rice, brown, raw
+meta:
+  foodex2: A001E
+  name_original: HRÍSGRJÓN, hýðishrísgrjón, hrá
+canonical_ingredient_id: brown_rice
+confidence: 0.8
+match_method: foodex2

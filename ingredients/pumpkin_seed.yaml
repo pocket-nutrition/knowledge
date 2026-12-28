@@ -1,9 +1,15 @@
 id: pumpkin_seed
-name_en: pumpkin seed
-name_fr: graine de courge
-name_en_plural: Pumpkin seeds
+names:
+  en:
+    name: pumpkin seed
+    plural: Pumpkin seeds
+    aliases:
+    - squash seed
+  fr:
+    name: graine de courge
 serving_mode: weight
 food_group: nut_seed
+foodex2: A015X
 states:
   raw:
     portion_g: 30.0

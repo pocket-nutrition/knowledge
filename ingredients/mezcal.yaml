@@ -1,6 +1,9 @@
 id: mezcal
-name_en: mezcal
-name_fr: mezcal
+names:
+  en:
+    name: mezcal
+  fr:
+    name: mezcal
 serving_mode: volume
 food_group: alcohol
 states:

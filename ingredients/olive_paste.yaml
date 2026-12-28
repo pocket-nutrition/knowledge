@@ -1,6 +1,9 @@
 id: olive_paste
-name_en: olive paste
-name_fr: pâte d'olive
+names:
+  en:
+    name: olive paste
+  fr:
+    name: pâte d’olive
 serving_mode: measure
 food_group: sauce
 states:

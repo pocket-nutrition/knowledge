@@ -1,0 +1,9 @@
+source: isgem
+source_id: '871'
+label: Pistachio nuts
+meta:
+  foodex2: A014Q
+  name_original: HNETUR, pistasíuhnetur
+canonical_ingredient_id: pistachio
+confidence: 0.8
+match_method: name_en_exact

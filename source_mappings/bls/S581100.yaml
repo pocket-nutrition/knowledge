@@ -1,0 +1,11 @@
+source: bls
+source_id: S581100
+label: Milk chocolate bar filled with caramel, roasted peanuts and soft nougat
+meta:
+  group: S
+  name_de: Milchschokoladen-Riegel gefüllt mit Karamell, gerösteten Erdnüssen und
+    Candycreme
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

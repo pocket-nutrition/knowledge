@@ -1,8 +1,15 @@
 id: chickpea_flour
-name_en: chickpea flour
-name_fr: farine de pois chiche
+names:
+  en:
+    name: chickpea flour
+    aliases:
+    - gram flour
+    - besan
+  fr:
+    name: farine de pois chiche
 serving_mode: weight
 food_group: cereal
+foodex2: A01BH
 states:
   cooked: {}
   processed:
@@ -11,9 +18,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- gram flour
-- besan
 serving_unit_types:
 - tablespoon
 - cup

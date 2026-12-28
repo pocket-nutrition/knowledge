@@ -1,6 +1,9 @@
 id: hazelnut_extract
-name_en: hazelnut extract
-name_fr: extrait de noisette
+names:
+  en:
+    name: hazelnut extract
+  fr:
+    name: extrait de noisette
 serving_mode: measure
 food_group: spice_herb
 states:

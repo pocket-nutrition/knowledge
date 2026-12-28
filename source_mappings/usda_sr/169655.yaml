@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: white_sugar
 confidence: 0.9
 label: Sugars, granulated
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Sweets
 source: usda_sr
 source_id: '169655'
+review:
+  ingredient: white_sugar
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

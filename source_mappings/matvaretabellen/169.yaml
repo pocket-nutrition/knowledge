@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '169'
+label: Beef, clod (shoulder), for roast, without bone, raw
+meta:
+  foodex2: A01QX
+  name_original: Storfe, bogstek, rå
+canonical_ingredient_id: beef_roast
+confidence: 0.8
+match_method: manual

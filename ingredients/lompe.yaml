@@ -1,7 +1,11 @@
 id: lompe
-name_en: lumpfish
-name_fr: Lompe
+names:
+  en:
+    name: lumpfish
+  fr:
+    name: Lompe
 food_group: fish
+foodex2: A02AG
 states:
   raw:
     portion_g: 130.0

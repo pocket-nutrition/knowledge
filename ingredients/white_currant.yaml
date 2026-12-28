@@ -1,8 +1,12 @@
 id: white_currant
-name_en: white currant
-name_fr: groseille blanche
+names:
+  en:
+    name: white currant
+  fr:
+    name: groseille blanche
 serving_mode: weight
 food_group: fruit
+foodex2: A01FM
 states:
   raw:
     portion_g: 80.0

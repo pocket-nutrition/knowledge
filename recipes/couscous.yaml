@@ -1,10 +1,13 @@
 id: couscous
-name_en: couscous with merguez
-name_fr: couscous merguez
-aliases_en:
-- couscous royal
-aliases_fr:
-- couscous royal
+names:
+  en:
+    name: couscous with merguez
+    aliases:
+    - couscous royal
+  fr:
+    name: couscous merguez
+    aliases:
+    - couscous royal
 components:
 - ingredient_id: couscous
   weight_g: 80

@@ -1,0 +1,9 @@
+source: frida
+source_id: '574'
+label: Kidney, pig, raw
+meta:
+  foodex2: A01YM
+  name_original: Nyre, gris, rå
+canonical_ingredient_id: pork_kidney
+confidence: 0.8
+match_method: name_en_exact

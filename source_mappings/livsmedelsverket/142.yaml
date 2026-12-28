@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '142'
+label: Fermented milk 3% fat e.g. Kefir
+meta:
+  foodex2: A02NV
+  name_original: Kefir fett 3% berikad
+canonical_ingredient_id: kefir_milk
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,12 @@
+source: crea
+source_id: 000097
+label: Quinoa, boiled in water, no salt, drained / Quinoa, cotta, bollita
+canonical_ingredient_id: quinoa
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: quinoa
+  verdict: same_food
+  reason: Boiled quinoa, no salt; values fit cooked range.
+  reader: ai

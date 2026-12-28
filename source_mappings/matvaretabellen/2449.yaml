@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2449'
+label: Lentils, green, puy, uncooked
+meta:
+  foodex2: A013Q
+  name_original: Linser, grønne, puy, tørre
+canonical_ingredient_id: green_lentil
+confidence: 0.8
+match_method: foodex2

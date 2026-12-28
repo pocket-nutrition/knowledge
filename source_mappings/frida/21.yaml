@@ -1,0 +1,9 @@
+source: frida
+source_id: '21'
+label: Lemon, raw
+meta:
+  foodex2: A01BY
+  name_original: Citron, rå
+canonical_ingredient_id: lemon
+confidence: 0.8
+match_method: foodex2

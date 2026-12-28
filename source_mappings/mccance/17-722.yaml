@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.0
+canonical_ingredient_id: tartar_sauce
+confidence: 0.9
 label: Tartare sauce
-match_method: auto_name
+match_method: ai_review
 meta:
   group: WCN
 source: mccance
 source_id: 17-722
+review:
+  ingredient: tartar_sauce
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

@@ -1,8 +1,13 @@
 id: salmon_trout
-name_en: salmon trout
-name_fr: truite saumonée
+names:
+  en:
+    name: salmon trout
+  fr:
+    name: truite saumonée
 serving_mode: weight
 food_group: fish
+foodex2: A029J
+variant_of: trout
 states:
   cooked:
     portion_g: 130.0

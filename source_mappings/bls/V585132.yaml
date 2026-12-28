@@ -1,0 +1,10 @@
+source: bls
+source_id: V585132
+label: Lamb sweetbread, boiled
+meta:
+  group: V
+  name_de: Lamm Bries, gekocht
+canonical_ingredient_id: lamb_sweetbread
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

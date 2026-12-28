@@ -1,6 +1,9 @@
 id: seal_liver
-name_en: seal liver
-name_fr: foie de phoque
+names:
+  en:
+    name: seal liver
+  fr:
+    name: foie de phoque
 serving_mode: weight
 food_group: meat
 states:

@@ -1,6 +1,9 @@
 id: brown_rice_syrup
-name_en: brown rice syrup
-name_fr: sirop de riz brun
+names:
+  en:
+    name: brown rice syrup
+  fr:
+    name: sirop de riz brun
 serving_mode: measure
 food_group: sweetener
 states:

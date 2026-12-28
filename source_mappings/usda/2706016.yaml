@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706016'
-canonical_ingredient_id: chicken_drumstick
+canonical_ingredient_id: null
 label: Chicken drumstick, sauteed, skin eaten
 cooking_method: fried
 match_method: ai_review

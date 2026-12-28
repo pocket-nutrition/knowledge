@@ -1,0 +1,9 @@
+source: fineli
+source_id: '35221'
+label: POPPY SEED
+meta:
+  foodex2: A015X
+  name_original: UNIKONSIEMEN, KOKONAINEN
+canonical_ingredient_id: poppy_seed
+confidence: 0.8
+match_method: name_en_exact

@@ -1,0 +1,10 @@
+source: bls
+source_id: F4B1900
+label: Lingonberry with sugar and artificial sweeteners (with pectine) canned
+meta:
+  group: F
+  name_de: Preiselbeere mit einer Zuckerart und Süßungsmitteln (mit Pektin) Konserve
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

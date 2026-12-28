@@ -1,0 +1,10 @@
+source: bls
+source_id: F223152
+label: Blue plum stewed
+meta:
+  group: F
+  name_de: Zwetschge gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

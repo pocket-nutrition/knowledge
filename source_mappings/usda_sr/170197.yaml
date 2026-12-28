@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: beef_bacon
+confidence: 0.9
 label: Beef, cured, breakfast strips, raw or unheated
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Beef Products
 source: usda_sr
 source_id: '170197'
+review:
+  ingredient: beef_bacon
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

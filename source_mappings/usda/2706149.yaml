@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706149'
-canonical_ingredient_id: quail
+canonical_ingredient_id: null
 label: Quail, cooked
 cooking_method: cooked
 match_method: auto_before_comma

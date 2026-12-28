@@ -1,6 +1,9 @@
 id: mac_n_cheese
-name_en: mac 'n cheese
-name_fr: macaroni au fromage
+names:
+  en:
+    name: mac 'n cheese
+  fr:
+    name: macaroni au fromage
 serving_mode: weight
 food_group: prepared_dish
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 0.7
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

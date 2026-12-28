@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '35'
+label: Olive oil
+meta:
+  foodex2: A036P
+  name_original: Olivolja
+canonical_ingredient_id: olive_oil
+confidence: 0.8
+match_method: foodex2

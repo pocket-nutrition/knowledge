@@ -1,0 +1,9 @@
+source: nevo
+source_id: '718'
+label: Cheese Parmesan
+meta:
+  foodex2: A02ZH
+  name_original: Kaas Parmezaanse
+canonical_ingredient_id: parmesan_cheese
+confidence: 0.8
+match_method: name_en_exact

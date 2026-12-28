@@ -1,0 +1,15 @@
+source: bls
+source_id: T204272
+label: Cod deep-frozen, grilled
+meta:
+  group: T
+  name_de: Dorsch/Kabeljau, tiefgefroren, gegrillt
+canonical_ingredient_id: cod
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Deep-frozen grilled cod; values fit.
+  reader: ai

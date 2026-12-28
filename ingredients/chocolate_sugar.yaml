@@ -1,6 +1,9 @@
 id: chocolate_sugar
-name_en: chocolate sugar
-name_fr: sucre au chocolat
+names:
+  en:
+    name: chocolate sugar
+  fr:
+    name: sucre au chocolat
 serving_mode: measure
 food_group: sweetener
 states:

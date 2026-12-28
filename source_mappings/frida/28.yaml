@@ -1,0 +1,9 @@
+source: frida
+source_id: '28'
+label: Elderberry, raw
+meta:
+  foodex2: A01FX
+  name_original: Hyldebær, rå
+canonical_ingredient_id: elderberry
+confidence: 0.8
+match_method: foodex2

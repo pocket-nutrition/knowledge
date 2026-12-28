@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1625'
+label: Prunes
+meta:
+  foodex2: A01MB
+  name_original: Svisker
+canonical_ingredient_id: prune
+confidence: 0.8
+match_method: foodex2

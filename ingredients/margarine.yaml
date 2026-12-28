@@ -1,8 +1,12 @@
 id: margarine
-name_en: margarine
-name_fr: Matière grasse végétale ou margarine
+names:
+  en:
+    name: margarine
+  fr:
+    name: Matière grasse végétale ou margarine
 serving_mode: measure
 food_group: fat
+foodex2: A0F1G
 states:
   raw:
     portion_g: 14.0

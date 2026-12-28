@@ -1,12 +1,15 @@
 id: celery_seed
-name_en: celery seed
-name_fr: graine de céleri
+names:
+  en:
+    name: celery seed
+  fr:
+    name: graine de céleri
 serving_mode: measure
 food_group: spice_herb
 states:
   raw:
     portion_g: 2.0
-    density_g_ml: 0.44
+    density_g_ml: 0.42
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

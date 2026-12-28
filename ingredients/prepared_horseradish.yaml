@@ -1,6 +1,9 @@
 id: prepared_horseradish
-name_en: prepared horseradish
-name_fr: raifort préparé
+names:
+  en:
+    name: prepared horseradish
+  fr:
+    name: raifort préparé
 serving_mode: measure
 food_group: sauce
 states:

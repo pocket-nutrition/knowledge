@@ -1,18 +1,23 @@
 id: mushroom
-name_en: mushroom
-name_fr: champignon
-name_en_plural: mushrooms
+names:
+  en:
+    name: mushroom
+    plural: mushrooms
+    aliases:
+    - white mushroom
+    - champignon mushroom
+  fr:
+    name: champignon
 serving_mode: weight
 food_group: vegetable
+foodex2: A00TZ
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.029
+    density_g_ml: 0.3
+  cooked:
+    density_g_ml: 0.66
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- button mushroom
-- white mushroom
-- champignon mushroom
 display_unit: g

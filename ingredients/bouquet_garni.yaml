@@ -1,9 +1,12 @@
 id: bouquet_garni
-name_en: bouquet garni
-name_fr: bouquet garni
+names:
+  en:
+    name: bouquet garni
+    unit_label: bundle
+  fr:
+    name: bouquet garni
+    unit_label: bouquet
 serving_mode: item
-unit_label_en: bundle
-unit_label_fr: bouquet
 food_group: spice_herb
 states:
   raw:

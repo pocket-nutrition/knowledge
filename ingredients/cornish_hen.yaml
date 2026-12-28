@@ -1,11 +1,15 @@
 id: cornish_hen
-name_en: cornish hen
-name_fr: poule cornique
+names:
+  en:
+    name: cornish hen
+  fr:
+    name: poule cornique
 food_group: meat
 states:
   cooked:
     portion_g: 150.0
+    density_g_ml: 0.59
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

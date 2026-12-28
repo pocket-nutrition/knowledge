@@ -1,6 +1,9 @@
 id: yellowtail
-name_en: yellowtail
-name_fr: sériole
+names:
+  en:
+    name: yellowtail
+  fr:
+    name: sériole
 serving_mode: weight
 food_group: fish
 states:

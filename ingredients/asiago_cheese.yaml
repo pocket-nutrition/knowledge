@@ -1,8 +1,12 @@
 id: asiago_cheese
-name_en: asiago cheese
-name_fr: fromage asiago
+names:
+  en:
+    name: asiago cheese
+  fr:
+    name: fromage asiago
 serving_mode: weight
 food_group: dairy
+foodex2: A02TA
 states:
   raw:
     portion_g: 30.0

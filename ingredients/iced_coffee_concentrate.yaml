@@ -1,6 +1,9 @@
 id: iced_coffee_concentrate
-name_en: iced coffee concentrate
-name_fr: concentré de café glacé
+names:
+  en:
+    name: iced coffee concentrate
+  fr:
+    name: concentré de café glacé
 serving_mode: volume
 food_group: beverage
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - glass
 - cup
 display_unit: ml
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

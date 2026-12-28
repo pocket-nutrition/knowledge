@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '582'
+label: Plum
+meta:
+  foodex2: A01GQ
+  name_original: Plommon
+canonical_ingredient_id: plum
+confidence: 0.8
+match_method: foodex2

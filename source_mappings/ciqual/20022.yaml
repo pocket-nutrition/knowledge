@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20022'
-canonical_ingredient_id: cress
+canonical_ingredient_id: watercress
 label: Cresson de fontaine, cru
 cooking_method: raw
 match_method: name_fr_partial

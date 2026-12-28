@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: broccoli_rabe
 confidence: 0.9
 label: Broccoli raab, raw
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170381'
+review:
+  ingredient: broccoli_rabe
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

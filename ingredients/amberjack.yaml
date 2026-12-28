@@ -1,6 +1,9 @@
 id: amberjack
-name_en: amberjack
-name_fr: sériole
+names:
+  en:
+    name: amberjack
+  fr:
+    name: sériole
 serving_mode: weight
 food_group: fish
 states:

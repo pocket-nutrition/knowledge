@@ -1,0 +1,10 @@
+source: bls
+source_id: F640902
+label: Mandarin unsweetened, canned, drained
+meta:
+  group: F
+  name_de: Mandarine ungesüßt, Konserve, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

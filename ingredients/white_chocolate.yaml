@@ -1,8 +1,12 @@
 id: white_chocolate
-name_en: white chocolate
-name_fr: chocolat blanc
+names:
+  en:
+    name: white chocolate
+  fr:
+    name: chocolat blanc
 serving_mode: weight
 food_group: sweetener
+foodex2: A034P
 states:
   raw:
     portion_g: 20.0

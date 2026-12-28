@@ -1,0 +1,10 @@
+source: bls
+source_id: D3A7000
+label: Egg liqueur torte (chocolate-almond sponge cake)
+meta:
+  group: D
+  name_de: Eierlikörtorte (Schoko-Mandelbiskuit)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: dried_currant
-name_en: dried currant
-name_fr: raisin de Corinthe
+names:
+  en:
+    name: dried currant
+  fr:
+    name: raisin de Corinthe
 serving_mode: weight
 food_group: fruit
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 0.8
   raw:
     portion_g: 120.0
-    density_g_ml: 1.067
+    density_g_ml: 0.68
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

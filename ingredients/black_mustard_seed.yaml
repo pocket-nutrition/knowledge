@@ -1,6 +1,9 @@
 id: black_mustard_seed
-name_en: black mustard seed
-name_fr: graine de moutarde noire
+names:
+  en:
+    name: black mustard seed
+  fr:
+    name: graine de moutarde noire
 serving_mode: measure
 food_group: spice_herb
 states:

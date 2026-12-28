@@ -1,6 +1,9 @@
 id: activated_charcoal
-name_en: activated charcoal
-name_fr: charbon actif
+names:
+  en:
+    name: activated charcoal
+  fr:
+    name: charbon actif
 serving_mode: measure
 food_group: other
 states:

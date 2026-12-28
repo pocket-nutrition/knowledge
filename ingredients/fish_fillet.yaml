@@ -1,6 +1,9 @@
 id: fish_fillet
-name_en: fish fillet
-name_fr: filet de poisson
+names:
+  en:
+    name: fish fillet
+  fr:
+    name: filet de poisson
 serving_mode: weight
 food_group: fish
 states:

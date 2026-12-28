@@ -1,0 +1,9 @@
+source: bls
+source_id: N251000
+label: Fruit juice beverage with sugar and artificial sweeteners
+meta:
+  group: N
+  name_de: Fruchtsaftgetränk mit Zucker und Süßungsmitteln
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

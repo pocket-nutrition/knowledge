@@ -1,0 +1,9 @@
+source: isgem
+source_id: '366'
+label: Sunflower oil
+meta:
+  foodex2: A037D
+  name_original: SÓLBLÓMAOLÍA
+canonical_ingredient_id: sunflower_oil
+confidence: 0.8
+match_method: foodex2

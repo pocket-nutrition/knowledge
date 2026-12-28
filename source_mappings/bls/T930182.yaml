@@ -1,0 +1,11 @@
+source: bls
+source_id: T930182
+label: Fish fingers (Alaska pollock) breaded, deep-frozen, fried without fat (pan)
+meta:
+  group: T
+  name_de: Fischstäbchen (Alaska-Seelachs) paniert, tiefgefroren, gebraten ohne Fett
+    (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

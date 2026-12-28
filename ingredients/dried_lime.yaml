@@ -1,6 +1,9 @@
 id: dried_lime
-name_en: dried lime
-name_fr: citron vert séché
+names:
+  en:
+    name: dried lime
+  fr:
+    name: citron vert séché
 serving_mode: weight
 food_group: fruit
 states:

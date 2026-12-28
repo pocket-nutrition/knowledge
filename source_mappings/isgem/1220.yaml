@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1220'
+label: Ice cream substitute, vegetable fat, Heimaís
+meta:
+  foodex2: A02QA
+  name_original: ÍS, jurtaís, Heimaís
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

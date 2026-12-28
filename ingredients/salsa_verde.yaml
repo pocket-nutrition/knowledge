@@ -1,6 +1,11 @@
 id: salsa_verde
-name_en: salsa verde
-name_fr: salsa verde
+names:
+  en:
+    name: salsa verde
+  fr:
+    name: salsa verde
+    aliases:
+    - sauce verte mexicaine
 serving_mode: measure
 food_group: sauce
 states:
@@ -11,8 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- sauce verte mexicaine
 serving_unit_types:
 - teaspoon
 - tablespoon

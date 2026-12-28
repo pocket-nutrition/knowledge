@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1649'
+label: Chocolate cake Sachertorte
+meta:
+  foodex2: A00BG
+  name_original: Chokladtårta Sachertårta
+canonical_ingredient_id: chocolate_cake
+confidence: 0.8
+match_method: foodex2

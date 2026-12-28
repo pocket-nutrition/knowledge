@@ -1,10 +1,14 @@
 id: english_muffin
-name_en: english muffin
-name_fr: Muffin anglais
+names:
+  en:
+    name: english muffin
+    unit_label: muffin
+  fr:
+    name: Muffin anglais
+    unit_label: muffin
 serving_mode: item
-unit_label_en: muffin
-unit_label_fr: muffin
 food_group: baked_good
+foodex2: A004Y
 states:
   raw:
     portion_g: 108.0

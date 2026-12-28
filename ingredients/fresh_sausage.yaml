@@ -1,6 +1,9 @@
 id: fresh_sausage
-name_en: fresh sausage
-name_fr: saucisse fraîche
+names:
+  en:
+    name: fresh sausage
+  fr:
+    name: saucisse fraîche
 serving_mode: weight
 food_group: processed_meat
 states:

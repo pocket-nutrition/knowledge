@@ -1,6 +1,9 @@
 id: teriyaki_marinade
-name_en: teriyaki marinade
-name_fr: marinade teriyaki
+names:
+  en:
+    name: teriyaki marinade
+  fr:
+    name: marinade teriyaki
 serving_mode: measure
 food_group: sauce
 states:

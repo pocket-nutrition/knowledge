@@ -1,0 +1,14 @@
+source: fineli
+source_id: '855'
+label: EGG, QUAIL, RAW
+meta:
+  foodex2: A031K
+  name_original: VIIRIÄISEN MUNA
+canonical_ingredient_id: quail_egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: quail_egg
+  verdict: same_food
+  reason: Raw quail egg.
+  reader: ai

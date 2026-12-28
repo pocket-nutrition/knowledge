@@ -1,0 +1,12 @@
+source: fineli
+source_id: '33282'
+label: SWEET PEPPER, BOILED WITHOUT SALT / PAPRIKA, KEITETTY, SUOLATON
+canonical_ingredient_id: bell_pepper
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: bell_pepper
+  verdict: same_food
+  reason: Boiled sweet pepper without salt; values fit.
+  reader: ai

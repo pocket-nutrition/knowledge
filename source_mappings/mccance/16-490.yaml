@@ -1,7 +1,13 @@
-canonical_ingredient_id: cod
-confidence: 0.92
+canonical_ingredient_id: salt_cod
+confidence: 0.9
 cooking_method: boiled
 label: Cod, dried, salted, boiled
-match_method: auto_precise
+match_method: ai_review
 source: mccance
 source_id: 16-490
+review:
+  ingredient: salt_cod
+  verdict: same_food
+  reader: ai
+  reason: Dried salted cod, soaked and boiled.
+  rechecked_by: ai

@@ -1,0 +1,9 @@
+source: frida
+source_id: '632'
+label: Pomegranate, raw
+meta:
+  foodex2: A01LH
+  name_original: Granatæble, rå
+canonical_ingredient_id: pomegranate
+confidence: 0.8
+match_method: foodex2

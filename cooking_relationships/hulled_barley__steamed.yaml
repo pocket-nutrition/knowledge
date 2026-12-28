@@ -1,0 +1,6 @@
+confidence: 0.72
+cooking_method: steamed
+notes: 'Inherited from barley (fsanz_npc): variant_of in ingredients/hulled_barley.yaml'
+raw_id: hulled_barley
+source: variant
+yield_factor: 3.0

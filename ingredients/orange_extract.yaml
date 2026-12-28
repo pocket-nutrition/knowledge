@@ -1,6 +1,9 @@
 id: orange_extract
-name_en: orange extract
-name_fr: extrait d'orange
+names:
+  en:
+    name: orange extract
+  fr:
+    name: extrait d’orange
 serving_mode: measure
 food_group: spice_herb
 states:

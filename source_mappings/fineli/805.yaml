@@ -1,0 +1,9 @@
+source: fineli
+source_id: '805'
+label: ZANDER, PIKE-PERCH
+meta:
+  foodex2: A027Y
+  name_original: KUHA
+canonical_ingredient_id: zander
+confidence: 0.8
+match_method: foodex2

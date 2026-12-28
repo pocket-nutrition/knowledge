@@ -1,18 +1,23 @@
 id: phyllo_dough
-name_en: phyllo dough
-name_fr: pâte phyllo
+names:
+  en:
+    name: phyllo dough
+    aliases:
+    - filo pastry
+    - phyllo
+    unit_label: sheet
+  fr:
+    name: pâte phyllo
+    aliases:
+    - pâte filo
+    unit_label: feuille
 serving_mode: item
-unit_label_en: sheet
-unit_label_fr: feuille
 food_group: cereal
+foodex2: A16FH
 states:
   raw:
     portion_g: 19.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- filo pastry
-aliases_fr:
-- pâte filo
 display_unit: g

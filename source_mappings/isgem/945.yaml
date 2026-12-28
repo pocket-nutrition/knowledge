@@ -1,0 +1,12 @@
+source: isgem
+source_id: '945'
+label: Brussel sprouts, boiled / RÓSAKÁL, soðið
+canonical_ingredient_id: brussels_sprout
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brussels_sprout
+  verdict: same_food
+  reason: Boiled sprouts; values fit boiled range.
+  reader: ai

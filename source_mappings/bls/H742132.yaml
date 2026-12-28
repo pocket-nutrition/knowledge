@@ -1,0 +1,10 @@
+source: bls
+source_id: H742132
+label: Kidney bean mature, boiled
+meta:
+  group: H
+  name_de: Kidneybohne reif, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

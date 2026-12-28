@@ -1,6 +1,9 @@
 id: apricot_kernel
-name_en: apricot kernel
-name_fr: noyau d'abricot
+names:
+  en:
+    name: apricot kernel
+  fr:
+    name: noyau d’abricot
 serving_mode: weight
 food_group: nut_seed
 states:

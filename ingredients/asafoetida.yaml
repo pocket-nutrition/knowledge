@@ -1,6 +1,9 @@
 id: asafoetida
-name_en: asafoetida
-name_fr: ase fétide
+names:
+  en:
+    name: asafoetida
+  fr:
+    name: ase fétide
 serving_mode: measure
 food_group: spice_herb
 states:

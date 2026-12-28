@@ -1,0 +1,12 @@
+source: nevo
+source_id: '19'
+label: Mushroom raw / Champignon rauw
+canonical_ingredient_id: button_mushroom
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Raw mushroom; values match raw button mushroom.
+  reader: ai

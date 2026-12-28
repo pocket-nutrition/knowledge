@@ -1,8 +1,15 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: kale
 confidence: 0.9
 label: Curly kale, boiled in unsalted water
-match_method: auto_ai
+match_method: ai_review
 meta:
   group: DG
 source: mccance
 source_id: 13-649
+cooking_method: boiled
+review:
+  ingredient: kale
+  verdict: same_food
+  reader: ai
+  reason: Curly kale, boiled.
+  rechecked_by: ai

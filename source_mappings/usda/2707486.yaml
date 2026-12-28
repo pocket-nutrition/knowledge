@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707486'
-canonical_ingredient_id: almond
+canonical_ingredient_id: null
 label: Almonds, unroasted
 cooking_method: raw
 match_method: auto_ai

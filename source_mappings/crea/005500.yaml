@@ -1,0 +1,9 @@
+source: crea
+source_id: '005500'
+label: Eggplants, raw
+meta:
+  foodex2: A00JD
+  name_original: Melanzane, crude
+canonical_ingredient_id: eggplant
+confidence: 0.8
+match_method: foodex2

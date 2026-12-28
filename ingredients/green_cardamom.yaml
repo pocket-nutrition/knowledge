@@ -1,6 +1,9 @@
 id: green_cardamom
-name_en: Green cardamom
-name_fr: cardamome verte
+names:
+  en:
+    name: Green cardamom
+  fr:
+    name: cardamome verte
 serving_mode: measure
 food_group: spice_herb
 states:

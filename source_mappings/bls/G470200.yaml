@@ -1,0 +1,10 @@
+source: bls
+source_id: G470200
+label: Leek deep-frozen
+meta:
+  group: G
+  name_de: Porree/Lauch, tiefgefroren
+canonical_ingredient_id: leek
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

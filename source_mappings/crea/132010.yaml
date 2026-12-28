@@ -1,0 +1,9 @@
+source: crea
+source_id: '132010'
+label: Milk, buffalo
+meta:
+  foodex2: A0CXA
+  name_original: Latte di bufala
+canonical_ingredient_id: buffalo_milk
+confidence: 0.8
+match_method: manual

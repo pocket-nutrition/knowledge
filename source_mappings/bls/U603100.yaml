@@ -1,0 +1,10 @@
+source: bls
+source_id: U603100
+label: Pork belly, lean, visible fat content max. 25 % (S IV) raw
+meta:
+  group: U
+  name_de: Schwein Bauch, mager, sichtbarer Fettanteil max. 25 % (S IV) roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

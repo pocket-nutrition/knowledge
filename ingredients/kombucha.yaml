@@ -1,8 +1,12 @@
 id: kombucha
-name_en: kombucha
-name_fr: kombucha
+names:
+  en:
+    name: kombucha
+  fr:
+    name: kombucha
 serving_mode: volume
 food_group: beverage
+foodex2: A16YN
 states:
   raw:
     portion_g: 200.0

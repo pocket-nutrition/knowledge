@@ -1,0 +1,10 @@
+source: bls
+source_id: G460100
+label: Purslane raw
+meta:
+  group: G
+  name_de: Portulak roh
+canonical_ingredient_id: purslane
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,14 @@
+source: fineli
+source_id: '11049'
+label: BANANA, WITHOUT SKIN
+meta:
+  foodex2: A01LC
+  name_original: BANAANI, KUORITTU
+canonical_ingredient_id: banana
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: banana
+  verdict: same_food
+  reason: Banana without skin, raw, values fit.
+  reader: ai

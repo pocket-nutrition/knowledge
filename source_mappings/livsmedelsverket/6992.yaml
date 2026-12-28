@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '6992'
+label: Chocolate vegan
+meta:
+  foodex2: A0EQD
+  name_original: Choklad ljus vegansk
+canonical_ingredient_id: chocolate
+confidence: 0.8
+match_method: foodex2

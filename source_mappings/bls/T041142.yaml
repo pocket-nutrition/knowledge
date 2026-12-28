@@ -1,0 +1,11 @@
+source: bls
+source_id: T041142
+label: Eel braised without fat
+meta:
+  group: T
+  name_de: Aal geschmort ohne Fett
+canonical_ingredient_id: eel
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled
+ignored: "BLS gives fish and seafood cooked in water a weight gain (11 % at the median against its own raw row); measured yields and the other tables show a loss"

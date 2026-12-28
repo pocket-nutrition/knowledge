@@ -1,6 +1,9 @@
 id: bear_meat
-name_en: bear meat
-name_fr: viande d'ours
+names:
+  en:
+    name: bear meat
+  fr:
+    name: viande d’ours
 serving_mode: weight
 food_group: meat
 states:

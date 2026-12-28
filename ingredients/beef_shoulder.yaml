@@ -1,8 +1,12 @@
 id: beef_shoulder
-name_en: beef shoulder
-name_fr: épaule de bœuf
+names:
+  en:
+    name: beef shoulder
+  fr:
+    name: épaule de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 150.0

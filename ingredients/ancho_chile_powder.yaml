@@ -1,6 +1,9 @@
 id: ancho_chile_powder
-name_en: ancho chile powder
-name_fr: Piment ancho en poudre
+names:
+  en:
+    name: ancho chile powder
+  fr:
+    name: Piment ancho en poudre
 serving_mode: measure
 food_group: spice_herb
 states:

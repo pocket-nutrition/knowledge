@@ -1,9 +1,16 @@
 source: ciqual
 source_id: '14007'
-canonical_ingredient_id: venison
+canonical_ingredient_id: deer_meat
 label: Cerf, viande rôtie/cuite au four
 cooking_method: roasted
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: deer_meat
+  verdict: variety
+  reader: ai
+  reason: 'Copy of the roasted deer of USDA SR (175085): most values are identical, it is not a second measurement.'
+  rechecked_by: ai
+ignored: 'Copy of the roasted deer of USDA SR (175085): most values are identical, it is not a second measurement.'

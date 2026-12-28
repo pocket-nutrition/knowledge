@@ -1,8 +1,17 @@
 id: wholegrain_mustard
-name_en: wholegrain mustard
-name_fr: moutarde à l'ancienne
+names:
+  en:
+    name: wholegrain mustard
+    aliases:
+    - whole grain mustard
+    - old-style mustard
+  fr:
+    name: moutarde à l’ancienne
+    aliases:
+    - moutarde en grains
 serving_mode: measure
 food_group: sauce
+foodex2: A044G
 states:
   processed:
     portion_g: 10.0
@@ -11,11 +20,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- whole grain mustard
-- old-style mustard
-aliases_fr:
-- moutarde en grains
 serving_unit_types:
 - teaspoon
 - tablespoon

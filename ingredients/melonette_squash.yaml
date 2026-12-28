@@ -1,8 +1,12 @@
 id: melonette_squash
-name_en: melonette squash
-name_fr: courge melonnette
+names:
+  en:
+    name: melonette squash
+  fr:
+    name: courge melonnette
 serving_mode: weight
 food_group: vegetable
+variant_of: squash
 states:
   raw:
     portion_g: 80.0

@@ -1,6 +1,9 @@
 id: tom_yum_paste
-name_en: tom yum paste
-name_fr: pâte tom yum
+names:
+  en:
+    name: tom yum paste
+  fr:
+    name: pâte tom yum
 serving_mode: measure
 food_group: sauce
 states:

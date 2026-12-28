@@ -1,0 +1,10 @@
+source: bls
+source_id: Q230000
+label: Sesame oil
+meta:
+  group: Q
+  name_de: Sesamöl
+canonical_ingredient_id: sesame_oil
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

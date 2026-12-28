@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3258'
+label: Filo pastry unprepared
+meta:
+  foodex2: A16FH
+  name_original: Filodeeg onbereid
+canonical_ingredient_id: phyllo_dough
+confidence: 0.8
+match_method: foodex2

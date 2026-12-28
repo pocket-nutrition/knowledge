@@ -1,8 +1,14 @@
 id: sea_spider
-name_en: spider crab
-name_fr: araignée de mer
+names:
+  en:
+    name: spider crab
+    aliases:
+    - sea spider
+  fr:
+    name: araignée de mer
 serving_mode: weight
 food_group: shellfish
+foodex2: A02FL
 states:
   cooked:
     portion_g: 100.0
@@ -10,7 +16,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- sea spider
+typical_state: boiled
 display_unit: g

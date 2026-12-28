@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1606'
+label: Scallion, spring onion, raw
+meta:
+  foodex2: A00HH
+  name_original: Vårløk, rå
+canonical_ingredient_id: spring_onion
+confidence: 0.8
+match_method: foodex2

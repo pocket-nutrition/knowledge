@@ -1,6 +1,9 @@
 id: kelp
-name_en: kelp
-name_fr: varech (kelp)
+names:
+  en:
+    name: kelp
+  fr:
+    name: varech (kelp)
 serving_mode: weight
 food_group: seaweed
 states:

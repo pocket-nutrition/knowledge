@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1443'
+label: Veal tongue raw
+meta:
+  foodex2: A020S
+  name_original: Kalv tunga rå
+canonical_ingredient_id: veal_tongue
+confidence: 0.8
+match_method: name_en_exact

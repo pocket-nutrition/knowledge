@@ -1,6 +1,6 @@
-canonical_ingredient_id: asparagus
+canonical_ingredient_id: white_asparagus
 confidence: 0.8
 label: Asperge, blanche ou violette, pelée, crue
-match_method: name_fr_before_comma
+match_method: manual
 source: ciqual
 source_id: '20282'

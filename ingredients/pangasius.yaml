@@ -1,6 +1,15 @@
 id: pangasius
-name_en: pangasius
-name_fr: pangasius
+names:
+  en:
+    name: pangasius
+    aliases:
+    - basa fish
+    - basa
+  fr:
+    name: pangasius
+    aliases:
+    - panga
+    - poisson basa
 serving_mode: weight
 food_group: fish
 states:
@@ -9,6 +18,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted
-aliases_fr:
-- panga
 display_unit: g

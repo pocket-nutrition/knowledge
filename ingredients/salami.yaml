@@ -1,7 +1,13 @@
 id: salami
-name_en: salami
-name_fr: salami
+names:
+  en:
+    name: salami
+    aliases:
+    - hard salami
+  fr:
+    name: salami
 food_group: processed_meat
+foodex2: A024X
 states:
   raw:
     portion_g: 100.0

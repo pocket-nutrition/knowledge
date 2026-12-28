@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2995'
+label: Cheese spread 45+
+meta:
+  foodex2: A031C
+  name_original: Kaas smeer- 45+
+canonical_ingredient_id: cheese_spread
+confidence: 0.8
+match_method: name_en_exact

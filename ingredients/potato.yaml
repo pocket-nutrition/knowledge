@@ -1,19 +1,25 @@
 id: potato
-name_en: potato
-name_fr: pomme de terre
+names:
+  en:
+    name: potato
+    aliases:
+    - spud
+    - spuds
+  fr:
+    name: pomme de terre
+    aliases:
+    - patate
+    - patates
 serving_mode: weight
 food_group: vegetable
+foodex2: A00ZT
 states:
   raw:
     portion_g: 80.0
     density_g_ml: 1.097
+  cooked:
+    density_g_ml: 0.68
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted
-aliases_en:
-- spud
-- spuds
-aliases_fr:
-- patate
-- patates
 display_unit: g

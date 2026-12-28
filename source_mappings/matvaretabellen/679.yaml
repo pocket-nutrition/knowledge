@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '679'
+label: Croissant, plain, industrially made
+meta:
+  foodex2: A00CD
+  name_original: Croissant, uten fyll, kjøpt
+canonical_ingredient_id: croissant
+confidence: 0.8
+match_method: foodex2

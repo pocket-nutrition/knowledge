@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '576'
+label: Nectarine
+meta:
+  foodex2: A01GN
+  name_original: Nektarin
+canonical_ingredient_id: nectarine
+confidence: 0.8
+match_method: foodex2

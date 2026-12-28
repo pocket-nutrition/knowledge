@@ -1,0 +1,9 @@
+source: bls
+source_id: M772800
+label: Processed cheese made from cream cheese, spreadable, min. 60 % fat in dry matter
+meta:
+  group: M
+  name_de: Schmelzkäse aus Frischkäse, streichfähig, mind. 60 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

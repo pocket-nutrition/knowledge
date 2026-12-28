@@ -1,6 +1,9 @@
 id: soy_curl
-name_en: soy curl
-name_fr: lamelles de soja texturé
+names:
+  en:
+    name: soy curl
+  fr:
+    name: lamelles de soja texturé
 serving_mode: weight
 food_group: legume
 states:

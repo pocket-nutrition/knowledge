@@ -1,0 +1,9 @@
+source: isgem
+source_id: '744'
+label: Cherry, raw
+meta:
+  foodex2: A01GK
+  name_original: KIRSUBER
+canonical_ingredient_id: cherry
+confidence: 0.8
+match_method: foodex2

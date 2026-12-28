@@ -1,0 +1,9 @@
+source: crea
+source_id: '128100'
+label: Prawns, fresh,
+meta:
+  foodex2: A02GB
+  name_original: Gamberi
+canonical_ingredient_id: shrimp
+confidence: 0.8
+match_method: foodex2

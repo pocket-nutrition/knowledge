@@ -1,6 +1,9 @@
 id: cinnamon_roll_dough
-name_en: cinnamon roll dough
-name_fr: pâte à cinnamon roll
+names:
+  en:
+    name: cinnamon roll dough
+  fr:
+    name: pâte à cinnamon roll
 serving_mode: weight
 food_group: baked_good
 states:

@@ -1,4 +1,4 @@
-canonical_ingredient_id: cinnamon_roll
+canonical_ingredient_id: null
 confidence: 0.65
 label: Roll, sweet, cinnamon bun, no frosting
 match_method: auto_token

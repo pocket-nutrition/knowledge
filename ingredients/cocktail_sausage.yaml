@@ -1,10 +1,15 @@
 id: cocktail_sausage
-name_en: cocktail sausage
-name_fr: saucisse cocktail
+names:
+  en:
+    name: cocktail sausage
+    unit_label: sausage
+  fr:
+    name: saucisse cocktail
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
+foodex2: A025G
+variant_of: sausage
 states:
   raw:
     portion_g: 12.0

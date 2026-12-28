@@ -1,0 +1,10 @@
+source: bls
+source_id: V511142
+label: Beef heart, braised without fat
+meta:
+  group: V
+  name_de: Rind Herz, geschmort ohne Fett
+canonical_ingredient_id: beef_heart
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

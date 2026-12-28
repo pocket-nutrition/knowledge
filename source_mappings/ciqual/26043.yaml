@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Raw cod (Cabillaud, cru); values fit.
+  reader: ai

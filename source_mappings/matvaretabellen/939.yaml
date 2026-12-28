@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '939'
+label: Grapes, raw
+meta:
+  foodex2: A01DX
+  name_original: Drue, rå
+canonical_ingredient_id: grape
+confidence: 0.8
+match_method: foodex2

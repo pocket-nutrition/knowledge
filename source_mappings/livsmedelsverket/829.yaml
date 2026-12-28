@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '829'
+label: Bulgur
+meta:
+  foodex2: A004G
+  name_original: Bulgur
+canonical_ingredient_id: bulgur
+confidence: 0.8
+match_method: foodex2

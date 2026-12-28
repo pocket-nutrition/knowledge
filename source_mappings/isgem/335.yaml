@@ -1,0 +1,9 @@
+source: isgem
+source_id: '335'
+label: Sponge cake, Christmas cake
+meta:
+  foodex2: A00AQ
+  name_original: JÓLAKAKA
+canonical_ingredient_id: sponge_cake
+confidence: 0.8
+match_method: foodex2

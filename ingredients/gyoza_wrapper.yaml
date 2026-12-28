@@ -1,9 +1,12 @@
 id: gyoza_wrapper
-name_en: gyoza wrapper
-name_fr: feuille pour gyoza
+names:
+  en:
+    name: gyoza wrapper
+    unit_label: wrapper
+  fr:
+    name: feuille pour gyoza
+    unit_label: feuille
 serving_mode: item
-unit_label_en: wrapper
-unit_label_fr: feuille
 food_group: cereal
 states:
   raw:

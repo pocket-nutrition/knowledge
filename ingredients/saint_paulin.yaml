@@ -1,6 +1,9 @@
 id: saint_paulin
-name_en: Saint-Paulin cheese
-name_fr: Saint-Paulin
+names:
+  en:
+    name: Saint-Paulin cheese
+  fr:
+    name: Saint-Paulin
 serving_mode: weight
 food_group: dairy
 states:

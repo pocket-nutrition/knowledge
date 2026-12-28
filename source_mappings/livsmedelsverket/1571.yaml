@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1571'
+label: Pumpkin seeds
+meta:
+  foodex2: A0F0N
+  name_original: Pumpafrö
+canonical_ingredient_id: pumpkin_seed
+confidence: 0.8
+match_method: name_en_exact

@@ -1,6 +1,9 @@
 id: cashew_cheese_sauce
-name_en: cashew cheese sauce
-name_fr: sauce au fromage de noix de cajou
+names:
+  en:
+    name: cashew cheese sauce
+  fr:
+    name: sauce au fromage de noix de cajou
 food_group: nut_seed
 states:
   raw:

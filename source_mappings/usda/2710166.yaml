@@ -1,4 +1,4 @@
-canonical_ingredient_id: lard
+canonical_ingredient_id: null
 confidence: 0.9
 label: Lard
 match_method: name_en_exact

@@ -1,0 +1,10 @@
+source: bls
+source_id: U371100
+label: Veal meat for roasting (shoulder) raw
+meta:
+  group: U
+  name_de: Kalb Bratenfleisch (Bug) roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

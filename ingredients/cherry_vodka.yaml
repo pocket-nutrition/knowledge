@@ -1,6 +1,9 @@
 id: cherry_vodka
-name_en: cherry vodka
-name_fr: vodka à la cerise
+names:
+  en:
+    name: cherry vodka
+  fr:
+    name: vodka à la cerise
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,8 +1,12 @@
 id: safflower_oil
-name_en: safflower oil
-name_fr: huile de carthame
+names:
+  en:
+    name: safflower oil
+  fr:
+    name: huile de carthame
 serving_mode: measure
 food_group: fat
+foodex2: A037B
 states:
   raw:
     portion_g: 14.0

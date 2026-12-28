@@ -1,8 +1,12 @@
 id: marmalade
-name_en: marmalade
-name_fr: marmelade
+names:
+  en:
+    name: marmalade
+  fr:
+    name: marmelade
 serving_mode: measure
 food_group: sweetener
+foodex2: A01NJ
 states:
   raw:
     portion_g: 20.0

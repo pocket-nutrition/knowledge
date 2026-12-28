@@ -1,6 +1,9 @@
 id: dried_elderberry
-name_en: dried elderberry
-name_fr: baie de sureau séchée
+names:
+  en:
+    name: dried elderberry
+  fr:
+    name: baie de sureau séchée
 serving_mode: weight
 food_group: fruit
 states:

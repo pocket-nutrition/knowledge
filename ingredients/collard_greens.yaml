@@ -1,10 +1,24 @@
 id: collard_greens
-name_en: collard greens
-name_fr: chou cavalier
+names:
+  en:
+    name: collard greens
+    aliases:
+    - collards
+    - collard
+  fr:
+    name: chou cavalier
+    aliases:
+    - chou collard
+    - chou frisé cavalier
 food_group: vegetable
 states:
   raw:
     portion_g: 190.0
+    density_g_ml: 0.15
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
+serving_unit_types:
+- leaf_handful

@@ -1,8 +1,12 @@
 id: oregano
-name_en: oregano
-name_fr: origan
+names:
+  en:
+    name: oregano
+  fr:
+    name: origan
 serving_mode: measure
 food_group: spice_herb
+foodex2: A19EK
 states:
   processed:
     portion_g: 1.0

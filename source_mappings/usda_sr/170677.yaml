@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '170677'
-canonical_ingredient_id: chocolate_syrup
+canonical_ingredient_id: null
 label: Syrups, chocolate, HERSHEY'S Sugar free, Genuine Chocolate Flavored, Lite Syrup
 match_method: ai_review
 confidence: 0.9

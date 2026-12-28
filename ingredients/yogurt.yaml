@@ -1,9 +1,19 @@
 id: yogurt
-name_en: yogurt
-name_fr: yaourt
+names:
+  de:
+    name: Joghurt
+  en:
+    name: yogurt
+    aliases:
+    - yoghurt
+    unit_label: pot
+  fr:
+    name: yaourt
+    aliases:
+    - yogourt
+    - yoghourt
+    unit_label: pot
 serving_mode: item
-unit_label_en: pot
-unit_label_fr: pot
 food_group: dairy
 states:
   raw:
@@ -12,9 +22,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- yoghurt
-aliases_fr:
-- yogourt
-- yoghourt
 display_unit: g

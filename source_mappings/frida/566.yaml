@@ -1,0 +1,9 @@
+source: frida
+source_id: '566'
+label: Heart, veal, raw
+meta:
+  foodex2: A020T
+  name_original: Hjerte, kalv, råt
+canonical_ingredient_id: veal_heart
+confidence: 0.8
+match_method: name_en_exact

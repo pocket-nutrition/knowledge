@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '103'
+label: Cheese hard parmesan 30% fat e.g. Parmiggiano Reggiano
+meta:
+  foodex2: A02ZS
+  name_original: Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano
+canonical_ingredient_id: parmesan_cheese
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: ditalini
-name_en: ditalini
-name_fr: ditalini
+names:
+  en:
+    name: ditalini
+  fr:
+    name: ditalini
 serving_mode: weight
 food_group: cereal
 states:

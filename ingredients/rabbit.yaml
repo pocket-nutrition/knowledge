@@ -1,7 +1,11 @@
 id: rabbit
-name_en: rabbit
-name_fr: lapin
+names:
+  en:
+    name: rabbit
+  fr:
+    name: lapin
 food_group: meat
+foodex2: A01RQ
 states:
   raw:
     portion_g: 100.0

@@ -1,0 +1,14 @@
+source: frida
+source_id: '1664'
+label: Eggs, chicken, free-range hens (indoor), raw
+meta:
+  foodex2: A031G
+  name_original: Æg, høne, skrabehøns, rå
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: variety
+  reason: Indoor free-range egg, a rearing variety.
+  reader: ai

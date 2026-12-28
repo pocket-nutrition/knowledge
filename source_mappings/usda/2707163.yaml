@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707163'
-canonical_ingredient_id: egg
+canonical_ingredient_id: null
 label: Egg, whole, fried, from fast food / restaurant
 cooking_method: fried
 match_method: auto_before_comma

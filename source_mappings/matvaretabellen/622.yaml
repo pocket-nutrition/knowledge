@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '622'
+label: Couscous, uncooked
+meta:
+  foodex2: A008C
+  name_original: Couscous, tørr
+canonical_ingredient_id: couscous
+confidence: 0.8
+match_method: foodex2

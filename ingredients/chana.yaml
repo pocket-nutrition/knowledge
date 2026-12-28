@@ -1,16 +1,20 @@
 id: chana
-name_en: chana
-name_fr: pois chiche
+names:
+  en:
+    name: chana
+    aliases:
+    - chickpea
+  fr:
+    name: pois chiche
 serving_mode: weight
 food_group: legume
+variant_of: chickpea
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 200.0
   raw:
     portion_g: 70.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- chickpea
 display_unit: g

@@ -1,4 +1,4 @@
-canonical_ingredient_id: bread
+canonical_ingredient_id: whole_wheat_bread
 confidence: 0.8
 label: Bread, whole-wheat, commercially prepared
 match_method: auto_before_comma

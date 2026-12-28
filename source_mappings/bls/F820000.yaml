@@ -1,0 +1,10 @@
+source: bls
+source_id: F820000
+label: Fruit bar
+meta:
+  group: F
+  name_de: Fruchtschnitte/Fruchtriegel
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

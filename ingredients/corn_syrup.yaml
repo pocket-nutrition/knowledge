@@ -1,8 +1,12 @@
 id: corn_syrup
-name_en: corn syrup
-name_fr: sirop de maïs
+names:
+  en:
+    name: corn syrup
+  fr:
+    name: sirop de maïs
 serving_mode: measure
 food_group: sweetener
+foodex2: A034C
 states:
   raw:
     portion_g: 20.0

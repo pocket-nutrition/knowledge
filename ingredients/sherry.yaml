@@ -1,8 +1,15 @@
 id: sherry
-name_en: sherry
-name_fr: xérès
+names:
+  en:
+    name: sherry
+  fr:
+    name: xérès
+    aliases:
+    - sherry
+    - vin de Xérès
 serving_mode: volume
 food_group: alcohol
+foodex2: A03NJ
 states:
   processed:
     portion_g: 60.0
@@ -11,9 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- sherry
-- vin de Xérès
 serving_unit_types:
 - glass
 - shot

@@ -1,8 +1,12 @@
 id: tomato_powder
-name_en: tomato powder
-name_fr: poudre de tomate
+names:
+  en:
+    name: tomato powder
+  fr:
+    name: poudre de tomate
 serving_mode: measure
 food_group: vegetable
+foodex2: A00ZQ
 states:
   processed:
     portion_g: 10.0

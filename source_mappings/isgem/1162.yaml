@@ -1,0 +1,12 @@
+source: isgem
+source_id: '1162'
+label: Barley, bran partly removed, boiled / BYGG, byggkorn, hýði að hluta fjarlægt, soðið
+canonical_ingredient_id: barley
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: barley
+  verdict: same_food
+  reason: Boiled partly debranned barley, counted as boiled; values fit.
+  reader: ai

@@ -1,6 +1,9 @@
 id: turkey_pepperoni
-name_en: turkey pepperoni
-name_fr: pepperoni de dinde
+names:
+  en:
+    name: turkey pepperoni
+  fr:
+    name: pepperoni de dinde
 serving_mode: weight
 food_group: processed_meat
 states:

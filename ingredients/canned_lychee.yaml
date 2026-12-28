@@ -1,6 +1,9 @@
 id: canned_lychee
-name_en: canned lychee
-name_fr: litchi en conserve
+names:
+  en:
+    name: canned lychee
+  fr:
+    name: litchi en conserve
 serving_mode: weight
 food_group: fruit
 states:

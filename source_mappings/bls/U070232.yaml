@@ -1,0 +1,10 @@
+source: bls
+source_id: U070232
+label: Beef mince, lean, deep-frozen, boiled
+meta:
+  group: U
+  name_de: Rind Tatar/Schabefleisch, tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

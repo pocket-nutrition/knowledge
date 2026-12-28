@@ -1,0 +1,14 @@
+source: isgem
+source_id: '635'
+label: Aubergine, fried / EGGALDIN, steikt
+canonical_ingredient_id: eggplant
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: eggplant
+  verdict: added_fat
+  reason: Fried aubergine with 7.5 g fat, against 0.1 g raw.
+  reader: ai
+  rechecked_by: ai

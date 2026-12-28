@@ -1,6 +1,9 @@
 id: cake_flour
-name_en: cake flour
-name_fr: farine pâtissière
+names:
+  en:
+    name: cake flour
+  fr:
+    name: farine à gâteau
 serving_mode: weight
 food_group: cereal
 states:

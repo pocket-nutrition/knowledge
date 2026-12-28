@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '331'
+label: Green beans
+meta:
+  foodex2: A00PG
+  name_original: Gröna bönor
+canonical_ingredient_id: green_bean
+confidence: 0.8
+match_method: name_en_exact
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Raw green beans; values consistent.
+  reader: ai

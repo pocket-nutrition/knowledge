@@ -1,9 +1,12 @@
 id: salted_egg
-name_en: salted egg
-name_fr: œuf salé
+names:
+  en:
+    name: salted egg
+    unit_label: egg
+  fr:
+    name: œuf salé
+    unit_label: œuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: œuf
 food_group: egg
 states:
   processed:

@@ -1,6 +1,9 @@
 id: macadamia_oil
-name_en: macadamia oil
-name_fr: huile de macadamia
+names:
+  en:
+    name: macadamia oil
+  fr:
+    name: huile de macadamia
 serving_mode: volume
 food_group: fat
 states:

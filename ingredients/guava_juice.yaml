@@ -1,6 +1,9 @@
 id: guava_juice
-name_en: guava juice
-name_fr: jus de goyave
+names:
+  en:
+    name: guava juice
+  fr:
+    name: jus de goyave
 serving_mode: volume
 food_group: beverage
 states:

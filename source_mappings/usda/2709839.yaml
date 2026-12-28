@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709839'
-canonical_ingredient_id: asparagus
+canonical_ingredient_id: null
 label: Asparagus, frozen, cooked, fat added, NS as to fat type
 cooking_method: cooked
 match_method: auto_before_comma

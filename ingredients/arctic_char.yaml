@@ -1,8 +1,12 @@
 id: arctic_char
-name_en: arctic char
-name_fr: omble chevalier
+names:
+  en:
+    name: arctic char
+  fr:
+    name: omble chevalier
 serving_mode: weight
 food_group: fish
+foodex2: A029G
 states:
   cooked:
     portion_g: 130.0

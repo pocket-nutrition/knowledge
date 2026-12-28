@@ -1,0 +1,40 @@
+item,page,food,description,preparation,yield_pct,methods,ingredients
+442,27,Cabbage,"Ready to cook",Boiled or steamed,96,boiled steamed,cabbage
+2225,104,Rutabagas,"Raw, pared",Boiled or steamed,93,boiled steamed,rutabaga
+1780,84,"Peppers, sweet","Flesh and skin",Boiled or steamed,96,boiled steamed,bell_pepper
+2461,113,"Squash, winter","Ready to cook, all kinds, seeds removed, pared or unpared",Baked,85,roasted,winter_squash
+2462,113,"Squash, winter","Ready to cook, all kinds, seeds removed, pared or unpared",Boiled or steamed,89,boiled steamed,winter_squash
+2451,113,"Squash, summer","Ready to cook",Steamed,88,steamed,summer_squash
+2452,113,"Squash, summer","Ready to cook",Boiled,81,boiled,summer_squash
+1753,83,Peas,"Raw, shelled",Boiled,95,boiled,pea
+1754,83,Peas,"Raw, shelled",Steamed,97,steamed,pea
+2891,133,Yam,"Raw, pared",Steamed,99,steamed,yam
+380,24,Bluefish,"Dressed, raw",Baked or broiled,69,roasted grilled,bluefish
+2569,117,Trout,"Fillet with skin, raw",Broiled,77,grilled,trout
+1792,84,"Perch, ocean","Fillet without skin, raw",Poached over hot water,75,boiled,perch
+1448,71,"Lobster, northern","Whole, in shell, live",Boiled,92,boiled,lobster
+626,35,"Chicken, broiler-fryer","Leg, ready to cook",Broiled,65,grilled,chicken_leg
+628,35,"Chicken, broiler-fryer","Leg, ready to cook",Pressure cooked,76,boiled,chicken_leg
+630,35,"Chicken, broiler-fryer","Drumstick, ready to cook",Braised to 88 °C internal,81,boiled,chicken_drumstick
+2617,120,Turkey,"Drumstick, raw",Pressure cooked in open pan,60,boiled,turkey_drumstick
+2618,120,Turkey,"Drumstick, raw",Stewed,68,steamed,turkey_drumstick
+2619,120,Turkey,"Thigh with oyster meat, raw",Pressure cooked in open pan,60,boiled,turkey_thigh
+2625,120,Turkey,"Wing, raw",Pressure cooked in open pan,67,boiled,turkey_wing
+2788,128,Turkey necks,"Without skin, raw",Roasted in foil,69,roasted,turkey_neck
+2789,128,Turkey necks,"Without skin, raw",Simmered,79,boiled,turkey_neck
+1172,58,"Goose, domesticated","Ready-to-cook carcass, cut up, raw",Pressure cooked,65,boiled,goose
+2437,112,Squab,"Ready-to-cook carcass, raw",Roasted,67,roasted,squab
+2132,100,Quail,"Ready-to-cook carcass",Roasted at 163 °C for 35 to 40 min,78,roasted,quail
+2863,132,Venison,"Loin chops",Braised to 85 °C internal,75,boiled,venison
+1987,94,"Pork, ham","Slice",Pan broiled,63,fried,ham
+1991,94,"Pork, ham","Whole, bone in or boneless",Baked in conventional oven to 85 °C internal,75,roasted,ham
+569,32,"Chicken, broiler-fryer","Ready to cook without neck and giblets, raw",Oven fried to 91 °C internal,66,fried,whole_chicken
+2145,100,"Rabbit, domesticated","Ready-to-cook carcass",Stewed,68,steamed,rabbit
+2884,133,Whitefish,"Fillet with skin, raw",Baked,80,roasted,whitefish
+2734,126,Turkey,"Drumstick, raw",Roasted,71,roasted,turkey_drumstick
+941,49,Cowpeas,"Mature seeds, dry",Presoaked and boiled,278,boiled,cowpea black_eyed_pea
+908,47,Collards,"Trimmed",Boiled or steamed,116,boiled steamed,collard collard_greens
+2874,132,Watercress,"Trimmed and cut leaves",Steamed,100,steamed,watercress
+2877,132,Waxgourd,"Sliced flesh",Steamed,99,steamed,winter_melon
+2894,134,"Yambean, tuber","Pared, quartered, sliced",Steamed,100,steamed,jicama
+2403,111,"Soybeans, immature","Seeds, raw",Boiled or pressure cooked,101,boiled,edamame

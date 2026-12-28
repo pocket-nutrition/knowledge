@@ -1,0 +1,9 @@
+source: crea
+source_id: '005670'
+label: Radish, fresh
+meta:
+  foodex2: A00QV
+  name_original: Ravanelli, freschi
+canonical_ingredient_id: radish
+confidence: 0.8
+match_method: name_en_exact

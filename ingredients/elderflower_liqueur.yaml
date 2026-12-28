@@ -1,6 +1,9 @@
 id: elderflower_liqueur
-name_en: elderflower liqueur
-name_fr: liqueur de fleurs de sureau
+names:
+  en:
+    name: elderflower liqueur
+  fr:
+    name: liqueur de fleurs de sureau
 serving_mode: volume
 food_group: alcohol
 states:

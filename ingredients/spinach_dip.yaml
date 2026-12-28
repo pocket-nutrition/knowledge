@@ -1,6 +1,9 @@
 id: spinach_dip
-name_en: spinach dip
-name_fr: trempette aux épinards
+names:
+  en:
+    name: spinach dip
+  fr:
+    name: trempette aux épinards
 serving_mode: weight
 food_group: sauce
 states:

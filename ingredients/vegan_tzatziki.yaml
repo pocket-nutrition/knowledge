@@ -1,6 +1,9 @@
 id: vegan_tzatziki
-name_en: vegan tzatziki
-name_fr: tzatziki végétalien
+names:
+  en:
+    name: vegan tzatziki
+  fr:
+    name: tzatziki végétalien
 serving_mode: measure
 food_group: sauce
 states:

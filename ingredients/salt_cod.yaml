@@ -1,6 +1,12 @@
 id: salt_cod
-name_en: salt cod
-name_fr: morue salée
+names:
+  en:
+    name: salt cod
+  fr:
+    name: morue salée
+    aliases:
+    - bacalao
+    - morue séchée salée
 serving_mode: weight
 food_group: fish
 states:
@@ -10,7 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- bacalao
-- morue séchée salée
 display_unit: g

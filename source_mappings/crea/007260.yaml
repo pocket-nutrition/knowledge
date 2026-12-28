@@ -1,0 +1,9 @@
+source: crea
+source_id: '007260'
+label: Pears, fresh, peel removed
+meta:
+  foodex2: A01DP
+  name_original: Pere, fresche, senza buccia
+canonical_ingredient_id: pear
+confidence: 0.8
+match_method: foodex2

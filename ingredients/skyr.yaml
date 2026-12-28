@@ -1,6 +1,9 @@
 id: skyr
-name_en: skyr
-name_fr: skyr
+names:
+  en:
+    name: skyr
+  fr:
+    name: skyr
 serving_mode: weight
 food_group: dairy
 states:

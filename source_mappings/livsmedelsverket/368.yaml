@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '368'
+label: Wax beans
+meta:
+  foodex2: A00PE
+  name_original: Vaxbönor
+canonical_ingredient_id: wax_bean
+confidence: 0.8
+match_method: name_en_exact

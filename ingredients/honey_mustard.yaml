@@ -1,6 +1,9 @@
 id: honey_mustard
-name_en: honey mustard
-name_fr: moutarde au miel
+names:
+  en:
+    name: honey mustard
+  fr:
+    name: moutarde au miel
 serving_mode: measure
 food_group: sauce
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '217'
+label: Flour rye
+meta:
+  foodex2: A003L
+  name_original: Bloem rogge-
+canonical_ingredient_id: rye_flour
+confidence: 0.8
+match_method: name_en_exact

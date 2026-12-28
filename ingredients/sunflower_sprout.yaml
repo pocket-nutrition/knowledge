@@ -1,6 +1,9 @@
 id: sunflower_sprout
-name_en: sunflower sprout
-name_fr: pousse de tournesol
+names:
+  en:
+    name: sunflower sprout
+  fr:
+    name: pousse de tournesol
 serving_mode: weight
 food_group: vegetable
 states:

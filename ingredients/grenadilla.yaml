@@ -1,6 +1,11 @@
 id: grenadilla
-name_en: grenadilla
-name_fr: grenadille
+names:
+  en:
+    name: grenadilla
+    aliases:
+    - granadilla
+  fr:
+    name: grenadille
 food_group: fruit
 states:
   raw:

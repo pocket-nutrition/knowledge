@@ -1,0 +1,15 @@
+confidence: 0.72
+cooking_method: grilled
+notes: 'Inherited from trout (usda_ah102): variant_of in ingredients/steelhead_trout.yaml'
+nutrient_retention:
+  iron_mg: 0.95
+  niacin_mg: 0.82
+  phosphorus_mg: 0.88
+  potassium_mg: 0.82
+  vitamin_b12_ug: 0.8
+  vitamin_b6_mg: 0.75
+  vitamin_d_ug: 0.85
+  zinc_mg: 0.95
+raw_id: steelhead_trout
+source: variant
+yield_factor: 0.77

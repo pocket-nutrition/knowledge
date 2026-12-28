@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709988'
-canonical_ingredient_id: seaweed
+canonical_ingredient_id: null
 label: Seaweed, dried
 cooking_method: dry
 match_method: auto_before_comma

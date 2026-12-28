@@ -1,8 +1,12 @@
 id: chestnut_flour
-name_en: chestnut flour
-name_fr: farine de châtaigne
+names:
+  en:
+    name: chestnut flour
+  fr:
+    name: farine de châtaigne
 serving_mode: weight
 food_group: cereal
+foodex2: A0F0N
 states:
   raw:
     portion_g: 30.0

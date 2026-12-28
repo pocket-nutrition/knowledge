@@ -1,11 +1,17 @@
 id: plantain
-name_en: plantain
-name_fr: Banane plantain
+names:
+  en:
+    name: plantain
+  fr:
+    name: Banane plantain
 food_group: fruit
+foodex2: A01LE
 states:
   raw:
     portion_g: 267.0
     density_g_ml: 1.133
+  cooked:
+    density_g_ml: 0.72
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

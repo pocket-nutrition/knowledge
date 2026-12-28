@@ -1,6 +1,9 @@
 id: maple_butter
-name_en: maple butter
-name_fr: beurre d'érable
+names:
+  en:
+    name: maple butter
+  fr:
+    name: beurre d’érable
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,4 +1,4 @@
-canonical_ingredient_id: tea
+canonical_ingredient_id: tea_leaf
 confidence: 0.8
 label: Thé, feuille
 match_method: auto_before_comma

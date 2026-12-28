@@ -1,0 +1,12 @@
+source: crea
+source_id: 000885
+label: Tortellini, fresh, cooked / Tortellini, freschi, cotti
+canonical_ingredient_id: tortellini
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: tortellini
+  verdict: same_food
+  reason: Boiled fresh tortellini; consistent with fresh raw row.
+  reader: ai

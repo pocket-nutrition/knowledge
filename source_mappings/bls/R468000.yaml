@@ -1,0 +1,9 @@
+source: bls
+source_id: R468000
+label: Gelatine
+meta:
+  group: R
+  name_de: Gelatine/Speisegelatine
+canonical_ingredient_id: gelatin
+confidence: 0.95
+match_method: auto_precise

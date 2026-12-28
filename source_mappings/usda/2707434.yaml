@@ -1,8 +1,7 @@
 source: usda
 source_id: '2707434'
-canonical_ingredient_id: soy_chip
+canonical_ingredient_id: null
 label: Soy chips
-cooking_method: fried
 match_method: ai_review
 confidence: 0.9
 meta:

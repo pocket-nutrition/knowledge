@@ -1,0 +1,10 @@
+source: bls
+source_id: H154000
+label: Coconut milk
+meta:
+  group: H
+  name_de: Kokosmilch/Kokosnussmilch
+canonical_ingredient_id: coconut_milk
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

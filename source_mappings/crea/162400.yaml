@@ -1,0 +1,9 @@
+source: crea
+source_id: '162400'
+label: Cheese, soft, gorgonzola
+meta:
+  foodex2: A030H
+  name_original: Gorgonzola
+canonical_ingredient_id: gorgonzola
+confidence: 0.8
+match_method: foodex2

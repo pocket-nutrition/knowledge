@@ -1,7 +1,16 @@
 id: mandarin
-name_en: mandarin
-name_fr: mandarine
+names:
+  en:
+    name: mandarin
+    aliases:
+    - mandarin orange
+    - tangerine
+  fr:
+    name: mandarine
+    aliases:
+    - tangerine
 food_group: fruit
+foodex2: A01CD
 states:
   raw:
     portion_g: 120.0

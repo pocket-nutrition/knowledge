@@ -1,0 +1,12 @@
+source: crea
+source_id: '104020'
+label: Lamb, lean only, raw / Agnello, crudo
+canonical_ingredient_id: lamb
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lamb
+  verdict: variety
+  reason: Lean-only cut, not whole lamb; values fit raw lamb.
+  reader: ai

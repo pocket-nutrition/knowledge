@@ -1,6 +1,9 @@
 id: cherry_soda
-name_en: cherry soda
-name_fr: soda à la cerise
+names:
+  en:
+    name: cherry soda
+  fr:
+    name: soda à la cerise
 serving_mode: volume
 food_group: beverage
 states:

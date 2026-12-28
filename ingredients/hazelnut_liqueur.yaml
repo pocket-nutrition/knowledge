@@ -1,6 +1,9 @@
 id: hazelnut_liqueur
-name_en: hazelnut liqueur
-name_fr: liqueur de noisettes
+names:
+  en:
+    name: hazelnut liqueur
+  fr:
+    name: liqueur de noisettes
 serving_mode: volume
 food_group: alcohol
 states:

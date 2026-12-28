@@ -1,6 +1,9 @@
 id: mexican_seasoning
-name_en: mexican seasoning
-name_fr: assaisonnement mexicain
+names:
+  en:
+    name: mexican seasoning
+  fr:
+    name: assaisonnement mexicain
 serving_mode: measure
 food_group: spice_herb
 states:

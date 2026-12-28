@@ -1,0 +1,10 @@
+source: bls
+source_id: G312232
+label: Broccoli deep-frozen, boiled
+meta:
+  group: G
+  name_de: Broccoli tiefgefroren, gekocht
+canonical_ingredient_id: broccoli
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

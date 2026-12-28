@@ -1,0 +1,14 @@
+source: nevo
+source_id: '2773'
+label: Egg whole chicken corn-fed raw
+meta:
+  foodex2: A031G
+  name_original: Ei kippen- mais rauw
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: variety
+  reason: Corn-fed chicken egg, a feeding variety.
+  reader: ai

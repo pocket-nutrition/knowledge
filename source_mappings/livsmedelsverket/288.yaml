@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '288'
+label: Swede / Kålrot
+canonical_ingredient_id: rutabaga
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: rutabaga
+  verdict: same_food
+  reason: Raw swede; values fit.
+  reader: ai

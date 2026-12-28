@@ -1,0 +1,10 @@
+source: bls
+source_id: T410200
+label: Salmon deep-frozen
+meta:
+  group: T
+  name_de: Lachs tiefgefroren
+canonical_ingredient_id: salmon
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,14 @@
+source: fineli
+source_id: '30478'
+label: CHANTERELLE, FRIED / KANTARELLI, PAISTETTU
+canonical_ingredient_id: chanterelle
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: chanterelle
+  verdict: added_fat
+  reason: Fried; fat 7.6 g against 0.7 raw shows added fat
+  reader: ai
+  rechecked_by: ai

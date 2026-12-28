@@ -1,0 +1,9 @@
+source: frida
+source_id: '1100'
+label: Chanterelle, raw
+meta:
+  foodex2: A00TE
+  name_original: Kantarel, rå
+canonical_ingredient_id: chanterelle
+confidence: 0.8
+match_method: foodex2

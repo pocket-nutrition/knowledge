@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1627'
+label: Almond flour
+meta:
+  foodex2: A0F0N
+  name_original: Mandelmel
+canonical_ingredient_id: almond_flour
+confidence: 0.8
+match_method: name_en_exact

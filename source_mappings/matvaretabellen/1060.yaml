@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1060'
+label: Broccoli, unspecified, raw
+meta:
+  foodex2: A00FN
+  name_original: Brokkoli, uspesifisert, rå
+canonical_ingredient_id: broccoli
+confidence: 0.8
+match_method: foodex2

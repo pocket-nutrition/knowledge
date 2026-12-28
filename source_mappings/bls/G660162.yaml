@@ -1,0 +1,10 @@
+source: bls
+source_id: G660162
+label: Celeriac baked
+meta:
+  group: G
+  name_de: Knollensellerie gebacken
+canonical_ingredient_id: celeriac
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

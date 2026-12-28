@@ -1,6 +1,15 @@
 id: raw_sugar
-name_en: raw sugar
-name_fr: sucre brut
+names:
+  en:
+    name: raw sugar
+    aliases:
+    - turbinado sugar
+    - demerara sugar
+  fr:
+    name: sucre brut
+    aliases:
+    - sucre roux
+    - sucre de canne complet
 serving_mode: weight
 food_group: sweetener
 states:
@@ -10,12 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- turbinado sugar
-- demerara sugar
-aliases_fr:
-- sucre roux
-- sucre de canne complet
 serving_unit_types:
 - teaspoon
 - tablespoon

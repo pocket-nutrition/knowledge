@@ -1,6 +1,9 @@
 id: lithothamne
-name_en: lithothamnion
-name_fr: lithothamne
+names:
+  en:
+    name: lithothamnion
+  fr:
+    name: lithothamne
 serving_mode: measure
 food_group: other
 states:

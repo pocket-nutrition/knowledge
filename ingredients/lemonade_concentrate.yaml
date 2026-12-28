@@ -1,6 +1,9 @@
 id: lemonade_concentrate
-name_en: lemonade concentrate
-name_fr: concentré de limonade
+names:
+  en:
+    name: lemonade concentrate
+  fr:
+    name: concentré de limonade
 serving_mode: volume
 food_group: beverage
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: K750262
+label: Mixed mushrooms deep-frozen, baked
+meta:
+  group: K
+  name_de: Mischpilze tiefgefroren, gebacken
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

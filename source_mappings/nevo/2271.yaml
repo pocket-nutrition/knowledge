@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2271'
+label: Pasta gluten free raw
+meta:
+  foodex2: A008B
+  name_original: Pasta glutenvrij rauw
+canonical_ingredient_id: gluten_free_pasta
+confidence: 0.8
+match_method: name_en_exact

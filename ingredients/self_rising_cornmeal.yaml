@@ -1,6 +1,9 @@
 id: self_rising_cornmeal
-name_en: self-rising cornmeal
-name_fr: semoule de maïs à levure incorporée
+names:
+  en:
+    name: self-rising cornmeal
+  fr:
+    name: semoule de maïs à levure incorporée
 serving_mode: weight
 food_group: cereal
 states:

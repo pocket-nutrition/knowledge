@@ -1,0 +1,10 @@
+source: bls
+source_id: H610100
+label: Bamboo shoots raw
+meta:
+  group: H
+  name_de: Bambussprossen roh
+canonical_ingredient_id: bamboo_shoot
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

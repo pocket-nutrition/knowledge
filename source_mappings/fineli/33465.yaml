@@ -1,0 +1,9 @@
+source: fineli
+source_id: '33465'
+label: CHEESE, HALLOUMI CHEESE, 22% FAT
+meta:
+  foodex2: A065R
+  name_original: JUUSTO, HALLOUMIJUUSTO, VUOHENMAITO, RASVAA 22 %
+canonical_ingredient_id: halloumi_cheese
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: canned_sardine
-name_en: canned sardine
-name_fr: sardine en boîte
+names:
+  en:
+    name: canned sardine
+  fr:
+    name: sardine en boîte
 serving_mode: weight
 food_group: fish
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: G342132
+label: White cabbage boiled
+meta:
+  group: G
+  name_de: Weißkohl gekocht
+canonical_ingredient_id: white_cabbage
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

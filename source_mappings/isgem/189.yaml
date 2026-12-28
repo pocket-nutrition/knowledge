@@ -1,0 +1,12 @@
+source: isgem
+source_id: '189'
+label: Lentils, dried / BAUNIR, linsubaunir, þurrkaðar
+canonical_ingredient_id: lentil
+cooking_method: dry
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lentil
+  verdict: same_food
+  reason: Dried lentils uncooked; values match dry lentil rows.
+  reader: ai

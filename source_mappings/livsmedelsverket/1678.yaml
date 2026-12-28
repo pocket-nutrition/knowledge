@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1678'
+label: Sponge cake gingerbread
+meta:
+  foodex2: A00AQ
+  name_original: Mjuk kaka sockerkaka pepparkaka
+canonical_ingredient_id: sponge_cake
+confidence: 0.8
+match_method: foodex2

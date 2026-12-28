@@ -1,0 +1,10 @@
+source: bls
+source_id: G480252
+label: Onion deep-frozen, stewed
+meta:
+  group: G
+  name_de: Speisezwiebel tiefgefroren, gedünstet
+canonical_ingredient_id: onion
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

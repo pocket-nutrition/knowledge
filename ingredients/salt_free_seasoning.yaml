@@ -1,6 +1,9 @@
 id: salt_free_seasoning
-name_en: salt-free seasoning
-name_fr: assaisonnement sans sel
+names:
+  en:
+    name: salt-free seasoning
+  fr:
+    name: assaisonnement sans sel
 serving_mode: measure
 food_group: spice_herb
 states:

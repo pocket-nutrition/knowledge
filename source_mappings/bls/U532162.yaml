@@ -1,0 +1,10 @@
+source: bls
+source_id: U532162
+label: Pork steak (neck) fried without fat (oven)
+meta:
+  group: U
+  name_de: Schwein Kammsteak, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: pork_steak
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

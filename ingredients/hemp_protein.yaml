@@ -1,6 +1,9 @@
 id: hemp_protein
-name_en: hemp protein
-name_fr: protéine de chanvre
+names:
+  en:
+    name: hemp protein
+  fr:
+    name: protéine de chanvre
 serving_mode: measure
 food_group: other
 states:

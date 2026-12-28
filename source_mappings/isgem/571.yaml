@@ -1,0 +1,9 @@
+source: isgem
+source_id: '571'
+label: Pepper, black
+meta:
+  foodex2: A019C
+  name_original: PIPAR, svartur
+canonical_ingredient_id: black_pepper
+confidence: 0.8
+match_method: foodex2

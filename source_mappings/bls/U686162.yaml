@@ -1,0 +1,10 @@
+source: bls
+source_id: U686162
+label: Pork silverside, fried without fat (oven)
+meta:
+  group: U
+  name_de: Schwein Unterschale (mit Rolle) gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

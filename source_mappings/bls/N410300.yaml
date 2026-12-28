@@ -1,0 +1,9 @@
+source: bls
+source_id: N410300
+label: Coffee (infusion) with milk 3.5 % fat and sugar
+meta:
+  group: N
+  name_de: Kaffee (Getränk) mit Milch 3,5 % Fett und Zucker
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

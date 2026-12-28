@@ -1,19 +1,27 @@
 id: arugula
-name_en: arugula
-name_fr: roquette
+names:
+  en:
+    name: arugula
+    aliases:
+    - rocket
+    - rocket salad
+    - roquette
+    - rocket leaf
+    - roquette salad leaf
+  fr:
+    name: roquette
+    aliases:
+    - roquette
 serving_mode: weight
 food_group: vegetable
+foodex2: A00LN
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.024
+    density_g_ml: 0.08
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- rocket
-- rocket salad
-- roquette
-aliases_fr:
-- roquette
+serving_unit_types:
+- leaf_handful
 display_unit: g

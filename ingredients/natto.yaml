@@ -1,6 +1,9 @@
 id: natto
-name_en: natto
-name_fr: natto
+names:
+  en:
+    name: natto
+  fr:
+    name: natto
 food_group: legume
 states:
   cooked: {}

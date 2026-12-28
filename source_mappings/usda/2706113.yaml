@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706113'
-canonical_ingredient_id: turkey
+canonical_ingredient_id: null
 label: Turkey, light and dark meat, roasted, skin not eaten
 cooking_method: roasted
 match_method: auto_before_comma

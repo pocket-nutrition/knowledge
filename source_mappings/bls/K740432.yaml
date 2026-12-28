@@ -1,0 +1,10 @@
+source: bls
+source_id: K740432
+label: Oyster mushroom dried, boiled
+meta:
+  group: K
+  name_de: Austernpilz getrocknet, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

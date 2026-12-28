@@ -1,6 +1,9 @@
 id: spaghetti
-name_en: spaghetti
-name_fr: spaghetti
+names:
+  en:
+    name: spaghetti
+  fr:
+    name: spaghetti
 food_group: cereal
 states:
   raw:
@@ -9,3 +12,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
+extends: pasta

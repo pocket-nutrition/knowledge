@@ -1,7 +1,11 @@
 id: raw_buckwheat
-name_en: raw buckwheat
-name_fr: sarrasin brut
+names:
+  en:
+    name: raw buckwheat
+  fr:
+    name: sarrasin brut
 food_group: cereal
+variant_of: buckwheat
 states:
   raw:
     portion_g: 70.0

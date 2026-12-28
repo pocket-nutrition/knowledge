@@ -1,6 +1,9 @@
 id: chicken_noodle_soup
-name_en: chicken noodle soup
-name_fr: soupe de poulet aux vermicelles
+names:
+  en:
+    name: chicken noodle soup
+  fr:
+    name: soupe de poulet aux vermicelles
 serving_mode: volume
 food_group: prepared_dish
 states:

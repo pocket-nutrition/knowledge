@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709993'
-canonical_ingredient_id: summer_squash
+canonical_ingredient_id: null
 label: Summer squash, yellow or green, NS as to form, cooked
 cooking_method: cooked
 match_method: auto_before_comma

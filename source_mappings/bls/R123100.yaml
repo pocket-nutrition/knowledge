@@ -1,0 +1,9 @@
+source: bls
+source_id: R123100
+label: Apple cider vinegar
+meta:
+  group: R
+  name_de: Apfelessig
+canonical_ingredient_id: apple_cider_vinegar
+confidence: 0.95
+match_method: auto_precise

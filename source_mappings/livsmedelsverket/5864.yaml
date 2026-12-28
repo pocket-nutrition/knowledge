@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '5864'
+label: Celeriac boiled / Rotselleri kokt
+canonical_ingredient_id: celeriac
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: celeriac
+  verdict: same_food
+  reason: Boiled celeriac; values consistent with raw and boiled rows
+  reader: ai

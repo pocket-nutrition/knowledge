@@ -1,7 +1,11 @@
 id: gelatin
-name_en: gelatin
-name_fr: gélatine
+names:
+  en:
+    name: gelatin
+  fr:
+    name: gélatine
 food_group: other
+foodex2: A0F5E
 states:
   cooked:
     portion_g: 60.0

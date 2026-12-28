@@ -1,4 +1,4 @@
-canonical_ingredient_id: tea
+canonical_ingredient_id: null
 confidence: 0.75
 label: Tea, hot, leaf, black
 match_method: name_en_before_comma

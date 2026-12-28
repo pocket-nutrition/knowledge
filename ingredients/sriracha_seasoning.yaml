@@ -1,6 +1,9 @@
 id: sriracha_seasoning
-name_en: sriracha seasoning
-name_fr: assaisonnement sriracha
+names:
+  en:
+    name: sriracha seasoning
+  fr:
+    name: assaisonnement sriracha
 serving_mode: measure
 food_group: spice_herb
 states:

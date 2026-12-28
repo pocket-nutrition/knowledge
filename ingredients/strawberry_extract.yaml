@@ -1,6 +1,9 @@
 id: strawberry_extract
-name_en: strawberry extract
-name_fr: extrait de fraise
+names:
+  en:
+    name: strawberry extract
+  fr:
+    name: extrait de fraise
 serving_mode: measure
 food_group: spice_herb
 states:

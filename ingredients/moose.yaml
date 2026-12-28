@@ -1,6 +1,13 @@
 id: moose
-name_en: moose
-name_fr: élan
+names:
+  en:
+    name: moose
+    aliases:
+    - moose meat
+  fr:
+    name: élan
+    aliases:
+    - viande d’élan
 food_group: meat
 states:
   raw:

@@ -1,0 +1,10 @@
+source: bls
+source_id: T501162
+label: Carp fried without fat (oven)
+meta:
+  group: T
+  name_de: Karpfen gebraten ohne Fett (Ofen)
+canonical_ingredient_id: carp
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

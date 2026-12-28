@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '6008'
+label: Pork liver cooked / Gris lever tillagad
+canonical_ingredient_id: pork_liver
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pork_liver
+  verdict: same_food
+  reason: Cooked pork liver; protein and water fit cooking.
+  reader: ai

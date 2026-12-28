@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2215'
+label: Cabbage, red, cooked / Rødkål, kokt
+canonical_ingredient_id: red_cabbage
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: red_cabbage
+  verdict: same_food
+  reason: Cooked red cabbage; values fit.
+  reader: ai

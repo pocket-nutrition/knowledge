@@ -1,16 +1,19 @@
 id: mung_bean
-name_en: mung bean
-name_fr: haricot mungo
-name_en_plural: Mung beans
+names:
+  en:
+    name: mung bean
+    plural: Mung beans
+  fr:
+    name: haricot mungo
 serving_mode: weight
 food_group: legume
 states:
   cooked:
     portion_g: 124.0
-    density_g_ml: 0.9
+    density_g_ml: 0.78
   raw:
     portion_g: 60.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: fried
+typical_state: boiled
 display_unit: g

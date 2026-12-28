@@ -1,6 +1,9 @@
 id: matsutake
-name_en: matsutake
-name_fr: matsutaké
+names:
+  en:
+    name: matsutake
+  fr:
+    name: matsutaké
 serving_mode: weight
 food_group: vegetable
 states:

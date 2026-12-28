@@ -1,0 +1,10 @@
+source: bls
+source_id: V272100
+label: Reindeer meat, raw
+meta:
+  group: V
+  name_de: Rentier Fleisch, roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

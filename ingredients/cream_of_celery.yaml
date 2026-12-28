@@ -1,6 +1,9 @@
 id: cream_of_celery
-name_en: cream of celery
-name_fr: crème de céleri
+names:
+  en:
+    name: cream of celery
+  fr:
+    name: crème de céleri
 serving_mode: volume
 food_group: prepared_dish
 states:

@@ -1,6 +1,9 @@
 id: chocolate_frosting
-name_en: chocolate frosting
-name_fr: glaçage au chocolat
+names:
+  en:
+    name: chocolate frosting
+  fr:
+    name: glaçage au chocolat
 serving_mode: measure
 food_group: sweetener
 states:

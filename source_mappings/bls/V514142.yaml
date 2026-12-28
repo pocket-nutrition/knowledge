@@ -1,0 +1,10 @@
+source: bls
+source_id: V514142
+label: Sheep heart, braised without fat
+meta:
+  group: V
+  name_de: Schaf Herz, geschmort ohne Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

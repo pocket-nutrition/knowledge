@@ -1,0 +1,10 @@
+source: bls
+source_id: F212700
+label: Sour cherry nectar
+meta:
+  group: F
+  name_de: Sauerkirschnektar
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,10 @@
+source: bls
+source_id: B221000
+label: Rye bread
+meta:
+  group: B
+  name_de: Roggenbrot
+canonical_ingredient_id: rye_bread
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

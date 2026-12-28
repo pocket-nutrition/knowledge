@@ -1,0 +1,9 @@
+source: nevo
+source_id: '475'
+label: Liver chicken raw
+meta:
+  foodex2: A01XZ
+  name_original: Lever kippen- rauw
+canonical_ingredient_id: chicken_liver
+confidence: 0.8
+match_method: foodex2

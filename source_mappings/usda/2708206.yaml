@@ -1,4 +1,4 @@
-canonical_ingredient_id: nacho_cheese_soup
+canonical_ingredient_id: null
 confidence: 0.65
 label: Tortilla chips, nacho cheese flavor (Doritos)
 match_method: auto_token

@@ -1,8 +1,12 @@
 id: white_beech_mushroom
-name_en: white beech mushroom
-name_fr: shimeji blanc
+names:
+  en:
+    name: white beech mushroom
+  fr:
+    name: shimeji blanc
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked: {}
   raw:

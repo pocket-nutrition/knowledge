@@ -1,0 +1,9 @@
+source: bls
+source_id: R9A6000
+label: Apple-wine cream (with egg) for pastry/tortes
+meta:
+  group: R
+  name_de: Apfel-Weincreme eihaltig, für Gebäck/Torten
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

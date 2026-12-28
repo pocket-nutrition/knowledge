@@ -1,7 +1,11 @@
 id: zucchini
-name_en: zucchini
-name_fr: courgette
+names:
+  en:
+    name: zucchini
+  fr:
+    name: courgette
 food_group: vegetable
+foodex2: A00JR
 states:
   raw:
     portion_g: 80.0

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1916'
+label: Sherry medium dry vol. % 17
+meta:
+  foodex2: A03NJ
+  name_original: Starkvin halvtorr vol. % 17 typ Sherry
+canonical_ingredient_id: sherry
+confidence: 0.8
+match_method: foodex2

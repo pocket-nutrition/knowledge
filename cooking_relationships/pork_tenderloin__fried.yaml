@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: fried
+notes: Livsmedelsverket weight yield factor, recipe "Pork tenderloin slice fried" (1023)
+raw_id: pork_tenderloin
+source: livsmedelsverket_yield
+yield_factor: 0.8339

@@ -1,6 +1,9 @@
 id: tuna_steak
-name_en: tuna steak
-name_fr: steak de thon
+names:
+  en:
+    name: tuna steak
+  fr:
+    name: steak de thon
 serving_mode: weight
 food_group: fish
 states:

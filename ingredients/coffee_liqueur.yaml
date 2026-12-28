@@ -1,8 +1,12 @@
 id: coffee_liqueur
-name_en: coffee liqueur
-name_fr: liqueur de café
+names:
+  en:
+    name: coffee liqueur
+  fr:
+    name: liqueur de café
 serving_mode: volume
 food_group: alcohol
+foodex2: A03NY
 states:
   raw:
     portion_g: 47.0

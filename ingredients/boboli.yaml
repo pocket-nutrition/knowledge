@@ -1,6 +1,9 @@
 id: boboli
-name_en: pizza crust
-name_fr: pâte à pizza précuite
+names:
+  en:
+    name: pizza crust
+  fr:
+    name: pâte à pizza précuite
 serving_mode: weight
 food_group: baked_good
 states:

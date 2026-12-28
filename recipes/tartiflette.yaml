@@ -1,8 +1,11 @@
 id: tartiflette
-name_en: tartiflette
-name_fr: tartiflette
-aliases_fr:
-- tartiflette savoyarde
+names:
+  en:
+    name: tartiflette
+  fr:
+    name: tartiflette
+    aliases:
+    - tartiflette savoyarde
 components:
 - ingredient_id: potato
   weight_g: 200

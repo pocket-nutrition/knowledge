@@ -1,6 +1,9 @@
 id: black_soy_sauce
-name_en: black soy sauce
-name_fr: sauce soja noire
+names:
+  en:
+    name: black soy sauce
+  fr:
+    name: sauce soja noire
 serving_mode: measure
 food_group: sauce
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: ml
+extends: soy_sauce

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '857'
+label: Rapeseed oil
+meta:
+  foodex2: A036V
+  name_original: REPJUOLÍA
+canonical_ingredient_id: canola_oil
+confidence: 0.8
+match_method: foodex2

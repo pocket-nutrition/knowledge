@@ -1,6 +1,9 @@
 id: mulling_spice
-name_en: mulling spice
-name_fr: épices à vin chaud
+names:
+  en:
+    name: mulling spice
+  fr:
+    name: épices à vin chaud
 serving_mode: measure
 food_group: spice_herb
 states:

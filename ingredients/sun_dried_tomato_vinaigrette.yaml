@@ -1,6 +1,9 @@
 id: sun_dried_tomato_vinaigrette
-name_en: sun-dried tomato vinaigrette
-name_fr: vinaigrette aux tomates séchées
+names:
+  en:
+    name: sun-dried tomato vinaigrette
+  fr:
+    name: vinaigrette aux tomates séchées
 serving_mode: measure
 food_group: sauce
 states:

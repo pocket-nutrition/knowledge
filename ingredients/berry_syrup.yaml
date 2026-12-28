@@ -1,6 +1,9 @@
 id: berry_syrup
-name_en: berry syrup
-name_fr: sirop aux baies
+names:
+  en:
+    name: berry syrup
+  fr:
+    name: sirop aux baies
 serving_mode: volume
 food_group: sweetener
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: ml
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

@@ -1,6 +1,9 @@
 id: marble_cheese
-name_en: marble cheese
-name_fr: fromage marbré
+names:
+  en:
+    name: marble cheese
+  fr:
+    name: fromage marbré
 serving_mode: weight
 food_group: dairy
 states:

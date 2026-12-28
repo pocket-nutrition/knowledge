@@ -1,6 +1,9 @@
 id: sorghum_flour
-name_en: sorghum flour
-name_fr: farine de sorgho
+names:
+  en:
+    name: sorghum flour
+  fr:
+    name: farine de sorgho
 serving_mode: weight
 food_group: cereal
 states:

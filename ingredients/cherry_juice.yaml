@@ -1,6 +1,9 @@
 id: cherry_juice
-name_en: cherry juice
-name_fr: jus de cerise
+names:
+  en:
+    name: cherry juice
+  fr:
+    name: jus de cerise
 serving_mode: volume
 food_group: beverage
 states:

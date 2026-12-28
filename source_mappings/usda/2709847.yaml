@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709847'
-canonical_ingredient_id: bamboo_shoot
+canonical_ingredient_id: null
 label: Bamboo shoots, cooked
 cooking_method: cooked
 match_method: auto_ai

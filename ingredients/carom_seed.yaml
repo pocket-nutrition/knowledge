@@ -1,6 +1,16 @@
 id: carom_seed
-name_en: carom seed
-name_fr: graine d'ajowan
+names:
+  en:
+    name: carom seed
+    aliases:
+    - ajwain
+    - ajowan
+    - bishop's weed
+  fr:
+    name: graine d’ajowan
+    aliases:
+    - ajwain
+    - ajowan
 serving_mode: measure
 food_group: spice_herb
 states:
@@ -10,13 +20,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- ajwain
-- ajowan
-- bishop's weed
-aliases_fr:
-- ajwain
-- ajowan
 serving_unit_types:
 - pinch
 - teaspoon

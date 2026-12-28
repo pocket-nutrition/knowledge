@@ -1,0 +1,10 @@
+source: bls
+source_id: W384300
+label: White sausage with pearl barley
+meta:
+  group: W
+  name_de: Weiße Graupenwurst
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

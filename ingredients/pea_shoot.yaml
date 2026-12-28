@@ -1,6 +1,9 @@
 id: pea_shoot
-name_en: pea shoot
-name_fr: micro-pousse de pois
+names:
+  en:
+    name: pea shoot
+  fr:
+    name: micro-pousse de pois
 serving_mode: weight
 food_group: vegetable
 states:

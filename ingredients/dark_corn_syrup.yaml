@@ -1,6 +1,11 @@
 id: dark_corn_syrup
-name_en: dark corn syrup
-name_fr: sirop de maïs foncé
+names:
+  en:
+    name: dark corn syrup
+  fr:
+    name: sirop de maïs foncé
+    aliases:
+    - sirop de glucose foncé
 serving_mode: measure
 food_group: sweetener
 states:
@@ -13,8 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- sirop de glucose foncé
 serving_unit_types:
 - teaspoon
 - tablespoon

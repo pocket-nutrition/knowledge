@@ -1,0 +1,9 @@
+source: nevo
+source_id: '226'
+label: Potato starch
+meta:
+  foodex2: A011F
+  name_original: Aardappelzetmeel
+canonical_ingredient_id: potato_starch
+confidence: 0.8
+match_method: foodex2

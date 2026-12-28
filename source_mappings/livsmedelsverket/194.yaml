@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '194'
+label: Hot dog bun
+meta:
+  foodex2: A0BB2
+  name_original: Korvbröd
+canonical_ingredient_id: burger_bun
+confidence: 0.8
+match_method: foodex2

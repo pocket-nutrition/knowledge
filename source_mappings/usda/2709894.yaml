@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709894'
-canonical_ingredient_id: cabbage
+canonical_ingredient_id: null
 label: Cabbage, savoy, cooked
 cooking_method: cooked
 match_method: auto_before_comma

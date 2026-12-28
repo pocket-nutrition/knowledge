@@ -1,6 +1,9 @@
 id: moringa_powder
-name_en: moringa powder
-name_fr: poudre de moringa
+names:
+  en:
+    name: moringa powder
+  fr:
+    name: poudre de moringa
 serving_mode: measure
 food_group: spice_herb
 states:

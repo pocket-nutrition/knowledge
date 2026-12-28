@@ -1,0 +1,10 @@
+source: bls
+source_id: U990400
+label: Sauce Hollandaise, canned
+meta:
+  group: U
+  name_de: Sauce Hollandaise, Konserve
+canonical_ingredient_id: hollandaise_sauce
+confidence: 0.92
+match_method: auto_precise
+cooking_method: raw

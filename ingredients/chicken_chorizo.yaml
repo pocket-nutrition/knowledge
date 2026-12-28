@@ -1,9 +1,12 @@
 id: chicken_chorizo
-name_en: chicken chorizo
-name_fr: chorizo de poulet
+names:
+  en:
+    name: chicken chorizo
+    unit_label: sausage
+  fr:
+    name: chorizo de poulet
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
 states:
   cooked:

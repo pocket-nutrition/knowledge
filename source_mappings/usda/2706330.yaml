@@ -1,4 +1,4 @@
-canonical_ingredient_id: frog_leg
+canonical_ingredient_id: null
 confidence: 0.9
 label: Frog legs
 match_method: auto_ai

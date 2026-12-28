@@ -1,6 +1,9 @@
 id: white_port
-name_en: white port
-name_fr: porto blanc
+names:
+  en:
+    name: white port
+  fr:
+    name: porto blanc
 serving_mode: volume
 food_group: alcohol
 states:

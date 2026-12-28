@@ -1,11 +1,20 @@
 id: bao_bun
-name_en: bao bun
-name_fr: petit pain bao
-name_en_plural: bao buns
-name_fr_plural: petits pains bao
+names:
+  en:
+    name: bao bun
+    plural: bao buns
+    aliases:
+    - steamed bun
+    - baozi
+    unit_label: bun
+  fr:
+    name: petit pain bao
+    plural: petits pains bao
+    aliases:
+    - petit pain vapeur
+    - bao
+    unit_label: petit pain
 serving_mode: item
-unit_label_en: bun
-unit_label_fr: petit pain
 food_group: baked_good
 states:
   raw:
@@ -13,10 +22,5 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: steamed
-aliases_en:
-- steamed bun
-- baozi
-aliases_fr:
-- petit pain vapeur
-- bao
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

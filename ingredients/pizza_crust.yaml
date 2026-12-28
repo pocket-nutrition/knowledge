@@ -1,9 +1,12 @@
 id: pizza_crust
-name_en: pizza crust
-name_fr: pâte à pizza
+names:
+  en:
+    name: pizza crust
+    unit_label: crust
+  fr:
+    name: pâte à pizza
+    unit_label: pâte
 serving_mode: item
-unit_label_en: crust
-unit_label_fr: pâte
 food_group: baked_good
 states:
   raw:

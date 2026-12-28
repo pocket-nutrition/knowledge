@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '2606'
+label: Broccoli pan-fried or stir-fried / Broccoli stekt el. wokad
+canonical_ingredient_id: broccoli
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: broccoli
+  verdict: added_fat
+  reason: Pan- or stir-fried broccoli; 5.2 g fat, clearly added.
+  reader: ai
+  rechecked_by: ai

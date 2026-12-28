@@ -1,4 +1,4 @@
-canonical_ingredient_id: rice
+canonical_ingredient_id: rice_white
 confidence: 0.8
 label: Rice, white, long grain, unenriched, raw
 match_method: auto_before_comma

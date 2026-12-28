@@ -1,0 +1,9 @@
+source: crea
+source_id: '005050'
+label: Asparagus, greenhouse, raw
+meta:
+  foodex2: A00RT
+  name_original: Asparagi di serra, crudi
+canonical_ingredient_id: asparagus
+confidence: 0.8
+match_method: foodex2

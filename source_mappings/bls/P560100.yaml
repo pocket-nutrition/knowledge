@@ -1,0 +1,9 @@
+source: bls
+source_id: P560100
+label: Bitter liqueur 11 % vol
+meta:
+  group: P
+  name_de: Bitterlikör 11 % vol
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

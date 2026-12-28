@@ -1,0 +1,10 @@
+source: bls
+source_id: V591132
+label: Beef tongue, boiled
+meta:
+  group: V
+  name_de: Rind Zunge, gekocht
+canonical_ingredient_id: beef_tongue
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

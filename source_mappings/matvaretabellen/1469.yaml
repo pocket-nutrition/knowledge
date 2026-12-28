@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1469'
+label: Cheese, ripened, Camembert
+meta:
+  foodex2: A02RX
+  name_original: Camembert, hvitmuggost
+canonical_ingredient_id: camembert_cheese
+confidence: 0.8
+match_method: foodex2

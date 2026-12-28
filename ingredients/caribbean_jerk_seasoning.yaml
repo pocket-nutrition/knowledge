@@ -1,6 +1,9 @@
 id: caribbean_jerk_seasoning
-name_en: caribbean jerk seasoning
-name_fr: Assaisonnement « jerk » caribéen
+names:
+  en:
+    name: caribbean jerk seasoning
+  fr:
+    name: Assaisonnement « jerk » caribéen
 serving_mode: measure
 food_group: spice_herb
 states:

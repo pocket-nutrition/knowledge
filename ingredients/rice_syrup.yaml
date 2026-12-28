@@ -1,6 +1,9 @@
 id: rice_syrup
-name_en: rice syrup
-name_fr: sirop de riz
+names:
+  en:
+    name: rice syrup
+  fr:
+    name: sirop de riz
 serving_mode: measure
 food_group: sweetener
 states:

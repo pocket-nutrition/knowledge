@@ -1,0 +1,15 @@
+source: livsmedelsverket
+source_id: '889'
+label: Cowpeas black-eyed beans dried
+meta:
+  foodex2: A013N
+  name_original: Vignabönor svartögda bönor torkade
+canonical_ingredient_id: black_eyed_pea
+confidence: 0.8
+match_method: manual
+cooking_method: dry
+review:
+  ingredient: black_eyed_pea
+  verdict: same_food
+  reason: Dried black-eyed beans, values fit.
+  reader: ai

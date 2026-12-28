@@ -1,7 +1,12 @@
 id: green_tomato
-name_en: green tomato
-name_fr: tomate verte
+names:
+  en:
+    name: green tomato
+  fr:
+    name: tomate verte
 food_group: vegetable
+foodex2: A0DMX
+variant_of: tomato
 states:
   raw:
     portion_g: 80.0

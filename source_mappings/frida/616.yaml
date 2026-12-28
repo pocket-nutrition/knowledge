@@ -1,0 +1,9 @@
+source: frida
+source_id: '616'
+label: Avocado, raw
+meta:
+  foodex2: A01LB
+  name_original: Avocado, rå
+canonical_ingredient_id: avocado
+confidence: 0.8
+match_method: foodex2

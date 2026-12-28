@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: orange_juice_concentrate
+confidence: 0.9
 label: Orange juice, frozen concentrate, unsweetened, undiluted
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '169923'
+review:
+  ingredient: orange_juice_concentrate
+  verdict: same_food
+  reader: ai
+  reason: undiluted frozen orange juice concentrate

@@ -1,6 +1,9 @@
 id: pork_and_bean
-name_en: pork and bean
-name_fr: haricots à la sauce tomate
+names:
+  en:
+    name: pork and bean
+  fr:
+    name: haricots à la sauce tomate
 serving_mode: weight
 food_group: legume
 states:

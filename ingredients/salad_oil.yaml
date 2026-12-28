@@ -1,6 +1,9 @@
 id: salad_oil
-name_en: salad oil
-name_fr: huile pour salade
+names:
+  en:
+    name: salad oil
+  fr:
+    name: huile pour salade
 serving_mode: volume
 food_group: fat
 states:

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '692'
+label: Mango
+meta:
+  foodex2: A01LF
+  name_original: Mango
+canonical_ingredient_id: mango
+confidence: 0.8
+match_method: foodex2

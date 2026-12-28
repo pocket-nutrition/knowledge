@@ -1,7 +1,20 @@
 id: cod
-name_en: cod
-name_fr: morue
+names:
+  en:
+    name: cod
+    aliases:
+    - cod fish
+    - cod fillet
+    - cod loin
+    - codfish
+  fr:
+    name: morue
+    aliases:
+    - cabillaud
+    - filet de cabillaud
+    - morue fraîche
 food_group: fish
+foodex2: A02BV
 states:
   cooked:
     portion_g: 130.0

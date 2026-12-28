@@ -1,0 +1,9 @@
+source: isgem
+source_id: '430'
+label: Wine, white, medium
+meta:
+  foodex2: A03MV
+  name_original: HVÍTVÍN, millisætt
+canonical_ingredient_id: white_wine
+confidence: 0.8
+match_method: foodex2

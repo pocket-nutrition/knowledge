@@ -1,8 +1,12 @@
 id: espresso
-name_en: espresso
-name_fr: expresso
+names:
+  en:
+    name: espresso
+  fr:
+    name: expresso
 serving_mode: volume
 food_group: beverage
+foodex2: A03KB
 states:
   raw:
     portion_g: 30.0

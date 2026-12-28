@@ -1,0 +1,9 @@
+source: frida
+source_id: '773'
+label: Hare, raw
+meta:
+  foodex2: A01SJ
+  name_original: Harekød, uspec., råt
+canonical_ingredient_id: hare
+confidence: 0.8
+match_method: foodex2

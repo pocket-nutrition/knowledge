@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1427'
+label: Pork spare rib raw
+meta:
+  foodex2: A01RG
+  name_original: Varkenskrabbetjes rauw
+canonical_ingredient_id: pork_spare_rib
+confidence: 0.8
+match_method: name_en_exact

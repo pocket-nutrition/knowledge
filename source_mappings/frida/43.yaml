@@ -1,0 +1,9 @@
+source: frida
+source_id: '43'
+label: Beet, red, raw
+meta:
+  foodex2: A00QG
+  name_original: Rødbede, rå
+canonical_ingredient_id: beetroot
+confidence: 0.8
+match_method: foodex2

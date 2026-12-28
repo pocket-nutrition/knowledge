@@ -1,10 +1,20 @@
 id: soy_patty
-name_en: soy patty
-name_fr: galette au soja
+names:
+  en:
+    name: soy patty
+    aliases:
+    - veggie patty
+    - soya patty
+    unit_label: patty
+  fr:
+    name: galette au soja
+    aliases:
+    - pavé au soja
+    - steak de soja
+    unit_label: galette
 serving_mode: item
-unit_label_en: patty
-unit_label_fr: galette
 food_group: legume
+foodex2: A03VM
 states:
   processed:
     portion_g: 100.0
@@ -13,10 +23,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- veggie patty
-- soya patty
-aliases_fr:
-- pavé au soja
-- steak de soja
 display_unit: g

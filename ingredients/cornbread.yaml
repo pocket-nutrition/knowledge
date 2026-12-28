@@ -1,6 +1,9 @@
 id: cornbread
-name_en: cornbread
-name_fr: cornbread
+names:
+  en:
+    name: cornbread
+  fr:
+    name: cornbread
 food_group: baked_good
 states:
   raw:

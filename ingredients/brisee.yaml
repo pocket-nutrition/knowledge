@@ -1,7 +1,11 @@
 id: brisee
-name_en: brisee
-name_fr: pâte brisée
+names:
+  en:
+    name: brisee
+  fr:
+    name: pâte brisée
 food_group: baked_good
+foodex2: A008Y
 states:
   raw:
     portion_g: 100.0

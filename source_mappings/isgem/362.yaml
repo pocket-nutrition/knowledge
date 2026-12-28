@@ -1,0 +1,14 @@
+source: isgem
+source_id: '362'
+label: Banana
+meta:
+  foodex2: A01LC
+  name_original: BANANAR
+canonical_ingredient_id: banana
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: banana
+  verdict: same_food
+  reason: Raw banana, values fit.
+  reader: ai

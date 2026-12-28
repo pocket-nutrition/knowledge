@@ -1,0 +1,9 @@
+source: bls
+source_id: R125000
+label: Balsamic vinegar
+meta:
+  group: R
+  name_de: Balsamicoessig
+canonical_ingredient_id: balsamic_vinegar
+confidence: 0.95
+match_method: auto_precise

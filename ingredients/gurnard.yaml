@@ -1,8 +1,12 @@
 id: gurnard
-name_en: gurnard
-name_fr: grondin
+names:
+  en:
+    name: gurnard
+  fr:
+    name: grondin
 serving_mode: weight
 food_group: fish
+foodex2: A02AG
 states:
   cooked:
     portion_g: 130.0

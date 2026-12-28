@@ -1,6 +1,9 @@
 id: cheshire_cheese
-name_en: cheshire cheese
-name_fr: fromage cheshire
+names:
+  en:
+    name: cheshire cheese
+  fr:
+    name: fromage cheshire
 serving_mode: weight
 food_group: dairy
 states:

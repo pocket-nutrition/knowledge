@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2429'
+label: Herring, raw
+meta:
+  foodex2: A02DF
+  name_original: Sild, rå
+canonical_ingredient_id: herring
+confidence: 0.8
+match_method: name_en_exact

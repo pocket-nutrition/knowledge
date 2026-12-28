@@ -1,8 +1,12 @@
 id: cranberry_juice
-name_en: cranberry juice
-name_fr: jus de canneberge
+names:
+  en:
+    name: cranberry juice
+  fr:
+    name: jus de canneberge
 serving_mode: volume
 food_group: beverage
+foodex2: A039T
 states:
   raw:
     portion_g: 237.0

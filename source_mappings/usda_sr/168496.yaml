@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '168496'
-canonical_ingredient_id: bitter_gourd
+canonical_ingredient_id: bitter_melon
 label: Balsam-pear (bitter gourd), pods, cooked, boiled, drained, with salt
 cooking_method: boiled
 match_method: auto_ai

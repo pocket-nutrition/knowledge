@@ -1,0 +1,9 @@
+source: frida
+source_id: '20'
+label: Beans, wax, raw
+meta:
+  foodex2: A00PJ
+  name_original: Voksbønner, rå
+canonical_ingredient_id: wax_bean
+confidence: 0.8
+match_method: name_en_exact

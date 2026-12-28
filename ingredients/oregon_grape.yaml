@@ -1,6 +1,11 @@
 id: oregon_grape
-name_en: oregon grape
-name_fr: raisin de l'Oregon
+names:
+  en:
+    name: oregon grape
+  fr:
+    name: raisin de l’Oregon
+    aliases:
+    - mahonia
 serving_mode: weight
 food_group: fruit
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- mahonia
 serving_unit_types:
 - small_handful
 display_unit: g

@@ -1,6 +1,9 @@
 id: dukkah
-name_en: dukkah
-name_fr: dukkah
+names:
+  en:
+    name: dukkah
+  fr:
+    name: dukkah
 serving_mode: measure
 food_group: spice_herb
 states:

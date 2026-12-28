@@ -1,11 +1,15 @@
 id: asadero_cheese
-name_en: asadero cheese
-name_fr: fromage asadero
+names:
+  en:
+    name: asadero cheese
+  fr:
+    name: fromage asadero
 serving_mode: weight
 food_group: dairy
 states:
   raw:
     portion_g: 30.0
+    density_g_ml: 0.48
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

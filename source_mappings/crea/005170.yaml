@@ -1,0 +1,9 @@
+source: crea
+source_id: '005170'
+label: Brussels Sprouts, raw
+meta:
+  foodex2: A00FV
+  name_original: Cavoli di Bruxelles, crudi
+canonical_ingredient_id: brussels_sprout
+confidence: 0.8
+match_method: foodex2

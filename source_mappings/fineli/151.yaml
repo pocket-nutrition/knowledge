@@ -1,0 +1,9 @@
+source: fineli
+source_id: '151'
+label: BARLEY, PEARL
+meta:
+  foodex2: A002K
+  name_original: OHRASUURIMO
+canonical_ingredient_id: pearl_barley
+confidence: 0.8
+match_method: foodex2

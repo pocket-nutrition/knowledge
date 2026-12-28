@@ -1,6 +1,9 @@
 id: beluga_whale_eyes
-name_en: beluga whale eye
-name_fr: yeux de béluga
+names:
+  en:
+    name: beluga whale eye
+  fr:
+    name: yeux de béluga
 serving_mode: weight
 food_group: meat
 states:

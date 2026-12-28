@@ -1,8 +1,14 @@
 id: pork_heart
-name_en: pork heart
-name_fr: cœur de porc
+names:
+  en:
+    name: pork heart
+    aliases:
+    - pig heart
+  fr:
+    name: cœur de porc
 serving_mode: weight
 food_group: meat
+foodex2: A021C
 states:
   raw:
     portion_g: 150.0

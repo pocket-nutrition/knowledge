@@ -1,0 +1,10 @@
+source: bls
+source_id: S581700
+label: Caramel-toffee filled with nougat cream, chocolate and hazelnut
+meta:
+  group: S
+  name_de: Karamell-Toffee gefüllt mit Nougatcreme, Schokolade und Haselnuss
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

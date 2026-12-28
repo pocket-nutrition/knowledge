@@ -1,0 +1,15 @@
+source: bls
+source_id: T204200
+label: Cod deep-frozen
+meta:
+  group: T
+  name_de: Dorsch/Kabeljau, tiefgefroren
+canonical_ingredient_id: cod
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Deep-frozen raw cod; values close to fresh.
+  reader: ai

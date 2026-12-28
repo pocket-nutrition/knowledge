@@ -1,8 +1,12 @@
 id: royal_jelly
-name_en: royal jelly
-name_fr: gelée royale
+names:
+  en:
+    name: royal jelly
+  fr:
+    name: gelée royale
 serving_mode: measure
 food_group: other
+foodex2: A0CVG
 states:
   raw:
     portion_g: 1.0

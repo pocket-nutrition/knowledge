@@ -1,0 +1,9 @@
+source: nevo
+source_id: '690'
+label: Guava (pink fleshed)
+meta:
+  foodex2: A0CGD
+  name_original: Guave (met roze vruchtvlees)
+canonical_ingredient_id: guava
+confidence: 0.8
+match_method: foodex2

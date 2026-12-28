@@ -1,0 +1,10 @@
+source: bls
+source_id: H012000
+label: Soya bean lecithin
+meta:
+  group: H
+  name_de: Sojalecithin
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,12 @@
+source: isgem
+source_id: '1216'
+label: Mussel, boiled / KRÆKLINGUR, soðinn
+canonical_ingredient_id: mussel
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: mussel
+  verdict: same_food
+  reason: Boiled mussel; values fit, carbs not given.
+  reader: ai

@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1552'
+label: Pork fillet prepared / Varkensfiletlappen bereid
+canonical_ingredient_id: pork_fillet
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pork_fillet
+  verdict: same_food
+  reason: Cooked fillet counted as cooked; values fit cooking.
+  reader: ai

@@ -1,0 +1,10 @@
+source: bls
+source_id: D652300
+label: '"Pfeffernusse" spiced gingerbread biscuits with sugar icing'
+meta:
+  group: D
+  name_de: Pfeffernüsse
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

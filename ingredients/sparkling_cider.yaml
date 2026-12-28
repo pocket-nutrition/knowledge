@@ -1,6 +1,9 @@
 id: sparkling_cider
-name_en: sparkling cider
-name_fr: cidre pétillant
+names:
+  en:
+    name: sparkling cider
+  fr:
+    name: cidre pétillant
 serving_mode: volume
 food_group: beverage
 states:

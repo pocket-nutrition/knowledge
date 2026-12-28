@@ -1,7 +1,11 @@
 food_group: other
 id: fuzzy_navel
-name_en: Fuzzy Navel
-name_fr: Fuzzy Navel
+names:
+  en:
+    name: Fuzzy Navel
+  fr:
+    name: Fuzzy Navel
 states:
   raw:
     portion_g: 100
+typical_state: processed

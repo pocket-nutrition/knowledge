@@ -1,0 +1,10 @@
+source: bls
+source_id: W411300
+label: Pork streaky bacon, raw cured, smoked
+meta:
+  group: W
+  name_de: Schwein Bauchspeck, Rohpökelware, geräuchert
+canonical_ingredient_id: smoked_pork_bacon
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

@@ -1,6 +1,12 @@
 id: hot_dog
-name_en: hot dog
-name_fr: hot dog
+names:
+  en:
+    name: hot dog
+    aliases:
+    - frankfurter
+    - wiener
+  fr:
+    name: hot dog
 serving_mode: weight
 food_group: processed_meat
 states:
@@ -10,7 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- frankfurter
-- wiener
 display_unit: g

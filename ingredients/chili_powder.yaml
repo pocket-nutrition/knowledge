@@ -1,6 +1,9 @@
 id: chili_powder
-name_en: chili powder
-name_fr: poudre de chili
+names:
+  en:
+    name: chili powder
+  fr:
+    name: poudre de chili
 serving_mode: measure
 food_group: spice_herb
 states:

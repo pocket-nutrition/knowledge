@@ -1,0 +1,9 @@
+source: crea
+source_id: 008820
+label: Green Olive
+meta:
+  foodex2: A01BP
+  name_original: Olive, verdi
+canonical_ingredient_id: olives
+confidence: 0.8
+match_method: foodex2

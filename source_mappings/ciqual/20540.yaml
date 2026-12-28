@@ -1,9 +1,14 @@
 source: ciqual
 source_id: '20540'
-canonical_ingredient_id: flageolet_bean
+canonical_ingredient_id: flageolet
 label: Haricot flageolet, vert, bouilli/cuit à l'eau
 cooking_method: boiled
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: flageolet
+  verdict: variety
+  reason: Boiled green-seeded flageolet; a variety; values fit.
+  reader: ai

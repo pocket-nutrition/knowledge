@@ -1,6 +1,9 @@
 id: shichimi_togarashi
-name_en: shichimi togarashi
-name_fr: shichimi togarashi
+names:
+  en:
+    name: shichimi togarashi
+  fr:
+    name: shichimi togarashi
 serving_mode: measure
 food_group: spice_herb
 states:

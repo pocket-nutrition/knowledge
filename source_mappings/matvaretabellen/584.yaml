@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '584'
+label: Sesame seeds, without shell
+meta:
+  foodex2: A015K
+  name_original: Sesamfrø, uten skall
+canonical_ingredient_id: sesame_seed
+confidence: 0.8
+match_method: foodex2

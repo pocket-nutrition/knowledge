@@ -1,0 +1,16 @@
+source: livsmedelsverket
+source_id: '890'
+label: Cowpeas black-eyed beans dried boiled w/o salt
+meta:
+  foodex2: A013N
+  name_original: Vignabönor svartögda bönor torkade kokta u. salt
+canonical_ingredient_id: null
+confidence: 0.8
+match_method: manual
+cooking_method: boiled
+review:
+  ingredient: black_eyed_pea
+  verdict: other_food
+  reader: human
+  reason: Label fits, but values are far too diluted for boiled cowpeas.
+  rechecked_by: human

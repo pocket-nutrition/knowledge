@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709876'
-canonical_ingredient_id: beets
+canonical_ingredient_id: null
 label: Beets, canned, cooked, fat added
 cooking_method: cooked
 match_method: auto_ai

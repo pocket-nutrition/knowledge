@@ -1,8 +1,12 @@
 id: blackberry_juice
-name_en: blackberry juice
-name_fr: jus de mûre
+names:
+  en:
+    name: blackberry juice
+  fr:
+    name: jus de mûre
 serving_mode: volume
 food_group: beverage
+foodex2: A039S
 states:
   raw:
     portion_g: 250.0

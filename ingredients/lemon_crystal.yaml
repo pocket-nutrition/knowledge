@@ -1,6 +1,9 @@
 id: lemon_crystal
-name_en: lemon crystal
-name_fr: cristaux de citron (boisson)
+names:
+  en:
+    name: lemon crystal
+  fr:
+    name: cristaux de citron (boisson)
 serving_mode: measure
 food_group: beverage
 states:

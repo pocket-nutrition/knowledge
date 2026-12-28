@@ -1,6 +1,9 @@
 id: fresh_pasta_dough
-name_en: fresh pasta dough
-name_fr: pâte à pâtes fraîche
+names:
+  en:
+    name: fresh pasta dough
+  fr:
+    name: pâte à pâtes fraîche
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '81'
+label: Cheese camembert approx. 22% fat
+meta:
+  foodex2: A02RX
+  name_original: Vitmögelost camembert fett ca 22%
+canonical_ingredient_id: camembert_cheese
+confidence: 0.8
+match_method: foodex2

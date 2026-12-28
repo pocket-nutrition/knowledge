@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710165'
-canonical_ingredient_id: animal_fat
+canonical_ingredient_id: null
 label: Animal fat or drippings
 cooking_method: raw
 match_method: auto_ai

@@ -1,0 +1,10 @@
+source: bls
+source_id: E470042
+label: Fresh egg pasta Ravioli (vegetable filling) steamed
+meta:
+  group: E
+  name_de: Eier-Frischteigwaren Ravioli (Gemüsefüllung) gedämpft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

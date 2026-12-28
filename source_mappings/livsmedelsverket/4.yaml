@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4'
+label: Coconut fat
+meta:
+  foodex2: A037M
+  name_original: Kokosfett
+canonical_ingredient_id: coconut_fat
+confidence: 0.8
+match_method: name_en_exact

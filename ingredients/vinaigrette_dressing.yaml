@@ -1,6 +1,9 @@
 id: vinaigrette_dressing
-name_en: vinaigrette dressing
-name_fr: vinaigrette
+names:
+  en:
+    name: vinaigrette dressing
+  fr:
+    name: vinaigrette
 serving_mode: measure
 food_group: sauce
 states:

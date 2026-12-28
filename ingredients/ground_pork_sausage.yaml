@@ -1,7 +1,11 @@
 id: ground_pork_sausage
-name_en: ground pork sausage
-name_fr: saucisse de porc
+names:
+  en:
+    name: ground pork sausage
+  fr:
+    name: saucisse de porc
 food_group: processed_meat
+foodex2: A024V
 states:
   raw:
     portion_g: 48.0

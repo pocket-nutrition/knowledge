@@ -1,0 +1,9 @@
+source: frida
+source_id: '1413'
+label: Lettuce, iceberg (incl. crisphead types), imported, raw
+meta:
+  foodex2: A00KZ
+  name_original: Salat, Iceberg, importeret, rå
+canonical_ingredient_id: iceberg_lettuce
+confidence: 0.8
+match_method: foodex2

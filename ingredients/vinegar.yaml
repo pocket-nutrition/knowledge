@@ -1,8 +1,12 @@
 id: vinegar
-name_en: vinegar
-name_fr: vinaigre
+names:
+  en:
+    name: vinegar
+  fr:
+    name: vinaigre
 serving_mode: measure
 food_group: sauce
+foodex2: A044L
 states:
   raw:
     portion_g: 15.0

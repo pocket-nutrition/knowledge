@@ -1,10 +1,14 @@
 id: rye_bread
-name_en: rye bread
-name_fr: pain de seigle
+names:
+  en:
+    name: rye bread
+    unit_label: slice
+  fr:
+    name: pain de seigle
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: baked_good
+foodex2: A005F
 states:
   raw:
     portion_g: 35.0

@@ -1,6 +1,9 @@
 id: golden_hominy
-name_en: golden hominy
-name_fr: hominy doré
+names:
+  en:
+    name: golden hominy
+  fr:
+    name: hominy doré
 serving_mode: weight
 food_group: cereal
 states:

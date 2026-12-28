@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1573'
+label: Liver calfs prepared / Lever kalfs- bereid
+canonical_ingredient_id: veal_liver
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: veal_liver
+  verdict: same_food
+  reason: Cooked calf liver; protein fits water loss.
+  reader: ai

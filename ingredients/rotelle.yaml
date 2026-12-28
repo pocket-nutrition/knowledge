@@ -1,6 +1,9 @@
 id: rotelle
-name_en: rotelle
-name_fr: rotelle
+names:
+  en:
+    name: rotelle
+  fr:
+    name: rotelle
 serving_mode: weight
 food_group: cereal
 states:

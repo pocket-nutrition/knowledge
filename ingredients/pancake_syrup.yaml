@@ -1,6 +1,15 @@
 id: pancake_syrup
-name_en: pancake syrup
-name_fr: sirop de crêpe
+names:
+  en:
+    name: pancake syrup
+    aliases:
+    - table syrup
+    - breakfast syrup
+  fr:
+    name: sirop de crêpe
+    aliases:
+    - sirop pour crêpes
+    - sirop de table
 serving_mode: measure
 food_group: sweetener
 states:
@@ -10,12 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- table syrup
-- breakfast syrup
-aliases_fr:
-- sirop pour crêpes
-- sirop de table
 serving_unit_types:
 - teaspoon
 - tablespoon

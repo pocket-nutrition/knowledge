@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1121'
+label: Ghee, vegetable oil
+meta:
+  foodex2: A036N
+  name_original: Ghee, vegetabilsk
+canonical_ingredient_id: vegetable_oil
+confidence: 0.8
+match_method: foodex2

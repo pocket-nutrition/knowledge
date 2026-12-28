@@ -1,6 +1,9 @@
 id: limoncello
-name_en: limoncello
-name_fr: limoncello
+names:
+  en:
+    name: limoncello
+  fr:
+    name: limoncello
 serving_mode: volume
 food_group: alcohol
 states:

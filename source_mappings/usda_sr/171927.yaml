@@ -1,4 +1,4 @@
-canonical_ingredient_id: juice_blend
+canonical_ingredient_id: null
 confidence: 0.65
 label: Beverages, V8 SPLASH Juice Drinks, Diet Tropical Blend
 match_method: auto_token

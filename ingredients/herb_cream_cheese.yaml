@@ -1,6 +1,9 @@
 id: herb_cream_cheese
-name_en: herb cream cheese
-name_fr: fromage à la crème aux herbes
+names:
+  en:
+    name: herb cream cheese
+  fr:
+    name: fromage à la crème aux herbes
 serving_mode: measure
 food_group: dairy
 states:

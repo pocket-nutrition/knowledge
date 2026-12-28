@@ -1,6 +1,9 @@
 id: orange_juice_concentrate
-name_en: orange juice concentrate
-name_fr: jus d'orange concentré
+names:
+  en:
+    name: orange juice concentrate
+  fr:
+    name: jus d’orange concentré
 serving_mode: volume
 food_group: beverage
 states:

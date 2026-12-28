@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2207'
+label: Beetroot, cooked / Rødbete, kokt
+canonical_ingredient_id: beetroot
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: beetroot
+  verdict: same_food
+  reason: Cooked beetroot; values plausible
+  reader: ai

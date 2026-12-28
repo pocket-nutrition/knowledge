@@ -1,0 +1,10 @@
+source: bls
+source_id: G312132
+label: Broccoli boiled
+meta:
+  group: G
+  name_de: Broccoli gekocht
+canonical_ingredient_id: broccoli
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

@@ -1,4 +1,4 @@
-canonical_ingredient_id: potato
+canonical_ingredient_id: canned_potato
 confidence: 0.8
 label: Pomme de terre, appertisée, égouttée
 match_method: auto_before_comma

@@ -1,4 +1,4 @@
-canonical_ingredient_id: salmon_fillet
+canonical_ingredient_id: null
 confidence: 0.9
 label: Fish, salmon, NFS
 match_method: auto_ai

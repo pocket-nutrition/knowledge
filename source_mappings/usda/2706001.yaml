@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706001'
-canonical_ingredient_id: chicken_drumstick
+canonical_ingredient_id: null
 label: Chicken drumstick, NS as to cooking method, skin not eaten
 match_method: ai_review
 confidence: 0.9

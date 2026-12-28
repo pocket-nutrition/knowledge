@@ -1,4 +1,4 @@
-canonical_ingredient_id: hard_salami
+canonical_ingredient_id: salami
 confidence: 0.95
 label: Salami
 match_method: auto_exact

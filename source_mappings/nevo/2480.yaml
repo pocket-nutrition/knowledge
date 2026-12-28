@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2480'
+label: Energy drink Golden Power/Bullit/Freeway
+meta:
+  foodex2: A03GA
+  name_original: Energydrink Golden Power/Bullit/Freeway
+canonical_ingredient_id: energy_drink
+confidence: 0.8
+match_method: foodex2

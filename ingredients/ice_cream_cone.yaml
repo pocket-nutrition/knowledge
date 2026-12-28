@@ -1,6 +1,9 @@
 id: ice_cream_cone
-name_en: ice-cream cone
-name_fr: cornet à glace
+names:
+  en:
+    name: ice-cream cone
+  fr:
+    name: cornet à glace
 food_group: baked_good
 states:
   raw:

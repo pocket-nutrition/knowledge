@@ -1,8 +1,12 @@
 id: canned_apricot
-name_en: canned apricot
-name_fr: abricot en conserve
+names:
+  en:
+    name: canned apricot
+  fr:
+    name: abricot en conserve
 serving_mode: weight
 food_group: fruit
+foodex2: A01NS
 states:
   raw:
     portion_g: 120.0

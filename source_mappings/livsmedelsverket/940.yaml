@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '940'
+label: Veal shank raw
+meta:
+  foodex2: A01QY
+  name_original: Kalv lägg rå
+canonical_ingredient_id: veal_shank
+confidence: 0.8
+match_method: name_en_exact

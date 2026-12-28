@@ -1,0 +1,12 @@
+source: fineli
+source_id: '32939'
+label: EGG WHITE, FRIED, WITHOUT FAT AND SALT / KANANMUNAN VALKUAINEN, PAISTETTU ILMAN RASVAA, SUOLATON
+canonical_ingredient_id: egg_white
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: egg_white
+  verdict: same_food
+  reason: Fried egg white without fat or salt; values plausible
+  reader: ai

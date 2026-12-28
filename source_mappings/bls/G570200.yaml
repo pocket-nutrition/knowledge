@@ -1,0 +1,10 @@
+source: bls
+source_id: G570200
+label: Sweetcorn deep-frozen
+meta:
+  group: G
+  name_de: Zuckermais tiefgefroren
+canonical_ingredient_id: sweet_corn
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

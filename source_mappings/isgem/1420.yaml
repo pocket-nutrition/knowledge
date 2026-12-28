@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1420'
+label: Fennel, raw
+meta:
+  foodex2: A00SA
+  name_original: FENNÍKA, hrá
+canonical_ingredient_id: fennel
+confidence: 0.8
+match_method: foodex2

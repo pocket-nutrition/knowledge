@@ -1,0 +1,9 @@
+source: nevo
+source_id: '67'
+label: Chicory raw
+meta:
+  foodex2: A00NE
+  name_original: Witlof rauw
+canonical_ingredient_id: belgian_endive
+confidence: 0.8
+match_method: foodex2

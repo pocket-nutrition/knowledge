@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '946'
+label: Beef sirloin raw
+meta:
+  foodex2: A01QX
+  name_original: Nöt ryggbiff rå
+canonical_ingredient_id: beef_sirloin
+confidence: 0.8
+match_method: name_en_exact

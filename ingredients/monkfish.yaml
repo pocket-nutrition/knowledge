@@ -1,8 +1,12 @@
 id: monkfish
-name_en: monkfish
-name_fr: lotte
+names:
+  en:
+    name: monkfish
+  fr:
+    name: lotte
 serving_mode: weight
 food_group: fish
+foodex2: A02BJ
 states:
   cooked:
     portion_g: 130.0

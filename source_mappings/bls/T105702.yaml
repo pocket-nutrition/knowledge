@@ -1,0 +1,10 @@
+source: bls
+source_id: T105702
+label: Sardine in oil, canned, drained
+meta:
+  group: T
+  name_de: Sardine in Öl, Konserve, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

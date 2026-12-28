@@ -1,0 +1,10 @@
+source: bls
+source_id: V122142
+label: Goat meat, braised without fat
+meta:
+  group: V
+  name_de: Ziege Fleisch, geschmort ohne Fett
+canonical_ingredient_id: goat_meat
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

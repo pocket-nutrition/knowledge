@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20527'
-canonical_ingredient_id: pea
+canonical_ingredient_id: pigeon_pea
 label: Pois d'Angole vert, frais, cru
 cooking_method: raw
 match_method: name_fr_partial

@@ -1,6 +1,9 @@
 id: cream_sherry
-name_en: cream sherry
-name_fr: xérès crème
+names:
+  en:
+    name: cream sherry
+  fr:
+    name: xérès crème
 serving_mode: volume
 food_group: alcohol
 states:

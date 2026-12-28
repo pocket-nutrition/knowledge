@@ -1,8 +1,12 @@
 id: green_tea
-name_en: green tea
-name_fr: thé vert
+names:
+  en:
+    name: green tea
+  fr:
+    name: thé vert
 serving_mode: volume
 food_group: beverage
+foodex2: A03LD
 states:
   raw:
     portion_g: 200.0

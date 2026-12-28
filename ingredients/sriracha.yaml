@@ -1,6 +1,9 @@
 id: sriracha
-name_en: sriracha
-name_fr: sauce sriracha
+names:
+  en:
+    name: sriracha
+  fr:
+    name: sauce sriracha
 serving_mode: measure
 food_group: sauce
 states:

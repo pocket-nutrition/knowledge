@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '5872'
+label: Apple green e.g. Golden delicious Granny Smith
+meta:
+  foodex2: A01DJ
+  name_original: Äpple Golden delicious Granny Smith grönt
+canonical_ingredient_id: apple
+confidence: 0.8
+match_method: foodex2

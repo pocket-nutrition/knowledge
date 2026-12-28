@@ -1,0 +1,9 @@
+source: fineli
+source_id: '862'
+label: TUNA, RAW
+meta:
+  foodex2: A02DX
+  name_original: TONNIKALA, RAAKA
+canonical_ingredient_id: tuna
+confidence: 0.8
+match_method: foodex2

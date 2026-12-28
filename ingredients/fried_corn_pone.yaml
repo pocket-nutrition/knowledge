@@ -1,6 +1,9 @@
 id: fried_corn_pone
-name_en: corn pone
-name_fr: corn pone
+names:
+  en:
+    name: corn pone
+  fr:
+    name: corn pone
 serving_mode: weight
 food_group: baked_good
 states:
@@ -10,3 +13,4 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

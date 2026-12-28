@@ -1,10 +1,14 @@
 id: fromage_blanc_cheese
-name_en: fromage blanc cheese
-name_fr: fromage blanc
+names:
+  en:
+    name: fromage blanc cheese
+    unit_label: pot
+  fr:
+    name: fromage blanc
+    unit_label: pot
 serving_mode: item
-unit_label_en: pot
-unit_label_fr: pot
 food_group: dairy
+foodex2: A02QK
 states:
   raw:
     portion_g: 100.0

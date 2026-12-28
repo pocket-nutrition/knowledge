@@ -1,7 +1,11 @@
 id: butternut_squash
-name_en: butternut squash
-name_fr: courge butternut
+names:
+  en:
+    name: butternut squash
+  fr:
+    name: courge butternut
 food_group: vegetable
+foodex2: A0DLT
 states:
   raw:
     portion_g: 113.0

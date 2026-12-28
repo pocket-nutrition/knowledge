@@ -1,0 +1,12 @@
+source: fineli
+source_id: '372'
+label: BEAN, GREEN BEAN, STRING BEAN / PAPU, VIHREÄ TAITEPAPU, TUORE
+canonical_ingredient_id: green_bean
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Fresh raw string bean; values fit.
+  reader: ai

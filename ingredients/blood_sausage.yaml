@@ -1,8 +1,14 @@
 id: blood_sausage
-name_en: blood sausage
-name_fr: boudin noir
+names:
+  en:
+    name: blood sausage
+    aliases:
+    - black pudding
+  fr:
+    name: boudin noir
 serving_mode: weight
 food_group: processed_meat
+foodex2: A025S
 states:
   raw:
     portion_g: 100.0
@@ -10,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- black pudding
 display_unit: g

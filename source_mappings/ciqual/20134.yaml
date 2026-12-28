@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20134'
-canonical_ingredient_id: potiron_squash
+canonical_ingredient_id: hokkaido_squash
 label: Courge hokkaïdo, chair sans peau, crue
 cooking_method: raw
 match_method: auto_ai

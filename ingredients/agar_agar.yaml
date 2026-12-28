@@ -1,8 +1,12 @@
 id: agar_agar
-name_en: agar agar
-name_fr: agar-agar
+names:
+  en:
+    name: agar agar
+  fr:
+    name: agar-agar
 serving_mode: weight
 food_group: seaweed
+foodex2: A00VF
 states:
   cooked:
     portion_g: 60.0

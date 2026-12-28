@@ -1,0 +1,9 @@
+source: frida
+source_id: '1084'
+label: Wheat germ, raw
+meta:
+  foodex2: A004Q
+  name_original: Hvedekim, rå
+canonical_ingredient_id: wheat_germ
+confidence: 0.8
+match_method: foodex2

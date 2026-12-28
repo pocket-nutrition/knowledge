@@ -1,6 +1,9 @@
 id: bergamot_liqueur
-name_en: bergamot liqueur
-name_fr: liqueur de bergamote
+names:
+  en:
+    name: bergamot liqueur
+  fr:
+    name: liqueur de bergamote
 serving_mode: volume
 food_group: alcohol
 states:

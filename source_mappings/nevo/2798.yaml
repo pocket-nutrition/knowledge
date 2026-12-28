@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2798'
+label: Wheat bread roll wholemeal soft
+meta:
+  foodex2: A005E
+  name_original: Tarwebroodje volkoren zacht
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

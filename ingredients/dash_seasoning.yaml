@@ -1,6 +1,9 @@
 id: dash_seasoning
-name_en: dash seasoning
-name_fr: assaisonnement Mrs Dash
+names:
+  en:
+    name: dash seasoning
+  fr:
+    name: assaisonnement Mrs Dash
 serving_mode: measure
 food_group: spice_herb
 states:

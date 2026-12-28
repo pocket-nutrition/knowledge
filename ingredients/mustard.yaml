@@ -1,8 +1,12 @@
 id: mustard
-name_en: mustard
-name_fr: moutarde
+names:
+  en:
+    name: mustard
+  fr:
+    name: moutarde
 serving_mode: measure
 food_group: spice_herb
+foodex2: A044J
 states:
   raw:
     portion_g: 5.0

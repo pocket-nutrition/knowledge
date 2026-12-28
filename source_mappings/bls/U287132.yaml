@@ -1,0 +1,10 @@
+source: bls
+source_id: U287132
+label: Beef topside/top round, boiled
+meta:
+  group: U
+  name_de: Rind Oberschale, gekocht
+canonical_ingredient_id: beef_topside
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '289'
+label: Buttermilk
+meta:
+  foodex2: A02MV
+  name_original: Melk karne-
+canonical_ingredient_id: buttermilk
+confidence: 0.8
+match_method: name_en_exact

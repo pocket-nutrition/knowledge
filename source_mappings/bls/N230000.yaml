@@ -1,0 +1,9 @@
+source: bls
+source_id: N230000
+label: Fruit juice beverage currant
+meta:
+  group: N
+  name_de: Fruchtsaftgetränk Johannisbeere
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

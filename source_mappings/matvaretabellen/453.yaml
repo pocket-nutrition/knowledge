@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '453'
+label: Sashimi, tuna
+meta:
+  foodex2: A02DX
+  name_original: Sashimi, tunfisk
+canonical_ingredient_id: tuna
+confidence: 0.8
+match_method: foodex2

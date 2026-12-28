@@ -1,0 +1,9 @@
+source: fineli
+source_id: '29822'
+label: FLOUR, CORN MEAL, COARSELY MILLED CORN FLOUR, USED FOR POLENTA
+meta:
+  foodex2: A002Q
+  name_original: JAUHO, MAISSISUURIMO, KARKEA MAISSIJAUHO, POLENTAJAUHO
+canonical_ingredient_id: corn_flour
+confidence: 0.8
+match_method: foodex2

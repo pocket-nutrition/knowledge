@@ -1,4 +1,4 @@
-canonical_ingredient_id: egg
+canonical_ingredient_id: egg_powder
 confidence: 0.8
 label: Egg, whole, dried
 match_method: auto_before_comma

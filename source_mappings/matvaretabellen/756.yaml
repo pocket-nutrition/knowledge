@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '756'
+label: Potatoes, storage, raw / Potet, lagringspotet, rå
+canonical_ingredient_id: potato
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: potato
+  verdict: variety
+  reason: Storage potato raw; a harvest type of potato
+  reader: ai

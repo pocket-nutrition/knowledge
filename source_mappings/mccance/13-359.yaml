@@ -1,6 +1,6 @@
 source: mccance
 source_id: 13-359
-canonical_ingredient_id: swede
+canonical_ingredient_id: rutabaga
 label: Swede, flesh only, raw
 cooking_method: raw
 match_method: auto_ai

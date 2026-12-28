@@ -1,0 +1,9 @@
+source: frida
+source_id: '672'
+label: Bread, wholemeal
+meta:
+  foodex2: A005E
+  name_original: Grahamsbrød
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3198'
+label: Medlar
+meta:
+  foodex2: A01DM
+  name_original: Mispel
+canonical_ingredient_id: medlar
+confidence: 0.8
+match_method: name_en_exact

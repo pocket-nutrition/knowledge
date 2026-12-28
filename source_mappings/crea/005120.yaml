@@ -1,0 +1,12 @@
+source: crea
+source_id: '005120'
+label: Artichokes, raw / Carciofi, crudi
+canonical_ingredient_id: artichoke
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: artichoke
+  verdict: same_food
+  reason: Raw artichoke; energy and carbs low but label fits.
+  reader: ai

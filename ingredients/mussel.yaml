@@ -1,7 +1,11 @@
 id: mussel
-name_en: mussel
-name_fr: moule
+names:
+  en:
+    name: mussel
+  fr:
+    name: moule
 food_group: shellfish
+foodex2: A0FCY
 states:
   raw:
     portion_g: 100.0

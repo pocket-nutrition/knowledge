@@ -1,8 +1,12 @@
 id: tilapia
-name_en: tilapia
-name_fr: tilapia
+names:
+  en:
+    name: tilapia
+  fr:
+    name: tilapia
 serving_mode: weight
 food_group: fish
+foodex2: A028A
 states:
   cooked:
     portion_g: 130.0

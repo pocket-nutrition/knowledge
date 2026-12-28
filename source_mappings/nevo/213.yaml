@@ -1,0 +1,9 @@
+source: nevo
+source_id: '213'
+label: Oat flakes
+meta:
+  foodex2: A00DJ
+  name_original: Vlokken haver-
+canonical_ingredient_id: rolled_oat
+confidence: 0.8
+match_method: name_en_exact

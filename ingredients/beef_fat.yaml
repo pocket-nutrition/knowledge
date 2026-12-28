@@ -1,6 +1,9 @@
 id: beef_fat
-name_en: beef fat
-name_fr: graisse de bœuf
+names:
+  en:
+    name: beef fat
+  fr:
+    name: graisse de bœuf
 serving_mode: measure
 food_group: fat
 states:

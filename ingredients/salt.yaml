@@ -1,8 +1,12 @@
 id: salt
-name_en: salt
-name_fr: sel
+names:
+  en:
+    name: salt
+  fr:
+    name: sel
 serving_mode: measure
 food_group: spice_herb
+foodex2: A042R
 states:
   raw:
     portion_g: 1.0

@@ -1,0 +1,9 @@
+source: crea
+source_id: '000270'
+label: Flour, rice
+meta:
+  foodex2: A003F
+  name_original: Farina di riso
+canonical_ingredient_id: rice_flour
+confidence: 0.8
+match_method: foodex2

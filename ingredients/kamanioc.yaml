@@ -1,7 +1,11 @@
 id: kamanioc
-name_en: Kamanioc
-name_fr: Kamanioc
+names:
+  en:
+    name: Kamanioc
+  fr:
+    name: Kamanioc
 food_group: vegetable
+foodex2: A00ZZ
 states:
   raw:
     portion_g: 80.0

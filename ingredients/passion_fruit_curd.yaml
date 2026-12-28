@@ -1,6 +1,9 @@
 id: passion_fruit_curd
-name_en: passion-fruit curd
-name_fr: crème aux fruits de la passion
+names:
+  en:
+    name: passion-fruit curd
+  fr:
+    name: crème aux fruits de la passion
 serving_mode: measure
 food_group: sweetener
 states:

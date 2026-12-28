@@ -1,0 +1,12 @@
+source: crea
+source_id: '104030'
+label: Lamb, leg, lean only, raw / Agnello, coscio, crudo
+canonical_ingredient_id: leg_of_lamb
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: leg_of_lamb
+  verdict: variety
+  reason: Lean-only leg of lamb; a fat level the name covers.
+  reader: ai

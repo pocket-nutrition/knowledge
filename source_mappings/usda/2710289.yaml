@@ -1,4 +1,4 @@
-canonical_ingredient_id: chocolate_hazelnut_spread
+canonical_ingredient_id: null
 confidence: 0.9
 label: Chocolate hazelnut spread
 match_method: name_en_exact

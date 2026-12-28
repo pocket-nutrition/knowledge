@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '39'
+label: Soybean oil
+meta:
+  foodex2: A036X
+  name_original: Sojaolja
+canonical_ingredient_id: soybean_oil
+confidence: 0.8
+match_method: foodex2

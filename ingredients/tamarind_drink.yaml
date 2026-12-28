@@ -1,6 +1,9 @@
 id: tamarind_drink
-name_en: tamarind drink
-name_fr: boisson au tamarin
+names:
+  en:
+    name: tamarind drink
+  fr:
+    name: boisson au tamarin
 serving_mode: volume
 food_group: beverage
 states:

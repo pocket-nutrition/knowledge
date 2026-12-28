@@ -1,6 +1,9 @@
 id: canned_pea
-name_en: canned pea
-name_fr: petits pois en conserve
+names:
+  en:
+    name: canned pea
+  fr:
+    name: petits pois en conserve
 food_group: legume
 states:
   raw:

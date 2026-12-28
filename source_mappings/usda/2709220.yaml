@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709220'
-canonical_ingredient_id: apple
+canonical_ingredient_id: null
 label: Apple, baked
 cooking_method: cooked
 match_method: manual

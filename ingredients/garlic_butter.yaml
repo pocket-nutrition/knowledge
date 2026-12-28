@@ -1,6 +1,9 @@
 id: garlic_butter
-name_en: garlic butter
-name_fr: beurre à l'ail
+names:
+  en:
+    name: garlic butter
+  fr:
+    name: beurre à l’ail
 serving_mode: measure
 food_group: fat
 states:

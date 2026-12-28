@@ -1,6 +1,9 @@
 id: jjolmyeon
-name_en: jjolmyeon
-name_fr: jjolmyeon
+names:
+  en:
+    name: jjolmyeon
+  fr:
+    name: jjolmyeon
 serving_mode: weight
 food_group: cereal
 states:

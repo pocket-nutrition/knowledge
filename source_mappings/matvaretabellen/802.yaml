@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '802'
+label: Radish, Norwegian, raw
+meta:
+  foodex2: A0DNJ
+  name_original: Reddik, norsk, rå
+canonical_ingredient_id: radish
+confidence: 0.8
+match_method: foodex2

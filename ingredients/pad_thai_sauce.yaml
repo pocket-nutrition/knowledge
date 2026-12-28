@@ -1,6 +1,9 @@
 id: pad_thai_sauce
-name_en: pad thai sauce
-name_fr: sauce pad thaï
+names:
+  en:
+    name: pad thai sauce
+  fr:
+    name: sauce pad thaï
 serving_mode: volume
 food_group: sauce
 states:

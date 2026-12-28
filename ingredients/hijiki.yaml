@@ -1,6 +1,9 @@
 id: hijiki
-name_en: hijiki
-name_fr: hijiki
+names:
+  en:
+    name: hijiki
+  fr:
+    name: hijiki
 serving_mode: weight
 food_group: seaweed
 states:

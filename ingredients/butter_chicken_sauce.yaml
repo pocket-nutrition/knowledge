@@ -1,6 +1,9 @@
 id: butter_chicken_sauce
-name_en: butter chicken sauce
-name_fr: sauce butter chicken
+names:
+  en:
+    name: butter chicken sauce
+  fr:
+    name: sauce butter chicken
 serving_mode: volume
 food_group: sauce
 states:

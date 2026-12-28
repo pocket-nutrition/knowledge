@@ -1,0 +1,10 @@
+source: bls
+source_id: K740182
+label: Oyster mushroom fried without fat (pan)
+meta:
+  group: K
+  name_de: Austernpilz gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: oyster_mushroom
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '344'
+label: Haddock, simmered / Hyse, kolje, kokt
+canonical_ingredient_id: haddock
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: haddock
+  verdict: same_food
+  reason: Simmered haddock; values fit boiled fish.
+  reader: ai

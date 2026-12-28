@@ -1,6 +1,9 @@
 id: zoodle
-name_en: zoodle
-name_fr: nouilles de courgette
+names:
+  en:
+    name: zoodle
+  fr:
+    name: nouilles de courgette
 serving_mode: weight
 food_group: vegetable
 states:

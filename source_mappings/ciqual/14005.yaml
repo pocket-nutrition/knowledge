@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '14005'
-canonical_ingredient_id: venison
+canonical_ingredient_id: deer_meat
 label: Chevreuil, viande crue
 cooking_method: raw
 match_method: auto_ai

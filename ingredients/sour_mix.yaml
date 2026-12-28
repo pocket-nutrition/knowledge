@@ -1,6 +1,9 @@
 id: sour_mix
-name_en: sour mix
-name_fr: sour mix
+names:
+  en:
+    name: sour mix
+  fr:
+    name: sour mix
 serving_mode: volume
 food_group: beverage
 states:

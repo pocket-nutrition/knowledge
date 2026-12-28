@@ -1,6 +1,14 @@
 id: lebneh
-name_en: lebneh
-name_fr: labné
+names:
+  en:
+    name: lebneh
+    aliases:
+    - labneh
+    - labne
+  fr:
+    name: labné
+    aliases:
+    - labneh
 serving_mode: weight
 food_group: dairy
 states:
@@ -12,11 +20,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- labneh
-- labne
-aliases_fr:
-- labneh
 serving_unit_types:
 - tablespoon
 display_unit: g

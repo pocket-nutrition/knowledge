@@ -1,0 +1,13 @@
+source: matvaretabellen
+source_id: '784'
+label: Swede, Norwegian, raw / Kålrot, kålrabi, norsk, rå
+canonical_ingredient_id: rutabaga
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: rutabaga
+  verdict: same_food
+  reason: Kålrabi is a Norwegian synonym of kålrot, swede; values fit
+  reader: ai
+  rechecked_by: ai

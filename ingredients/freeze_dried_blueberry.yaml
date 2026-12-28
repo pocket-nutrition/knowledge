@@ -1,6 +1,9 @@
 id: freeze_dried_blueberry
-name_en: freeze-dried blueberry
-name_fr: myrtille lyophilisée
+names:
+  en:
+    name: freeze-dried blueberry
+  fr:
+    name: myrtille lyophilisée
 serving_mode: weight
 food_group: fruit
 states:

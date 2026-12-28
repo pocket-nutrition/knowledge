@@ -1,6 +1,9 @@
 id: guava_paste
-name_en: guava paste
-name_fr: pâte de goyave
+names:
+  en:
+    name: guava paste
+  fr:
+    name: pâte de goyave
 food_group: fruit
 states:
   raw:
@@ -9,3 +12,4 @@ can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

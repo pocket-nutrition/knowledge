@@ -1,0 +1,9 @@
+source: fineli
+source_id: '540'
+label: SUNFLOWER OIL
+meta:
+  foodex2: A037D
+  name_original: AURINGONKUKKAÖLJY
+canonical_ingredient_id: sunflower_oil
+confidence: 0.8
+match_method: foodex2

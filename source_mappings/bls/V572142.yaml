@@ -1,0 +1,10 @@
+source: bls
+source_id: V572142
+label: Veal kidney, braised without fat
+meta:
+  group: V
+  name_de: Kalb Niere, geschmort ohne Fett
+canonical_ingredient_id: veal_kidney
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

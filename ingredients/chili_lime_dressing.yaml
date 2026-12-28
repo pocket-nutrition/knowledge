@@ -1,6 +1,9 @@
 id: chili_lime_dressing
-name_en: chili-lime dressing
-name_fr: vinaigrette chili-lime
+names:
+  en:
+    name: chili-lime dressing
+  fr:
+    name: vinaigrette chili-lime
 serving_mode: measure
 food_group: sauce
 states:

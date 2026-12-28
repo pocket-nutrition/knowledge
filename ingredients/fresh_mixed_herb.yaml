@@ -1,7 +1,10 @@
 id: fresh_mixed_herb
-name_en: fresh mixed herb
-name_fr: mélange d'herbes fraîches
-name_en_plural: fresh mixed herbs
+names:
+  en:
+    name: fresh mixed herb
+    plural: fresh mixed herbs
+  fr:
+    name: mélange d’herbes fraîches
 serving_mode: weight
 food_group: spice_herb
 states:

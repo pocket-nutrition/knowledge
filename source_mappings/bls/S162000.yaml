@@ -1,0 +1,10 @@
+source: bls
+source_id: S162000
+label: Sorbitol powder (E 420)
+meta:
+  group: S
+  name_de: Sorbit Pulver (E 420)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

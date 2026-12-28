@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor -14 % for "Leafy vegetables including spinach
+  etc." (Boiled, Steamed, Pressure cooked, Microwaved, Stewed)
+raw_id: spinach
+source: fsanz_npc
+yield_factor: 0.86

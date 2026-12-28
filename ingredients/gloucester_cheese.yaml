@@ -1,6 +1,9 @@
 id: gloucester_cheese
-name_en: gloucester cheese
-name_fr: fromage gloucester
+names:
+  en:
+    name: gloucester cheese
+  fr:
+    name: fromage gloucester
 serving_mode: weight
 food_group: dairy
 states:

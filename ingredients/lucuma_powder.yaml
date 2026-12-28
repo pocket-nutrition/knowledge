@@ -1,6 +1,9 @@
 id: lucuma_powder
-name_en: lucuma powder
-name_fr: poudre de lucuma
+names:
+  en:
+    name: lucuma powder
+  fr:
+    name: poudre de lucuma
 serving_mode: measure
 food_group: fruit
 states:

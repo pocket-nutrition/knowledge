@@ -1,4 +1,4 @@
-canonical_ingredient_id: almond
+canonical_ingredient_id: null
 confidence: 0.9
 label: Almonds, unsalted
 match_method: auto_ai

@@ -7,6 +7,7 @@ tablespoon: 15.0
 cup: 240.0
 handful: 60.0
 small_handful: 30.0
+leaf_handful: 250.0
 glass: 200.0
 shot: 40.0
 bowl: 400.0

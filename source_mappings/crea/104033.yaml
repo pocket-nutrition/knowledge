@@ -1,0 +1,12 @@
+source: crea
+source_id: '104033'
+label: Lamb, leg, lean only, baked in oven, no salt, no fat added / Agnello, coscio, cotto, al forno
+canonical_ingredient_id: leg_of_lamb
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: leg_of_lamb
+  verdict: variety
+  reason: Lean-only leg baked without added fat; fat level variety.
+  reader: ai

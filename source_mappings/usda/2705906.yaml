@@ -1,4 +1,4 @@
-canonical_ingredient_id: lamb_chop
+canonical_ingredient_id: null
 confidence: 0.9
 label: Lamb, chop
 match_method: auto_ai

@@ -1,6 +1,9 @@
 id: dessert_wine
-name_en: dessert wine
-name_fr: vin de dessert
+names:
+  en:
+    name: dessert wine
+  fr:
+    name: vin de dessert
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707146'
-canonical_ingredient_id: beef_gravy
+canonical_ingredient_id: null
 label: Gravy, beef, fat free
 match_method: ai_review
 confidence: 0.9

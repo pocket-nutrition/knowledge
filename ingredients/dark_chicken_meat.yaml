@@ -1,6 +1,9 @@
 id: dark_chicken_meat
-name_en: dark chicken meat
-name_fr: chair brune de poulet
+names:
+  en:
+    name: dark chicken meat
+  fr:
+    name: chair brune de poulet
 food_group: meat
 states:
   raw:

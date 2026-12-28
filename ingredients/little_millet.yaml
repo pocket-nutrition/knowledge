@@ -1,8 +1,12 @@
 id: little_millet
-name_en: little millet
-name_fr: petit mil
+names:
+  en:
+    name: little millet
+  fr:
+    name: petit mil
 serving_mode: weight
 food_group: cereal
+variant_of: millet
 states:
   raw:
     portion_g: 80.0

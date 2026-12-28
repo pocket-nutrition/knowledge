@@ -1,4 +1,4 @@
-canonical_ingredient_id: pretzel
+canonical_ingredient_id: null
 confidence: 0.9
 label: Pretzels, hard, plain, lightly salted
 match_method: auto_ai

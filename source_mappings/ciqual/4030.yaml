@@ -1,5 +1,5 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: french_fries
+confidence: 0.9
 label: Frites de pommes de terre, surgelées, rôties/cuites au four
 match_method: auto_name
 meta:

@@ -1,0 +1,9 @@
+source: frida
+source_id: '1277'
+label: Cheese, Camembert, 50 % fidm.
+meta:
+  foodex2: A02RX
+  name_original: Camembert, 50+
+canonical_ingredient_id: camembert_cheese
+confidence: 0.8
+match_method: foodex2

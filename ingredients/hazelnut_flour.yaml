@@ -1,6 +1,9 @@
 id: hazelnut_flour
-name_en: hazelnut flour
-name_fr: poudre de noisettes
+names:
+  en:
+    name: hazelnut flour
+  fr:
+    name: poudre de noisettes
 serving_mode: weight
 food_group: nut_seed
 states:

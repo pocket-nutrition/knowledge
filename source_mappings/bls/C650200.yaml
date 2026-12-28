@@ -1,0 +1,10 @@
+source: bls
+source_id: C650200
+label: Rice drink unsweetened, fortified with vitamins and calcium
+meta:
+  group: C
+  name_de: Reisdrink ungesüßt, angereichert mit Vitaminen und Calcium
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: mexican_rice
-name_en: mexican rice
-name_fr: riz mexicain
+names:
+  en:
+    name: mexican rice
+  fr:
+    name: riz mexicain
 food_group: prepared_dish
 states:
   raw:
@@ -8,4 +11,4 @@ states:
     density_g_ml: 0.49
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed

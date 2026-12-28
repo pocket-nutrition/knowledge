@@ -1,6 +1,9 @@
 id: liquid_amino
-name_en: liquid aminos
-name_fr: acides aminés liquides (sauce)
+names:
+  en:
+    name: liquid aminos
+  fr:
+    name: acides aminés liquides (sauce)
 serving_mode: measure
 food_group: sauce
 states:

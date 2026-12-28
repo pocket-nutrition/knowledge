@@ -1,6 +1,9 @@
 id: collagen
-name_en: collagen powder
-name_fr: poudre de collagène
+names:
+  en:
+    name: collagen powder
+  fr:
+    name: poudre de collagène
 serving_mode: measure
 food_group: other
 states:

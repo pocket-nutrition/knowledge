@@ -1,8 +1,12 @@
 id: beef_rib
-name_en: beef rib
-name_fr: côte de bœuf
+names:
+  en:
+    name: beef rib
+  fr:
+    name: côte de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 250.0

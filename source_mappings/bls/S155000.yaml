@@ -1,0 +1,10 @@
+source: bls
+source_id: S155000
+label: Apple syrup
+meta:
+  group: S
+  name_de: Apfeldicksaft
+canonical_ingredient_id: apple_syrup
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

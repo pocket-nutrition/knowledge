@@ -1,6 +1,9 @@
 id: cream_of_potato
-name_en: cream of potato soup
-name_fr: velouté de pomme de terre
+names:
+  en:
+    name: cream of potato soup
+  fr:
+    name: velouté de pomme de terre
 serving_mode: volume
 food_group: prepared_dish
 states:

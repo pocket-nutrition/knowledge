@@ -1,8 +1,14 @@
 id: sorbet
-name_en: sorbet
-name_fr: sorbet
+names:
+  en:
+    name: sorbet
+    aliases:
+    - sherbet
+  fr:
+    name: sorbet
 serving_mode: weight
 food_group: other
+foodex2: A036K
 states:
   raw:
     portion_g: 100.0

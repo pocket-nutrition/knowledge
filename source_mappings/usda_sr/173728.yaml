@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: adzuki_bean
+  verdict: same_food
+  reason: Boiled adzuki beans without salt, values fit.
+  reader: ai

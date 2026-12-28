@@ -1,6 +1,9 @@
 id: sbrinz_cheese
-name_en: sbrinz cheese
-name_fr: fromage sbrinz
+names:
+  en:
+    name: sbrinz cheese
+  fr:
+    name: fromage sbrinz
 serving_mode: weight
 food_group: dairy
 states:

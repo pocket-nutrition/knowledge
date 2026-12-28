@@ -1,6 +1,9 @@
 id: canned_pie_filling
-name_en: canned pie filling
-name_fr: garniture pour tarte en conserve
+names:
+  en:
+    name: canned pie filling
+  fr:
+    name: garniture pour tarte en conserve
 serving_mode: weight
 food_group: sweetener
 states:

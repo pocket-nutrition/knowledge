@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: tomato_sauce
+  verdict: prepared_form
+  reader: ai
+  reason: Ready pizza sauce, not a tomato sauce cooked at home.
+  rechecked_by: ai
+ignored: Ready pizza sauce, not a tomato sauce cooked at home.

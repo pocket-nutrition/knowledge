@@ -1,6 +1,9 @@
 id: plum_wine
-name_en: plum wine
-name_fr: vin de prune
+names:
+  en:
+    name: plum wine
+  fr:
+    name: vin de prune
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1406'
+label: Beef rib raw / Runderklapstuk rauw
+canonical_ingredient_id: beef_rib
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: beef_rib
+  verdict: same_food
+  reason: Raw klapstuk rib cut; values fit forerib.
+  reader: ai

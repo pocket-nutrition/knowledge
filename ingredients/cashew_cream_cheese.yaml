@@ -1,6 +1,9 @@
 id: cashew_cream_cheese
-name_en: cashew cream cheese
-name_fr: fromage frais végétal à la noix de cajou
+names:
+  en:
+    name: cashew cream cheese
+  fr:
+    name: fromage frais végétal à la noix de cajou
 serving_mode: weight
 food_group: nut_seed
 states:

@@ -1,11 +1,15 @@
 id: waffle
-name_en: waffle
-name_fr: gaufre
+names:
+  en:
+    name: waffle
+  fr:
+    name: gaufre
 food_group: baked_good
+foodex2: A00CQ
 states:
   raw:
     portion_g: 35.0
     density_g_ml: 0.35
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed

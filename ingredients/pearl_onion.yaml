@@ -1,19 +1,25 @@
 id: pearl_onion
-name_en: pearl onion
-name_fr: oignon grelot
+names:
+  en:
+    name: pearl onion
+    aliases:
+    - button onion
+    - baby onion
+    unit_label: onion
+  fr:
+    name: oignon grelot
+    aliases:
+    - petit oignon blanc
+    unit_label: oignon
 serving_mode: item
-unit_label_en: onion
-unit_label_fr: oignon
 food_group: vegetable
+foodex2: A00HA
 states:
   raw:
     portion_g: 7.0
+  cooked:
+    density_g_ml: 0.78
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- button onion
-- baby onion
-aliases_fr:
-- petit oignon blanc
 display_unit: g

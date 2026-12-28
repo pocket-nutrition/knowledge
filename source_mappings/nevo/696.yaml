@@ -1,0 +1,9 @@
+source: nevo
+source_id: '696'
+label: Flour corn
+meta:
+  foodex2: A0C0Z
+  name_original: Meel mais-
+canonical_ingredient_id: corn_flour
+confidence: 0.8
+match_method: name_en_exact

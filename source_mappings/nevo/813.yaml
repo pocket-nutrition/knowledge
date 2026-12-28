@@ -1,0 +1,9 @@
+source: nevo
+source_id: '813'
+label: Plaice raw
+meta:
+  foodex2: A02BC
+  name_original: Schol rauw
+canonical_ingredient_id: plaice
+confidence: 0.8
+match_method: foodex2

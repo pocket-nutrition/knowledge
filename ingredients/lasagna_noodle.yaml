@@ -1,6 +1,9 @@
 id: lasagna_noodle
-name_en: lasagna noodle
-name_fr: lasagne
+names:
+  en:
+    name: lasagna noodle
+  fr:
+    name: lasagne
 food_group: cereal
 states:
   raw:

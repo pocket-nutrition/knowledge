@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1104'
+label: Oil, sesame
+meta:
+  foodex2: A037C
+  name_original: Sesamolje
+canonical_ingredient_id: sesame_oil
+confidence: 0.8
+match_method: foodex2

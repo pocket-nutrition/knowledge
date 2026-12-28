@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705744'
-canonical_ingredient_id: asadero_cheese
+canonical_ingredient_id: null
 label: Queso Asadero
 cooking_method: raw
 match_method: auto_ai

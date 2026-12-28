@@ -1,6 +1,9 @@
 id: dried_fish
-name_en: dried fish
-name_fr: poisson séché
+names:
+  en:
+    name: dried fish
+  fr:
+    name: poisson séché
 serving_mode: weight
 food_group: fish
 states:

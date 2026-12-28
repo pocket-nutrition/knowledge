@@ -1,6 +1,9 @@
 id: coconut_milk_powder
-name_en: coconut milk powder
-name_fr: lait de coco en poudre
+names:
+  en:
+    name: coconut milk powder
+  fr:
+    name: lait de coco en poudre
 serving_mode: measure
 food_group: other
 states:

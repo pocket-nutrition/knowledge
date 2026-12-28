@@ -1,8 +1,12 @@
 id: lemon_sole
-name_en: lemon sole
-name_fr: limande-sole
+names:
+  en:
+    name: lemon sole
+  fr:
+    name: limande-sole
 serving_mode: weight
 food_group: fish
+foodex2: A02AR
 states:
   cooked:
     portion_g: 130.0

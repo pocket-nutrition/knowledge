@@ -1,0 +1,10 @@
+source: bls
+source_id: T209182
+label: Hake fried without fat (pan)
+meta:
+  group: T
+  name_de: Seehecht gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: hake
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

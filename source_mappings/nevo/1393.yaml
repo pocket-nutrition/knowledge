@@ -1,0 +1,14 @@
+source: nevo
+source_id: '1393'
+label: Onions fried in vegetable oil / Ui gebakken in plantaardige olie
+canonical_ingredient_id: onion
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: onion
+  verdict: added_fat
+  reason: Label says fried in vegetable oil; 3 g fat.
+  reader: ai
+  rechecked_by: ai

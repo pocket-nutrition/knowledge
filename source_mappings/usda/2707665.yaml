@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707665'
-canonical_ingredient_id: sourdough_bread
+canonical_ingredient_id: null
 label: Roll, sour dough
 match_method: ai_review
 confidence: 0.9

@@ -1,7 +1,15 @@
 id: trout
-name_en: trout
-name_fr: truite
+names:
+  en:
+    name: trout
+    aliases:
+    - rainbow trout
+  fr:
+    name: truite
+    aliases:
+    - truite arc-en-ciel
 food_group: fish
+foodex2: A029F
 states:
   cooked:
     portion_g: 130.0

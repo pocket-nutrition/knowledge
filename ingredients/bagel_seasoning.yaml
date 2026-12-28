@@ -1,6 +1,9 @@
 id: bagel_seasoning
-name_en: bagel seasoning
-name_fr: mélange d'épices pour bagel
+names:
+  en:
+    name: bagel seasoning
+  fr:
+    name: mélange d’épices pour bagel
 serving_mode: measure
 food_group: spice_herb
 states:

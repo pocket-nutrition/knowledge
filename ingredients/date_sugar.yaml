@@ -1,6 +1,9 @@
 id: date_sugar
-name_en: date sugar
-name_fr: sucre de datte
+names:
+  en:
+    name: date sugar
+  fr:
+    name: sucre de datte
 serving_mode: weight
 food_group: sweetener
 states:

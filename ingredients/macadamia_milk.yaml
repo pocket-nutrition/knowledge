@@ -1,6 +1,9 @@
 id: macadamia_milk
-name_en: macadamia milk
-name_fr: lait de macadamia
+names:
+  en:
+    name: macadamia milk
+  fr:
+    name: lait de macadamia
 serving_mode: volume
 food_group: beverage
 states:

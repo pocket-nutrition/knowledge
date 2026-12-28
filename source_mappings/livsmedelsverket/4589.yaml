@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4589'
+label: White currant
+meta:
+  foodex2: A01FM
+  name_original: Vinbär vita
+canonical_ingredient_id: white_currant
+confidence: 0.8
+match_method: foodex2

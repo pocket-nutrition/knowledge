@@ -1,0 +1,10 @@
+source: bls
+source_id: K701282
+label: Button mushroom deep-frozen, fried without fat (pan)
+meta:
+  group: K
+  name_de: Champignon tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: button_mushroom
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

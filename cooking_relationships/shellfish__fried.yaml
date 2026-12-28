@@ -1,0 +1,8 @@
+confidence: 0.85
+cooking_method: fried
+nutrient_retention:
+  iron_mg: 0.91
+  vitamin_b12_ug: 0.77
+  zinc_mg: 0.9
+raw_id: shellfish
+source: bls_pair

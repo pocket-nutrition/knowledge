@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709198'
-canonical_ingredient_id: dried_blueberry
+canonical_ingredient_id: null
 label: Blueberries, dried
 cooking_method: dry
 match_method: ai_review

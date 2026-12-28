@@ -1,0 +1,9 @@
+source: bls
+source_id: P289000
+label: Federweisser (still fermenting young wine)
+meta:
+  group: P
+  name_de: Federweißer (Traubenmost teilweise vergoren)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,6 +1,9 @@
 id: cheddar_jack_cheese
-name_en: cheddar-jack cheese
-name_fr: cheddar-jack
+names:
+  en:
+    name: cheddar-jack cheese
+  fr:
+    name: cheddar-jack
 serving_mode: weight
 food_group: dairy
 states:

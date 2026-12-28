@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: pompano
+confidence: 0.9
 label: Fish, pompano, florida, raw
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Finfish and Shellfish Products
 source: usda_sr
 source_id: '173682'
+review:
+  ingredient: pompano
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

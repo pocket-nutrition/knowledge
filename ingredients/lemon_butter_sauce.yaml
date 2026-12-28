@@ -1,6 +1,9 @@
 id: lemon_butter_sauce
-name_en: lemon-butter sauce
-name_fr: sauce au beurre citronné
+names:
+  en:
+    name: lemon-butter sauce
+  fr:
+    name: sauce au beurre citronné
 serving_mode: volume
 food_group: sauce
 states:

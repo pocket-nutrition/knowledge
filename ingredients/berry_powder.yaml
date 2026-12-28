@@ -1,6 +1,9 @@
 id: berry_powder
-name_en: berry powder
-name_fr: poudre de baie
+names:
+  en:
+    name: berry powder
+  fr:
+    name: poudre de baie
 serving_mode: measure
 food_group: fruit
 states:

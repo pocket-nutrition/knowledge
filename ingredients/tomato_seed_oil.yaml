@@ -1,6 +1,9 @@
 id: tomato_seed_oil
-name_en: tomato seed oil
-name_fr: huile de graines de tomate
+names:
+  en:
+    name: tomato seed oil
+  fr:
+    name: huile de graines de tomate
 serving_mode: volume
 food_group: fat
 states:

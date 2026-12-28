@@ -1,0 +1,9 @@
+source: crea
+source_id: '115380'
+label: Liver, turkey, raw
+meta:
+  foodex2: A01YA
+  name_original: Fegato di tacchino
+canonical_ingredient_id: turkey_liver
+confidence: 0.8
+match_method: foodex2

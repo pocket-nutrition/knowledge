@@ -1,8 +1,12 @@
 id: chicken_tender
-name_en: chicken tender
-name_fr: aiguillette de poulet
+names:
+  en:
+    name: chicken tender
+  fr:
+    name: aiguillette de poulet
 serving_mode: weight
 food_group: meat
+foodex2: A01SP
 states:
   cooked:
     portion_g: 150.0

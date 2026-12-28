@@ -1,6 +1,9 @@
 id: candlenut
-name_en: candlenut
-name_fr: noix de bancoule
+names:
+  en:
+    name: candlenut
+  fr:
+    name: noix de bancoule
 serving_mode: weight
 food_group: nut_seed
 states:

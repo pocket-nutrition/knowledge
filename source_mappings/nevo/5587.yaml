@@ -1,0 +1,14 @@
+source: nevo
+source_id: '5587'
+label: Pancake ready-to-eat plain
+meta:
+  foodex2: A00CL
+  name_original: Pannenkoek kant-en-klaar naturel
+canonical_ingredient_id: ready_made_pancake
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: ready_made_pancake
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

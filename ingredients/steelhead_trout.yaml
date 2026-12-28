@@ -1,8 +1,12 @@
 id: steelhead_trout
-name_en: steelhead trout
-name_fr: truite steelhead
+names:
+  en:
+    name: steelhead trout
+  fr:
+    name: truite steelhead
 serving_mode: weight
 food_group: fish
+variant_of: trout
 states:
   cooked:
     portion_g: 130.0

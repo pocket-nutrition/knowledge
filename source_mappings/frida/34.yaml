@@ -1,0 +1,9 @@
+source: frida
+source_id: '34'
+label: Mackerel, raw
+meta:
+  foodex2: A02CV
+  name_original: Makrel, rå
+canonical_ingredient_id: mackerel
+confidence: 0.8
+match_method: name_en_exact

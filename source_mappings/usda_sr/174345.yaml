@@ -1,4 +1,4 @@
-canonical_ingredient_id: moose_meat
+canonical_ingredient_id: moose
 confidence: 0.9
 label: Game meat, moose, cooked, roasted
 match_method: auto_ai
@@ -6,3 +6,4 @@ meta:
   category: Lamb, Veal, and Game Products
 source: usda_sr
 source_id: '174345'
+cooking_method: roasted

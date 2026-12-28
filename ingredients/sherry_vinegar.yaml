@@ -1,6 +1,9 @@
 id: sherry_vinegar
-name_en: sherry vinegar
-name_fr: vinaigre de Xérès
+names:
+  en:
+    name: sherry vinegar
+  fr:
+    name: vinaigre de Xérès
 serving_mode: volume
 food_group: sauce
 states:

@@ -1,4 +1,4 @@
-canonical_ingredient_id: shortening
+canonical_ingredient_id: null
 confidence: 0.75
 label: Shortening, NS as to vegetable or animal
 match_method: name_en_before_comma

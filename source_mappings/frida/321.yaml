@@ -1,0 +1,9 @@
+source: frida
+source_id: '321'
+label: Cheese, hard, Cheddar, Danish
+meta:
+  foodex2: A02YK
+  name_original: Cheddar, 50+
+canonical_ingredient_id: cheddar_cheese
+confidence: 0.8
+match_method: foodex2

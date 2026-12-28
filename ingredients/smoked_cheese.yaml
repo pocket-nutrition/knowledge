@@ -1,6 +1,9 @@
 id: smoked_cheese
-name_en: smoked cheese
-name_fr: fromage fumé
+names:
+  en:
+    name: smoked cheese
+  fr:
+    name: fromage fumé
 serving_mode: weight
 food_group: dairy
 states:

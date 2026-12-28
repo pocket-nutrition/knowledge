@@ -1,6 +1,9 @@
 id: mushroom_soy_sauce
-name_en: mushroom soy sauce
-name_fr: sauce soja aux champignons
+names:
+  en:
+    name: mushroom soy sauce
+  fr:
+    name: sauce soja aux champignons
 serving_mode: measure
 food_group: sauce
 states:

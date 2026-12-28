@@ -1,8 +1,12 @@
 id: cassava_flour
-name_en: cassava flour
-name_fr: farine de manioc
+names:
+  en:
+    name: cassava flour
+  fr:
+    name: farine de manioc
 serving_mode: weight
 food_group: cereal
+foodex2: A18PR
 states:
   cooked: {}
   processed:

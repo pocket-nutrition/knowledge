@@ -1,21 +1,31 @@
 id: bean_sprout
-name_en: bean sprout
-name_fr: germe de haricot
-name_en_plural: bean sprouts
+names:
+  en:
+    name: bean sprout
+    plural: bean sprouts
+    aliases:
+    - mung bean sprouts
+    - beansprouts
+    - mung bean sprout
+    - soy sprout
+  fr:
+    name: germe de haricot
+    aliases:
+    - pousses de soja
+    - germes de soja
+    - germe de soja
+    - pousse de soja
 serving_mode: weight
 food_group: vegetable
+foodex2: A00SR
 states:
   cooked:
     portion_g: 60.0
+    density_g_ml: 0.49
   raw:
     portion_g: 80.0
+    density_g_ml: 0.38
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- mung bean sprouts
-- beansprouts
-aliases_fr:
-- pousses de soja
-- germes de soja
 display_unit: g

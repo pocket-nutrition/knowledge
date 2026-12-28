@@ -1,8 +1,14 @@
 id: beef_heart
-name_en: beef heart
-name_fr: cœur de bœuf
+names:
+  en:
+    name: beef heart
+    aliases:
+    - ox heart
+  fr:
+    name: cœur de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A020T
 states:
   raw:
     portion_g: 150.0
@@ -10,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- ox heart
 display_unit: g

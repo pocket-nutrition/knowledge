@@ -1,6 +1,9 @@
 id: absinthe
-name_en: absinthe
-name_fr: absinthe
+names:
+  en:
+    name: absinthe
+  fr:
+    name: absinthe
 serving_mode: volume
 food_group: alcohol
 states:

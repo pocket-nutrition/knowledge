@@ -1,4 +1,4 @@
-canonical_ingredient_id: pumpkin_seed
+canonical_ingredient_id: null
 confidence: 0.9
 label: Pumpkin seeds, salted
 match_method: auto_ai

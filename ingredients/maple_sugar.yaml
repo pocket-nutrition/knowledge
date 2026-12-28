@@ -1,6 +1,9 @@
 id: maple_sugar
-name_en: maple sugar
-name_fr: sucre d'érable
+names:
+  en:
+    name: maple sugar
+  fr:
+    name: sucre d’érable
 serving_mode: weight
 food_group: sweetener
 states:

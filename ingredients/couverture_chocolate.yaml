@@ -1,6 +1,9 @@
 id: couverture_chocolate
-name_en: couverture chocolate
-name_fr: chocolat de couverture
+names:
+  en:
+    name: couverture chocolate
+  fr:
+    name: chocolat de couverture
 serving_mode: weight
 food_group: sweetener
 states:

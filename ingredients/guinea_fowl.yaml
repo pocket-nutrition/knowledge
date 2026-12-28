@@ -1,13 +1,21 @@
 id: guinea_fowl
-name_en: guinea fowl
-name_fr: pintade
+names:
+  en:
+    name: guinea fowl
+    aliases:
+    - guinea hen
+  fr:
+    name: pintade
+    aliases:
+    - pintade fermière
 serving_mode: weight
 food_group: meat
+foodex2: A01SX
 states:
   cooked:
     portion_g: 150.0
     density_g_ml: 1.064
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

@@ -1,6 +1,9 @@
 id: popcorn_shrimp
-name_en: popcorn shrimp
-name_fr: crevettes panées
+names:
+  en:
+    name: popcorn shrimp
+  fr:
+    name: crevettes panées
 serving_mode: weight
 food_group: shellfish
 states:

@@ -1,8 +1,14 @@
 id: sprat
-name_en: sprat
-name_fr: sprat
+names:
+  en:
+    name: sprat
+    aliases:
+    - brisling
+  fr:
+    name: sprat
 serving_mode: weight
 food_group: fish
+foodex2: A02DH
 states:
   raw:
     portion_g: 130.0
@@ -10,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
-aliases_en:
-- brisling
 display_unit: g

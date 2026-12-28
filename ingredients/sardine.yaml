@@ -1,8 +1,12 @@
 id: sardine
-name_en: sardine
-name_fr: sardine
+names:
+  en:
+    name: sardine
+  fr:
+    name: sardine
 serving_mode: weight
 food_group: fish
+foodex2: A02DA
 states:
   cooked:
     portion_g: 130.0

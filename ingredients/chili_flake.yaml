@@ -1,6 +1,9 @@
 id: chili_flake
-name_en: chili flake
-name_fr: flocon de piment
+names:
+  en:
+    name: chili flake
+  fr:
+    name: flocon de piment
 serving_mode: measure
 food_group: spice_herb
 states:

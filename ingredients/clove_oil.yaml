@@ -1,6 +1,9 @@
 id: clove_oil
-name_en: clove oil
-name_fr: huile de clou de girofle
+names:
+  en:
+    name: clove oil
+  fr:
+    name: huile de clou de girofle
 serving_mode: measure
 food_group: spice_herb
 states:

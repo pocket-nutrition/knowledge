@@ -1,0 +1,9 @@
+source: fineli
+source_id: '448'
+label: RASPBERRY
+meta:
+  foodex2: A01EP
+  name_original: VADELMA
+canonical_ingredient_id: raspberry
+confidence: 0.8
+match_method: foodex2

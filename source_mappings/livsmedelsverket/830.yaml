@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '830'
+label: Bulgur cooked / Bulgur kokt
+canonical_ingredient_id: bulgur
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: bulgur
+  verdict: same_food
+  reason: Cooked bulgur; values fit cooked grain.
+  reader: ai

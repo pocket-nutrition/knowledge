@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1851'
+label: Wafers w/ milk chocolate couverture
+meta:
+  foodex2: A0BYR
+  name_original: Kex m. mjölkchokladöverdrag
+canonical_ingredient_id: wafer
+confidence: 0.8
+match_method: foodex2

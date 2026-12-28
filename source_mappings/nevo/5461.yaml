@@ -1,0 +1,12 @@
+source: nevo
+source_id: '5461'
+label: Onion red boiled / Ui rode gekookt
+canonical_ingredient_id: onion
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: onion
+  verdict: variety
+  reason: Red onion cultivar, boiled; covered by the onion name.
+  reader: ai

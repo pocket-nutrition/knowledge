@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708289'
-canonical_ingredient_id: pretzel
+canonical_ingredient_id: null
 label: Pretzels, soft, gluten free, coated or flavored
 match_method: ai_review
 confidence: 0.9

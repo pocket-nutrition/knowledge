@@ -1,0 +1,10 @@
+source: bls
+source_id: S538600
+label: Whole milk chocolate with caramel filling (alcoholic)
+meta:
+  group: S
+  name_de: Milchschokolade mit Karamell-Füllung (alkoholhaltig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

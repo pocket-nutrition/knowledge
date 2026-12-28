@@ -1,8 +1,14 @@
 id: cameline_oil
-name_en: cameline oil
-name_fr: huile de cameline
+names:
+  en:
+    name: cameline oil
+    aliases:
+    - camelina oil
+  fr:
+    name: huile de cameline
 serving_mode: volume
 food_group: fat
+foodex2: A037L
 states:
   raw:
     portion_g: 15.0
@@ -10,8 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- camelina oil
 serving_unit_types:
 - teaspoon
 - tablespoon

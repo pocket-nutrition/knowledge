@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1225'
+label: Pepper red cayenne
+meta:
+  foodex2: A019K
+  name_original: Peper cayenne- rood
+canonical_ingredient_id: cayenne_pepper
+confidence: 0.8
+match_method: foodex2

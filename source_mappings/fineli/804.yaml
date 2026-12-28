@@ -1,0 +1,14 @@
+source: fineli
+source_id: '804'
+label: COD
+meta:
+  foodex2: A02BV
+  name_original: TURSKA
+canonical_ingredient_id: cod
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Finnish turska is cod; values fit.
+  reader: ai

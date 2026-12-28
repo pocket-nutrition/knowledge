@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708440'
-canonical_ingredient_id: bulgur
+canonical_ingredient_id: null
 label: Bulgur, NS as to fat
 cooking_method: cooked
 match_method: name_en_before_comma

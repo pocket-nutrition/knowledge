@@ -1,0 +1,10 @@
+source: bls
+source_id: G994162
+label: Mixed vegetables Asian style, baked
+meta:
+  group: G
+  name_de: Gemüsemischung asiatische Art, gebacken
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

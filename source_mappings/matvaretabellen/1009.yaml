@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1009'
+label: Apple, Ingrid Marie, raw
+meta:
+  foodex2: A01DJ
+  name_original: Eple, Ingrid Marie, rå
+canonical_ingredient_id: apple
+confidence: 0.8
+match_method: foodex2

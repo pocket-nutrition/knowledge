@@ -1,6 +1,9 @@
 id: marlin
-name_en: marlin
-name_fr: marlin
+names:
+  en:
+    name: marlin
+  fr:
+    name: marlin
 serving_mode: weight
 food_group: fish
 states:

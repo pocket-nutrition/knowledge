@@ -1,0 +1,15 @@
+source: bls
+source_id: G710162
+label: Bean green, baked
+meta:
+  group: G
+  name_de: Bohne grün, gebacken
+canonical_ingredient_id: green_bean
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Baked green beans, no added fat, counted roasted.
+  reader: ai

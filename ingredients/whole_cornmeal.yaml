@@ -1,6 +1,9 @@
 id: whole_cornmeal
-name_en: whole cornmeal
-name_fr: semoule de maïs complète
+names:
+  en:
+    name: whole cornmeal
+  fr:
+    name: semoule de maïs complète
 serving_mode: weight
 food_group: cereal
 states:

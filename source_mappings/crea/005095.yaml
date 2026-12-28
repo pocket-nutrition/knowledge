@@ -1,0 +1,12 @@
+source: crea
+source_id: 005095
+label: Turnip-Tops, boiled in distilled water, no salt, drained / Broccoletti di rapa, cotti, bolliti
+canonical_ingredient_id: turnip_greens
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: turnip_greens
+  verdict: same_food
+  reason: Boiled turnip tops counted as boiled; values fit.
+  reader: ai

@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '18035'
-canonical_ingredient_id: lemonade
+canonical_ingredient_id: null
 label: Limonade, sans sucres ajoutés, avec édulcorants
 cooking_method: raw
 match_method: auto_before_comma

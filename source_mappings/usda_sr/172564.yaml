@@ -1,8 +1,15 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: bison
 confidence: 0.9
 label: Game meat, bison, top sirloin, separable lean only, trimmed to 0" fat, raw
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Lamb, Veal, and Game Products
 source: usda_sr
 source_id: '172564'
+cooking_method: raw
+review:
+  ingredient: bison
+  verdict: variety
+  reader: ai
+  reason: Bison top sirloin, raw.
+  rechecked_by: ai

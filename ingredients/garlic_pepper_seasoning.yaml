@@ -1,6 +1,9 @@
 id: garlic_pepper_seasoning
-name_en: garlic-pepper seasoning
-name_fr: assaisonnement ail-poivre
+names:
+  en:
+    name: garlic-pepper seasoning
+  fr:
+    name: assaisonnement ail-poivre
 serving_mode: measure
 food_group: spice_herb
 states:

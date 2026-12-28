@@ -1,6 +1,9 @@
 id: chicken_gravy_mix
-name_en: chicken gravy mix
-name_fr: préparation pour sauce au poulet
+names:
+  en:
+    name: chicken gravy mix
+  fr:
+    name: préparation pour sauce au poulet
 serving_mode: measure
 food_group: sauce
 states:

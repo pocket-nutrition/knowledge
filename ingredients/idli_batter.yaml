@@ -1,6 +1,9 @@
 id: idli_batter
-name_en: idli batter
-name_fr: pâte à idli
+names:
+  en:
+    name: idli batter
+  fr:
+    name: pâte à idli
 serving_mode: weight
 food_group: other
 states:

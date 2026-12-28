@@ -1,6 +1,12 @@
 id: beef_silverside
-name_en: silverside beef
-name_fr: gîte de bœuf
+names:
+  en:
+    name: silverside beef
+  fr:
+    name: gîte de bœuf
+    aliases:
+    - gîte à la noix de bœuf
+    - silverside
 serving_mode: weight
 food_group: meat
 states:

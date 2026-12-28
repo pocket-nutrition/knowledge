@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705586'
-canonical_ingredient_id: whey
+canonical_ingredient_id: null
 label: Whey, sweet, dry
 cooking_method: dry
 match_method: name_en_before_comma

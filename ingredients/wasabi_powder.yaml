@@ -1,6 +1,9 @@
 id: wasabi_powder
-name_en: wasabi powder
-name_fr: poudre de wasabi
+names:
+  en:
+    name: wasabi powder
+  fr:
+    name: poudre de wasabi
 serving_mode: measure
 food_group: spice_herb
 states:

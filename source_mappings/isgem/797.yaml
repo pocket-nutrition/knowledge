@@ -1,0 +1,9 @@
+source: isgem
+source_id: '797'
+label: Walnut, raw
+meta:
+  foodex2: A0DXG
+  name_original: HNETUR, valhnetur
+canonical_ingredient_id: walnut
+confidence: 0.8
+match_method: foodex2

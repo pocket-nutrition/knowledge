@@ -1,8 +1,12 @@
 id: beef_steak_raw
-name_en: Raw beef steak
-name_fr: Bifteck cru
+names:
+  en:
+    name: Raw beef steak
+  fr:
+    name: Bifteck cru
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 85.0

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '936'
+label: Veal tenderloin raw
+meta:
+  foodex2: A01QY
+  name_original: Kalv filé rå
+canonical_ingredient_id: veal_tenderloin
+confidence: 0.8
+match_method: name_en_exact

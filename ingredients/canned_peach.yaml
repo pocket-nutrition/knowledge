@@ -1,6 +1,9 @@
 id: canned_peach
-name_en: canned peach
-name_fr: pêche en conserve
+names:
+  en:
+    name: canned peach
+  fr:
+    name: pêche en conserve
 food_group: fruit
 states:
   raw:

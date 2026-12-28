@@ -1,0 +1,9 @@
+source: isgem
+source_id: '209'
+label: Parsley, raw
+meta:
+  foodex2: A00YE
+  name_original: STEINSELJA
+canonical_ingredient_id: parsley
+confidence: 0.8
+match_method: foodex2

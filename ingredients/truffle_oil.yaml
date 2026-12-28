@@ -1,6 +1,9 @@
 id: truffle_oil
-name_en: truffle oil
-name_fr: huile de truffe
+names:
+  en:
+    name: truffle oil
+  fr:
+    name: huile de truffe
 serving_mode: volume
 food_group: fat
 states:

@@ -1,6 +1,9 @@
 id: liquid_rennet
-name_en: liquid rennet
-name_fr: présure liquide
+names:
+  en:
+    name: liquid rennet
+  fr:
+    name: présure liquide
 serving_mode: measure
 food_group: other
 states:

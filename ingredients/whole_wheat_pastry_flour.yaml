@@ -1,6 +1,9 @@
 id: whole_wheat_pastry_flour
-name_en: whole-wheat pastry flour
-name_fr: farine à pâtisserie de blé complet
+names:
+  en:
+    name: whole-wheat pastry flour
+  fr:
+    name: farine à pâtisserie de blé complet
 serving_mode: weight
 food_group: cereal
 states:

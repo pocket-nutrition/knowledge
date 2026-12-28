@@ -1,0 +1,10 @@
+source: bls
+source_id: C559032
+label: Rice noodles boiled
+meta:
+  group: C
+  name_de: Reisnudeln gekocht
+canonical_ingredient_id: rice_noodle
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

@@ -1,6 +1,9 @@
 id: huckleberry
-name_en: huckleberry
-name_fr: airelle
+names:
+  en:
+    name: huckleberry
+  fr:
+    name: airelle
 food_group: fruit
 states:
   raw:

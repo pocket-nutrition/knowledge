@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '984'
+label: Ghee
+meta:
+  foodex2: A038Y
+  name_original: Ghee
+canonical_ingredient_id: ghee
+confidence: 0.8
+match_method: foodex2

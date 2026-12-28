@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '28400'
-canonical_ingredient_id: pork_back_rib
+canonical_ingredient_id: pork_spare_rib
 label: Porc, travers cru
 cooking_method: raw
 match_method: auto_ai

@@ -1,6 +1,9 @@
 id: fudge_sauce
-name_en: fudge sauce
-name_fr: coulis au fudge
+names:
+  en:
+    name: fudge sauce
+  fr:
+    name: coulis au fudge
 serving_mode: measure
 food_group: sauce
 states:

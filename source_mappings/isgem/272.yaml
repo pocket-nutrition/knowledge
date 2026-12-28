@@ -1,0 +1,9 @@
+source: isgem
+source_id: '272'
+label: Chocolate, bitter
+meta:
+  foodex2: A034H
+  name_original: SÚKKULAÐI, suðusúkkulaði
+canonical_ingredient_id: chocolate_bitter
+confidence: 0.8
+match_method: name_en_exact

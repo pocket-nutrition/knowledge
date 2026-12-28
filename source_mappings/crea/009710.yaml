@@ -1,0 +1,9 @@
+source: crea
+source_id: 009710
+label: Grapeseed Oil
+meta:
+  foodex2: A037F
+  name_original: Olio di vinacciolo
+canonical_ingredient_id: grapeseed_oil
+confidence: 0.8
+match_method: name_en_exact

@@ -1,6 +1,9 @@
 id: boneless_chicken
-name_en: boneless chicken
-name_fr: poulet désossé
+names:
+  en:
+    name: boneless chicken
+  fr:
+    name: poulet désossé
 food_group: meat
 states:
   cooked:

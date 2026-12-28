@@ -1,0 +1,10 @@
+source: bls
+source_id: W350000
+label: Fillet blood sausage
+meta:
+  group: W
+  name_de: Filet-Blutwurst
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

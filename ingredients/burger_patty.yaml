@@ -1,9 +1,12 @@
 id: burger_patty
-name_en: burger patty
-name_fr: steak haché
+names:
+  en:
+    name: burger patty
+    unit_label: patty
+  fr:
+    name: steak haché
+    unit_label: steak
 serving_mode: item
-unit_label_en: patty
-unit_label_fr: steak
 food_group: meat
 states:
   raw:

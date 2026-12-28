@@ -1,0 +1,10 @@
+source: bls
+source_id: G332262
+label: Brussels sprouts deep-frozen, baked
+meta:
+  group: G
+  name_de: Rosenkohl tiefgefroren, gebacken
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

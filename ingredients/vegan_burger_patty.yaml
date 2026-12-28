@@ -1,9 +1,12 @@
 id: vegan_burger_patty
-name_en: vegan burger patty
-name_fr: steak haché végétal
+names:
+  en:
+    name: vegan burger patty
+    unit_label: patty
+  fr:
+    name: steak haché végétal
+    unit_label: steak
 serving_mode: item
-unit_label_en: patty
-unit_label_fr: steak
 food_group: other
 states:
   cooked:

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '45'
+label: Salsify raw
+meta:
+  foodex2: A00RC
+  name_original: Schorseneren rauw
+canonical_ingredient_id: salsify
+confidence: 0.8
+match_method: foodex2

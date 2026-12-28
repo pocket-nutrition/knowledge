@@ -1,0 +1,9 @@
+source: crea
+source_id: '120400'
+label: Bogue,
+meta:
+  foodex2: A029X
+  name_original: Boga
+canonical_ingredient_id: bogue
+confidence: 0.8
+match_method: foodex2

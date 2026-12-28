@@ -1,8 +1,17 @@
 id: passion_fruit_juice
-name_en: passion-fruit juice
-name_fr: jus de fruit de la passion
+names:
+  en:
+    name: passion-fruit juice
+    aliases:
+    - maracuja juice
+  fr:
+    name: jus de fruit de la passion
+    aliases:
+    - jus de maracudja
+    - jus de maracuja
 serving_mode: volume
 food_group: beverage
+foodex2: A03AA
 states:
   raw:
     portion_g: 200.0
@@ -10,11 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw
-aliases_en:
-- maracuja juice
-aliases_fr:
-- jus de maracudja
-- jus de maracuja
 serving_unit_types:
 - glass
 - cup

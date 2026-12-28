@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706354'
-canonical_ingredient_id: oyster
+canonical_ingredient_id: null
 label: Oysters, fried
 cooking_method: fried
 match_method: auto_before_comma

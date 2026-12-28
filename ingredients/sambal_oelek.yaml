@@ -1,6 +1,9 @@
 id: sambal_oelek
-name_en: sambal oelek
-name_fr: sambal oelek
+names:
+  en:
+    name: sambal oelek
+  fr:
+    name: sambal oelek
 serving_mode: measure
 food_group: sauce
 states:

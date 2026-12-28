@@ -1,0 +1,10 @@
+source: bls
+source_id: W256232
+label: Fleischkaese sausage coarsely minced, boiled
+meta:
+  group: W
+  name_de: Fleischkäse grob, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

@@ -1,0 +1,10 @@
+source: bls
+source_id: V484172
+label: Turkey meat, with skin, grilled
+meta:
+  group: V
+  name_de: Pute Fleisch, mit Haut, gegrillt
+canonical_ingredient_id: turkey_meat
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

@@ -1,6 +1,9 @@
 id: rough_puff_pastry
-name_en: rough-puff pastry
-name_fr: pâte feuilletée rapide
+names:
+  en:
+    name: rough-puff pastry
+  fr:
+    name: pâte feuilletée rapide
 serving_mode: weight
 food_group: baked_good
 states:

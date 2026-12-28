@@ -1,6 +1,9 @@
 id: orange_sauce
-name_en: orange sauce
-name_fr: sauce à l'orange
+names:
+  en:
+    name: orange sauce
+  fr:
+    name: sauce à l’orange
 serving_mode: measure
 food_group: sauce
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 1.1
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - tablespoon
 display_unit: ml

@@ -1,8 +1,12 @@
 id: soy_beverage
-name_en: soy beverage
-name_fr: boisson au soja
+names:
+  en:
+    name: soy beverage
+  fr:
+    name: boisson au soja
 serving_mode: volume
 food_group: beverage
+foodex2: A03TJ
 states:
   raw:
     portion_g: 200.0

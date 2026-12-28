@@ -1,0 +1,9 @@
+source: frida
+source_id: '222'
+label: Tamarind, Indian date, raw
+meta:
+  foodex2: A019J
+  name_original: Tamarind, rå
+canonical_ingredient_id: tamarind
+confidence: 0.8
+match_method: foodex2

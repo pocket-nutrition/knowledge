@@ -1,0 +1,9 @@
+source: bls
+source_id: P560000
+label: Bitter/herb/spice liqueur
+meta:
+  group: P
+  name_de: Bitterlikör/Kräuterlikör/Gewürzlikör
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

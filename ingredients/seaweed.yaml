@@ -1,12 +1,18 @@
 id: seaweed
-name_en: seaweed
-name_fr: criste marine
+names:
+  en:
+    name: seaweed
+  fr:
+    name: algue
 serving_mode: weight
 food_group: seaweed
+foodex2: A00ZQ
 states:
   raw:
     portion_g: 10.0
-    density_g_ml: 1.051
+    density_g_ml: 0.34
+  cooked:
+    density_g_ml: 0.43
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

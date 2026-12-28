@@ -1,0 +1,9 @@
+source: bls
+source_id: M121200
+label: Soured milk (thick) low-fat, min. 1.5 % to max. 1.8 % fat
+meta:
+  group: M
+  name_de: Dickmilch/Sauermilch, fettarm, mind. 1,5 % bis max. 1,8 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

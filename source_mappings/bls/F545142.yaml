@@ -1,0 +1,16 @@
+source: bls
+source_id: F545142
+label: Plantain braised without fat
+meta:
+  group: F
+  name_de: Kochbanane geschmort ohne Fett
+canonical_ingredient_id: plantain
+confidence: 0.95
+match_method: auto_precise
+cooking_method: cooked
+review:
+  ingredient: plantain
+  verdict: same_food
+  reason: Plantain braised without fat; concentrated by water loss, not boiled.
+  reader: ai
+  rechecked_by: ai

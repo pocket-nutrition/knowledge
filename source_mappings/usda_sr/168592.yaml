@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.65
+canonical_ingredient_id: honey_roasted_almond
+confidence: 0.9
 label: Nuts, almonds, honey roasted, unblanched
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '168592'
+review:
+  ingredient: honey_roasted_almond
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

@@ -1,6 +1,9 @@
 id: canned_mushroom
-name_en: canned mushroom
-name_fr: champignon en conserve
+names:
+  en:
+    name: canned mushroom
+  fr:
+    name: champignon en conserve
 serving_mode: weight
 food_group: vegetable
 states:

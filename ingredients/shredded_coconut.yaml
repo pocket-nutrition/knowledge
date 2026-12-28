@@ -1,6 +1,9 @@
 id: shredded_coconut
-name_en: shredded coconut
-name_fr: noix de coco râpée
+names:
+  en:
+    name: shredded coconut
+  fr:
+    name: noix de coco râpée
 serving_mode: weight
 food_group: nut_seed
 states:

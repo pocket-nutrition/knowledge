@@ -1,6 +1,9 @@
 id: anise_extract
-name_en: anise extract
-name_fr: extrait d'anis
+names:
+  en:
+    name: anise extract
+  fr:
+    name: extrait d’anis
 serving_mode: measure
 food_group: spice_herb
 states:

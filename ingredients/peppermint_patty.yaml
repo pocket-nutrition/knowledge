@@ -1,9 +1,12 @@
 id: peppermint_patty
-name_en: peppermint patty
-name_fr: pastille de menthe enrobée de chocolat
+names:
+  en:
+    name: peppermint patty
+    unit_label: patty
+  fr:
+    name: pastille de menthe enrobée de chocolat
+    unit_label: pastille
 serving_mode: item
-unit_label_en: patty
-unit_label_fr: pastille
 food_group: sweetener
 states:
   raw:

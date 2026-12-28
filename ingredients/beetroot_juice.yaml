@@ -1,8 +1,14 @@
 id: beetroot_juice
-name_en: beetroot juice
-name_fr: jus de betterave
+names:
+  en:
+    name: beetroot juice
+    aliases:
+    - beet juice
+  fr:
+    name: jus de betterave
 serving_mode: volume
 food_group: beverage
+foodex2: A03CM
 states:
   processed:
     portion_g: 200.0

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710799'
-canonical_ingredient_id: red_bell_pepper
+canonical_ingredient_id: null
 label: Red pepper, cooked, as ingredient
 cooking_method: cooked
 match_method: ai_review

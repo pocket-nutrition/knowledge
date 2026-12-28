@@ -1,8 +1,14 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: opossum
 confidence: 0.9
 label: Game meat, opossum, cooked, roasted
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Lamb, Veal, and Game Products
 source: usda_sr
 source_id: '172520'
+cooking_method: roasted
+review:
+  ingredient: opossum
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

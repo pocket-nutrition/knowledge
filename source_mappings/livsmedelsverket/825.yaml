@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '825'
+label: Buckwheat whole or coarsely-ground grains
+meta:
+  foodex2: A000N
+  name_original: Bovete hela el. krossade korn
+canonical_ingredient_id: buckwheat
+confidence: 0.8
+match_method: foodex2

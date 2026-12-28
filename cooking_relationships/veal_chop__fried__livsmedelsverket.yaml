@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: fried
+notes: Livsmedelsverket weight yield factor, recipe "Veal chops fried" (1033)
+raw_id: veal_chop
+source: livsmedelsverket_yield
+yield_factor: 0.8522

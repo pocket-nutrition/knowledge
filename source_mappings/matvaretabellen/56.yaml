@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '56'
+label: Cheese, Raclette
+meta:
+  foodex2: A02XF
+  name_original: Raclette, ost
+canonical_ingredient_id: raclette_cheese
+confidence: 0.8
+match_method: foodex2

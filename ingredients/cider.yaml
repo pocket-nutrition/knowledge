@@ -1,8 +1,12 @@
 id: cider
-name_en: cider
-name_fr: cidre
+names:
+  en:
+    name: cider
+  fr:
+    name: cidre
 serving_mode: volume
 food_group: alcohol
+foodex2: A03ND
 states:
   raw:
     portion_g: 100.0

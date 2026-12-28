@@ -1,0 +1,9 @@
+source: frida
+source_id: '1837'
+label: Pearl onion. frozen
+meta:
+  foodex2: A00HA
+  name_original: Perleløg, dybfrost
+canonical_ingredient_id: pearl_onion
+confidence: 0.8
+match_method: foodex2

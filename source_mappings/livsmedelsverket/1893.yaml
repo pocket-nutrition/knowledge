@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1893'
+label: Brown sugar
+meta:
+  foodex2: A032M
+  name_original: Brun farin
+canonical_ingredient_id: brown_sugar
+confidence: 0.8
+match_method: foodex2

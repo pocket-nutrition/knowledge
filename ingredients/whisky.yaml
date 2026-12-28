@@ -1,8 +1,14 @@
 id: whisky
-name_en: whisky
-name_fr: whisky
+names:
+  en:
+    name: whisky
+    aliases:
+    - whiskey
+  fr:
+    name: whisky
 serving_mode: volume
 food_group: alcohol
+foodex2: A03PF
 states:
   raw:
     portion_g: 40.0
@@ -10,8 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- whiskey
 serving_unit_types:
 - shot
 display_unit: ml

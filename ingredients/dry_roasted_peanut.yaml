@@ -1,6 +1,9 @@
 id: dry_roasted_peanut
-name_en: dry-roasted peanut
-name_fr: cacahuète grillée à sec
+names:
+  en:
+    name: dry-roasted peanut
+  fr:
+    name: cacahuète grillée à sec
 serving_mode: weight
 food_group: nut_seed
 states:

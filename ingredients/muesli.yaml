@@ -1,8 +1,12 @@
 id: muesli
-name_en: muesli
-name_fr: muesli
+names:
+  en:
+    name: muesli
+  fr:
+    name: muesli
 serving_mode: weight
 food_group: cereal
+foodex2: A00EJ
 states:
   raw:
     portion_g: 45.0

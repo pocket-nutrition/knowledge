@@ -1,10 +1,23 @@
 id: yardlong_bean
-name_en: yardlong bean
-name_fr: haricot long (yardlong bean)
+names:
+  en:
+    name: yardlong bean
+    aliases:
+    - snake bean
+    - long bean
+  fr:
+    name: haricot long (yardlong bean)
+    aliases:
+    - haricot kilomètre
+    - dolique asperge
+    - haricot long
 food_group: legume
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.54
+  cooked:
+    density_g_ml: 0.58
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

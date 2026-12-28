@@ -1,8 +1,14 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: pink_bean
 confidence: 0.9
 label: Beans, pink, mature seeds, raw
-match_method: auto_ai
+match_method: manual
 meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '173748'
+cooking_method: dry
+review:
+  ingredient: pink_bean
+  verdict: same_food
+  reason: Raw dry pink beans; values fit.
+  reader: ai

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '340'
+label: Iceberg lettuce
+meta:
+  foodex2: A00KZ
+  name_original: Isbergssallat
+canonical_ingredient_id: iceberg_lettuce
+confidence: 0.8
+match_method: foodex2

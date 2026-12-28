@@ -1,0 +1,9 @@
+source: frida
+source_id: '1022'
+label: Chocolate, bitter
+meta:
+  foodex2: A034G
+  name_original: Chokolade, mørk
+canonical_ingredient_id: chocolate_bitter
+confidence: 0.8
+match_method: name_en_exact

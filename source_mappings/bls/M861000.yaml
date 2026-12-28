@@ -1,0 +1,9 @@
+source: bls
+source_id: M861000
+label: Mousse au chocolat (milk-based) sweetened
+meta:
+  group: M
+  name_de: Mousse au chocolat, Milchbasis, gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

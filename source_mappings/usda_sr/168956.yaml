@@ -1,8 +1,14 @@
 source: usda_sr
 source_id: '168956'
-canonical_ingredient_id: _composite
+canonical_ingredient_id: yellow_rice
 label: Yellow rice with seasoning, dry packet mix, unprepared
-match_method: auto_token
-confidence: 0.65
+match_method: ai_review
+confidence: 0.9
 meta:
   category: Meals, Entrees, and Side Dishes
+cooking_method: dry
+review:
+  ingredient: yellow_rice
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

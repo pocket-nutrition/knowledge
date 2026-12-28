@@ -1,9 +1,14 @@
-canonical_ingredient_id: non_dairy_creamer
+canonical_ingredient_id: null
 confidence: 0.65
 label: Beverages, coffee, instant, vanilla, sweetened, decaffeinated, with non dairy
   creamer
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Beverages
 source: usda_sr
 source_id: '174154'
+review:
+  ingredient: non_dairy_creamer
+  verdict: other_food
+  reader: ai
+  reason: sweetened instant coffee that contains creamer

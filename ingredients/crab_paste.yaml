@@ -1,6 +1,9 @@
 id: crab_paste
-name_en: crab paste
-name_fr: pâte de crabe
+names:
+  en:
+    name: crab paste
+  fr:
+    name: pâte de crabe
 serving_mode: measure
 food_group: shellfish
 states:

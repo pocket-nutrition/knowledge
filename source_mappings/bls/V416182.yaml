@@ -1,0 +1,10 @@
+source: bls
+source_id: V416182
+label: Chicken breast fillet, fried without fat (pan)
+meta:
+  group: V
+  name_de: Hähnchen Brustfilet, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

@@ -1,6 +1,9 @@
 id: bovril
-name_en: bovril
-name_fr: bovril
+names:
+  en:
+    name: bovril
+  fr:
+    name: bovril
 serving_mode: measure
 food_group: sauce
 states:

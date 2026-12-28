@@ -1,6 +1,9 @@
 id: pickapeppa_sauce
-name_en: pickapeppa sauce
-name_fr: sauce pickapeppa
+names:
+  en:
+    name: pickapeppa sauce
+  fr:
+    name: sauce pickapeppa
 serving_mode: measure
 food_group: sauce
 states:

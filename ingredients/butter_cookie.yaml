@@ -1,9 +1,12 @@
 id: butter_cookie
-name_en: butter cookie
-name_fr: biscuit au beurre
+names:
+  en:
+    name: butter cookie
+    unit_label: cookie
+  fr:
+    name: biscuit au beurre
+    unit_label: biscuit
 serving_mode: item
-unit_label_en: cookie
-unit_label_fr: biscuit
 food_group: baked_good
 states:
   raw:

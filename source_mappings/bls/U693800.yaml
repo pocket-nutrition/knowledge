@@ -1,0 +1,10 @@
+source: bls
+source_id: U693800
+label: Pork hindshank (hock) cooked cured
+meta:
+  group: U
+  name_de: Schwein Hintereisbein/Hinterhaxe, Kochpökelware
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

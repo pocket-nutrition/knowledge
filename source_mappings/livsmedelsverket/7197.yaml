@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '7197'
+label: Coriander seeds
+meta:
+  foodex2: A018D
+  name_original: Koriander frö torkad
+canonical_ingredient_id: coriander_seeds
+confidence: 0.8
+match_method: foodex2

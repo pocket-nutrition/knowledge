@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11055'
+label: WATERMELON, WITHOUT SKIN
+meta:
+  foodex2: A00KJ
+  name_original: VESIMELONI, KUORITTU
+canonical_ingredient_id: watermelon
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,14 @@
 id: canned_chickpea
-name_en: canned chickpea
-name_fr: pois chiches en boîte
+names:
+  en:
+    name: canned chickpea
+    aliases:
+    - canned garbanzo beans
+    - tinned chickpeas
+  fr:
+    name: pois chiches en boîte
+    aliases:
+    - pois chiches en conserve
 serving_mode: weight
 food_group: legume
 states:
@@ -9,9 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- canned garbanzo beans
-- tinned chickpeas
-aliases_fr:
-- pois chiches en conserve
 display_unit: g

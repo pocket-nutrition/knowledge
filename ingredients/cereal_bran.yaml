@@ -1,6 +1,9 @@
 id: cereal_bran
-name_en: bran
-name_fr: son
+names:
+  en:
+    name: bran
+  fr:
+    name: son
 serving_mode: weight
 food_group: cereal
 states:

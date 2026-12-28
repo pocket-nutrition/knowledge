@@ -1,8 +1,12 @@
 id: barley_flour
-name_en: barley flour
-name_fr: farine d'orge
+names:
+  en:
+    name: barley flour
+  fr:
+    name: farine d’orge
 serving_mode: weight
 food_group: cereal
+foodex2: A002L
 states:
   raw:
     portion_g: 60.0

@@ -1,6 +1,9 @@
 id: herbal_liqueur
-name_en: herbal liqueur
-name_fr: liqueur aux herbes
+names:
+  en:
+    name: herbal liqueur
+  fr:
+    name: liqueur aux herbes
 serving_mode: volume
 food_group: alcohol
 states:

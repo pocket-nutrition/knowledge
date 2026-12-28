@@ -1,6 +1,9 @@
 id: walleye
-name_en: walleye
-name_fr: doré jaune
+names:
+  en:
+    name: walleye
+  fr:
+    name: doré jaune
 serving_mode: weight
 food_group: fish
 states:

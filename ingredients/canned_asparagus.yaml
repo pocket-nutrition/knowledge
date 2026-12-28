@@ -1,6 +1,9 @@
 id: canned_asparagus
-name_en: canned asparagus
-name_fr: asperge en conserve
+names:
+  en:
+    name: canned asparagus
+  fr:
+    name: asperge en conserve
 serving_mode: weight
 food_group: vegetable
 states:

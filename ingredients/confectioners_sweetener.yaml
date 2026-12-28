@@ -1,6 +1,9 @@
 id: confectioners_sweetener
-name_en: confectioners' sweetener
-name_fr: édulcorant pour pâtisserie
+names:
+  en:
+    name: confectioners' sweetener
+  fr:
+    name: édulcorant pour pâtisserie
 serving_mode: weight
 food_group: sweetener
 states:

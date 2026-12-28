@@ -5,3 +5,8 @@ label: Oeuf de caille, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: quail_egg
+  verdict: same_food
+  reason: Raw quail egg.
+  reader: ai

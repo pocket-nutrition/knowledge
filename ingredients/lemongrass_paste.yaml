@@ -1,6 +1,9 @@
 id: lemongrass_paste
-name_en: lemongrass paste
-name_fr: pâte de citronnelle
+names:
+  en:
+    name: lemongrass paste
+  fr:
+    name: pâte de citronnelle
 serving_mode: measure
 food_group: spice_herb
 states:

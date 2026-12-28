@@ -1,6 +1,9 @@
 id: spirulina
-name_en: spirulina
-name_fr: spiruline
+names:
+  en:
+    name: spirulina
+  fr:
+    name: spiruline
 serving_mode: measure
 food_group: seaweed
 states:

@@ -1,8 +1,12 @@
 id: peanut_oil
-name_en: peanut oil
-name_fr: Huile d'arachide
+names:
+  en:
+    name: peanut oil
+  fr:
+    name: Huile d’arachide
 serving_mode: measure
 food_group: fat
+foodex2: A037A
 states:
   raw:
     portion_g: 14.0

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '858'
+label: Pepper, chili, red, raw
+meta:
+  foodex2: A00JB
+  name_original: Chili, rød, rå
+canonical_ingredient_id: chili_pepper
+confidence: 0.8
+match_method: foodex2

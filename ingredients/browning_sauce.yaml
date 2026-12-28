@@ -1,6 +1,9 @@
 id: browning_sauce
-name_en: browning sauce
-name_fr: sauce à brunir
+names:
+  en:
+    name: browning sauce
+  fr:
+    name: sauce à brunir
 serving_mode: measure
 food_group: sauce
 states:

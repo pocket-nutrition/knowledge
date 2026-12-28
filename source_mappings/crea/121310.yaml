@@ -1,0 +1,9 @@
+source: crea
+source_id: '121310'
+label: Whiting, fresh
+meta:
+  foodex2: A0FAN
+  name_original: Melù o pesce molo
+canonical_ingredient_id: whiting
+confidence: 0.8
+match_method: name_en_exact

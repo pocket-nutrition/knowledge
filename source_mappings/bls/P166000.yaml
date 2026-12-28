@@ -1,0 +1,9 @@
+source: bls
+source_id: P166000
+label: Dark export beer
+meta:
+  group: P
+  name_de: Export dunkel
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

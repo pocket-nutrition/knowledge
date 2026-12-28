@@ -1,6 +1,9 @@
 id: rosemary_syrup
-name_en: rosemary syrup
-name_fr: sirop de romarin
+names:
+  en:
+    name: rosemary syrup
+  fr:
+    name: sirop de romarin
 serving_mode: measure
 food_group: sweetener
 states:

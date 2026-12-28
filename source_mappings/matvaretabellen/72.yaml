@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '72'
+label: Liver, lamb, raw
+meta:
+  foodex2: A01XK
+  name_original: Lever, lam, rå
+canonical_ingredient_id: lamb_liver
+confidence: 0.8
+match_method: foodex2

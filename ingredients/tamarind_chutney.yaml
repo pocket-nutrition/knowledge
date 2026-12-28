@@ -1,6 +1,9 @@
 id: tamarind_chutney
-name_en: tamarind chutney
-name_fr: chutney de tamarin
+names:
+  en:
+    name: tamarind chutney
+  fr:
+    name: chutney de tamarin
 serving_mode: measure
 food_group: sauce
 states:

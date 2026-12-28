@@ -1,0 +1,10 @@
+source: bls
+source_id: T064100
+label: Pike raw
+meta:
+  group: T
+  name_de: Hecht roh
+canonical_ingredient_id: pike
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

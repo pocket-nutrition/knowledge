@@ -1,12 +1,16 @@
 id: pheasant
-name_en: pheasant
-name_fr: faisan
+names:
+  en:
+    name: pheasant
+  fr:
+    name: faisan
 serving_mode: weight
 food_group: meat
+foodex2: A01SZ
 states:
   cooked:
     portion_g: 169.0
-    density_g_ml: 1.059
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted

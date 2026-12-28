@@ -1,8 +1,14 @@
 id: brie
-name_en: brie cheese
-name_fr: brie de meaux
+names:
+  en:
+    name: brie cheese
+  fr:
+    name: brie de meaux
+    aliases:
+    - brie
 serving_mode: weight
 food_group: dairy
+foodex2: A02RV
 states:
   raw:
     portion_g: 30.0

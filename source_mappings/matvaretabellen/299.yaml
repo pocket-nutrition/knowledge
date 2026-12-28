@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '299'
+label: Perch, raw
+meta:
+  foodex2: A027Q
+  name_original: Åbor, abbor, rå
+canonical_ingredient_id: perch
+confidence: 0.8
+match_method: foodex2

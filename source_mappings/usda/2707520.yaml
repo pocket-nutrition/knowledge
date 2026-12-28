@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707520'
-canonical_ingredient_id: honey_roasted_peanut
+canonical_ingredient_id: null
 label: Peanuts, honey roasted
 match_method: ai_review
 confidence: 0.9

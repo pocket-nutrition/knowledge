@@ -1,6 +1,9 @@
 id: smoked_salt
-name_en: smoked salt
-name_fr: sel fumé
+names:
+  en:
+    name: smoked salt
+  fr:
+    name: sel fumé
 serving_mode: measure
 food_group: spice_herb
 states:

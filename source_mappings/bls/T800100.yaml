@@ -1,0 +1,10 @@
+source: bls
+source_id: T800100
+label: Fish salted, dried
+meta:
+  group: T
+  name_de: Klippfisch 1/1 trocken (gesalzen, getrocknet)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

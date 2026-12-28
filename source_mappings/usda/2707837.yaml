@@ -1,4 +1,4 @@
-canonical_ingredient_id: muffin
+canonical_ingredient_id: null
 confidence: 0.75
 label: Muffin, wheat bran
 match_method: name_en_before_comma

@@ -1,0 +1,9 @@
+source: frida
+source_id: '149'
+label: Linseeds, raw
+meta:
+  foodex2: A015G
+  name_original: Hørfrø, rå
+canonical_ingredient_id: flax
+confidence: 0.8
+match_method: foodex2

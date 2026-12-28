@@ -1,6 +1,9 @@
 id: threadfin
-name_en: threadfin
-name_fr: capitaine (threadfin)
+names:
+  en:
+    name: threadfin
+  fr:
+    name: capitaine (threadfin)
 serving_mode: weight
 food_group: fish
 states:

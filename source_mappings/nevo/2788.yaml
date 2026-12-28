@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2788'
+label: Wheat sourdough bread wholemeal
+meta:
+  foodex2: A005E
+  name_original: Tarwedesembrood volkoren
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

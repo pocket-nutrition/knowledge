@@ -1,0 +1,9 @@
+source: frida
+source_id: '641'
+label: Heart, beef, raw
+meta:
+  foodex2: A020T
+  name_original: Hjerte, okse, råt
+canonical_ingredient_id: beef_heart
+confidence: 0.8
+match_method: name_en_exact

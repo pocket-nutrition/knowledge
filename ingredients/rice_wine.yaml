@@ -1,6 +1,9 @@
 id: rice_wine
-name_en: rice wine
-name_fr: alcool de riz
+names:
+  en:
+    name: rice wine
+  fr:
+    name: alcool de riz
 serving_mode: volume
 food_group: alcohol
 states:

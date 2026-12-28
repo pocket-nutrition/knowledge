@@ -1,10 +1,14 @@
 id: granola_bar
-name_en: granola bar
-name_fr: barre de céréales
+names:
+  en:
+    name: granola bar
+    unit_label: bar
+  fr:
+    name: barre de céréales
+    unit_label: barre
 serving_mode: item
-unit_label_en: bar
-unit_label_fr: barre
 food_group: cereal
+foodex2: A0EQR
 states:
   raw:
     portion_g: 35.0

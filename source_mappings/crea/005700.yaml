@@ -1,0 +1,12 @@
+source: crea
+source_id: '005700'
+label: Spinach, fresh, raw / Spinaci, crudi
+canonical_ingredient_id: spinach
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: spinach
+  verdict: same_food
+  reason: Raw fresh spinach; water and fibre fit raw spinach.
+  reader: ai

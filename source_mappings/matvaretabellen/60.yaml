@@ -1,0 +1,14 @@
+source: matvaretabellen
+source_id: '60'
+label: Egg white, raw
+meta:
+  foodex2: A031T
+  name_original: Eggehvite, rå
+canonical_ingredient_id: egg_white
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg_white
+  verdict: same_food
+  reason: Raw egg white; values match.
+  reader: ai

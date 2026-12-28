@@ -1,0 +1,10 @@
+source: bls
+source_id: K706400
+label: Brown-yellow boletus (slippery jack) dried
+meta:
+  group: K
+  name_de: Butterpilz getrocknet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

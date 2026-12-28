@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706366'
-canonical_ingredient_id: shrimp
+canonical_ingredient_id: null
 label: Shrimp, dried
 cooking_method: dry
 match_method: name_en_before_comma

@@ -1,6 +1,9 @@
 id: chinese_mushroom
-name_en: Chinese mushroom
-name_fr: Champignons chinois
+names:
+  en:
+    name: Chinese mushroom
+  fr:
+    name: Champignons chinois
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: U866142
+label: Mutton shoulder, braised without fat
+meta:
+  group: U
+  name_de: Hammel Bug/Schulter, geschmort ohne Fett
+canonical_ingredient_id: mutton
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

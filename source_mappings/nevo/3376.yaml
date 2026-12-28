@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3376'
+label: Oil sesame
+meta:
+  foodex2: A037C
+  name_original: Olie sesam-
+canonical_ingredient_id: sesame_oil
+confidence: 0.8
+match_method: foodex2

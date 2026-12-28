@@ -1,6 +1,9 @@
 id: spicy_vinegar
-name_en: spicy vinegar
-name_fr: vinaigre épicé
+names:
+  en:
+    name: spicy vinegar
+  fr:
+    name: vinaigre épicé
 serving_mode: measure
 food_group: sauce
 states:

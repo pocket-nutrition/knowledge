@@ -1,0 +1,12 @@
+source: crea
+source_id: '115269'
+label: Heart, turkey, cooked / Cuore di tacchino, cotto
+canonical_ingredient_id: turkey_heart
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: turkey_heart
+  verdict: same_food
+  reason: Cooked turkey heart; values fit cooked state.
+  reader: ai

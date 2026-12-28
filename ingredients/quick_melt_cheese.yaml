@@ -1,6 +1,9 @@
 id: quick_melt_cheese
-name_en: quick-melt cheese
-name_fr: fromage à fonte rapide
+names:
+  en:
+    name: quick-melt cheese
+  fr:
+    name: fromage à fonte rapide
 serving_mode: weight
 food_group: dairy
 states:

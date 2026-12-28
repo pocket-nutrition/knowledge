@@ -1,6 +1,9 @@
 id: requeijao_cheese
-name_en: requeijão cheese
-name_fr: fromage requeijão
+names:
+  en:
+    name: requeijão cheese
+  fr:
+    name: fromage requeijão
 serving_mode: weight
 food_group: dairy
 states:

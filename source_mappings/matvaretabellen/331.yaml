@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '331'
+label: Dover sole, raw
+meta:
+  foodex2: A02BF
+  name_original: Sjøtunge, rå
+canonical_ingredient_id: sole
+confidence: 0.8
+match_method: foodex2

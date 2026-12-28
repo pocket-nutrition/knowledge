@@ -1,6 +1,9 @@
 id: anchovy_stock
-name_en: anchovy stock
-name_fr: fumet d'anchois
+names:
+  en:
+    name: anchovy stock
+  fr:
+    name: fumet d’anchois
 serving_mode: volume
 food_group: sauce
 states:

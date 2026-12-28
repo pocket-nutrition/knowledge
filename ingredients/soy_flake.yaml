@@ -1,6 +1,9 @@
 id: soy_flake
-name_en: soy flake
-name_fr: flocon de soja
+names:
+  en:
+    name: soy flake
+  fr:
+    name: flocon de soja
 serving_mode: weight
 food_group: legume
 states:

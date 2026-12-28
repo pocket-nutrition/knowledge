@@ -1,8 +1,7 @@
 source: usda
 source_id: '2707884'
-canonical_ingredient_id: red_velvet_cake
+canonical_ingredient_id: null
 label: Cake or cupcake, red velvet
-cooking_method: cooked
 match_method: ai_review
 confidence: 0.9
 meta:

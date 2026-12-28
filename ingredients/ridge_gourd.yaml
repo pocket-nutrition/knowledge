@@ -1,6 +1,14 @@
 id: ridge_gourd
-name_en: ridge gourd
-name_fr: courge anguleuse
+names:
+  en:
+    name: ridge gourd
+    aliases:
+    - luffa
+  fr:
+    name: courge anguleuse
+    aliases:
+    - luffa
+    - papengaye
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,9 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- luffa
-aliases_fr:
-- luffa
-- papengaye
 display_unit: g

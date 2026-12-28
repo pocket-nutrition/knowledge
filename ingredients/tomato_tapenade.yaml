@@ -1,6 +1,9 @@
 id: tomato_tapenade
-name_en: tomato tapenade
-name_fr: tapenade de tomate
+names:
+  en:
+    name: tomato tapenade
+  fr:
+    name: tapenade de tomate
 serving_mode: measure
 food_group: sauce
 states:

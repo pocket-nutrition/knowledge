@@ -1,7 +1,17 @@
 id: joels_fish
-name_en: atherine
-name_fr: Joëls
+names:
+  en:
+    name: atherine
+    aliases:
+    - joel fish
+    - joels small fish
+  fr:
+    name: Joëls
+    aliases:
+    - athérine
+    - joël
 food_group: fish
+foodex2: A029S
 states:
   raw:
     portion_g: 130.0

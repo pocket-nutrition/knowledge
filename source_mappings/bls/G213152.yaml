@@ -1,0 +1,10 @@
+source: bls
+source_id: G213152
+label: New Zealand spinach stewed
+meta:
+  group: G
+  name_de: Neuseeländer Spinat gedünstet
+canonical_ingredient_id: tetragone_cornue
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

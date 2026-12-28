@@ -1,6 +1,9 @@
 id: palm_seed
-name_en: palm seed
-name_fr: graine de palme
+names:
+  en:
+    name: palm seed
+  fr:
+    name: graine de palme
 serving_mode: weight
 food_group: nut_seed
 states:

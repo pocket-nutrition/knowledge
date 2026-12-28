@@ -1,0 +1,9 @@
+source: frida
+source_id: '584'
+label: Flounder, raw
+meta:
+  foodex2: A02AT
+  name_original: Skrubbe, rå
+canonical_ingredient_id: flounder
+confidence: 0.8
+match_method: foodex2

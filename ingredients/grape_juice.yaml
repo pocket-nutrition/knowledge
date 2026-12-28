@@ -1,12 +1,16 @@
 id: grape_juice
-name_en: grape juice
-name_fr: jus de raisin
+names:
+  en:
+    name: grape juice
+  fr:
+    name: jus de raisin
 serving_mode: volume
 food_group: beverage
+foodex2: A03AK
 states:
   raw:
     portion_g: 227.0
-    density_g_ml: 1.063
+    density_g_ml: 1.05
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw

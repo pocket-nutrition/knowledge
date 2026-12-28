@@ -1,6 +1,9 @@
 id: baking_chocolate
-name_en: baking chocolate
-name_fr: chocolat de cuisson
+names:
+  en:
+    name: baking chocolate
+  fr:
+    name: chocolat de cuisson
 serving_mode: weight
 food_group: sweetener
 states:

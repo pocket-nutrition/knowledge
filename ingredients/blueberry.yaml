@@ -1,14 +1,20 @@
 id: blueberry
-name_en: blueberry
-name_fr: myrtille
-name_en_plural: Blueberries
+names:
+  en:
+    name: blueberry
+    plural: Blueberries
+  fr:
+    name: myrtille
+    aliases:
+    - bleuet
 food_group: fruit
+foodex2: A01EY
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.058
+    density_g_ml: 0.63
+  cooked:
+    density_g_ml: 1.06
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- bleuet

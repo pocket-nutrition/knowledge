@@ -1,0 +1,10 @@
+source: bls
+source_id: S164000
+label: Mannitol powder (E 421)
+meta:
+  group: S
+  name_de: Mannit Pulver (E 421)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,8 +1,12 @@
 id: fruit_juice
-name_en: fruit juice
-name_fr: jus de fruits
+names:
+  en:
+    name: fruit juice
+  fr:
+    name: jus de fruits
 serving_mode: volume
 food_group: beverage
+foodex2: A0BY4
 states:
   raw:
     portion_g: 229.0

@@ -2,8 +2,11 @@ can_eat_cooked: true
 can_eat_raw: true
 food_group: prepared_dish
 id: miso_soup
-name_en: miso soup
-name_fr: miso soup
+names:
+  en:
+    name: miso soup
+  fr:
+    name: miso soup
 states:
   raw:
     portion_g: 100

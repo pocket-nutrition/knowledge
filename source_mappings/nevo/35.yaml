@@ -1,0 +1,9 @@
+source: nevo
+source_id: '35'
+label: Mange-tout raw
+meta:
+  foodex2: A00QA
+  name_original: Peultjes rauw
+canonical_ingredient_id: snow_pea
+confidence: 0.8
+match_method: manual

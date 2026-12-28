@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '575'
+label: Plantain cooking banana
+meta:
+  foodex2: A01LE
+  name_original: Banan kokbanan
+canonical_ingredient_id: plantain
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: plantain
+  verdict: same_food
+  reason: Raw plantain cooking banana; values consistent.
+  reader: ai

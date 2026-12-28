@@ -1,8 +1,12 @@
 id: puffed_khorasan_wheat
-name_en: puffed khorasan wheat
-name_fr: blé khorasan soufflé
+names:
+  en:
+    name: puffed khorasan wheat
+  fr:
+    name: blé khorasan soufflé
 serving_mode: weight
 food_group: cereal
+foodex2: A00EE
 states:
   processed:
     portion_g: 15.0

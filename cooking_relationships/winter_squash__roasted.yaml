@@ -1,0 +1,12 @@
+confidence: 0.8
+cooking_method: roasted
+notes: 'USDA Agriculture Handbook 102 (1975), item 2461: Squash, winter, Ready to
+  cook, all kinds, seeds removed, pared or unpared, baked, yield 85 %'
+nutrient_retention:
+  niacin_mg: 0.82
+  potassium_mg: 0.82
+  vitamin_b6_mg: 0.72
+  vitamin_c_mg: 0.65
+raw_id: winter_squash
+source: usda_ah102
+yield_factor: 0.85

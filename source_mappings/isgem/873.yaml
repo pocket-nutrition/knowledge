@@ -1,0 +1,9 @@
+source: isgem
+source_id: '873'
+label: Cheese, Brie, fat 17%
+meta:
+  foodex2: A02RV
+  name_original: OSTUR, Brie, 17% fita
+canonical_ingredient_id: brie
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,13 @@
+source: crea
+source_id: '104029'
+label: Lamb, lean only, cooked / Agnello, cotto, al forno
+canonical_ingredient_id: lamb
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lamb
+  verdict: variety
+  reason: Lean lamb, 'al forno' means oven-roasted; values fit concentrated raw
+  reader: ai
+  rechecked_by: ai

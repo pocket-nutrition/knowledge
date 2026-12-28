@@ -1,0 +1,10 @@
+source: bls
+source_id: W224032
+label: Bavarian white sausage poached
+meta:
+  group: W
+  name_de: Münchner Weißwurst gargezogen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

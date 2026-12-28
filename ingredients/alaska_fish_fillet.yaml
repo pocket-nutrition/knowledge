@@ -1,6 +1,9 @@
 id: alaska_fish_fillet
-name_en: Alaskan fish fillet
-name_fr: Filet de poisson d'Alaska
+names:
+  en:
+    name: Alaskan fish fillet
+  fr:
+    name: Filet de poisson d’Alaska
 food_group: fish
 states:
   raw:

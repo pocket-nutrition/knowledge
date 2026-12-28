@@ -1,12 +1,16 @@
 id: spice_cake
-name_en: spice cake
-name_fr: gâteau aux épices
+names:
+  en:
+    name: spice cake
+  fr:
+    name: gâteau aux épices
 food_group: baked_good
+foodex2: A00AN
 states:
   cooked:
     portion_g: 80.0
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

@@ -1,6 +1,12 @@
 canonical_ingredient_id: chervil
-confidence: 0.92
+confidence: 0.9
 label: Chervil, dried
-match_method: auto_precise
+match_method: ai_review
 source: mccance
 source_id: 13-811
+cooking_method: dry
+review:
+  ingredient: chervil
+  verdict: prepared_form
+  reader: ai
+  reason: dried chervil, the ingredient is the fresh herb

@@ -1,6 +1,9 @@
 id: bacha
-name_en: bacha
-name_fr: bacha
+names:
+  en:
+    name: bacha
+  fr:
+    name: bacha
 serving_mode: weight
 food_group: fish
 states:

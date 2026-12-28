@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706272'
-canonical_ingredient_id: fish_raw
+canonical_ingredient_id: null
 label: Fish, perch, grilled
 cooking_method: grilled
 match_method: auto_before_comma

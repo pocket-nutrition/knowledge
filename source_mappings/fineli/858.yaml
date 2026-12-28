@@ -1,0 +1,14 @@
+source: fineli
+source_id: '858'
+label: EGG WITHOUT SHELL
+meta:
+  foodex2: A031G
+  name_original: KANANMUNA, KUORETON
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Raw whole egg without shell.
+  reader: ai

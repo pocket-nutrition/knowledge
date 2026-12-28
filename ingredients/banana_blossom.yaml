@@ -1,6 +1,9 @@
 id: banana_blossom
-name_en: banana blossom
-name_fr: fleur de banane
+names:
+  en:
+    name: banana blossom
+  fr:
+    name: fleur de banane
 serving_mode: weight
 food_group: vegetable
 states:

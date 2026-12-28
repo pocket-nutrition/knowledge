@@ -1,0 +1,10 @@
+source: bls
+source_id: W981300
+label: Fleischkaese sausage in pastry crust, deep-fried
+meta:
+  group: W
+  name_de: Fleischkäse im Bierteigmantel frittiert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

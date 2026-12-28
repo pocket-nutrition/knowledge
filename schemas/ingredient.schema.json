@@ -3,7 +3,7 @@
   "type": "object",
   "required": [
     "id",
-    "name_en",
+    "names",
     "food_group",
     "states"
   ],
@@ -13,31 +13,35 @@
       "type": "string",
       "pattern": "^[a-z0-9_]{1,128}$"
     },
-    "name_en": {
-      "type": "string",
-      "minLength": 1
-    },
-    "name_fr": {
-      "type": "string"
-    },
-    "name_en_plural": {
-      "type": "string"
-    },
-    "name_fr_plural": {
-      "type": "string"
+    "names": {
+      "type": "object",
+      "description": "What the food is called, per two-letter language code. A new language is a new key here, nothing else.",
+      "required": ["en"],
+      "propertyNames": { "pattern": "^[a-z]{2}$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "plural": { "type": "string", "minLength": 1 },
+          "aliases": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1, "maxLength": 128 },
+            "description": "Other names of the food, found by the search"
+          },
+          "unit_label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Name of one unit when serving_mode is 'item' (e.g. 'egg'). Required when serving_mode = item."
+          }
+        }
+      }
     },
     "serving_mode": {
       "type": "string",
       "enum": ["item", "weight", "volume", "measure"],
       "description": "Natural measurement mode. 'item' = countable whole units (egg, yogurt); 'weight' = grams (rice, meat); 'volume' = mL (milk, oil); 'measure' = culinary units (salt, spices). Absent = weight by default."
-    },
-    "unit_label_fr": {
-      "type": "string",
-      "description": "French display label for one unit when serving_mode is 'item' (e.g. 'oeuf'). Required when serving_mode = item."
-    },
-    "unit_label_en": {
-      "type": "string",
-      "description": "English display label for one unit when serving_mode is 'item' (e.g. 'egg'). Required when serving_mode = item."
     },
     "food_group": {
       "type": "string",
@@ -83,7 +87,7 @@
           },
           "density_g_ml": {
             "type": ["number", "null"],
-            "minimum": 0.1,
+            "minimum": 0.03,
             "maximum": 20,
             "description": "Volumetric density (g/mL) for unit conversion in this state."
           }
@@ -107,16 +111,6 @@
       "enum": ["raw", "processed", "boiled", "steamed", "grilled", "roasted", "fried"],
       "description": "The usual preparation state for this ingredient"
     },
-    "aliases_en": {
-      "type": "array",
-      "items": { "type": "string", "minLength": 1, "maxLength": 128 },
-      "description": "Alternative English names for search indexing"
-    },
-    "aliases_fr": {
-      "type": "array",
-      "items": { "type": "string", "minLength": 1, "maxLength": 128 },
-      "description": "Alternative French names for search indexing"
-    },
     "serving_unit_types": {
       "type": "array",
       "items": { "type": "string", "minLength": 1, "maxLength": 64 },
@@ -126,6 +120,44 @@
       "type": "string",
       "enum": ["g", "ml"],
       "description": "Whether quantity should be displayed in grams or millilitres in the UI"
+    },
+    "foodex2": {
+      "type": "string",
+      "pattern": "^[A-Z0-9]{5}$",
+      "description": "EFSA FoodEx2 base term (MTX catalogue 17.2) of the food, without facets: a published classification to derive food groups from"
+    },
+    "variant_of": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]{1,128}$",
+      "description": "Base ingredient whose cooking yields this one inherits: the same food handled another way"
+    },
+    "extends": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]{1,128}$",
+      "description": "Parent ingredient: the same food in another shape or variety. Every value this one does not store comes from the parent (raw profile, cooking, eating modes, portion), except names and density"
+    },
+    "made_from": {
+      "type": "object",
+      "description": "The food this one is made from. Nothing is inherited.",
+      "required": ["ingredient", "process"],
+      "additionalProperties": false,
+      "properties": {
+        "ingredient": { "type": "string", "pattern": "^[a-z0-9_]{1,128}$" },
+        "process": {
+          "type": "string",
+          "enum": ["dried", "powdered", "juiced", "concentrated", "canned", "frozen", "smoked", "salted", "fermented", "pickled", "candied", "roasted", "fried", "ground", "refined", "pressed_oil", "pureed", "sweetened", "cooked", "other"]
+        }
+      }
+    },
+    "part_of": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]{1,128}$",
+      "description": "The food this one is a part of (egg yolk of egg). Nothing is inherited."
+    },
+    "unavailable": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Why no food table describes this food. It stays in the search index without values, so the API answers that it is unavailable instead of matching another food."
     },
     "absorption_factors": {
       "type": "object",

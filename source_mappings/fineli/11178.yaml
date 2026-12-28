@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11178'
+label: PEPPER, WHITE PEPPER
+meta:
+  foodex2: A019B
+  name_original: VALKOPIPPURI
+canonical_ingredient_id: white_pepper
+confidence: 0.8
+match_method: foodex2

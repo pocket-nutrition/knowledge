@@ -1,6 +1,9 @@
 id: strawberry_jam
-name_en: strawberry jam
-name_fr: confiture de fraises
+names:
+  en:
+    name: strawberry jam
+  fr:
+    name: confiture de fraises
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,7 +1,15 @@
 id: lupini_bean
-name_en: lupini bean
-name_fr: Lupin
+names:
+  en:
+    name: lupini bean
+    aliases:
+    - lupin
+  fr:
+    name: Lupin
+    aliases:
+    - lupins
 food_group: legume
+foodex2: A013S
 states:
   cooked: {}
   raw:

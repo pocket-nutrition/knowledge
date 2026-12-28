@@ -1,8 +1,12 @@
 id: mangosteen
-name_en: mangosteen
-name_fr: mangoustan
+names:
+  en:
+    name: mangosteen
+  fr:
+    name: mangoustan
 serving_mode: weight
 food_group: fruit
+foodex2: A01JX
 states:
   raw:
     portion_g: 100.0

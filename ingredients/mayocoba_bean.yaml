@@ -1,8 +1,12 @@
 id: mayocoba_bean
-name_en: mayocoba bean
-name_fr: haricot mayocoba
+names:
+  en:
+    name: mayocoba bean
+  fr:
+    name: haricot mayocoba
 serving_mode: weight
 food_group: legume
+variant_of: white_bean
 states:
   cooked: {}
   raw:

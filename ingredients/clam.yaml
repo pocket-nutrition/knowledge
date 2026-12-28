@@ -1,12 +1,18 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: shellfish
+foodex2: A02HA
 id: clam
-name_en: clam
-name_en_plural: clams
-name_fr: palourde
+names:
+  en:
+    name: clam
+    plural: clams
+  fr:
+    name: palourde
 states:
   raw:
-    density_g_ml: 1.069
+    density_g_ml: 0.95
     portion_g: 100
+  cooked:
+    density_g_ml: 0.57
 typical_state: raw

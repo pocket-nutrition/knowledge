@@ -1,6 +1,9 @@
 id: rice_cereal
-name_en: rice cereal
-name_fr: céréale de riz
+names:
+  en:
+    name: rice cereal
+  fr:
+    name: céréale de riz
 serving_mode: weight
 food_group: cereal
 states:

@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: DG
+review:
+  ingredient: baby_corn
+  verdict: same_food
+  reader: ai
+  reason: 'No raw row to compare with: the only one is canned baby corn.'
+  rechecked_by: ai
+ignored: 'No raw row to compare with: the only one is canned baby corn.'

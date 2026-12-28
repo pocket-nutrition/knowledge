@@ -1,0 +1,10 @@
+source: bls
+source_id: C350222
+label: White rice steamed
+meta:
+  group: C
+  name_de: Reis poliert, gedämpft
+canonical_ingredient_id: rice_white
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

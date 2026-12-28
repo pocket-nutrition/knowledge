@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1023'
+label: Tofu
+meta:
+  foodex2: A03TT
+  name_original: Tofu
+canonical_ingredient_id: tofu
+confidence: 0.8
+match_method: name_en_exact

@@ -1,0 +1,10 @@
+source: bls
+source_id: F301100
+label: Strawberry raw
+meta:
+  group: F
+  name_de: Erdbeere roh
+canonical_ingredient_id: strawberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

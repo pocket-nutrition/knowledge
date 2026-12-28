@@ -1,6 +1,9 @@
 id: coarse_sugar
-name_en: coarse sugar
-name_fr: sucre cristallisé gros grain
+names:
+  en:
+    name: coarse sugar
+  fr:
+    name: sucre cristallisé gros grain
 serving_mode: weight
 food_group: sweetener
 states:

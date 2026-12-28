@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708492'
-canonical_ingredient_id: oatmeal
+canonical_ingredient_id: null
 label: Baby Toddler cereal, oatmeal, dry
 cooking_method: dry
 match_method: auto_ai

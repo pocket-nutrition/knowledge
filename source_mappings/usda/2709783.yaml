@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709783'
-canonical_ingredient_id: corn
+canonical_ingredient_id: null
 label: Corn, raw
 cooking_method: raw
 match_method: auto_ai

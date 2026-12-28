@@ -1,10 +1,15 @@
 id: malabar_spinach
-name_en: Malabar spinach
-name_fr: baselle
+names:
+  en:
+    name: Malabar spinach
+  fr:
+    name: baselle
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+  cooked:
+    density_g_ml: 0.19
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

@@ -1,0 +1,10 @@
+source: bls
+source_id: T104162
+label: Anchovy fried without fat (oven)
+meta:
+  group: T
+  name_de: Sardelle gebraten ohne Fett (Ofen)
+canonical_ingredient_id: anchovy_raw
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

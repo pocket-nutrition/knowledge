@@ -1,16 +1,20 @@
 id: lemon
-name_en: lemon
-name_fr: citron
-name_en_plural: lemons
-name_fr_plural: citrons
+names:
+  en:
+    name: lemon
+    plural: lemons
+    unit_label: lemon
+  fr:
+    name: citron
+    plural: citrons
+    unit_label: citron
 serving_mode: item
-unit_label_en: lemon
-unit_label_fr: citron
 food_group: fruit
+foodex2: A01BY
 states:
   raw:
     portion_g: 58.0
-    density_g_ml: 1.045
+    density_g_ml: 0.85
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

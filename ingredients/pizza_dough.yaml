@@ -1,8 +1,12 @@
 id: pizza_dough
-name_en: pizza dough
-name_fr: pâte à pizza
+names:
+  en:
+    name: pizza dough
+  fr:
+    name: pâte à pizza
 serving_mode: weight
 food_group: baked_good
+foodex2: A008J
 states:
   raw:
     portion_g: 100.0

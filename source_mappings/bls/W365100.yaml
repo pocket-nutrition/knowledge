@@ -1,0 +1,10 @@
+source: bls
+source_id: W365100
+label: Schweinekümmelmagen pork brawn with caraway seeds
+meta:
+  group: W
+  name_de: Schweinekümmelmagen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

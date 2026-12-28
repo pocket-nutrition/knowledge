@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '937'
+label: Clementine, raw
+meta:
+  foodex2: A01CE
+  name_original: Klementin, rå
+canonical_ingredient_id: clementine
+confidence: 0.8
+match_method: foodex2

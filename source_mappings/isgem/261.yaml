@@ -1,0 +1,9 @@
+source: isgem
+source_id: '261'
+label: Mineral water, carbonated
+meta:
+  foodex2: A03DS
+  name_original: GOSDRYKKIR, sódavatn
+canonical_ingredient_id: sparkling_water
+confidence: 0.8
+match_method: foodex2

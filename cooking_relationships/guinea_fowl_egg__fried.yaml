@@ -1,0 +1,12 @@
+confidence: 0.72
+cooking_method: fried
+notes: 'Inherited from egg (fsanz_npc): variant_of in ingredients/guinea_fowl_egg.yaml'
+nutrient_retention:
+  niacin_mg: 0.89
+  vitamin_b12_ug: 0.9
+  vitamin_b6_mg: 0.83
+  vitamin_c_mg: 0.87
+  vitamin_d_ug: 0.97
+raw_id: guinea_fowl_egg
+source: variant
+yield_factor: 0.88

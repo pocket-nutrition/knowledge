@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '488'
+label: Semolina, wheat meal
+meta:
+  foodex2: A004F
+  name_original: Semulegryn, hvetegryn
+canonical_ingredient_id: semolina
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: V466162
+label: Duck breast, with skin, fried without fat (oven)
+meta:
+  group: V
+  name_de: Ente Brust, mit Haut, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: duck_breast
+confidence: 0.92
+match_method: auto_precise
+cooking_method: roasted

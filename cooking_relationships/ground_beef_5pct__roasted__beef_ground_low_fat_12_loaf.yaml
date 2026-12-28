@@ -1,0 +1,7 @@
+confidence: 0.9
+cooking_method: roasted
+notes: USDA Cooking Yields for Meat and Poultry, Release 2 (2014) — Beef, ground,
+  low fat (<12%), loaf / Baked or Roasted, unspecified
+raw_id: ground_beef_5pct
+source: usda_yield_mp_r2
+yield_factor: 0.72

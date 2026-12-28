@@ -1,6 +1,13 @@
 id: chestnut_mushroom
-name_en: chestnut mushroom
-name_fr: champignon brun
+names:
+  en:
+    name: chestnut mushroom
+    aliases:
+    - cremini
+    - crimini
+    - brown mushroom
+  fr:
+    name: champignon brun
 serving_mode: weight
 food_group: vegetable
 states:
@@ -10,8 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- cremini
-- crimini
-- brown mushroom
 display_unit: g

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '3247'
+label: Croutons, plain
+meta:
+  foodex2: A007B
+  name_original: Brödkrutonger
+canonical_ingredient_id: crouton
+confidence: 0.8
+match_method: foodex2

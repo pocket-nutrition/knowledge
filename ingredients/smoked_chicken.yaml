@@ -1,6 +1,9 @@
 id: smoked_chicken
-name_en: smoked chicken
-name_fr: poulet fumé
+names:
+  en:
+    name: smoked chicken
+  fr:
+    name: poulet fumé
 serving_mode: weight
 food_group: processed_meat
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 120.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

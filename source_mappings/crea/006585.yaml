@@ -1,0 +1,12 @@
+source: crea
+source_id: 006585
+label: Potatoes, new or earlies, boiled in distilled water, no salt / Patate novelle, cotte, bollite
+canonical_ingredient_id: new_potato
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: new_potato
+  verdict: same_food
+  reason: Boiled new potatoes without salt; values fit
+  reader: ai

@@ -1,0 +1,9 @@
+source: frida
+source_id: '1243'
+label: Cheese, semihard, Feta, 50 % fidm
+meta:
+  foodex2: A02RC
+  name_original: Feta, 50+
+canonical_ingredient_id: feta_cheese
+confidence: 0.8
+match_method: foodex2

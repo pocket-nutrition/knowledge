@@ -1,6 +1,9 @@
 id: taco_seasoning
-name_en: taco seasoning
-name_fr: assaisonnement à tacos
+names:
+  en:
+    name: taco seasoning
+  fr:
+    name: assaisonnement à tacos
 serving_mode: measure
 food_group: spice_herb
 states:

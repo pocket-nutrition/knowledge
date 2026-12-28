@@ -1,6 +1,9 @@
 id: vegan_taco_meat
-name_en: vegan taco meat
-name_fr: émincé végétal pour taco
+names:
+  en:
+    name: vegan taco meat
+  fr:
+    name: émincé végétal pour taco
 food_group: other
 states:
   raw:

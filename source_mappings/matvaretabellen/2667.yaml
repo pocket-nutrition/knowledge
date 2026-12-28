@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2667'
+label: Cider, pear, 0,6 vol-% alcohol
+meta:
+  foodex2: A03ND
+  name_original: Cider, pære, 0,6 vol-% alkohol
+canonical_ingredient_id: cider
+confidence: 0.8
+match_method: foodex2

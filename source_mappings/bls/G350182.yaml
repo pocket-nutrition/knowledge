@@ -1,0 +1,10 @@
+source: bls
+source_id: G350182
+label: Romanesco broccoli fried without fat (pan)
+meta:
+  group: G
+  name_de: Romanesco gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

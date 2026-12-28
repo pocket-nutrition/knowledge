@@ -1,0 +1,10 @@
+source: bls
+source_id: M260100
+label: Whey with fruit juice, sugar and artificial sweeteners fortified with vitamins
+meta:
+  group: M
+  name_de: Molkenmischgetränk mit Fruchtsaft, Zucker und Süßungsmitteln, angereichert
+    mit Vitaminen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

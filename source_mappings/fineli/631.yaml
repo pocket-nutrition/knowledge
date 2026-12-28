@@ -1,0 +1,9 @@
+source: fineli
+source_id: '631'
+label: WHIPPING CREAM, 38% FAT
+meta:
+  foodex2: A02ML
+  name_original: KERMA, KUOHUKERMA, RASVAA 38 %
+canonical_ingredient_id: heavy_cream
+confidence: 0.8
+match_method: manual

@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1561'
+label: Pork spare rib prepared / Varkenskrabbetjes bereid
+canonical_ingredient_id: pork_spare_rib
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pork_spare_rib
+  verdict: same_food
+  reason: Cooked spare rib; no added fat stated.
+  reader: ai

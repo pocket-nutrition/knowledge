@@ -1,8 +1,12 @@
 id: raspberry_juice
-name_en: raspberry juice
-name_fr: jus de framboise
+names:
+  en:
+    name: raspberry juice
+  fr:
+    name: jus de framboise
 serving_mode: volume
 food_group: beverage
+foodex2: A0BY4
 states:
   raw:
     portion_g: 200.0

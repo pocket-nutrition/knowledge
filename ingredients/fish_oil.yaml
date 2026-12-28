@@ -1,6 +1,9 @@
 id: fish_oil
-name_en: fish oil
-name_fr: huile de poisson
+names:
+  en:
+    name: fish oil
+  fr:
+    name: huile de poisson
 serving_mode: volume
 food_group: fat
 states:

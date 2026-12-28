@@ -1,8 +1,14 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: cream_of_wheat
+confidence: 0.9
 label: Cereals, CREAM OF WHEAT, regular, 10 minute cooking, dry
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Breakfast Cereals
 source: usda_sr
 source_id: '173901'
+cooking_method: dry
+review:
+  ingredient: cream_of_wheat
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

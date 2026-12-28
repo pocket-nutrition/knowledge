@@ -1,0 +1,10 @@
+source: bls
+source_id: U624172
+label: Pork loin (caudal part) grilled
+meta:
+  group: U
+  name_de: Schwein Kotelett (Rücken/caudal) gegrillt
+canonical_ingredient_id: pork_loin
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

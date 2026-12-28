@@ -1,8 +1,12 @@
 id: ketchup
-name_en: ketchup
-name_fr: ketchup
+names:
+  en:
+    name: ketchup
+  fr:
+    name: ketchup
 serving_mode: measure
 food_group: sauce
+foodex2: A044P
 states:
   raw:
     portion_g: 15.0

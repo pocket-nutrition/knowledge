@@ -1,0 +1,9 @@
+source: isgem
+source_id: '386'
+label: Tallow
+meta:
+  foodex2: A038B
+  name_original: HAMSATÓLG
+canonical_ingredient_id: tallow
+confidence: 0.8
+match_method: name_en_exact

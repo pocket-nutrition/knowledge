@@ -1,6 +1,9 @@
 id: brandy
-name_en: brandy
-name_fr: brandy
+names:
+  en:
+    name: brandy
+  fr:
+    name: brandy
 serving_mode: volume
 food_group: alcohol
 states:

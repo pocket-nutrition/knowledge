@@ -1,6 +1,9 @@
 id: balsamic_glaze
-name_en: balsamic glaze
-name_fr: glaçage balsamique
+names:
+  en:
+    name: balsamic glaze
+  fr:
+    name: glaçage balsamique
 serving_mode: measure
 food_group: sauce
 states:

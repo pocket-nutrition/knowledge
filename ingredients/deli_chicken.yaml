@@ -1,9 +1,12 @@
 id: deli_chicken
-name_en: deli chicken
-name_fr: poulet de charcuterie
+names:
+  en:
+    name: deli chicken
+    unit_label: slice
+  fr:
+    name: poulet de charcuterie
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: processed_meat
 states:
   cooked: {}

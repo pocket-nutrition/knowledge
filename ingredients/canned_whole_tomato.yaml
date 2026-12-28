@@ -1,6 +1,9 @@
 id: canned_whole_tomato
-name_en: canned whole tomato
-name_fr: tomate entière en conserve
+names:
+  en:
+    name: canned whole tomato
+  fr:
+    name: tomate entière en conserve
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,6 +1,9 @@
 id: country_gravy
-name_en: country gravy
-name_fr: sauce blanche campagnarde
+names:
+  en:
+    name: country gravy
+  fr:
+    name: sauce blanche campagnarde
 serving_mode: volume
 food_group: sauce
 states:

@@ -1,0 +1,12 @@
+source: fineli
+source_id: '29229'
+label: CARROT, BOILED WITHOUT SALT / PORKKANA, KEITETTY, SUOLATON
+canonical_ingredient_id: carrot
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: carrot
+  verdict: same_food
+  reason: Boiled carrot without salt; plausible values.
+  reader: ai

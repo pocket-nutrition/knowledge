@@ -1,6 +1,9 @@
 id: malt_extract
-name_en: malt extract
-name_fr: extrait de malt
+names:
+  en:
+    name: malt extract
+  fr:
+    name: extrait de malt
 serving_mode: measure
 food_group: sweetener
 states:

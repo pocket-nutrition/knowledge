@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: strawberry_milk
+confidence: 0.9
 label: Milk, flavoured, pasteurised, strawberry, banana
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   group: BAR
 source: mccance
 source_id: 12-326
+review:
+  ingredient: strawberry_milk
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

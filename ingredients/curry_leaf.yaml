@@ -1,6 +1,9 @@
 id: curry_leaf
-name_en: curry leaf
-name_fr: feuille de curry
+names:
+  en:
+    name: curry leaf
+  fr:
+    name: feuille de curry
 serving_mode: weight
 food_group: spice_herb
 states:

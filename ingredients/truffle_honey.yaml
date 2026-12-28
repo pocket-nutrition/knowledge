@@ -1,6 +1,9 @@
 id: truffle_honey
-name_en: truffle honey
-name_fr: miel truffé
+names:
+  en:
+    name: truffle honey
+  fr:
+    name: miel truffé
 serving_mode: measure
 food_group: sweetener
 states:

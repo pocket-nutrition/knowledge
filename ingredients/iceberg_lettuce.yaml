@@ -1,11 +1,16 @@
 id: iceberg_lettuce
-name_en: iceberg lettuce
-name_fr: laitue iceberg
+names:
+  en:
+    name: iceberg lettuce
+  fr:
+    name: laitue iceberg
 food_group: vegetable
+foodex2: A00KZ
+variant_of: lettuce
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.013
+    density_g_ml: 0.3
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

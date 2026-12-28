@@ -1,6 +1,9 @@
 id: pumpkin_pie_filling
-name_en: pumpkin pie filling
-name_fr: garniture pour tarte à la citrouille
+names:
+  en:
+    name: pumpkin pie filling
+  fr:
+    name: garniture pour tarte à la citrouille
 serving_mode: weight
 food_group: other
 states:

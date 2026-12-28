@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1890'
+label: Barley whole grain raw
+meta:
+  foodex2: A000P
+  name_original: Gerst hele korrel rauw
+canonical_ingredient_id: barley
+confidence: 0.8
+match_method: foodex2

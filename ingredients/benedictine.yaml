@@ -1,6 +1,9 @@
 id: benedictine
-name_en: bénédictine
-name_fr: bénédictine
+names:
+  en:
+    name: bénédictine
+  fr:
+    name: bénédictine
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,6 +1,9 @@
 id: sumac
-name_en: sumac
-name_fr: sumac
+names:
+  en:
+    name: sumac
+  fr:
+    name: sumac
 serving_mode: measure
 food_group: spice_herb
 states:

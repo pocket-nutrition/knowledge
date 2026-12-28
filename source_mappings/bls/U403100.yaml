@@ -1,0 +1,11 @@
+source: bls
+source_id: U403100
+label: Veal meat, low tendon content, visible fat content max. 5 % (KA II) raw
+meta:
+  group: U
+  name_de: Kalb Fleisch, geringer Sehnenanteil, sichtbarer Fettanteil max. 5 % (KA
+    II) roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

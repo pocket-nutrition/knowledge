@@ -1,7 +1,12 @@
 id: mache
-name_en: lamb's lettuce
-name_fr: Mâche
+names:
+  en:
+    name: lamb's lettuce
+  fr:
+    name: Mâche
 food_group: vegetable
+foodex2: A00KT
+variant_of: lettuce
 states:
   raw:
     portion_g: 80.0

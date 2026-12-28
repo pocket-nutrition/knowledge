@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2655'
+label: Sweet pepper, red, roasted / Paprika, rød, ovnsbakt
+canonical_ingredient_id: red_bell_pepper
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: red_bell_pepper
+  verdict: same_food
+  reason: Oven-baked red pepper; values fit roasted.
+  reader: ai

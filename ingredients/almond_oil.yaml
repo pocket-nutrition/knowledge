@@ -1,8 +1,12 @@
 id: almond_oil
-name_en: almond oil
-name_fr: huile d’amande
+names:
+  en:
+    name: almond oil
+  fr:
+    name: huile d’amande
 serving_mode: measure
 food_group: fat
+foodex2: A037E
 states:
   raw:
     portion_g: 15.0

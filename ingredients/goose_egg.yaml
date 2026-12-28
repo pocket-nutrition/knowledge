@@ -1,12 +1,18 @@
 id: goose_egg
-name_en: goose egg
-name_fr: oeuf d'oie
-name_en_plural: goose eggs
-name_fr_plural: oeufs d'oie
+names:
+  en:
+    name: goose egg
+    plural: goose eggs
+    unit_label: egg
+  fr:
+    name: oeuf d’oie
+    plural: oeufs d’oie
+    aliases:
+    - œuf d’oie
+    unit_label: oeuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: oeuf
 food_group: egg
+foodex2: A031J
 states:
   raw:
     portion_g: 144.0
@@ -14,6 +20,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- œuf d'oie
 display_unit: g

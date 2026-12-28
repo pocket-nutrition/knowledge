@@ -1,0 +1,13 @@
+source: matvaretabellen
+source_id: '1038'
+label: Tomato, cooked / Tomat, kokt
+canonical_ingredient_id: tomato
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+ignored: 'Copy of the raw row matvaretabellen/1065 of its table: no cooking was measured.'
+review:
+  ingredient: tomato
+  verdict: same_food
+  reason: Cooked tomato; values low but tomato-like
+  reader: ai

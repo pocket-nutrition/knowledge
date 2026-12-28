@@ -1,19 +1,24 @@
 id: tetragone_cornue
-name_en: New Zealand spinach
-name_fr: tétragone cornue
+names:
+  en:
+    name: New Zealand spinach
+    aliases:
+    - horned tetragonia
+    - warrigal greens
+  fr:
+    name: tétragone cornue
+    aliases:
+    - épinard de Nouvelle-Zélande
 serving_mode: weight
 food_group: vegetable
+foodex2: A00MK
 states:
   cooked:
     portion_g: 80.0
-    density_g_ml: 1.017
-  raw: {}
+    density_g_ml: 0.76
+  raw:
+    density_g_ml: 0.24
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- horned tetragonia
-- warrigal greens
-aliases_fr:
-- épinard de Nouvelle-Zélande
 display_unit: g

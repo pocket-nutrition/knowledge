@@ -1,0 +1,10 @@
+source: bls
+source_id: D750300
+label: Bavarian doughnuts (yeast dough) deep-fried
+meta:
+  group: D
+  name_de: Ausgezogene Nudeln/Knienudeln (Hefeteig) frittiert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

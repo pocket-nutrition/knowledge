@@ -1,0 +1,9 @@
+source: frida
+source_id: '1301'
+label: Wheat flour
+meta:
+  foodex2: A003Y
+  name_original: Hvedemel
+canonical_ingredient_id: wheat_flour
+confidence: 0.8
+match_method: name_en_exact

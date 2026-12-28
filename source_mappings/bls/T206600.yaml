@@ -1,0 +1,10 @@
+source: bls
+source_id: T206600
+label: Haddock smoked
+meta:
+  group: T
+  name_de: Schellfisch geräuchert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

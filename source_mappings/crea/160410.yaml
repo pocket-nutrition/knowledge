@@ -1,0 +1,9 @@
+source: crea
+source_id: '160410'
+label: Cheese, brie
+meta:
+  foodex2: A02RV
+  name_original: Brie
+canonical_ingredient_id: brie
+confidence: 0.8
+match_method: foodex2

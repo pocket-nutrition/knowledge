@@ -1,0 +1,10 @@
+source: bls
+source_id: G490162
+label: Garlic baked
+meta:
+  group: G
+  name_de: Knoblauch gebacken
+canonical_ingredient_id: garlic
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

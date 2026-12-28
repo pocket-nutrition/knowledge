@@ -1,0 +1,10 @@
+source: bls
+source_id: T309200
+label: Sole deep-frozen
+meta:
+  group: T
+  name_de: Seezunge tiefgefroren
+canonical_ingredient_id: sole
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

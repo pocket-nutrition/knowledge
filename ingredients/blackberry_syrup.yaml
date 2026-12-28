@@ -1,6 +1,9 @@
 id: blackberry_syrup
-name_en: blackberry syrup
-name_fr: sirop de mûre
+names:
+  en:
+    name: blackberry syrup
+  fr:
+    name: sirop de mûre
 serving_mode: measure
 food_group: sweetener
 states:

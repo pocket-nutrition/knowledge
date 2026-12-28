@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32385'
+label: COTTAGE CHEESE, 1.5% FAT
+meta:
+  foodex2: A02QG
+  name_original: RAEJUUSTO, RASVAA 1,5 %
+canonical_ingredient_id: cottage_cheese
+confidence: 0.8
+match_method: foodex2

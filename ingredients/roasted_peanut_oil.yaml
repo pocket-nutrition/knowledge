@@ -1,6 +1,9 @@
 id: roasted_peanut_oil
-name_en: roasted peanut oil
-name_fr: huile d'arachide grillée
+names:
+  en:
+    name: roasted peanut oil
+  fr:
+    name: huile d’arachide grillée
 food_group: fat
 states:
   raw:

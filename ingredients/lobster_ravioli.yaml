@@ -1,6 +1,9 @@
 id: lobster_ravioli
-name_en: lobster ravioli
-name_fr: ravioli au homard
+names:
+  en:
+    name: lobster ravioli
+  fr:
+    name: ravioli au homard
 serving_mode: weight
 food_group: prepared_dish
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 0.7
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 serving_unit_types:
 - cup
 - bowl

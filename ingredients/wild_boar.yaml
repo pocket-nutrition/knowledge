@@ -1,8 +1,19 @@
 id: wild_boar
-name_en: wild boar meat
-name_fr: sanglier
+names:
+  en:
+    name: wild boar meat
+    aliases:
+    - wild boar
+    - wild pig
+    - boar
+  fr:
+    name: sanglier
+    aliases:
+    - sanglier
+    - marcassin
 serving_mode: weight
 food_group: meat
+foodex2: A01SH
 states:
   raw:
     portion_g: 150.0
@@ -10,11 +21,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted
-aliases_en:
-- wild boar
-- wild pig
-- boar
-aliases_fr:
-- sanglier
-- marcassin
 display_unit: g

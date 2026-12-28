@@ -1,0 +1,15 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor +200 % for "Other grains including barley,
+  buckwheat, oat flakes, amaranth, quinoa and wheat" (Boiled, Stewed, Pressure cooker
+  stewed, Microwave stewed)
+nutrient_retention:
+  magnesium_mg: 0.78
+  niacin_mg: 0.78
+  phosphorus_mg: 0.78
+  potassium_mg: 0.75
+  vitamin_b6_mg: 0.68
+  vitamin_c_mg: 0.6
+raw_id: buckwheat_groats
+source: fsanz_npc
+yield_factor: 3.0

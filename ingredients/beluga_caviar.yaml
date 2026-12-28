@@ -1,6 +1,9 @@
 id: beluga_caviar
-name_en: beluga caviar
-name_fr: caviar de béluga
+names:
+  en:
+    name: beluga caviar
+  fr:
+    name: caviar de béluga
 serving_mode: measure
 food_group: fish
 states:

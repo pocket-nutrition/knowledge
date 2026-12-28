@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '3840'
+label: Egg raw organic
+meta:
+  foodex2: A031G
+  name_original: Ägg rått eko.
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: variety
+  reason: Organic raw egg, a rearing variety.
+  reader: ai

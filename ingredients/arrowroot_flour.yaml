@@ -1,8 +1,12 @@
 id: arrowroot_flour
-name_en: arrowroot flour
-name_fr: fécule d'arrow-root
+names:
+  en:
+    name: arrowroot flour
+  fr:
+    name: fécule d’arrow-root
 serving_mode: weight
 food_group: cereal
+foodex2: A0ETM
 states:
   cooked: {}
   processed:

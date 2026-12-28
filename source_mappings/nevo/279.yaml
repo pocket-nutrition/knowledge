@@ -1,0 +1,9 @@
+source: nevo
+source_id: '279'
+label: Milk whole
+meta:
+  foodex2: A02LY
+  name_original: Melk volle
+canonical_ingredient_id: whole_milk
+confidence: 0.8
+match_method: foodex2

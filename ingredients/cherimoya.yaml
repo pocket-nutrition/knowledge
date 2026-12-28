@@ -1,14 +1,21 @@
 id: cherimoya
-name_en: cherimoya
-name_fr: cherimoya
+names:
+  en:
+    name: cherimoya
+    aliases:
+    - anona cherimola flesh
+  fr:
+    name: cherimoya
+    aliases:
+    - chérimole
 serving_mode: weight
 food_group: fruit
+foodex2: A01LJ
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.68
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- custard apple
 display_unit: g

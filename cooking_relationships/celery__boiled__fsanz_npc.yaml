@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor -2 % for "Stalk vegetables including asparagus,
+  celery, rhubarb, dill etc." (Boiled, Steamed, Pressure cooked, Microwaved, Stewed)
+raw_id: celery
+source: fsanz_npc
+yield_factor: 0.98

@@ -1,6 +1,9 @@
 id: sea_crest
-name_en: samphire
-name_fr: criste marine
+names:
+  en:
+    name: samphire
+  fr:
+    name: criste marine
 serving_mode: weight
 food_group: vegetable
 states:

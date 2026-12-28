@@ -1,8 +1,12 @@
 id: birch_sap
-name_en: birch sap
-name_fr: sève de bouleau
+names:
+  en:
+    name: birch sap
+  fr:
+    name: sève de bouleau
 serving_mode: volume
 food_group: beverage
+foodex2: A0EVA
 states:
   raw:
     portion_g: 200.0

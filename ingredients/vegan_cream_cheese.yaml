@@ -1,6 +1,9 @@
 id: vegan_cream_cheese
-name_en: vegan cream cheese
-name_fr: cream cheese végan
+names:
+  en:
+    name: vegan cream cheese
+  fr:
+    name: cream cheese végan
 serving_mode: measure
 food_group: other
 states:

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3359'
+label: Coconut water plain
+meta:
+  foodex2: A0F4S
+  name_original: Kokoswater naturel
+canonical_ingredient_id: coconut_water
+confidence: 0.8
+match_method: foodex2

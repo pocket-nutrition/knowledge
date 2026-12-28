@@ -1,6 +1,9 @@
 id: sheeps_milk_yoghurt
-name_en: sheep’s milk yoghurt
-name_fr: yaourt au lait de brebis
+names:
+  en:
+    name: sheep’s milk yoghurt
+  fr:
+    name: yaourt au lait de brebis
 serving_mode: weight
 food_group: dairy
 states:

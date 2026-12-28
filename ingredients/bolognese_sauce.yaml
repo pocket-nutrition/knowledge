@@ -1,6 +1,9 @@
 id: bolognese_sauce
-name_en: bolognese sauce
-name_fr: sauce bolognaise
+names:
+  en:
+    name: bolognese sauce
+  fr:
+    name: sauce bolognaise
 serving_mode: weight
 food_group: sauce
 states:

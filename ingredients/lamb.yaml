@@ -1,7 +1,11 @@
 id: lamb
-name_en: lamb
-name_fr: agneau
+names:
+  en:
+    name: lamb
+  fr:
+    name: agneau
 food_group: meat
+foodex2: A01RK
 states:
   raw:
     portion_g: 241.0

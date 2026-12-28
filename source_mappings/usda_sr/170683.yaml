@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '170683'
-canonical_ingredient_id: amaranth_grain
+canonical_ingredient_id: amaranth
 label: Amaranth grain, cooked
 cooking_method: cooked
 match_method: auto_ai

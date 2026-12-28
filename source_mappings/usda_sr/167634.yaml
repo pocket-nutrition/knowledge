@@ -1,9 +1,16 @@
 canonical_ingredient_id: mutton
-confidence: 0.92
+confidence: 0.9
 cooking_method: roasted
 label: Mutton, cooked, roasted (Navajo)
-match_method: auto_precise
+match_method: ai_review
 meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '167634'
+review:
+  ingredient: mutton
+  verdict: variety
+  reader: ai
+  reason: Lean Navajo mutton without a raw row; other raw mutton is much fatter.
+  rechecked_by: ai
+ignored: Lean Navajo mutton without a raw row; other raw mutton is much fatter.

@@ -1,7 +1,11 @@
 id: medlar
-name_en: medlar
-name_fr: nèfle commune
+names:
+  en:
+    name: medlar
+  fr:
+    name: nèfle commune
 food_group: fruit
+foodex2: A01DM
 states:
   raw:
     portion_g: 80.0

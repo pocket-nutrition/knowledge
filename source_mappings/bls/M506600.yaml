@@ -1,0 +1,9 @@
+source: bls
+source_id: M506600
+label: Danbo cheese min. 45 % fat in dry matter
+meta:
+  group: M
+  name_de: Danbo mind. 45 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

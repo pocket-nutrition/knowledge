@@ -1,6 +1,9 @@
 id: tofurky
-name_en: tofurky
-name_fr: tofurky
+names:
+  en:
+    name: tofurky
+  fr:
+    name: tofurky
 serving_mode: weight
 food_group: other
 states:

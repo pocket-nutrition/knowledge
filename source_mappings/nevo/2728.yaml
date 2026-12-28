@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2728'
+label: Carrot winter raw
+meta:
+  foodex2: A00QH
+  name_original: Wortel winterpeen rauw
+canonical_ingredient_id: carrot
+confidence: 0.8
+match_method: foodex2

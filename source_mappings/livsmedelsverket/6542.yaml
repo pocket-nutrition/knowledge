@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '6542'
+label: Wheat flour durum
+meta:
+  foodex2: A004C
+  name_original: Vetemjöl durum
+canonical_ingredient_id: whole_wheat_flour
+confidence: 0.8
+match_method: foodex2

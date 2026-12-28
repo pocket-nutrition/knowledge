@@ -1,6 +1,9 @@
 id: castor_oil
-name_en: castor oil
-name_fr: huile de ricin
+names:
+  en:
+    name: castor oil
+  fr:
+    name: huile de ricin
 serving_mode: measure
 food_group: fat
 states:

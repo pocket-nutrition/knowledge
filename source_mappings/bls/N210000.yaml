@@ -1,0 +1,9 @@
+source: bls
+source_id: N210000
+label: Fruit juice beverage apple
+meta:
+  group: N
+  name_de: Fruchtsaftgetränk Apfel
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

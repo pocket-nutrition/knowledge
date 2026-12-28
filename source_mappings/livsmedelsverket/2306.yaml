@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '2306'
+label: Cinnamon
+meta:
+  foodex2: A019V
+  name_original: Kanel
+canonical_ingredient_id: cinnamon
+confidence: 0.8
+match_method: foodex2

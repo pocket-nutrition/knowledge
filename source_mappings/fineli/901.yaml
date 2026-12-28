@@ -1,0 +1,9 @@
+source: fineli
+source_id: '901'
+label: TEA
+meta:
+  foodex2: A03LB
+  name_original: TEE
+canonical_ingredient_id: tea
+confidence: 0.8
+match_method: foodex2

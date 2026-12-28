@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706338'
-canonical_ingredient_id: clam
+canonical_ingredient_id: null
 label: Clams, raw
 cooking_method: raw
 match_method: auto_before_comma

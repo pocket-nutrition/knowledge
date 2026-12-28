@@ -7,3 +7,9 @@ match_method: manual
 confidence: 1.0
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: banana
+  verdict: prepared_form
+  reason: Dried banana, 3 g water; the name means fresh fruit.
+  reader: ai
+  rechecked_by: ai

@@ -1,8 +1,12 @@
 id: lamb_heart
-name_en: lamb heart
-name_fr: cœur d'agneau
+names:
+  en:
+    name: lamb heart
+  fr:
+    name: cœur d’agneau
 serving_mode: weight
 food_group: meat
+foodex2: A021H
 states:
   raw:
     portion_g: 100.0

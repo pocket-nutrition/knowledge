@@ -1,8 +1,12 @@
 id: veal_heart
-name_en: veal heart
-name_fr: cœur de veau
+names:
+  en:
+    name: veal heart
+  fr:
+    name: cœur de veau
 serving_mode: weight
 food_group: meat
+foodex2: A020T
 states:
   raw:
     portion_g: 150.0

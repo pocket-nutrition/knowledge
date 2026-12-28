@@ -1,0 +1,9 @@
+source: nevo
+source_id: '401'
+label: Gin young Dutch
+meta:
+  foodex2: A03PG
+  name_original: Jenever jonge
+canonical_ingredient_id: gin
+confidence: 0.8
+match_method: foodex2

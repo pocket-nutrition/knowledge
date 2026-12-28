@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4947'
+label: Onion red
+meta:
+  foodex2: A00HC
+  name_original: Lök röd
+canonical_ingredient_id: onion
+confidence: 0.8
+match_method: foodex2

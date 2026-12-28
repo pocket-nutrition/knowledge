@@ -1,6 +1,9 @@
 id: grappa
-name_en: Grappa
-name_fr: grappa
+names:
+  en:
+    name: Grappa
+  fr:
+    name: grappa
 serving_mode: measure
 food_group: alcohol
 states:

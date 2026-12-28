@@ -1,6 +1,9 @@
 id: balsamic_vinaigrette
-name_en: balsamic vinaigrette
-name_fr: vinaigrette balsamique
+names:
+  en:
+    name: balsamic vinaigrette
+  fr:
+    name: vinaigrette balsamique
 serving_mode: measure
 food_group: sauce
 states:

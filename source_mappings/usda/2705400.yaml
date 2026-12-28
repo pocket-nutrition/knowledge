@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705400'
-canonical_ingredient_id: evaporated_milk
+canonical_ingredient_id: null
 label: Milk, evaporated, reduced fat (2%)
 cooking_method: cooked
 match_method: ai_review

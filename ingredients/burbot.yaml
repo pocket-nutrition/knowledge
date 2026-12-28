@@ -1,8 +1,12 @@
 id: burbot
-name_en: burbot
-name_fr: lotte de rivière
+names:
+  en:
+    name: burbot
+  fr:
+    name: lotte de rivière
 serving_mode: weight
 food_group: fish
+foodex2: A04RN
 states:
   cooked:
     portion_g: 130.0

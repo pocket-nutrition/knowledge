@@ -1,9 +1,12 @@
 id: biscotti
-name_en: biscotti
-name_fr: biscotti
+names:
+  en:
+    name: biscotti
+    unit_label: biscotti
+  fr:
+    name: biscotti
+    unit_label: biscotti
 serving_mode: item
-unit_label_en: biscotti
-unit_label_fr: biscotti
 food_group: baked_good
 states:
   processed:

@@ -1,6 +1,9 @@
 id: fresh_sugar_cane
-name_en: fresh sugar cane
-name_fr: canne à sucre fraîche
+names:
+  en:
+    name: fresh sugar cane
+  fr:
+    name: canne à sucre fraîche
 serving_mode: weight
 food_group: sweetener
 states:

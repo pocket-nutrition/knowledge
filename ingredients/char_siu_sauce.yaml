@@ -1,6 +1,9 @@
 id: char_siu_sauce
-name_en: char siu sauce
-name_fr: sauce char siu
+names:
+  en:
+    name: char siu sauce
+  fr:
+    name: sauce char siu
 serving_mode: measure
 food_group: sauce
 states:

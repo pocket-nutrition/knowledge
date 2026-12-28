@@ -1,0 +1,9 @@
+source: frida
+source_id: '51'
+label: Gooseberry, raw
+meta:
+  foodex2: A0CFN
+  name_original: Stikkelsbær, rå
+canonical_ingredient_id: gooseberry
+confidence: 0.8
+match_method: foodex2

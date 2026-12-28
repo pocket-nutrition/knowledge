@@ -1,14 +1,18 @@
 id: pear
-name_en: pear
-name_fr: poire
+names:
+  en:
+    name: pear
+    unit_label: pear
+  fr:
+    name: poire
+    unit_label: poire
 serving_mode: item
-unit_label_en: pear
-unit_label_fr: poire
 food_group: fruit
+foodex2: A01DP
 states:
   raw:
     portion_g: 179.0
-    density_g_ml: 1.051
+    density_g_ml: 0.53
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

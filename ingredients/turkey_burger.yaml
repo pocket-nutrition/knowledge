@@ -1,9 +1,12 @@
 id: turkey_burger
-name_en: turkey burger
-name_fr: burger de dinde
+names:
+  en:
+    name: turkey burger
+    unit_label: patty
+  fr:
+    name: burger de dinde
+    unit_label: steak
 serving_mode: item
-unit_label_en: patty
-unit_label_fr: steak
 food_group: meat
 states:
   cooked:

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4456'
+label: Sea Buckthorn
+meta:
+  foodex2: A0DAN
+  name_original: Havtorn
+canonical_ingredient_id: sea_buckthorn
+confidence: 0.8
+match_method: name_en_exact

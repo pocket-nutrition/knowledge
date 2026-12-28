@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '804'
+label: Brussel sprouts, frozen
+meta:
+  foodex2: A00FV
+  name_original: Rosenkål, fryst
+canonical_ingredient_id: brussels_sprout
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: ras_el_hanout
-name_en: ras el hanout
-name_fr: épice ras el hanout
+names:
+  en:
+    name: ras el hanout
+  fr:
+    name: épice ras el hanout
 serving_mode: measure
 food_group: spice_herb
 states:

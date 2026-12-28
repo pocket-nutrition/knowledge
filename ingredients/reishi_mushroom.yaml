@@ -1,6 +1,9 @@
 id: reishi_mushroom
-name_en: reishi mushroom
-name_fr: champignon reishi
+names:
+  en:
+    name: reishi mushroom
+  fr:
+    name: champignon reishi
 serving_mode: weight
 food_group: other
 states:

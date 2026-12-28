@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705932'
-canonical_ingredient_id: chicken
+canonical_ingredient_id: null
 label: Chicken, NS as to part, baked, broiled, or roasted, NS as to skin eaten
 cooking_method: roasted
 match_method: auto_before_comma

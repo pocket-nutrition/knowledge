@@ -1,6 +1,9 @@
 id: piloncillo
-name_en: piloncillo
-name_fr: panela
+names:
+  en:
+    name: piloncillo
+  fr:
+    name: panela
 serving_mode: weight
 food_group: sweetener
 states:

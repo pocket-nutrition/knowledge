@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707419'
-canonical_ingredient_id: chickpea
+canonical_ingredient_id: null
 label: Chickpeas, from canned, reduced sodium
 cooking_method: cooked
 match_method: auto_ai

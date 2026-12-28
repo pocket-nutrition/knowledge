@@ -1,6 +1,9 @@
 id: caesar_dressing
-name_en: caesar dressing
-name_fr: sauce César
+names:
+  en:
+    name: caesar dressing
+  fr:
+    name: sauce César
 serving_mode: measure
 food_group: sauce
 states:

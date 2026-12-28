@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: grilled
+notes: FSANZ NPC 2026 weight change factor -26 % for "Veal, escalope, chop" (Grilled,
+  Pan-fried)
+raw_id: veal_steak
+source: fsanz_npc
+yield_factor: 0.74

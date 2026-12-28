@@ -1,6 +1,9 @@
 id: hazelnut_creamer
-name_en: hazelnut creamer
-name_fr: crème pour café à la noisette
+names:
+  en:
+    name: hazelnut creamer
+  fr:
+    name: crème pour café à la noisette
 serving_mode: volume
 food_group: other
 states:

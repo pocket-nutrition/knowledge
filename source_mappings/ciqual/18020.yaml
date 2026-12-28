@@ -1,4 +1,4 @@
-canonical_ingredient_id: tea_infusion
+canonical_ingredient_id: tea
 confidence: 0.9
 label: Thé infusé, sans sucres ajoutés
 match_method: auto_ai

@@ -1,0 +1,10 @@
+source: bls
+source_id: V591100
+label: Beef tongue, raw
+meta:
+  group: V
+  name_de: Rind Zunge, roh
+canonical_ingredient_id: beef_tongue
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

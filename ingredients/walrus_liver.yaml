@@ -1,6 +1,9 @@
 id: walrus_liver
-name_en: walrus liver
-name_fr: foie de morse
+names:
+  en:
+    name: walrus liver
+  fr:
+    name: foie de morse
 serving_mode: weight
 food_group: meat
 states:

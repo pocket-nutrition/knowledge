@@ -1,6 +1,9 @@
 id: chocolate_pie_crust
-name_en: chocolate pie crust
-name_fr: fond de tarte au chocolat
+names:
+  en:
+    name: chocolate pie crust
+  fr:
+    name: fond de tarte au chocolat
 food_group: baked_good
 states:
   raw:

@@ -1,8 +1,12 @@
 id: frying_oil
-name_en: frying oil
-name_fr: huile de friture
+names:
+  en:
+    name: frying oil
+  fr:
+    name: huile de friture
 serving_mode: volume
 food_group: fat
+foodex2: A039J
 states:
   raw:
     portion_g: 14.0

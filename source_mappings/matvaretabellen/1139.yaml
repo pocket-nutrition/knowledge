@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1139'
+label: Butter, unsalted
+meta:
+  foodex2: A039C
+  name_original: Smør, usaltet
+canonical_ingredient_id: butter
+confidence: 0.8
+match_method: foodex2

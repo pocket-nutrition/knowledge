@@ -1,6 +1,9 @@
 id: beef_blood
-name_en: beef blood
-name_fr: sang de bœuf
+names:
+  en:
+    name: beef blood
+  fr:
+    name: sang de bœuf
 serving_mode: volume
 food_group: other
 states:

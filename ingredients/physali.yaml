@@ -1,18 +1,23 @@
 id: physali
-name_en: physalis
-name_fr: physalis
+names:
+  en:
+    name: physalis
+    aliases:
+    - cape gooseberry
+    - ground cherry
+  fr:
+    name: physalis
+    aliases:
+    - amour en cage
+    - coqueret du Pérou
 serving_mode: weight
 food_group: fruit
+foodex2: A00JG
 states:
   raw:
     portion_g: 120.0
+    density_g_ml: 0.59
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- cape gooseberry
-- ground cherry
-aliases_fr:
-- amour en cage
-- coqueret du Pérou
 display_unit: g

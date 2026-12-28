@@ -1,0 +1,9 @@
+source: isgem
+source_id: '775'
+label: Asparagus, raw
+meta:
+  foodex2: A00RT
+  name_original: ASPAS, ferskur
+canonical_ingredient_id: asparagus
+confidence: 0.8
+match_method: foodex2

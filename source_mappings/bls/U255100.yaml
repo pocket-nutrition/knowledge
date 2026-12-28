@@ -1,0 +1,10 @@
+source: bls
+source_id: U255100
+label: Beef brisket/centre cut, raw
+meta:
+  group: U
+  name_de: Rind Brustkern/Mittelbrust, roh
+canonical_ingredient_id: beef_brisket
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

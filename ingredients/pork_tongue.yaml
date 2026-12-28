@@ -1,13 +1,19 @@
 id: pork_tongue
-name_en: pork tongue
-name_fr: langue de porc
+names:
+  en:
+    name: pork tongue
+    aliases:
+    - pig tongue
+  fr:
+    name: langue de porc
 serving_mode: weight
 food_group: meat
+foodex2: A021B
 states:
   raw:
     portion_g: 150.0
     density_g_ml: 1.029
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

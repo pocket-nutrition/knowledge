@@ -1,0 +1,9 @@
+source: bls
+source_id: N315000
+label: Ginger Ale
+meta:
+  group: N
+  name_de: Ginger Ale
+canonical_ingredient_id: ginger_ale
+confidence: 0.95
+match_method: auto_precise

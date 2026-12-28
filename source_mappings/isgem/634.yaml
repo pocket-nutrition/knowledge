@@ -1,0 +1,14 @@
+source: isgem
+source_id: '634'
+label: Mushroom, fried in vegetable oil / SVEPPIR, steiktir í jurtaolíu
+canonical_ingredient_id: mushroom
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: mushroom
+  verdict: added_fat
+  reason: Fried in vegetable oil; fat rises to 8 g.
+  reader: ai
+  rechecked_by: ai

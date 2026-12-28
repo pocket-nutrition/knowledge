@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1238'
+label: Hake raw
+meta:
+  foodex2: A02CB
+  name_original: Kummel rå
+canonical_ingredient_id: hake
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3374'
+label: Focaccia
+meta:
+  foodex2: A005K
+  name_original: Focaccia
+canonical_ingredient_id: focaccia
+confidence: 0.8
+match_method: foodex2

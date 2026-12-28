@@ -1,0 +1,9 @@
+source: bls
+source_id: R9A5000
+label: Apricot icing for pastry/tortes
+meta:
+  group: R
+  name_de: Aprikosenglasur/Aprikotur, für Gebäck/Torten
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

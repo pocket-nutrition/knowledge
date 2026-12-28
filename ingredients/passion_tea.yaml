@@ -1,6 +1,9 @@
 id: passion_tea
-name_en: passion tea
-name_fr: thé aux fruits de la passion
+names:
+  en:
+    name: passion tea
+  fr:
+    name: thé aux fruits de la passion
 serving_mode: volume
 food_group: beverage
 states:

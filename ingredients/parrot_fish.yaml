@@ -1,6 +1,11 @@
 id: parrot_fish
-name_en: parrotfish
-name_fr: poisson perroquet
+names:
+  en:
+    name: parrotfish
+    aliases:
+    - parrot fish
+  fr:
+    name: poisson perroquet
 serving_mode: weight
 food_group: fish
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- parrot fish
 display_unit: g

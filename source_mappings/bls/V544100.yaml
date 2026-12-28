@@ -1,0 +1,10 @@
+source: bls
+source_id: V544100
+label: Sheep lungs, raw
+meta:
+  group: V
+  name_de: Schaf Lunge, roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

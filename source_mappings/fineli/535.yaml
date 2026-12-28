@@ -1,0 +1,9 @@
+source: fineli
+source_id: '535'
+label: RAPESEED OIL
+meta:
+  foodex2: A036V
+  name_original: RYPSIÖLJY
+canonical_ingredient_id: canola_oil
+confidence: 0.8
+match_method: foodex2

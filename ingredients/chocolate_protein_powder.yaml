@@ -1,6 +1,9 @@
 id: chocolate_protein_powder
-name_en: chocolate protein powder
-name_fr: poudre de protéine au chocolat
+names:
+  en:
+    name: chocolate protein powder
+  fr:
+    name: poudre de protéine au chocolat
 serving_mode: measure
 food_group: other
 states:

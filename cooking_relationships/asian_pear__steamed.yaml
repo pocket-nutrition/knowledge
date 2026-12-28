@@ -1,0 +1,14 @@
+confidence: 0.765
+cooking_method: steamed
+notes: 'Inherited from pear (bls_pair): variant_of in ingredients/asian_pear.yaml'
+nutrient_retention:
+  calcium_mg: 0.95
+  iron_mg: 0.95
+  magnesium_mg: 0.88
+  niacin_mg: 0.85
+  phosphorus_mg: 0.88
+  potassium_mg: 0.87
+  vitamin_b6_mg: 0.75
+  vitamin_c_mg: 0.72
+raw_id: asian_pear
+source: variant

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '741'
+label: Tangerine, raw
+meta:
+  foodex2: A01CH
+  name_original: MANDARÍNUR
+canonical_ingredient_id: mandarin
+confidence: 0.8
+match_method: foodex2

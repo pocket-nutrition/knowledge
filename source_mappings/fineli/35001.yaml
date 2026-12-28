@@ -1,0 +1,9 @@
+source: fineli
+source_id: '35001'
+label: BUTTER LACTOSE-FREE, LOW SODIUM
+meta:
+  foodex2: A039C
+  name_original: VOI, LAKTOOSITON, VÄHÄSUOLAINEN
+canonical_ingredient_id: butter
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2182'
+label: Cocoa butter
+meta:
+  foodex2: A037R
+  name_original: Kakaosmør
+canonical_ingredient_id: cocoa_butter
+confidence: 0.8
+match_method: foodex2

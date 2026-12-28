@@ -1,0 +1,9 @@
+source: fineli
+source_id: '923'
+label: TEA, HERBAL TEA
+meta:
+  foodex2: A03LG
+  name_original: TEE, YRTTITEE
+canonical_ingredient_id: herbal_tea
+confidence: 0.8
+match_method: foodex2

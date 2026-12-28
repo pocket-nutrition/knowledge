@@ -1,8 +1,13 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: almond_cookie
+confidence: 0.9
 label: Biscuit sec croquant aux amandes (ex. canistrelli)
-match_method: auto_name
+match_method: ai_review
 meta:
   group: produits sucrés
 source: ciqual
 source_id: '24614'
+review:
+  ingredient: almond_cookie
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

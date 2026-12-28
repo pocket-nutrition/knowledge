@@ -1,7 +1,11 @@
 id: frozen_dumpling
-name_en: frozen dumpling
-name_fr: raviole surgelée
+names:
+  en:
+    name: frozen dumpling
+  fr:
+    name: raviole surgelée
 food_group: other
+foodex2: A16FF
 states:
   raw:
     portion_g: 114.0

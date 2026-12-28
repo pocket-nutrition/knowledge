@@ -1,8 +1,12 @@
 id: coulirou
-name_en: mackerel scad
-name_fr: coulirou
+names:
+  en:
+    name: mackerel scad
+  fr:
+    name: coulirou
 serving_mode: weight
 food_group: fish
+foodex2: A02BM
 states:
   raw:
     portion_g: 130.0

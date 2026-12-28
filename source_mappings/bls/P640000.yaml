@@ -1,0 +1,9 @@
+source: bls
+source_id: P640000
+label: Calvados
+meta:
+  group: P
+  name_de: Calvados
+canonical_ingredient_id: calvados
+confidence: 0.95
+match_method: auto_precise

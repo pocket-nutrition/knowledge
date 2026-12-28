@@ -1,0 +1,10 @@
+source: bls
+source_id: G230100
+label: Chard/leaf beet, raw
+meta:
+  group: G
+  name_de: Mangold roh
+canonical_ingredient_id: chard
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

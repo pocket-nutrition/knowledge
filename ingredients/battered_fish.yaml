@@ -1,10 +1,20 @@
 id: battered_fish
-name_en: battered fish
-name_fr: poisson pané
+names:
+  en:
+    name: battered fish
+    aliases:
+    - breaded fish
+    - fish fillet
+    unit_label: fillet
+  fr:
+    name: poisson pané
+    aliases:
+    - filet de poisson pané
+    - poisson frit
+    unit_label: filet
 serving_mode: item
-unit_label_en: fillet
-unit_label_fr: filet
 food_group: fish
+foodex2: A026V
 states:
   cooked:
     portion_g: 120.0
@@ -12,10 +22,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
-aliases_en:
-- breaded fish
-- fish fillet
-aliases_fr:
-- filet de poisson pané
-- poisson frit
 display_unit: g

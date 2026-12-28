@@ -1,6 +1,9 @@
 id: egg_replacer
-name_en: egg replacer
-name_fr: substitut d'œuf
+names:
+  en:
+    name: egg replacer
+  fr:
+    name: substitut d’œuf
 serving_mode: measure
 food_group: other
 states:

@@ -1,9 +1,12 @@
 id: whole_wheat_tortilla
-name_en: whole-wheat tortilla
-name_fr: tortilla de blé complet
+names:
+  en:
+    name: whole-wheat tortilla
+    unit_label: tortilla
+  fr:
+    name: tortilla de blé complet
+    unit_label: tortilla
 serving_mode: item
-unit_label_en: tortilla
-unit_label_fr: tortilla
 food_group: baked_good
 states:
   cooked:
@@ -11,5 +14,5 @@ states:
   raw: {}
 can_eat_raw: true
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

@@ -1,0 +1,10 @@
+source: bls
+source_id: W231800
+label: Veal fleischkaese sausage with pork
+meta:
+  group: W
+  name_de: Kalbfleischkäse mit Schweinefleisch
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

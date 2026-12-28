@@ -1,6 +1,9 @@
 id: rose_water
-name_en: rose water
-name_fr: eau de rose
+names:
+  en:
+    name: rose water
+  fr:
+    name: eau de rose
 serving_mode: measure
 food_group: other
 states:

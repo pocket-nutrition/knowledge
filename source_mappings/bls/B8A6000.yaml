@@ -1,0 +1,10 @@
+source: bls
+source_id: B8A6000
+label: Sourdough bread with oilseeds, gluten-free
+meta:
+  group: B
+  name_de: Sauerteigbrot mit Ölsamen, glutenfrei
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

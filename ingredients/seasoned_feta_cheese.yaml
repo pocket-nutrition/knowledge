@@ -1,6 +1,9 @@
 id: seasoned_feta_cheese
-name_en: seasoned feta cheese
-name_fr: feta assaisonnée
+names:
+  en:
+    name: seasoned feta cheese
+  fr:
+    name: feta assaisonnée
 serving_mode: weight
 food_group: dairy
 states:

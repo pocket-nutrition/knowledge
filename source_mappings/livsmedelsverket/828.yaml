@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '828'
+label: Semolina
+meta:
+  foodex2: A004F
+  name_original: Mannagryn
+canonical_ingredient_id: semolina
+confidence: 0.8
+match_method: foodex2

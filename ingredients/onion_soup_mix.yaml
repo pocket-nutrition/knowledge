@@ -1,6 +1,9 @@
 id: onion_soup_mix
-name_en: onion soup mix
-name_fr: soupe à l'oignon déshydratée
+names:
+  en:
+    name: onion soup mix
+  fr:
+    name: soupe à l’oignon déshydratée
 serving_mode: measure
 food_group: prepared_dish
 states:

@@ -1,6 +1,9 @@
 id: chipotle_powder
-name_en: chipotle powder
-name_fr: poudre de chipotle
+names:
+  en:
+    name: chipotle powder
+  fr:
+    name: poudre de chipotle
 serving_mode: measure
 food_group: spice_herb
 states:

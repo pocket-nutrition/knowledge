@@ -1,11 +1,17 @@
 id: red_cabbage
-name_en: red cabbage
-name_fr: chou rouge
+names:
+  en:
+    name: red cabbage
+  fr:
+    name: chou rouge
 food_group: vegetable
+foodex2: A00GA
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.035
+    density_g_ml: 0.34
+  cooked:
+    density_g_ml: 0.63
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

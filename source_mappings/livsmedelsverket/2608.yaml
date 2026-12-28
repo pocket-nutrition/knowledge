@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '2608'
+label: Carrot pan-fried or stir-fried / Morot stekt el. wokad
+canonical_ingredient_id: carrot
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: carrot
+  verdict: added_fat
+  reason: Pan- or stir-fried carrot; 6.9 g fat, clearly added.
+  reader: ai
+  rechecked_by: ai

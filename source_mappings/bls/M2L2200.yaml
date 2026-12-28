@@ -1,0 +1,11 @@
+source: bls
+source_id: M2L2200
+label: Yogurt drink low-fat, min. 1.5 % to max. 1.8 % fat, with fruit preparation,
+  sweetened
+meta:
+  group: M
+  name_de: Trinkjoghurt fettarm, mind. 1,5 % bis max. 1,8 % Fett, mit Fruchtzubereitung,
+    gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,0 +1,10 @@
+source: bls
+source_id: H800300
+label: Almond drink sweetened, flavoured, fortified with calcium
+meta:
+  group: H
+  name_de: Mandeldrink gesüßt, aromatisiert, angereichert mit Calcium
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

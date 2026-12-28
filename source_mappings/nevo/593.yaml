@@ -1,0 +1,9 @@
+source: nevo
+source_id: '593'
+label: Cheese Brie 50+
+meta:
+  foodex2: A02RV
+  name_original: Kaas Brie 50+
+canonical_ingredient_id: brie
+confidence: 0.8
+match_method: foodex2

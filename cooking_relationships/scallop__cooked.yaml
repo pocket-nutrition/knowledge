@@ -1,5 +1,8 @@
 confidence: 0.9
 cooking_method: cooked
+nutrient_retention:
+  iron_mg: 0.92
+  vitamin_b12_ug: 0.78
+  zinc_mg: 0.9
 raw_id: scallop
 source: ciqual_pair
-yield_factor: 0.8416

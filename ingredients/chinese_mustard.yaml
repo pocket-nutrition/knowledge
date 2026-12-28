@@ -1,6 +1,9 @@
 id: chinese_mustard
-name_en: chinese mustard
-name_fr: moutarde chinoise
+names:
+  en:
+    name: chinese mustard
+  fr:
+    name: moutarde chinoise
 serving_mode: measure
 food_group: sauce
 states:

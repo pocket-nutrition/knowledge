@@ -1,0 +1,9 @@
+source: crea
+source_id: 008580
+label: Pecan Nuts
+meta:
+  foodex2: A014N
+  name_original: Noci pecan
+canonical_ingredient_id: pecan
+confidence: 0.8
+match_method: foodex2

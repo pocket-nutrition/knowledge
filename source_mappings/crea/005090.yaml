@@ -1,0 +1,12 @@
+source: crea
+source_id: 005090
+label: Turnip-Tops, raw / Broccoletti di rapa, crudi
+canonical_ingredient_id: turnip_greens
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: turnip_greens
+  verdict: same_food
+  reason: Broccoletti di rapa are turnip tops; values fit.
+  reader: ai

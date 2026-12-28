@@ -1,0 +1,12 @@
+source: crea
+source_id: '004005'
+label: Chickpeas, dried, boiled without salt, drained / Ceci, secchi, cotti, bolliti
+canonical_ingredient_id: chickpea
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chickpea
+  verdict: same_food
+  reason: Boiled dried chickpeas counted as boiled; values fit.
+  reader: ai

@@ -1,13 +1,21 @@
 id: turkey_breast
-name_en: turkey breast
-name_fr: filet de dinde
+names:
+  en:
+    name: turkey breast
+    aliases:
+    - turkey fillet
+  fr:
+    name: filet de dinde
+    aliases:
+    - escalope de dinde
 serving_mode: weight
 food_group: meat
+foodex2: A01SQ
 states:
   cooked:
     portion_g: 85.0
-    density_g_ml: 1.073
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

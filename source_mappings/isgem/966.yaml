@@ -1,0 +1,9 @@
+source: isgem
+source_id: '966'
+label: Energy drink, Egils orka
+meta:
+  foodex2: A03GA
+  name_original: ORKUDRYKKUR, Egils orka
+canonical_ingredient_id: energy_drink
+confidence: 0.8
+match_method: foodex2

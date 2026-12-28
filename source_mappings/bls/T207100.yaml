@@ -1,0 +1,10 @@
+source: bls
+source_id: T207100
+label: Saithe/pollack, raw
+meta:
+  group: T
+  name_de: Köhler/Seelachs, roh
+canonical_ingredient_id: pollock
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

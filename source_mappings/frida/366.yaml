@@ -1,0 +1,9 @@
+source: frida
+source_id: '366'
+label: Pumpkin, raw
+meta:
+  foodex2: A00KH
+  name_original: Græskar, rå
+canonical_ingredient_id: pumpkin
+confidence: 0.8
+match_method: foodex2

@@ -3,7 +3,14 @@ source_id: '15039'
 canonical_ingredient_id: chestnut
 label: Châtaigne ou marron, appertisé
 cooking_method: cooked
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: chestnut
+  verdict: prepared_form
+  reader: ai
+  reason: Canned chestnuts, not fresh ones cooked at home.
+  rechecked_by: ai
+ignored: Canned chestnuts, not fresh ones cooked at home.

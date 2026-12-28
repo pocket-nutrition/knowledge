@@ -1,7 +1,15 @@
 id: beef_sirloin
-name_en: beef sirloin
-name_fr: faux-filet de boeuf
+names:
+  en:
+    name: beef sirloin
+    aliases:
+    - sirloin steak
+  fr:
+    name: faux-filet de bœuf
+    aliases:
+    - faux-filet de bœuf
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 100.0

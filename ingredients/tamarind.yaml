@@ -1,8 +1,12 @@
 id: tamarind
-name_en: tamarind
-name_fr: tamarin
+names:
+  en:
+    name: tamarind
+  fr:
+    name: tamarin
 serving_mode: weight
 food_group: fruit
+foodex2: A019J
 states:
   raw:
     portion_g: 120.0

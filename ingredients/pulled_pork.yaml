@@ -1,6 +1,11 @@
 id: pulled_pork
-name_en: pulled pork
-name_fr: porc effiloché
+names:
+  en:
+    name: pulled pork
+  fr:
+    name: porc effiloché
+    aliases:
+    - effiloché de porc
 serving_mode: weight
 food_group: processed_meat
 states:
@@ -10,7 +15,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_fr:
-- effiloché de porc
+typical_state: processed
 display_unit: g

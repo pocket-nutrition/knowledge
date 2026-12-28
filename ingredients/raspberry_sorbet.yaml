@@ -1,6 +1,9 @@
 id: raspberry_sorbet
-name_en: raspberry sorbet
-name_fr: sorbet à la framboise
+names:
+  en:
+    name: raspberry sorbet
+  fr:
+    name: sorbet à la framboise
 food_group: fruit
 states:
   processed:

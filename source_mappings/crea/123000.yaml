@@ -1,0 +1,9 @@
+source: crea
+source_id: '123000'
+label: Mackerel, fresh
+meta:
+  foodex2: A02CT
+  name_original: Sgombro o maccarello
+canonical_ingredient_id: mackerel
+confidence: 0.8
+match_method: foodex2

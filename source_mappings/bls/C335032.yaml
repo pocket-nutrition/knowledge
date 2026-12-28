@@ -1,0 +1,10 @@
+source: bls
+source_id: C335032
+label: Amaranth boiled
+meta:
+  group: C
+  name_de: Amaranth gekocht
+canonical_ingredient_id: amaranth
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

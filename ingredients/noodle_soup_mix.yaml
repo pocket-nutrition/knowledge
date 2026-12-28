@@ -1,6 +1,9 @@
 id: noodle_soup_mix
-name_en: noodle soup mix
-name_fr: préparation pour soupe de nouilles
+names:
+  en:
+    name: noodle soup mix
+  fr:
+    name: préparation pour soupe de nouilles
 serving_mode: weight
 food_group: prepared_dish
 states:

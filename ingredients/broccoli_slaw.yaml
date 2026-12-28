@@ -1,6 +1,9 @@
 id: broccoli_slaw
-name_en: broccoli slaw
-name_fr: brocoli râpé
+names:
+  en:
+    name: broccoli slaw
+  fr:
+    name: brocoli râpé
 serving_mode: weight
 food_group: vegetable
 states:

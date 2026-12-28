@@ -1,6 +1,9 @@
 id: nacho_cheese_soup
-name_en: nacho cheese soup
-name_fr: nacho cheese soup
+names:
+  en:
+    name: nacho cheese soup
+  fr:
+    name: nacho cheese soup
 food_group: prepared_dish
 states:
   raw:
@@ -9,3 +12,4 @@ can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

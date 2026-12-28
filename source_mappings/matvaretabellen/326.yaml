@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '326'
+label: Lemon sole, raw
+meta:
+  foodex2: A02BF
+  name_original: Lomre, rå
+canonical_ingredient_id: sole
+confidence: 0.8
+match_method: foodex2

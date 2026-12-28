@@ -1,6 +1,9 @@
 id: oat_oil
-name_en: oat oil
-name_fr: huile d'avoine
+names:
+  en:
+    name: oat oil
+  fr:
+    name: huile d’avoine
 serving_mode: volume
 food_group: fat
 states:

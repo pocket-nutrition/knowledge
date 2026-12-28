@@ -1,0 +1,9 @@
+source: crea
+source_id: '000550'
+label: Wholemeal bread
+meta:
+  foodex2: A005E
+  name_original: Pane di tipo integrale
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

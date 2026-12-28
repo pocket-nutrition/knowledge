@@ -1,0 +1,14 @@
+source: bls
+source_id: P7A4000
+label: Agave spirit (Mezcal/Tequila)
+meta:
+  group: P
+  name_de: Agavenbrand (Mezcal/Tequila)
+canonical_ingredient_id: tequila
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: tequila
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

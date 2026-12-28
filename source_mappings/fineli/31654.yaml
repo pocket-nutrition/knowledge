@@ -1,0 +1,14 @@
+source: fineli
+source_id: '31654'
+label: CAKE, CHOCOLATE MUFFIN
+meta:
+  foodex2: A00BC
+  name_original: KAKKU, MUFFINI, SUKLAAMUFFINI
+canonical_ingredient_id: chocolate_muffin
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: chocolate_muffin
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

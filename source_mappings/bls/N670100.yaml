@@ -1,0 +1,9 @@
+source: bls
+source_id: N670100
+label: Black tea (infusion) decaffeinated
+meta:
+  group: N
+  name_de: Schwarztee (Getränk) entkoffeiniert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,6 +1,9 @@
 id: white_tea
-name_en: white tea
-name_fr: thé blanc
+names:
+  en:
+    name: white tea
+  fr:
+    name: thé blanc
 serving_mode: volume
 food_group: beverage
 states:

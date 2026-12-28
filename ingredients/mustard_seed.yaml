@@ -1,6 +1,9 @@
 id: mustard_seed
-name_en: mustard seed
-name_fr: graine de moutarde
+names:
+  en:
+    name: mustard seed
+  fr:
+    name: graine de moutarde
 serving_mode: measure
 food_group: spice_herb
 states:

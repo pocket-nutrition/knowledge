@@ -1,6 +1,9 @@
 id: cucurbitaceae_seed
-name_en: cucurbitaceae seed
-name_fr: graine de cucurbitacée
+names:
+  en:
+    name: cucurbitaceae seed
+  fr:
+    name: graine de cucurbitacée
 serving_mode: weight
 food_group: nut_seed
 states:

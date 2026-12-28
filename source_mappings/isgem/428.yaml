@@ -1,0 +1,9 @@
+source: isgem
+source_id: '428'
+label: Wheat, kernels, whole/cracked
+meta:
+  foodex2: A001N
+  name_original: HVEITIKORN, heil
+canonical_ingredient_id: wheat_berry
+confidence: 0.8
+match_method: manual

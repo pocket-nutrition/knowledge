@@ -1,6 +1,6 @@
 source: mccance
 source_id: 16-443
-canonical_ingredient_id: scampi
+canonical_ingredient_id: langoustine
 label: Scampi, coated in breadcrumbs, fried in sunflower oil
 cooking_method: fried
 match_method: auto_before_comma

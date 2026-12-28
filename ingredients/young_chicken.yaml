@@ -1,6 +1,14 @@
 id: young_chicken
-name_en: young chicken
-name_fr: poussin
+names:
+  en:
+    name: young chicken
+    aliases:
+    - poussin
+    - spring chicken
+  fr:
+    name: poussin
+    aliases:
+    - coquelet
 serving_mode: weight
 food_group: meat
 states:
@@ -9,10 +17,6 @@ states:
     density_g_ml: 1.05
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- poussin
-- spring chicken
-aliases_fr:
-- coquelet
+typical_state: roasted
 display_unit: g
+extends: chicken

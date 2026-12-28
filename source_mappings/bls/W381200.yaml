@@ -1,0 +1,10 @@
+source: bls
+source_id: W381200
+label: Blood sausage with buckwheat flour
+meta:
+  group: W
+  name_de: Westfälischer Panhas (Mehlblutwurst)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

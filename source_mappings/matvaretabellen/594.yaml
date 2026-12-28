@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '594'
+label: Squash seeds, pumpkin seeds
+meta:
+  foodex2: A015X
+  name_original: Gresskarkjerner
+canonical_ingredient_id: pumpkin_seed
+confidence: 0.8
+match_method: foodex2

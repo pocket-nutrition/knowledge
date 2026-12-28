@@ -1,0 +1,10 @@
+source: bls
+source_id: C234200
+label: Spelt flour, Type 1050
+meta:
+  group: C
+  name_de: Dinkel Mehl, Type 1050
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

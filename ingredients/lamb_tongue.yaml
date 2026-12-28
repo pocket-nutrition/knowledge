@@ -1,12 +1,16 @@
 id: lamb_tongue
-name_en: lamb tongue
-name_fr: langue d'agneau
+names:
+  en:
+    name: lamb tongue
+  fr:
+    name: langue d’agneau
 food_group: meat
+foodex2: A021H
 states:
   raw:
     portion_g: 150.0
     density_g_ml: 1.042
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

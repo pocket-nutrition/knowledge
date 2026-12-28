@@ -1,9 +1,15 @@
 source: usda_sr
 source_id: '169821'
-canonical_ingredient_id: pine_nut
+canonical_ingredient_id: pinon_nut
 label: Pinon Nuts, roasted (Navajo)
 cooking_method: roasted
 match_method: ai_review
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: pinon_nut
+  verdict: same_food
+  reader: ai
+  reason: Piñon, a North American pine nut of its own.
+  rechecked_by: ai

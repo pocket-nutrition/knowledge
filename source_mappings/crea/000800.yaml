@@ -1,0 +1,14 @@
+source: crea
+source_id: 000800
+label: Pasta, durum wheat flour, raw
+meta:
+  foodex2: A007P
+  name_original: Pasta di semola
+canonical_ingredient_id: pasta
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: pasta
+  verdict: same_food
+  reason: Raw durum wheat pasta, values fit.
+  reader: ai

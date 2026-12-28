@@ -1,8 +1,12 @@
 id: apple_juice
-name_en: apple juice
-name_fr: jus de pomme
+names:
+  en:
+    name: apple juice
+  fr:
+    name: jus de pomme
 serving_mode: volume
 food_group: beverage
+foodex2: A039M
 states:
   raw:
     portion_g: 295.0

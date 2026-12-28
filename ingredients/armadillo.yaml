@@ -1,6 +1,9 @@
 id: armadillo
-name_en: armadillo
-name_fr: tatou
+names:
+  en:
+    name: armadillo
+  fr:
+    name: tatou
 serving_mode: weight
 food_group: meat
 states:
@@ -10,3 +13,4 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

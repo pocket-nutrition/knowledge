@@ -1,0 +1,9 @@
+confidence: 0.81
+cooking_method: cooked
+notes: 'Inherited from scallop (ciqual_pair): variant_of in ingredients/bay_scallop.yaml'
+nutrient_retention:
+  iron_mg: 0.92
+  vitamin_b12_ug: 0.78
+  zinc_mg: 0.9
+raw_id: bay_scallop
+source: variant

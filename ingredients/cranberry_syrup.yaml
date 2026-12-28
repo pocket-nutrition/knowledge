@@ -1,6 +1,9 @@
 id: cranberry_syrup
-name_en: cranberry syrup
-name_fr: sirop de canneberge
+names:
+  en:
+    name: cranberry syrup
+  fr:
+    name: sirop de canneberge
 serving_mode: measure
 food_group: sweetener
 states:

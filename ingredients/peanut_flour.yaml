@@ -1,6 +1,14 @@
 id: peanut_flour
-name_en: peanut flour
-name_fr: farine d'arachide
+names:
+  en:
+    name: peanut flour
+    aliases:
+    - defatted peanut flour
+    - groundnut flour
+  fr:
+    name: farine d’arachide
+    aliases:
+    - farine de cacahuète
 serving_mode: weight
 food_group: nut_seed
 states:
@@ -10,11 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- defatted peanut flour
-- groundnut flour
-aliases_fr:
-- farine de cacahuète
 serving_unit_types:
 - tablespoon
 - cup

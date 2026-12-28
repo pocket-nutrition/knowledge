@@ -1,6 +1,9 @@
 id: pimento_cheese_spread
-name_en: pimento cheese spread
-name_fr: fromage à tartiner au piment
+names:
+  en:
+    name: pimento cheese spread
+  fr:
+    name: fromage à tartiner au piment
 serving_mode: measure
 food_group: dairy
 states:

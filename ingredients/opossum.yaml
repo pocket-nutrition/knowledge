@@ -1,6 +1,9 @@
 id: opossum
-name_en: opossum
-name_fr: Opossum
+names:
+  en:
+    name: opossum
+  fr:
+    name: Opossum
 food_group: meat
 states:
   raw:

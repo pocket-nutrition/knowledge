@@ -1,6 +1,9 @@
 id: mouse_nuts
-name_en: Mouse nuts
-name_fr: Mouse nuts
+names:
+  en:
+    name: Mouse nuts
+  fr:
+    name: Mouse nuts
 food_group: vegetable
 states:
   raw:

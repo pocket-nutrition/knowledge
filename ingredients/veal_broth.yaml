@@ -1,6 +1,9 @@
 id: veal_broth
-name_en: veal broth
-name_fr: bouillon de veau
+names:
+  en:
+    name: veal broth
+  fr:
+    name: bouillon de veau
 serving_mode: volume
 food_group: sauce
 states:
@@ -11,7 +14,7 @@ states:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

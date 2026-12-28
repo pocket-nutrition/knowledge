@@ -1,6 +1,9 @@
 id: plum_sauce
-name_en: plum sauce
-name_fr: sauce aux prunes
+names:
+  en:
+    name: plum sauce
+  fr:
+    name: sauce aux prunes
 serving_mode: measure
 food_group: sauce
 states:

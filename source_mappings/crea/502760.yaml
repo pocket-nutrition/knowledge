@@ -1,0 +1,9 @@
+source: crea
+source_id: '502760'
+label: Mayonnaise
+meta:
+  foodex2: A044X
+  name_original: Maionese, industriale
+canonical_ingredient_id: mayonnaise
+confidence: 0.8
+match_method: name_en_exact

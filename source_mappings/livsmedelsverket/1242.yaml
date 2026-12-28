@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1242'
+label: Flounder raw
+meta:
+  foodex2: A02AT
+  name_original: Flundra rå
+canonical_ingredient_id: flounder
+confidence: 0.8
+match_method: foodex2

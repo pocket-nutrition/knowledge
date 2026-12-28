@@ -1,6 +1,9 @@
 id: cavatelli
-name_en: cavatelli
-name_fr: cavatelli
+names:
+  en:
+    name: cavatelli
+  fr:
+    name: cavatelli
 serving_mode: weight
 food_group: cereal
 states:

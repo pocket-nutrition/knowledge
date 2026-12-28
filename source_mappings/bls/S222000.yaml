@@ -1,0 +1,10 @@
+source: bls
+source_id: S222000
+label: Yogurt ice cream and yogurt-fruit ice cream mixed
+meta:
+  group: S
+  name_de: Speiseeis (Frucht-Joghurt, Joghurt) gemischt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

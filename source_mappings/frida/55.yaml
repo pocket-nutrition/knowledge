@@ -1,0 +1,9 @@
+source: frida
+source_id: '55'
+label: Peas, green, raw
+meta:
+  foodex2: A012J
+  name_original: Grønne ærter, rå
+canonical_ingredient_id: green_peas
+confidence: 0.8
+match_method: foodex2

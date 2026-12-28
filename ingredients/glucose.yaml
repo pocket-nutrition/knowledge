@@ -1,8 +1,12 @@
 id: glucose
-name_en: glucose
-name_fr: glucose
+names:
+  en:
+    name: glucose
+  fr:
+    name: glucose
 serving_mode: measure
 food_group: sweetener
+foodex2: A032V
 states:
   raw:
     portion_g: 20.0

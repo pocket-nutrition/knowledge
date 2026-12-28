@@ -1,10 +1,14 @@
 id: corn_tortilla
-name_en: corn tortilla
-name_fr: tortilla de maïs
+names:
+  en:
+    name: corn tortilla
+    unit_label: tortilla
+  fr:
+    name: tortilla de maïs
+    unit_label: tortilla
 serving_mode: item
-unit_label_en: tortilla
-unit_label_fr: tortilla
 food_group: baked_good
+foodex2: A006V
 states:
   raw:
     portion_g: 57.0

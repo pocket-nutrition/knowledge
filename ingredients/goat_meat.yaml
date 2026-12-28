@@ -1,7 +1,11 @@
 id: goat_meat
-name_en: goat meat
-name_fr: Viande de chèvre
+names:
+  en:
+    name: goat meat
+  fr:
+    name: Viande de chèvre
 food_group: meat
+foodex2: A01RL
 states:
   raw:
     portion_g: 150.0

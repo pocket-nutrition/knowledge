@@ -1,6 +1,9 @@
 id: berbere
-name_en: berbere
-name_fr: berbère
+names:
+  en:
+    name: berbere
+  fr:
+    name: berbère
 serving_mode: measure
 food_group: spice_herb
 states:

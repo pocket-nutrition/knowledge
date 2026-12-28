@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '170069'
-canonical_ingredient_id: waxgourd
+canonical_ingredient_id: winter_melon
 label: Waxgourd, (chinese preserving melon), raw
 cooking_method: raw
 match_method: auto_ai

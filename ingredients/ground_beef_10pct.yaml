@@ -1,8 +1,12 @@
 id: ground_beef_10pct
-name_en: ground beef 10% fat
-name_fr: bœuf haché 10% MG
+names:
+  en:
+    name: ground beef 10% fat
+  fr:
+    name: bœuf haché 10% MG
 serving_mode: weight
 food_group: meat
+foodex2: A049S
 states:
   raw:
     portion_g: 150.0

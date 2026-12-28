@@ -1,6 +1,9 @@
 id: irish_cream_syrup
-name_en: irish cream syrup
-name_fr: sirop crème irlandaise
+names:
+  en:
+    name: irish cream syrup
+  fr:
+    name: sirop crème irlandaise
 serving_mode: measure
 food_group: sweetener
 states:

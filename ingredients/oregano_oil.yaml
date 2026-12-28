@@ -1,6 +1,9 @@
 id: oregano_oil
-name_en: oregano oil
-name_fr: huile d'origan
+names:
+  en:
+    name: oregano oil
+  fr:
+    name: huile d’origan
 serving_mode: measure
 food_group: other
 states:

@@ -1,6 +1,9 @@
 id: white_truffle
-name_en: white truffle
-name_fr: truffe blanche
+names:
+  en:
+    name: white truffle
+  fr:
+    name: truffe blanche
 serving_mode: weight
 food_group: vegetable
 states:

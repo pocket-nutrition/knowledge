@@ -1,0 +1,10 @@
+source: bls
+source_id: D430500
+label: Nut cake (cake batter)
+meta:
+  group: D
+  name_de: Nusskuchen (Rührmasse)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

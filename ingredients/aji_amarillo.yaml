@@ -1,6 +1,9 @@
 id: aji_amarillo
-name_en: aji amarillo
-name_fr: aji amarillo
+names:
+  en:
+    name: aji amarillo
+  fr:
+    name: aji amarillo
 serving_mode: weight
 food_group: vegetable
 states:

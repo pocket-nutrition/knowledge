@@ -1,0 +1,10 @@
+source: bls
+source_id: G210252
+label: Spinach deep-frozen, stewed
+meta:
+  group: G
+  name_de: Spinat tiefgefroren, gedünstet
+canonical_ingredient_id: spinach
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

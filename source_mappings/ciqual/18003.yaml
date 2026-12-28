@@ -1,4 +1,4 @@
-canonical_ingredient_id: coffee
+canonical_ingredient_id: coffee_bean
 confidence: 0.8
 label: Café, moulu
 match_method: auto_before_comma

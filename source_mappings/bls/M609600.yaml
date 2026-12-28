@@ -1,0 +1,9 @@
+source: bls
+source_id: M609600
+label: Wine cheese, soft cheese, min. 45 % fat in dry matter
+meta:
+  group: M
+  name_de: Weinkäse, Weichkäse, mind. 45 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

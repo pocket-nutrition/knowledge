@@ -1,0 +1,10 @@
+source: bls
+source_id: D7A6400
+label: '"Berliner" doughnut (yeast dough) deep-fried, filled with plum jam'
+meta:
+  group: D
+  name_de: Berliner/Pfannkuchen/Krapfen (Hefeteig) frittiert, gefüllt mit Pflaumenmus
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

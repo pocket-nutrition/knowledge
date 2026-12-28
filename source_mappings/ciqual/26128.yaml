@@ -1,9 +1,14 @@
-canonical_ingredient_id: pomegranate
+canonical_ingredient_id: null
 confidence: 0.9
 label: Grenadier (de roche), cru
-match_method: auto_ai
+match_method: ai_review
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
 source: ciqual
 source_id: '26128'
+review:
+  ingredient: pomegranate
+  verdict: other_food
+  reader: ai
+  reason: grenadier is a fish

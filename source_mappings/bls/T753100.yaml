@@ -1,0 +1,10 @@
+source: bls
+source_id: T753100
+label: Common shrimp raw
+meta:
+  group: T
+  name_de: Garnele/Granat/Krabbe, roh
+canonical_ingredient_id: shrimp
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

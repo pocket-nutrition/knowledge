@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706367'
-canonical_ingredient_id: shrimp
+canonical_ingredient_id: null
 label: Shrimp, canned
 cooking_method: cooked
 match_method: auto_before_comma

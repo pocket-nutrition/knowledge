@@ -1,6 +1,9 @@
 id: vermicelli
-name_en: vermicelli
-name_fr: vermicelle
+names:
+  en:
+    name: vermicelli
+  fr:
+    name: vermicelle
 serving_mode: weight
 food_group: cereal
 states:

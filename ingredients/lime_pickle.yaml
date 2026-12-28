@@ -1,6 +1,11 @@
 id: lime_pickle
-name_en: lime pickle
-name_fr: pickle de citron vert
+names:
+  en:
+    name: lime pickle
+    aliases:
+    - lime achar
+  fr:
+    name: pickle de citron vert
 serving_mode: measure
 food_group: sauce
 states:
@@ -12,8 +17,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- lime achar
 serving_unit_types:
 - teaspoon
 - tablespoon

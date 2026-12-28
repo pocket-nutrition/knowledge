@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '805'
+label: Beetroot, Norwegian, raw
+meta:
+  foodex2: A00QG
+  name_original: Rødbete, norsk, rå
+canonical_ingredient_id: beetroot
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: crea
+source_id: '123100'
+label: Sole, fresh
+meta:
+  foodex2: A02BF
+  name_original: Sogliola
+canonical_ingredient_id: sole
+confidence: 0.8
+match_method: foodex2

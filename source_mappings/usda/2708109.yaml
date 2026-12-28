@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708109'
-canonical_ingredient_id: granola_bar
+canonical_ingredient_id: null
 label: Cereal or granola bar with nuts, chocolate coated
 match_method: ai_review
 confidence: 0.9

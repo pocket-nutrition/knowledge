@@ -1,6 +1,9 @@
 id: pandan_extract
-name_en: pandan extract
-name_fr: extrait de pandan
+names:
+  en:
+    name: pandan extract
+  fr:
+    name: extrait de pandan
 serving_mode: measure
 food_group: other
 states:

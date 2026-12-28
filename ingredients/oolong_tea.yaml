@@ -1,6 +1,9 @@
 id: oolong_tea
-name_en: Oolong tea
-name_fr: thé oolong
+names:
+  en:
+    name: Oolong tea
+  fr:
+    name: thé oolong
 serving_mode: volume
 food_group: beverage
 states:

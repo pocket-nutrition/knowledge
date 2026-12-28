@@ -1,0 +1,10 @@
+source: bls
+source_id: C359042
+label: Rice parboiled, braised without fat
+meta:
+  group: C
+  name_de: Reis parboiled, poliert, geschmort ohne Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

@@ -1,8 +1,12 @@
 id: wheat_bran
-name_en: wheat bran
-name_fr: son de blé
+names:
+  en:
+    name: wheat bran
+  fr:
+    name: son de blé
 serving_mode: weight
 food_group: cereal
+foodex2: A004P
 states:
   raw:
     portion_g: 15.0

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '190'
+label: Prunes
+meta:
+  foodex2: A01MB
+  name_original: Pruimen gedroogd
+canonical_ingredient_id: prune
+confidence: 0.8
+match_method: foodex2

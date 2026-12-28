@@ -1,6 +1,9 @@
 id: shawarma_seasoning
-name_en: shawarma seasoning
-name_fr: assaisonnement shawarma
+names:
+  en:
+    name: shawarma seasoning
+  fr:
+    name: assaisonnement shawarma
 serving_mode: measure
 food_group: spice_herb
 states:

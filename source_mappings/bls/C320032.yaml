@@ -1,0 +1,10 @@
+source: bls
+source_id: C320032
+label: Buckwheat boiled
+meta:
+  group: C
+  name_de: Buchweizen gekocht
+canonical_ingredient_id: buckwheat
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

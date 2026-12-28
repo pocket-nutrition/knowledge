@@ -1,0 +1,15 @@
+source: bls
+source_id: C347000
+label: Maize grits
+meta:
+  group: C
+  name_de: Mais Grütze
+canonical_ingredient_id: grit
+confidence: 0.9
+match_method: ai_review
+cooking_method: dry
+review:
+  ingredient: grit
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

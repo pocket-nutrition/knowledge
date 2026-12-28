@@ -1,6 +1,9 @@
 id: israeli_couscous
-name_en: israeli couscous
-name_fr: couscous israélien
+names:
+  en:
+    name: israeli couscous
+  fr:
+    name: couscous israélien
 serving_mode: weight
 food_group: cereal
 states:

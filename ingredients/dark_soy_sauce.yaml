@@ -1,6 +1,9 @@
 id: dark_soy_sauce
-name_en: dark soy sauce
-name_fr: sauce soja foncée
+names:
+  en:
+    name: dark soy sauce
+  fr:
+    name: sauce soja foncée
 serving_mode: volume
 food_group: sauce
 states:

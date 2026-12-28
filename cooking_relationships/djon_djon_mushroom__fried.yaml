@@ -1,0 +1,6 @@
+confidence: 0.72
+cooking_method: fried
+notes: 'Inherited from mushroom (fsanz_npc): variant_of in ingredients/djon_djon_mushroom.yaml'
+raw_id: djon_djon_mushroom
+source: variant
+yield_factor: 0.67

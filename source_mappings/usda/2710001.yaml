@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710001'
-canonical_ingredient_id: spaghetti_squash
+canonical_ingredient_id: null
 label: Spaghetti squash, cooked
 cooking_method: cooked
 match_method: auto_before_comma

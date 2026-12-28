@@ -1,11 +1,17 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: vegetable
+foodex2: A00RE
 id: turnip
-name_en: turnip
-name_fr: navet
+names:
+  en:
+    name: turnip
+  fr:
+    name: navet
 states:
   raw:
-    density_g_ml: 1.016
+    density_g_ml: 0.55
     portion_g: 80
+  cooked:
+    density_g_ml: 0.68
 typical_state: raw

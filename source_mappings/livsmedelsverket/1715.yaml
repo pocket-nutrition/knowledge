@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1715'
+label: Whipping cream 40% fat
+meta:
+  foodex2: A02ML
+  name_original: Vispgrädde fett 40%
+canonical_ingredient_id: heavy_cream
+confidence: 0.8
+match_method: manual

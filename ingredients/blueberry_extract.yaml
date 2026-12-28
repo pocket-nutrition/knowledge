@@ -1,6 +1,9 @@
 id: blueberry_extract
-name_en: blueberry extract
-name_fr: extrait de myrtille
+names:
+  en:
+    name: blueberry extract
+  fr:
+    name: extrait de myrtille
 serving_mode: measure
 food_group: fruit
 states:

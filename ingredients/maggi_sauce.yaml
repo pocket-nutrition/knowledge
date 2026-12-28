@@ -1,6 +1,9 @@
 id: maggi_sauce
-name_en: maggi sauce
-name_fr: sauce maggi
+names:
+  en:
+    name: maggi sauce
+  fr:
+    name: sauce maggi
 serving_mode: measure
 food_group: sauce
 states:

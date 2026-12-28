@@ -1,6 +1,9 @@
 id: linguine
-name_en: linguine
-name_fr: linguine
+names:
+  en:
+    name: linguine
+  fr:
+    name: linguine
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '779'
+label: Brussel sprouts, raw
+meta:
+  foodex2: A00FV
+  name_original: RÓSAKÁL, hrátt
+canonical_ingredient_id: brussels_sprout
+confidence: 0.8
+match_method: foodex2

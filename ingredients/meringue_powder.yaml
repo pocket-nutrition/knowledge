@@ -1,6 +1,9 @@
 id: meringue_powder
-name_en: meringue powder
-name_fr: poudre de meringue
+names:
+  en:
+    name: meringue powder
+  fr:
+    name: poudre de meringue
 serving_mode: measure
 food_group: other
 states:

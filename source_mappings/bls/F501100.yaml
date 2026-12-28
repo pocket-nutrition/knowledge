@@ -1,0 +1,10 @@
+source: bls
+source_id: F501100
+label: Pineapple raw
+meta:
+  group: F
+  name_de: Ananas roh
+canonical_ingredient_id: pineapple
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

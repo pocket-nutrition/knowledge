@@ -1,6 +1,9 @@
 id: chocolate_chip
-name_en: chocolate chip
-name_fr: pépite de chocolat
+names:
+  en:
+    name: chocolate chip
+  fr:
+    name: pépite de chocolat
 serving_mode: weight
 food_group: sweetener
 states:

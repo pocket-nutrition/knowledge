@@ -1,9 +1,12 @@
 id: honey_date
-name_en: honey date
-name_fr: datte miel
+names:
+  en:
+    name: honey date
+    unit_label: date
+  fr:
+    name: datte miel
+    unit_label: datte
 serving_mode: item
-unit_label_en: date
-unit_label_fr: datte
 food_group: fruit
 states:
   raw:

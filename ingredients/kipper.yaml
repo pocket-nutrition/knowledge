@@ -1,6 +1,9 @@
 id: kipper
-name_en: kipper
-name_fr: hareng kipper
+names:
+  en:
+    name: kipper
+  fr:
+    name: hareng kipper
 food_group: fish
 states:
   raw:

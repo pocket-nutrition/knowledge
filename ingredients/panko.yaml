@@ -1,6 +1,12 @@
 id: panko
-name_en: panko
-name_fr: panko (chapelure japonaise)
+names:
+  en:
+    name: panko
+    aliases:
+    - panko breadcrumbs
+    - Japanese breadcrumbs
+  fr:
+    name: panko (chapelure japonaise)
 serving_mode: weight
 food_group: baked_good
 states:
@@ -10,9 +16,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- panko breadcrumbs
-- Japanese breadcrumbs
 serving_unit_types:
 - tablespoon
 - cup

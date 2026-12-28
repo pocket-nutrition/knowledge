@@ -1,0 +1,9 @@
+source: bls
+source_id: M780100
+label: German cooked cheese < 10 % fat in dry matter
+meta:
+  group: M
+  name_de: Kochkäse < 10 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

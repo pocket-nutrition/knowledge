@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709951'
-canonical_ingredient_id: onion
+canonical_ingredient_id: null
 label: Onions, cooked, fat added
 cooking_method: cooked
 match_method: auto_ai

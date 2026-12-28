@@ -1,14 +1,20 @@
 id: onion
-name_en: onion
-name_fr: oignon
+names:
+  en:
+    name: onion
+    unit_label: onion
+  fr:
+    name: oignon
+    unit_label: oignon
 serving_mode: item
-unit_label_en: onion
-unit_label_fr: oignon
 food_group: vegetable
+foodex2: A00HC
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.039
+    density_g_ml: 0.68
+  cooked:
+    density_g_ml: 0.91
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

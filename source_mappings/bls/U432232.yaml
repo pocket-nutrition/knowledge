@@ -1,0 +1,10 @@
+source: bls
+source_id: U432232
+label: Veal scrag deep-frozen, boiled
+meta:
+  group: U
+  name_de: Kalb Hals/Nacken/Kamm, tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

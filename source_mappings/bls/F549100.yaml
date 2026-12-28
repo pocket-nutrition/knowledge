@@ -1,0 +1,10 @@
+source: bls
+source_id: F549100
+label: Jackfruit raw
+meta:
+  group: F
+  name_de: Jackfrucht roh
+canonical_ingredient_id: jackfruit
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

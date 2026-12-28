@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705902'
-canonical_ingredient_id: pork_rind
+canonical_ingredient_id: null
 label: Pork skin rinds
 cooking_method: fried
 match_method: auto_ai

@@ -1,6 +1,9 @@
 id: macapuno
-name_en: macapuno
-name_fr: macapuno
+names:
+  en:
+    name: macapuno
+  fr:
+    name: macapuno
 serving_mode: weight
 food_group: fruit
 states:

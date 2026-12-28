@@ -1,6 +1,9 @@
 id: brown_miso
-name_en: brown miso
-name_fr: miso brun
+names:
+  en:
+    name: brown miso
+  fr:
+    name: miso brun
 serving_mode: measure
 food_group: other
 states:

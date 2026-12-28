@@ -1,8 +1,12 @@
 id: tuna
-name_en: tuna
-name_fr: thon
+names:
+  en:
+    name: tuna
+  fr:
+    name: thon
 serving_mode: weight
 food_group: fish
+foodex2: A02DX
 states:
   raw:
     portion_g: 130.0

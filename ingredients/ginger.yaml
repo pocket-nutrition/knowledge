@@ -1,8 +1,12 @@
 id: ginger
-name_en: ginger
-name_fr: gingembre
+names:
+  en:
+    name: ginger
+  fr:
+    name: gingembre
 serving_mode: measure
 food_group: spice_herb
+foodex2: A01AB
 states:
   raw:
     portion_g: 15.0

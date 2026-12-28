@@ -1,6 +1,9 @@
 id: oyster_sauce
-name_en: oyster sauce
-name_fr: sauce aux huîtres
+names:
+  en:
+    name: oyster sauce
+  fr:
+    name: sauce aux huîtres
 serving_mode: measure
 food_group: sauce
 states:

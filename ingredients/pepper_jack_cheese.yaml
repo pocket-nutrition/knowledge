@@ -1,6 +1,9 @@
 id: pepper_jack_cheese
-name_en: pepper jack cheese
-name_fr: fromage pepper jack
+names:
+  en:
+    name: pepper jack cheese
+  fr:
+    name: fromage pepper jack
 serving_mode: weight
 food_group: dairy
 states:

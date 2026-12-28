@@ -1,6 +1,9 @@
 id: chocolate_fudge
-name_en: chocolate fudge
-name_fr: fudge au chocolat
+names:
+  en:
+    name: chocolate fudge
+  fr:
+    name: fudge au chocolat
 serving_mode: weight
 food_group: sweetener
 states:

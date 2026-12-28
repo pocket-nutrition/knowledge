@@ -1,0 +1,9 @@
+source: crea
+source_id: 009660
+label: Corn Oil
+meta:
+  foodex2: A036Y
+  name_original: Olio di mais
+canonical_ingredient_id: corn_oil
+confidence: 0.8
+match_method: foodex2

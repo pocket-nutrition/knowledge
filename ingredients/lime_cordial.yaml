@@ -1,6 +1,15 @@
 id: lime_cordial
-name_en: lime cordial
-name_fr: cordial au citron vert
+names:
+  en:
+    name: lime cordial
+    aliases:
+    - lime squash
+    - lime juice cordial
+  fr:
+    name: cordial au citron vert
+    aliases:
+    - sirop de citron vert
+    - cordial de citron vert
 serving_mode: volume
 food_group: beverage
 states:
@@ -10,12 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: processed
-aliases_en:
-- lime squash
-- lime juice cordial
-aliases_fr:
-- sirop de citron vert
-- cordial de citron vert
 serving_unit_types:
 - tablespoon
 display_unit: ml

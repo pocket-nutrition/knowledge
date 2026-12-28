@@ -1,9 +1,12 @@
 id: anaheim_pepper
-name_en: anaheim pepper
-name_fr: piment d'Anaheim
+names:
+  en:
+    name: anaheim pepper
+    unit_label: pepper
+  fr:
+    name: piment d’Anaheim
+    unit_label: piment
 serving_mode: item
-unit_label_en: pepper
-unit_label_fr: piment
 food_group: vegetable
 states:
   raw:

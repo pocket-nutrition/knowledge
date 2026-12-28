@@ -1,0 +1,10 @@
+source: bls
+source_id: Q530000
+label: Cocoa butter
+meta:
+  group: Q
+  name_de: Kakaobutter
+canonical_ingredient_id: cocoa_butter
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

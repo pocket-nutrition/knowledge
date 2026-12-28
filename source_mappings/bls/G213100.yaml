@@ -1,0 +1,10 @@
+source: bls
+source_id: G213100
+label: New Zealand spinach raw
+meta:
+  group: G
+  name_de: Neuseeländer Spinat roh
+canonical_ingredient_id: tetragone_cornue
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: sodium_alginate
-name_en: sodium alginate
-name_fr: alginate de sodium
+names:
+  en:
+    name: sodium alginate
+  fr:
+    name: alginate de sodium
 serving_mode: measure
 food_group: other
 states:

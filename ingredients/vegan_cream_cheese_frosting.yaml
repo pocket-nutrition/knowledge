@@ -1,6 +1,9 @@
 id: vegan_cream_cheese_frosting
-name_en: vegan cream cheese frosting
-name_fr: glaçage au cream cheese vegan
+names:
+  en:
+    name: vegan cream cheese frosting
+  fr:
+    name: glaçage au cream cheese vegan
 serving_mode: measure
 food_group: sweetener
 states:

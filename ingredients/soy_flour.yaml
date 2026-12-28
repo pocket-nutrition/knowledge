@@ -1,8 +1,12 @@
 id: soy_flour
-name_en: soy flour
-name_fr: farine de soja
+names:
+  en:
+    name: soy flour
+  fr:
+    name: farine de soja
 serving_mode: weight
 food_group: cereal
+foodex2: A18SV
 states:
   raw:
     portion_g: 60.0

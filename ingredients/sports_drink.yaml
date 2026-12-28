@@ -1,6 +1,9 @@
 id: sports_drink
-name_en: sports drink
-name_fr: boisson sportive
+names:
+  en:
+    name: sports drink
+  fr:
+    name: boisson sportive
 serving_mode: volume
 food_group: beverage
 states:

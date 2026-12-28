@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34231'
+label: GARDEN LETTUCE
+meta:
+  foodex2: A0DLB
+  name_original: JÄÄSALAATTI
+canonical_ingredient_id: lettuce
+confidence: 0.8
+match_method: foodex2

@@ -1,8 +1,12 @@
 id: trout_roe
-name_en: trout roe
-name_fr: œufs de truite
+names:
+  en:
+    name: trout roe
+  fr:
+    name: œufs de truite
 serving_mode: weight
 food_group: fish
+foodex2: A0EYR
 states:
   processed:
     portion_g: 25.0

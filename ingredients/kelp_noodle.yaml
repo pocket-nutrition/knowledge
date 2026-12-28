@@ -1,6 +1,9 @@
 id: kelp_noodle
-name_en: kelp noodle
-name_fr: nouilles de kelp
+names:
+  en:
+    name: kelp noodle
+  fr:
+    name: nouilles de kelp
 serving_mode: weight
 food_group: seaweed
 states:

@@ -1,9 +1,12 @@
 id: turkey_sausage
-name_en: turkey sausage
-name_fr: saucisse de dinde
+names:
+  en:
+    name: turkey sausage
+    unit_label: sausage
+  fr:
+    name: saucisse de dinde
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
 states:
   cooked:

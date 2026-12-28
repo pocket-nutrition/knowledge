@@ -1,0 +1,10 @@
+source: bls
+source_id: V484262
+label: Turkey meat, with skin, deep-frozen, fried without fat (oven)
+meta:
+  group: V
+  name_de: Pute Fleisch, mit Haut, tiefgefroren, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: turkey_meat
+confidence: 0.92
+match_method: auto_precise
+cooking_method: roasted

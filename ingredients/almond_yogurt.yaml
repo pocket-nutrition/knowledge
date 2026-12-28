@@ -1,9 +1,12 @@
 id: almond_yogurt
-name_en: almond yogurt
-name_fr: yaourt d'amande
+names:
+  en:
+    name: almond yogurt
+    unit_label: pot
+  fr:
+    name: yaourt d’amande
+    unit_label: pot
 serving_mode: item
-unit_label_en: pot
-unit_label_fr: pot
 food_group: dairy
 states:
   raw:
@@ -13,3 +16,4 @@ can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

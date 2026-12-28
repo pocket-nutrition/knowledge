@@ -1,8 +1,12 @@
 id: hazelnut_butter
-name_en: hazelnut butter
-name_fr: beurre de noisette
+names:
+  en:
+    name: hazelnut butter
+  fr:
+    name: beurre de noisette
 serving_mode: measure
 food_group: nut_seed
+foodex2: A0F0M
 states:
   raw:
     portion_g: 16.0

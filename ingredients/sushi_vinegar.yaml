@@ -1,6 +1,9 @@
 id: sushi_vinegar
-name_en: sushi vinegar
-name_fr: vinaigre à sushi
+names:
+  en:
+    name: sushi vinegar
+  fr:
+    name: vinaigre à sushi
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,6 +1,9 @@
 id: manuka_honey
-name_en: manuka honey
-name_fr: miel de manuka
+names:
+  en:
+    name: manuka honey
+  fr:
+    name: miel de manuka
 serving_mode: measure
 food_group: sweetener
 states:

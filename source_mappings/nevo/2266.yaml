@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2266'
+label: Chocolate white
+meta:
+  foodex2: A034P
+  name_original: Chocolade witte
+canonical_ingredient_id: white_chocolate
+confidence: 0.8
+match_method: foodex2

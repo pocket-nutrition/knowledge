@@ -1,0 +1,12 @@
+source: nevo
+source_id: '17'
+label: Mushrooms chanterelle raw / Cantharel rauw
+canonical_ingredient_id: chanterelle
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chanterelle
+  verdict: same_food
+  reason: Raw chanterelle; values fit.
+  reader: ai

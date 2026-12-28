@@ -1,0 +1,10 @@
+source: bls
+source_id: E111182
+label: Chicken egg fried without fat (pan)
+meta:
+  group: E
+  name_de: Hühnerei gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

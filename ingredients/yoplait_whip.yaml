@@ -1,6 +1,9 @@
 id: yoplait_whip
-name_en: yoplait whip
-name_fr: yaourt fouetté Yoplait
+names:
+  en:
+    name: yoplait whip
+  fr:
+    name: yaourt fouetté Yoplait
 serving_mode: weight
 food_group: dairy
 states:

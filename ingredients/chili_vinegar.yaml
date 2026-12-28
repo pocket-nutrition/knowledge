@@ -1,6 +1,9 @@
 id: chili_vinegar
-name_en: chili vinegar
-name_fr: vinaigre pimenté
+names:
+  en:
+    name: chili vinegar
+  fr:
+    name: vinaigre pimenté
 serving_mode: measure
 food_group: sauce
 states:

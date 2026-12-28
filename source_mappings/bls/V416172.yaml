@@ -1,0 +1,10 @@
+source: bls
+source_id: V416172
+label: Chicken breast fillet, grilled
+meta:
+  group: V
+  name_de: Hähnchen Brustfilet, gegrillt
+canonical_ingredient_id: chicken_breast
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

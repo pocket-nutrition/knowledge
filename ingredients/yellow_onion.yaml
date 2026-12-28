@@ -1,10 +1,14 @@
 id: yellow_onion
-name_en: yellow onion
-name_fr: oignon jaune
+names:
+  en:
+    name: yellow onion
+    unit_label: onion
+  fr:
+    name: oignon jaune
+    unit_label: oignon
 serving_mode: item
-unit_label_en: onion
-unit_label_fr: oignon
 food_group: vegetable
+foodex2: A00HC
 states:
   raw:
     portion_g: 110.0
@@ -13,3 +17,4 @@ can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
 display_unit: g
+extends: onion

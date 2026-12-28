@@ -1,6 +1,9 @@
 id: banana_chip
-name_en: banana chip
-name_fr: chips de banane
+names:
+  en:
+    name: banana chip
+  fr:
+    name: chips de banane
 serving_mode: weight
 food_group: fruit
 states:

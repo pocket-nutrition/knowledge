@@ -1,4 +1,4 @@
-canonical_ingredient_id: black_pepper_sauce
+canonical_ingredient_id: null
 confidence: 0.65
 label: Hot pepper sauce
 match_method: auto_token

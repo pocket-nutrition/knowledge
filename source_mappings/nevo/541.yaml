@@ -1,0 +1,9 @@
+source: nevo
+source_id: '541'
+label: Peanut butter w peanut pieces
+meta:
+  foodex2: A01BN
+  name_original: Pindakaas m stukjes pinda
+canonical_ingredient_id: peanut_butter
+confidence: 0.8
+match_method: foodex2

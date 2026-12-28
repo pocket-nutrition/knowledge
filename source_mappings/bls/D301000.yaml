@@ -1,0 +1,10 @@
+source: bls
+source_id: D301000
+label: Marzipan walnut torte (sponge cake and shortcrust pastry)
+meta:
+  group: D
+  name_de: Marzipan-Walnuss-Sahnetorte (Biskuit und Mürbeteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,14 +1,17 @@
 id: turkey_meatball
-name_en: turkey meatball
-name_fr: boulette de viande de dinde
+names:
+  en:
+    name: turkey meatball
+    unit_label: meatball
+  fr:
+    name: boulette de viande de dinde
+    unit_label: boulette
 serving_mode: item
-unit_label_en: meatball
-unit_label_fr: boulette
 food_group: meat
 states:
   cooked:
     portion_g: 20.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

@@ -1,6 +1,9 @@
 id: mountain_dew
-name_en: mountain dew
-name_fr: mountain dew
+names:
+  en:
+    name: mountain dew
+  fr:
+    name: mountain dew
 serving_mode: volume
 food_group: beverage
 states:

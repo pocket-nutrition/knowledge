@@ -1,9 +1,12 @@
 id: corn_dog
-name_en: corn dog
-name_fr: corn dog
+names:
+  en:
+    name: corn dog
+    unit_label: corn dog
+  fr:
+    name: corn dog
+    unit_label: corn dog
 serving_mode: item
-unit_label_en: corn dog
-unit_label_fr: corn dog
 food_group: other
 states:
   raw:

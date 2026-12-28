@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '818'
+label: Wild rice boiled w/ salt / Ris vildris kokt m. salt
+canonical_ingredient_id: wild_rice
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: wild_rice
+  verdict: same_food
+  reader: ai
+  reason: 'Copy of the boiled wild rice of Ciqual: most values are identical, it is not a second measurement.'
+  rechecked_by: ai
+ignored: 'Copy of the boiled wild rice of Ciqual: most values are identical, it is not a second measurement.'

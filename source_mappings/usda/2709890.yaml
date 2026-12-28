@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709890'
-canonical_ingredient_id: cabbage
+canonical_ingredient_id: null
 label: Cabbage, green, cooked, fat added, NS as to fat type
 cooking_method: cooked
 match_method: auto_before_comma

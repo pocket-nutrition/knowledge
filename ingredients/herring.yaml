@@ -1,7 +1,11 @@
 id: herring
-name_en: herring
-name_fr: hareng
+names:
+  en:
+    name: herring
+  fr:
+    name: hareng
 food_group: fish
+foodex2: A02DE
 states:
   cooked:
     portion_g: 130.0

@@ -1,10 +1,14 @@
 id: guinea_fowl_egg
-name_en: guinea fowl egg
-name_fr: œuf de pintade
+names:
+  en:
+    name: guinea fowl egg
+    unit_label: egg
+  fr:
+    name: œuf de pintade
+    unit_label: oeuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: oeuf
 food_group: egg
+variant_of: egg
 states:
   raw:
     portion_g: 30.0

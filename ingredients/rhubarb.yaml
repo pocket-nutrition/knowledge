@@ -1,11 +1,15 @@
 id: rhubarb
-name_en: rhubarb
-name_fr: rhubarbe
+names:
+  en:
+    name: rhubarb
+  fr:
+    name: rhubarbe
 food_group: vegetable
+foodex2: A00SD
 states:
   raw:
     portion_g: 86.0
-    density_g_ml: 1.133
+    density_g_ml: 0.55
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

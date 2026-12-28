@@ -1,0 +1,14 @@
+source: fineli
+source_id: '3230'
+label: ONION, FRIED / SIPULI, PAISTETTU
+canonical_ingredient_id: onion
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: onion
+  verdict: added_fat
+  reason: Fried onion with 8.2 g fat, against 0.1 g raw.
+  reader: ai
+  rechecked_by: ai

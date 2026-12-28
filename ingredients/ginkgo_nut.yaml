@@ -1,7 +1,10 @@
 id: ginkgo_nut
-name_en: ginkgo nut
-name_fr: noix de ginkgo
-name_en_plural: ginkgo nuts
+names:
+  en:
+    name: ginkgo nut
+    plural: ginkgo nuts
+  fr:
+    name: noix de ginkgo
 serving_mode: weight
 food_group: nut_seed
 states:

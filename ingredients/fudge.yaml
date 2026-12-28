@@ -1,6 +1,9 @@
 id: fudge
-name_en: fudge
-name_fr: caramel
+names:
+  en:
+    name: fudge
+  fr:
+    name: caramel
 serving_mode: weight
 food_group: sweetener
 states:

@@ -1,6 +1,9 @@
 id: golden_sugar
-name_en: golden sugar
-name_fr: sucre blond
+names:
+  en:
+    name: golden sugar
+  fr:
+    name: sucre blond
 serving_mode: weight
 food_group: sweetener
 states:

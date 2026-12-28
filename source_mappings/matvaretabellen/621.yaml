@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '621'
+label: Sorghum
+meta:
+  foodex2: A001L
+  name_original: Sorghum
+canonical_ingredient_id: sorghum
+confidence: 0.8
+match_method: foodex2

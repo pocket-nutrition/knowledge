@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11062'
+label: PEAR, WITHOUT SKIN
+meta:
+  foodex2: A01DP
+  name_original: PÄÄRYNÄ, KUORITTU
+canonical_ingredient_id: pear
+confidence: 0.8
+match_method: foodex2

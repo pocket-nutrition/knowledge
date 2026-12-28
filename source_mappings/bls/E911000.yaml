@@ -1,0 +1,10 @@
+source: bls
+source_id: E911000
+label: Pasta egg-free, Ravioli (vegetable filling) in tomato sauce, canned
+meta:
+  group: E
+  name_de: Teigwaren eifrei, Ravioli (Gemüsefüllung) in Tomatensoße, Konserve
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,9 +1,12 @@
 id: taggiasca_olive
-name_en: taggiasca olive
-name_fr: olive taggiasca
+names:
+  en:
+    name: taggiasca olive
+    unit_label: olive
+  fr:
+    name: olive taggiasca
+    unit_label: olive
 serving_mode: item
-unit_label_en: olive
-unit_label_fr: olive
 food_group: vegetable
 states:
   raw:

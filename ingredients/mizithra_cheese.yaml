@@ -1,6 +1,9 @@
 id: mizithra_cheese
-name_en: mizithra cheese
-name_fr: fromage mizithra
+names:
+  en:
+    name: mizithra cheese
+  fr:
+    name: fromage mizithra
 serving_mode: weight
 food_group: dairy
 states:

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2674'
+label: Serrano ham
+meta:
+  foodex2: A022T
+  name_original: Serranoskinke
+canonical_ingredient_id: serrano_ham
+confidence: 0.8
+match_method: name_en_exact

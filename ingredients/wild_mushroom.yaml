@@ -1,12 +1,16 @@
 id: wild_mushroom
-name_en: wild mushroom
-name_fr: champignon sauvage
+names:
+  en:
+    name: wild mushroom
+  fr:
+    name: champignon sauvage
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked:
     portion_g: 80.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

@@ -1,12 +1,17 @@
 id: canned_pear
-name_en: canned pear
-name_fr: poire en conserve
+names:
+  en:
+    name: canned pear
+  fr:
+    name: poire en conserve
 serving_mode: weight
 food_group: fruit
 states:
   raw:
     portion_g: 141.0
     density_g_ml: 1.057
+  cooked:
+    density_g_ml: 1.12
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

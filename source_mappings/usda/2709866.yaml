@@ -1,4 +1,4 @@
-canonical_ingredient_id: canned_green_bean
+canonical_ingredient_id: null
 confidence: 0.65
 label: Green beans, canned, reduced sodium, cooked, fat added, NS as to fat type
 match_method: auto_token

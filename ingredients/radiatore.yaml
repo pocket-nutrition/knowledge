@@ -1,6 +1,9 @@
 id: radiatore
-name_en: radiatore
-name_fr: radiatore
+names:
+  en:
+    name: radiatore
+  fr:
+    name: radiatore
 food_group: cereal
 states:
   raw:

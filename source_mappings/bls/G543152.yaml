@@ -1,0 +1,10 @@
+source: bls
+source_id: G543152
+label: Sweet pepper red, stewed
+meta:
+  group: G
+  name_de: Gemüsepaprika rot, gedünstet
+canonical_ingredient_id: red_bell_pepper
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed

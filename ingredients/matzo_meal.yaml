@@ -1,6 +1,9 @@
 id: matzo_meal
-name_en: matzo meal
-name_fr: farine de matzo
+names:
+  en:
+    name: matzo meal
+  fr:
+    name: farine de matzo
 serving_mode: weight
 food_group: cereal
 states:

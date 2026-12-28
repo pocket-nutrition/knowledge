@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1137'
+label: Oil, rapeseed
+meta:
+  foodex2: A036V
+  name_original: Rapsolje
+canonical_ingredient_id: canola_oil
+confidence: 0.8
+match_method: foodex2

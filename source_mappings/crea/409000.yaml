@@ -1,0 +1,9 @@
+source: crea
+source_id: '409000'
+label: Sparkling Wine,
+meta:
+  foodex2: A03MZ
+  name_original: Spumante
+canonical_ingredient_id: sparkling_wine
+confidence: 0.8
+match_method: foodex2

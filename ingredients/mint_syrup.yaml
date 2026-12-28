@@ -1,6 +1,9 @@
 id: mint_syrup
-name_en: mint syrup
-name_fr: sirop de menthe
+names:
+  en:
+    name: mint syrup
+  fr:
+    name: sirop de menthe
 serving_mode: measure
 food_group: sweetener
 states:

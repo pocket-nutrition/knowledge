@@ -1,8 +1,12 @@
 id: pomegranate_juice
-name_en: pomegranate juice
-name_fr: jus de grenade
+names:
+  en:
+    name: pomegranate juice
+  fr:
+    name: jus de grenade
 serving_mode: volume
 food_group: beverage
+foodex2: A03AD
 states:
   raw:
     portion_g: 140.0

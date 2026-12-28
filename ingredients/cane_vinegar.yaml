@@ -1,6 +1,9 @@
 id: cane_vinegar
-name_en: cane vinegar
-name_fr: vinaigre de canne
+names:
+  en:
+    name: cane vinegar
+  fr:
+    name: vinaigre de canne
 serving_mode: volume
 food_group: sauce
 states:

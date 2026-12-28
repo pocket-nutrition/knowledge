@@ -1,6 +1,9 @@
 id: tarragon_vinegar
-name_en: tarragon vinegar
-name_fr: vinaigre d'estragon
+names:
+  en:
+    name: tarragon vinegar
+  fr:
+    name: vinaigre d’estragon
 serving_mode: measure
 food_group: sauce
 states:

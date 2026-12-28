@@ -1,8 +1,14 @@
 id: beef_liver
-name_en: beef liver
-name_fr: foie de bœuf
+names:
+  en:
+    name: beef liver
+    aliases:
+    - ox liver
+  fr:
+    name: foie de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A01XG
 states:
   raw:
     portion_g: 100.0

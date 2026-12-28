@@ -1,6 +1,9 @@
 id: white_bbq_sauce
-name_en: white bbq sauce
-name_fr: sauce barbecue blanche
+names:
+  en:
+    name: white bbq sauce
+  fr:
+    name: sauce barbecue blanche
 food_group: sauce
 states:
   raw:

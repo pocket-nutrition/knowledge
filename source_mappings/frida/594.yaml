@@ -1,0 +1,9 @@
+source: frida
+source_id: '594'
+label: Ling, fillet, raw
+meta:
+  foodex2: A02CC
+  name_original: Lange, filet, rå
+canonical_ingredient_id: ling
+confidence: 0.8
+match_method: foodex2

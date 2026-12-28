@@ -1,6 +1,9 @@
 id: dried_tamarind
-name_en: dried tamarind
-name_fr: tamarin séché
+names:
+  en:
+    name: dried tamarind
+  fr:
+    name: tamarin séché
 serving_mode: weight
 food_group: fruit
 states:

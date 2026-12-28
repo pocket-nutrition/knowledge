@@ -1,8 +1,12 @@
 id: cocktail_sauce
-name_en: cocktail sauce
-name_fr: sauce cocktail
+names:
+  en:
+    name: cocktail sauce
+  fr:
+    name: sauce cocktail
 serving_mode: measure
 food_group: sauce
+foodex2: A044X
 states:
   raw:
     portion_g: 60.0

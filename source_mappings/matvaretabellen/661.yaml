@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '661'
+label: Rice, white, long-grain, cooked / Ris, polert, langkornet, kokt
+canonical_ingredient_id: rice_white
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: rice_white
+  verdict: same_food
+  reason: Cooked long-grain white rice; matches boiled rows
+  reader: ai

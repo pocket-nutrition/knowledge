@@ -1,0 +1,15 @@
+confidence: 0.8
+cooking_method: grilled
+notes: FSANZ NPC 2026 weight change factor -25 % for "Smoked fish" (Baked, Grilled)
+nutrient_retention:
+  iron_mg: 0.95
+  niacin_mg: 0.82
+  phosphorus_mg: 0.88
+  potassium_mg: 0.82
+  vitamin_b12_ug: 0.8
+  vitamin_b6_mg: 0.75
+  vitamin_d_ug: 0.85
+  zinc_mg: 0.95
+raw_id: smoked_fish
+source: fsanz_npc
+yield_factor: 0.75

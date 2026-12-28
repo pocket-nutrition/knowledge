@@ -1,0 +1,10 @@
+source: bls
+source_id: H861062
+label: Tofu baked
+meta:
+  group: H
+  name_de: Tofu gebacken
+canonical_ingredient_id: tofu
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '202'
+label: Coconut meat
+meta:
+  foodex2: A014K
+  name_original: Kokosnootvlees
+canonical_ingredient_id: coconut
+confidence: 0.8
+match_method: foodex2

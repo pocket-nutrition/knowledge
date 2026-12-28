@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: pinto_bean
+  verdict: prepared_form
+  reason: Canned, salted, drained pinto beans; the name means the dry pulse.
+  reader: ai
+  rechecked_by: ai

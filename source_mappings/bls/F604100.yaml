@@ -1,0 +1,10 @@
+source: bls
+source_id: F604100
+label: Grapefruit raw
+meta:
+  group: F
+  name_de: Grapefruit roh
+canonical_ingredient_id: grapefruit
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

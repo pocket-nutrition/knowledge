@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1914'
+label: Madeira wine vol. % 18
+meta:
+  foodex2: A03NK
+  name_original: Starkvin vol. % 18 typ Madeira
+canonical_ingredient_id: madeira_wine
+confidence: 0.8
+match_method: foodex2

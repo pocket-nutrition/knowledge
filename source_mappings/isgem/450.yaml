@@ -1,0 +1,9 @@
+source: isgem
+source_id: '450'
+label: Pear, raw
+meta:
+  foodex2: A01DP
+  name_original: PERUR
+canonical_ingredient_id: pear
+confidence: 0.8
+match_method: foodex2

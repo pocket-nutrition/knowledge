@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706218'
-canonical_ingredient_id: beef
+canonical_ingredient_id: null
 label: Beef, prepackaged or deli, luncheon meat
 cooking_method: cooked
 match_method: auto_ai

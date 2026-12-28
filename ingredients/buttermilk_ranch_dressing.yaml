@@ -1,6 +1,9 @@
 id: buttermilk_ranch_dressing
-name_en: buttermilk ranch dressing
-name_fr: sauce ranch au babeurre
+names:
+  en:
+    name: buttermilk ranch dressing
+  fr:
+    name: sauce ranch au babeurre
 serving_mode: measure
 food_group: sauce
 states:

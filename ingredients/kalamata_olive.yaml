@@ -1,9 +1,12 @@
 id: kalamata_olive
-name_en: kalamata olive
-name_fr: olive kalamata
+names:
+  en:
+    name: kalamata olive
+    unit_label: olive
+  fr:
+    name: olive kalamata
+    unit_label: olive
 serving_mode: item
-unit_label_en: olive
-unit_label_fr: olive
 food_group: vegetable
 states:
   raw:

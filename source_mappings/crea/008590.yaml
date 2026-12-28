@@ -1,0 +1,9 @@
+source: crea
+source_id: 008590
+label: Pine Nuts
+meta:
+  foodex2: A01BV
+  name_original: Pinoli
+canonical_ingredient_id: pine_nut
+confidence: 0.8
+match_method: foodex2

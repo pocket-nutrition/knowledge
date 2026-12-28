@@ -1,8 +1,16 @@
 id: flaxseed_oil
-name_en: flaxseed oil
-name_fr: huile de lin
+names:
+  en:
+    name: flaxseed oil
+    aliases:
+    - linseed oil
+  fr:
+    name: huile de lin
+    aliases:
+    - huile de graines de lin
 serving_mode: measure
 food_group: fat
+foodex2: A037G
 states:
   raw:
     portion_g: 14.0
@@ -10,10 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: processed
-aliases_en:
-- linseed oil
-aliases_fr:
-- huile de graines de lin
 serving_unit_types:
 - teaspoon
 - tablespoon

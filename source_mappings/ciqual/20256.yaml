@@ -1,9 +1,14 @@
 source: ciqual
 source_id: '20256'
-canonical_ingredient_id: sun_dried_tomato
+canonical_ingredient_id: sun_dried_tomato_in_oil
 label: Tomate, séchée, à l'huile
-cooking_method: dry
+cooking_method: raw
 match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: sun_dried_tomato_in_oil
+  verdict: same_food
+  reader: ai
+  reason: dried tomato in oil

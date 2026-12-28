@@ -1,0 +1,10 @@
+source: bls
+source_id: K701142
+label: Button mushroom braised without fat
+meta:
+  group: K
+  name_de: Champignon geschmort ohne Fett
+canonical_ingredient_id: button_mushroom
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

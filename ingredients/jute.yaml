@@ -1,11 +1,17 @@
 id: jute
-name_en: Jute
-name_fr: corète potagère
+names:
+  en:
+    name: Jute
+  fr:
+    name: corète potagère
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 28.0
+    density_g_ml: 0.12
+  cooked:
+    density_g_ml: 0.37
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

@@ -1,0 +1,12 @@
+source: crea
+source_id: '005045'
+label: Asparagus, coltivated, boiled in distilled water, no salt, drained / Asparagi di campo, cotti, bolliti
+canonical_ingredient_id: asparagus
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: Boiled cultivated asparagus; values fit
+  reader: ai

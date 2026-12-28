@@ -1,6 +1,9 @@
 id: pickling_juice
-name_en: pickling juice
-name_fr: jus de marinade
+names:
+  en:
+    name: pickling juice
+  fr:
+    name: jus de marinade
 serving_mode: volume
 food_group: other
 states:

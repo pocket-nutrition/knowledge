@@ -1,6 +1,9 @@
 id: acai_berry
-name_en: acai berry
-name_fr: baie d'açaï
+names:
+  en:
+    name: acai berry
+  fr:
+    name: baie d’açaï
 serving_mode: weight
 food_group: fruit
 states:

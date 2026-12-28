@@ -1,13 +1,23 @@
 id: watercress
-name_en: watercress
-name_fr: cresson
+names:
+  en:
+    name: watercress
+    aliases:
+    - cress
+  fr:
+    name: cresson
 serving_mode: weight
 food_group: vegetable
+foodex2: A00ND
 states:
   raw:
     portion_g: 34.0
-    density_g_ml: 0.144
+    density_g_ml: 0.14
+  cooked:
+    density_g_ml: 0.6
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
+serving_unit_types:
+- leaf_handful
 display_unit: g

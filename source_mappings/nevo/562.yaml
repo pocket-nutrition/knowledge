@@ -1,0 +1,9 @@
+source: nevo
+source_id: '562'
+label: Leek raw
+meta:
+  foodex2: A00SB
+  name_original: Prei rauw
+canonical_ingredient_id: leek
+confidence: 0.8
+match_method: foodex2

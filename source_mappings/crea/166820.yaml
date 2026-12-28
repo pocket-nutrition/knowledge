@@ -1,0 +1,9 @@
+source: crea
+source_id: '166820'
+label: Whey cheese, ricotta, cow milk
+meta:
+  foodex2: A02QL
+  name_original: Ricotta di vacca
+canonical_ingredient_id: ricotta
+confidence: 0.8
+match_method: foodex2

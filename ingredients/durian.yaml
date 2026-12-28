@@ -1,7 +1,11 @@
 id: durian
-name_en: durian
-name_fr: durian
+names:
+  en:
+    name: durian
+  fr:
+    name: durian
 food_group: fruit
+foodex2: A01LS
 states:
   raw:
     portion_g: 150.0

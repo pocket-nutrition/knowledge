@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3046'
+label: Wheat bread brown Turkish
+meta:
+  foodex2: A005E
+  name_original: Tarwebrood bruin Turks
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

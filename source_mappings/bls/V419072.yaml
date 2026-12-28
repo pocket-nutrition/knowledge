@@ -1,0 +1,10 @@
+source: bls
+source_id: V419072
+label: Chicken wings, with skin, marinated, grilled
+meta:
+  group: V
+  name_de: Hähnchen Flügel, mit Haut, mariniert, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

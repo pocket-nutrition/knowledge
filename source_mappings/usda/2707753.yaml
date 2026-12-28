@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707753'
-canonical_ingredient_id: bread
+canonical_ingredient_id: null
 label: Roll, whole grain white, hot dog bun
 match_method: ai_review
 confidence: 0.9

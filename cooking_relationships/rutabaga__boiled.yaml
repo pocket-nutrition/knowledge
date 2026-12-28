@@ -1,0 +1,19 @@
+confidence: 0.8
+cooking_method: boiled
+notes: 'USDA Agriculture Handbook 102 (1975), item 2225: Rutabagas, Raw, pared, boiled
+  or steamed, yield 93 %'
+nutrient_retention:
+  calcium_mg: 0.93
+  iron_mg: 0.82
+  magnesium_mg: 0.68
+  niacin_mg: 0.71
+  phosphorus_mg: 0.82
+  potassium_mg: 0.59
+  sodium_mg: 0.72
+  vitamin_b12_ug: 0.82
+  vitamin_b6_mg: 0.66
+  vitamin_c_mg: 0.54
+  zinc_mg: 0.82
+raw_id: rutabaga
+source: usda_ah102
+yield_factor: 0.93

@@ -1,0 +1,9 @@
+source: bls
+source_id: R930000
+label: Vanilla butter cream with egg, light, for pastry/tortes
+meta:
+  group: R
+  name_de: Vanillebuttercreme eihaltig, gestreckt, für Gebäck/Torten
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

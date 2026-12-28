@@ -1,9 +1,12 @@
 id: kaffir_lime
-name_en: kaffir lime
-name_fr: combava
+names:
+  en:
+    name: kaffir lime
+    unit_label: lime
+  fr:
+    name: combava
+    unit_label: combava
 serving_mode: item
-unit_label_en: lime
-unit_label_fr: combava
 food_group: fruit
 states:
   raw:

@@ -1,0 +1,10 @@
+source: bls
+source_id: V414172
+label: Chicken whole, boneless, with skin, grilled
+meta:
+  group: V
+  name_de: Hähnchen ganz, entbeint, mit Haut, gegrillt
+canonical_ingredient_id: whole_chicken
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

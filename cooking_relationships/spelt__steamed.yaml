@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor +80 % for "Spelt" (Boiled, Stewed, Pressure
+  cooker stewed, Microwave stewed)
+raw_id: spelt
+source: fsanz_npc
+yield_factor: 1.8

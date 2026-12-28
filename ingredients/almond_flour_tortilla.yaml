@@ -1,9 +1,12 @@
 id: almond_flour_tortilla
-name_en: almond flour tortilla
-name_fr: tortilla à la farine d'amande
+names:
+  en:
+    name: almond flour tortilla
+    unit_label: tortilla
+  fr:
+    name: tortilla à la farine d’amande
+    unit_label: tortilla
 serving_mode: item
-unit_label_en: tortilla
-unit_label_fr: tortilla
 food_group: baked_good
 states:
   processed:

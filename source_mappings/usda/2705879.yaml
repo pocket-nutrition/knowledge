@@ -1,7 +1,6 @@
 source: usda
 source_id: '2705879'
-canonical_ingredient_id: prosciutto
+canonical_ingredient_id: null
 label: Ham, prosciutto
-cooking_method: cooked
 match_method: ai_review
 confidence: 0.9

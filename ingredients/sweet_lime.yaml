@@ -1,9 +1,12 @@
 id: sweet_lime
-name_en: sweet lime
-name_fr: limette
+names:
+  en:
+    name: sweet lime
+    unit_label: lime
+  fr:
+    name: limette
+    unit_label: limette
 serving_mode: item
-unit_label_en: lime
-unit_label_fr: limette
 food_group: fruit
 states:
   raw:

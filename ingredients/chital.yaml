@@ -1,6 +1,9 @@
 id: chital
-name_en: chital
-name_fr: chital
+names:
+  en:
+    name: chital
+  fr:
+    name: chital
 serving_mode: weight
 food_group: meat
 states:

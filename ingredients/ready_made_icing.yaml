@@ -1,6 +1,9 @@
 id: ready_made_icing
-name_en: ready-made icing
-name_fr: glaçage prêt à l'emploi
+names:
+  en:
+    name: ready-made icing
+  fr:
+    name: glaçage prêt à l’emploi
 serving_mode: measure
 food_group: sweetener
 states:

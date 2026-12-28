@@ -1,8 +1,7 @@
 source: usda
 source_id: '2709926'
-canonical_ingredient_id: canned_corn
+canonical_ingredient_id: null
 label: Corn, canned, reduced sodium, cooked with oil
-cooking_method: cooked
 match_method: ai_review
 confidence: 0.9
 meta:

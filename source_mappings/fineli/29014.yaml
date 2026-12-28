@@ -1,0 +1,9 @@
+source: fineli
+source_id: '29014'
+label: COCONUT MILK
+meta:
+  foodex2: A01BK
+  name_original: KOOKOSMAITO, KOOKOSJUOMA
+canonical_ingredient_id: coconut_milk
+confidence: 0.8
+match_method: foodex2

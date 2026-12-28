@@ -1,8 +1,12 @@
 id: babaco
-name_en: babaco
-name_fr: babaco
+names:
+  en:
+    name: babaco
+  fr:
+    name: babaco
 serving_mode: weight
 food_group: fruit
+foodex2: A01LX
 states:
   raw:
     portion_g: 100.0

@@ -1,6 +1,12 @@
 id: sea_cucumber
-name_en: sea cucumber
-name_fr: concombre de mer
+names:
+  en:
+    name: sea cucumber
+  fr:
+    name: concombre de mer
+    aliases:
+    - holothurie
+    - bêche-de-mer
 serving_mode: weight
 food_group: shellfish
 states:
@@ -9,7 +15,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- holothurie
-- bêche-de-mer
 display_unit: g

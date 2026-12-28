@@ -1,6 +1,9 @@
 id: wheatgrass_powder
-name_en: wheatgrass powder
-name_fr: poudre d'herbe de blé
+names:
+  en:
+    name: wheatgrass powder
+  fr:
+    name: poudre d’herbe de blé
 serving_mode: measure
 food_group: spice_herb
 states:

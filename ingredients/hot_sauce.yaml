@@ -1,6 +1,9 @@
 id: hot_sauce
-name_en: hot sauce
-name_fr: sauce piquante
+names:
+  en:
+    name: hot sauce
+  fr:
+    name: sauce piquante
 serving_mode: measure
 food_group: sauce
 states:

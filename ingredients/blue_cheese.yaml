@@ -1,6 +1,11 @@
 id: blue_cheese
-name_en: blue cheese
-name_fr: fromage bleu
+names:
+  en:
+    name: blue cheese
+  fr:
+    name: fromage bleu
+    aliases:
+    - bleu
 serving_mode: weight
 food_group: dairy
 states:
@@ -10,6 +15,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- bleu
 display_unit: g

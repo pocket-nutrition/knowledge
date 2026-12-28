@@ -1,0 +1,10 @@
+source: bls
+source_id: U255142
+label: Beef brisket/centre cut, braised without fat
+meta:
+  group: U
+  name_de: Rind Brustkern/Mittelbrust, geschmort ohne Fett
+canonical_ingredient_id: beef_brisket
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

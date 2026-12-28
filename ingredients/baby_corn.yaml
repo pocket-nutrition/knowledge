@@ -1,6 +1,11 @@
 id: baby_corn
-name_en: baby corn
-name_fr: maïs miniature
+names:
+  en:
+    name: baby corn
+  fr:
+    name: maïs miniature
+    aliases:
+    - jeune maïs
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- jeune maïs
 display_unit: g

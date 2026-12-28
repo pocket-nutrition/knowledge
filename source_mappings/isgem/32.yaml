@@ -1,0 +1,9 @@
+source: isgem
+source_id: '32'
+label: Mussel, raw
+meta:
+  foodex2: A0FCY
+  name_original: KRÆKLINGUR, hrár
+canonical_ingredient_id: mussel
+confidence: 0.8
+match_method: foodex2

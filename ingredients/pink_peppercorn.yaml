@@ -1,6 +1,9 @@
 id: pink_peppercorn
-name_en: pink peppercorn
-name_fr: baie rose
+names:
+  en:
+    name: pink peppercorn
+  fr:
+    name: baie rose
 serving_mode: measure
 food_group: spice_herb
 states:

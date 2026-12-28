@@ -1,0 +1,10 @@
+source: bls
+source_id: U711100
+label: Sheep fillet medaillon, raw
+meta:
+  group: U
+  name_de: Schaf Filetmedaillon, roh
+canonical_ingredient_id: lamb_loin
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

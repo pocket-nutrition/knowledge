@@ -1,8 +1,12 @@
 id: chestnut
-name_en: chestnut
-name_fr: châtaigne
+names:
+  en:
+    name: chestnut
+  fr:
+    name: châtaigne
 serving_mode: weight
 food_group: nut_seed
+foodex2: A014J
 states:
   raw:
     portion_g: 120.0

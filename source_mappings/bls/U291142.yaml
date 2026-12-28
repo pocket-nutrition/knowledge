@@ -1,0 +1,10 @@
+source: bls
+source_id: U291142
+label: Beef leg/hindshank, braised without fat
+meta:
+  group: U
+  name_de: Rind Hinterhesse, geschmort ohne Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

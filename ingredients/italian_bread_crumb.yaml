@@ -1,6 +1,9 @@
 id: italian_bread_crumb
-name_en: italian bread crumb
-name_fr: chapelure italienne
+names:
+  en:
+    name: italian bread crumb
+  fr:
+    name: chapelure italienne
 serving_mode: weight
 food_group: baked_good
 states:

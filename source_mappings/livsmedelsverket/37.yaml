@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '37'
+label: Safflower oil
+meta:
+  foodex2: A037B
+  name_original: Tistelolja
+canonical_ingredient_id: safflower_oil
+confidence: 0.8
+match_method: foodex2

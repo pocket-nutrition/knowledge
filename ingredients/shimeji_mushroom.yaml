@@ -1,8 +1,12 @@
 id: shimeji_mushroom
-name_en: shimeji mushroom
-name_fr: champignon shimeji
+names:
+  en:
+    name: shimeji mushroom
+  fr:
+    name: champignon shimeji
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked: {}
   raw:

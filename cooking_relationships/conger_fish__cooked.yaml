@@ -1,0 +1,14 @@
+confidence: 0.81
+cooking_method: cooked
+notes: 'Inherited from eel (ciqual_pair): variant_of in ingredients/conger_fish.yaml'
+nutrient_retention:
+  iron_mg: 0.94
+  niacin_mg: 0.8
+  phosphorus_mg: 0.87
+  potassium_mg: 0.8
+  vitamin_b12_ug: 0.78
+  vitamin_b6_mg: 0.73
+  vitamin_d_ug: 0.85
+  zinc_mg: 0.94
+raw_id: conger_fish
+source: variant

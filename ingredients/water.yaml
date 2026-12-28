@@ -1,6 +1,9 @@
 id: water
-name_en: water
-name_fr: eau
+names:
+  en:
+    name: water
+  fr:
+    name: eau
 serving_mode: volume
 food_group: beverage
 states:

@@ -1,4 +1,4 @@
-canonical_ingredient_id: flour
+canonical_ingredient_id: brown_rice_flour
 confidence: 0.8
 label: Flour, rice, brown
 match_method: auto_before_comma

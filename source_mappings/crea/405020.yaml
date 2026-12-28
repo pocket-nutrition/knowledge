@@ -1,0 +1,9 @@
+source: crea
+source_id: '405020'
+label: Red Wine
+meta:
+  foodex2: A03MX
+  name_original: Vino da pasto rosso
+canonical_ingredient_id: red_wine
+confidence: 0.8
+match_method: foodex2

@@ -1,8 +1,12 @@
 id: chicory_coffee
-name_en: chicory coffee
-name_fr: chicorée
+names:
+  en:
+    name: chicory coffee
+  fr:
+    name: chicorée
 serving_mode: volume
 food_group: beverage
+foodex2: A03KN
 states:
   raw:
     portion_g: 179.0

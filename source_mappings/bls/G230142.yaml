@@ -1,0 +1,10 @@
+source: bls
+source_id: G230142
+label: Chard/leaf beet, braised without fat
+meta:
+  group: G
+  name_de: Mangold geschmort ohne Fett
+canonical_ingredient_id: chard
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

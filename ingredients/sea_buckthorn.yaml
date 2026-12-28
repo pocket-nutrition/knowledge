@@ -1,6 +1,9 @@
 id: sea_buckthorn
-name_en: sea buckthorn
-name_fr: argousier
+names:
+  en:
+    name: sea buckthorn
+  fr:
+    name: argousier
 serving_mode: weight
 food_group: fruit
 states:

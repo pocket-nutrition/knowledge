@@ -1,6 +1,9 @@
 id: melon_seed
-name_en: melon seed
-name_fr: graine de melon
+names:
+  en:
+    name: melon seed
+  fr:
+    name: graine de melon
 serving_mode: weight
 food_group: nut_seed
 states:

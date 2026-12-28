@@ -1,6 +1,14 @@
 id: matoki
-name_en: matoki
-name_fr: matoké
+names:
+  en:
+    name: matoki
+    aliases:
+    - matooke
+    - cooking banana
+  fr:
+    name: matoké
+    aliases:
+    - banane plantain à cuire
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,9 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- matooke
-- cooking banana
-aliases_fr:
-- banane plantain à cuire
 display_unit: g

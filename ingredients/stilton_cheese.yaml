@@ -1,6 +1,9 @@
 id: stilton_cheese
-name_en: stilton cheese
-name_fr: stilton
+names:
+  en:
+    name: stilton cheese
+  fr:
+    name: stilton
 serving_mode: weight
 food_group: dairy
 states:

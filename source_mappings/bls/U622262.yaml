@@ -1,0 +1,10 @@
+source: bls
+source_id: U622262
+label: Pork loin (cranial part) deep-frozen, fried without fat (oven)
+meta:
+  group: U
+  name_de: Schwein Kotelett (Rücken/cranial) tiefgefroren, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: pork_loin
+confidence: 0.92
+match_method: auto_precise
+cooking_method: roasted

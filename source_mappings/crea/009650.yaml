@@ -1,0 +1,9 @@
+source: crea
+source_id: 009650
+label: Sunflower Oil
+meta:
+  foodex2: A037D
+  name_original: Olio di girasole
+canonical_ingredient_id: sunflower_oil
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,18 @@
 id: tiger_nuts
-name_en: tiger nuts
-name_fr: souchet
+names:
+  en:
+    name: tiger nuts
+    aliases:
+    - tigernuts
+    - chufa
+    - earth almond
+    - tigernut
+  fr:
+    name: souchet
+    aliases:
+    - noix tigrée
+    - amande de terre
+    - chufa
 serving_mode: weight
 food_group: nut_seed
 states:
@@ -10,14 +22,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- tigernuts
-- chufa
-- earth almond
-aliases_fr:
-- noix tigrée
-- amande de terre
-- chufa
 serving_unit_types:
 - small_handful
 - handful

@@ -1,6 +1,9 @@
 id: marinara_sauce
-name_en: marinara sauce
-name_fr: sauce marinara
+names:
+  en:
+    name: marinara sauce
+  fr:
+    name: sauce marinara
 serving_mode: measure
 food_group: sauce
 states:

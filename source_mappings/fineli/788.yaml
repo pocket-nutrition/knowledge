@@ -1,0 +1,9 @@
+source: fineli
+source_id: '788'
+label: LIVER, CHICKEN
+meta:
+  foodex2: A01XZ
+  name_original: MAKSA, BROILERIN
+canonical_ingredient_id: chicken_liver
+confidence: 0.8
+match_method: foodex2

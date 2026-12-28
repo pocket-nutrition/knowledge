@@ -1,8 +1,12 @@
 id: carangue
-name_en: jack fish
-name_fr: carangue
+names:
+  en:
+    name: jack fish
+  fr:
+    name: carangue
 serving_mode: weight
 food_group: fish
+foodex2: A02BR
 states:
   cooked: {}
   raw:

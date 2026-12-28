@@ -1,9 +1,12 @@
 id: arabic_bread
-name_en: arabic bread
-name_fr: pain arabe
+names:
+  en:
+    name: arabic bread
+    unit_label: piece
+  fr:
+    name: pain arabe
+    unit_label: pain
 serving_mode: item
-unit_label_en: piece
-unit_label_fr: pain
 food_group: baked_good
 states:
   processed:

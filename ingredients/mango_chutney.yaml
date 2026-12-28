@@ -1,6 +1,9 @@
 id: mango_chutney
-name_en: mango chutney
-name_fr: chutney de mangue
+names:
+  en:
+    name: mango chutney
+  fr:
+    name: chutney de mangue
 serving_mode: measure
 food_group: sauce
 states:

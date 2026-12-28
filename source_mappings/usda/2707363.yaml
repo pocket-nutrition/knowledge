@@ -1,8 +1,7 @@
 source: usda
 source_id: '2707363'
-canonical_ingredient_id: canned_black_bean
+canonical_ingredient_id: null
 label: Black beans, from canned, no added fat
-cooking_method: cooked
 match_method: auto_token
 confidence: 0.65
 meta:

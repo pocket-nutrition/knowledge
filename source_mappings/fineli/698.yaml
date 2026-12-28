@@ -1,0 +1,9 @@
+source: fineli
+source_id: '698'
+label: CHEESE, CHEDDAR TYPE, 34% FAT
+meta:
+  foodex2: A02YK
+  name_original: JUUSTO, CHEDDAR, RASVAA 34 %
+canonical_ingredient_id: cheddar_cheese
+confidence: 0.8
+match_method: foodex2

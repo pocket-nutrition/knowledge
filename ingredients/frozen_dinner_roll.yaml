@@ -1,6 +1,9 @@
 id: frozen_dinner_roll
-name_en: frozen dinner roll
-name_fr: petit pain à cuire surgelé
+names:
+  en:
+    name: frozen dinner roll
+  fr:
+    name: petit pain à cuire surgelé
 food_group: baked_good
 states:
   raw:

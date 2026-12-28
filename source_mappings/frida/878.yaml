@@ -1,0 +1,9 @@
+source: frida
+source_id: '878'
+label: Asparagus, white, raw
+meta:
+  foodex2: A00RT
+  name_original: Asparges, hvide, rå
+canonical_ingredient_id: white_asparagus
+confidence: 0.8
+match_method: manual

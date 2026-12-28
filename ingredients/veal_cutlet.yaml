@@ -1,9 +1,12 @@
 id: veal_cutlet
-name_en: veal cutlet
-name_fr: escalope de veau
+names:
+  en:
+    name: veal cutlet
+    unit_label: cutlet
+  fr:
+    name: escalope de veau
+    unit_label: escalope
 serving_mode: item
-unit_label_en: cutlet
-unit_label_fr: escalope
 food_group: meat
 states:
   raw:

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31968'
+label: ICE CREAM, CREAM BASED, LACTOSE-FREE
+meta:
+  foodex2: A02QA
+  name_original: JÄÄTELÖ, KERMAJÄÄTELÖ, LAKTOOSITON
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

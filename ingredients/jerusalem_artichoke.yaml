@@ -1,8 +1,17 @@
 food_group: vegetable
+foodex2: A00QQ
 id: jerusalem_artichoke
-name_en: Jerusalem artichoke
-name_fr: Crosne
+names:
+  en:
+    name: Jerusalem artichoke
+    aliases:
+    - topinambur
+    - sunchoke
+    - sunroot
+  fr:
+    name: topinambour
 states:
   raw:
     density_g_ml: 1.05
     portion_g: 80
+typical_state: boiled

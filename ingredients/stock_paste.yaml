@@ -1,6 +1,9 @@
 id: stock_paste
-name_en: stock paste
-name_fr: pâte de bouillon
+names:
+  en:
+    name: stock paste
+  fr:
+    name: pâte de bouillon
 serving_mode: measure
 food_group: sauce
 states:

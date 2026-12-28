@@ -1,6 +1,9 @@
 id: truffle_cheese
-name_en: truffle cheese
-name_fr: fromage truffé
+names:
+  en:
+    name: truffle cheese
+  fr:
+    name: fromage truffé
 serving_mode: weight
 food_group: dairy
 states:

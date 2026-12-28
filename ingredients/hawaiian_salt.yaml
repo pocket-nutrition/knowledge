@@ -1,6 +1,9 @@
 id: hawaiian_salt
-name_en: hawaiian salt
-name_fr: sel d'Hawaï (alaea)
+names:
+  en:
+    name: hawaiian salt
+  fr:
+    name: sel d’Hawaï (alaea)
 serving_mode: measure
 food_group: spice_herb
 states:

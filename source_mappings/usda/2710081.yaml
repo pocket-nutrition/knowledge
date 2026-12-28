@@ -1,4 +1,4 @@
-canonical_ingredient_id: eggplant
+canonical_ingredient_id: null
 confidence: 0.8
 label: Eggplant, pickled
 match_method: auto_before_comma

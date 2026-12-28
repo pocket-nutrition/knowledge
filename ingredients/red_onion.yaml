@@ -1,8 +1,12 @@
 id: red_onion
-name_en: red onion
-name_fr: oignon rouge
+names:
+  en:
+    name: red onion
+  fr:
+    name: oignon rouge
 serving_mode: weight
 food_group: vegetable
+foodex2: A00HC
 states:
   raw:
     portion_g: 80.0
@@ -11,3 +15,4 @@ can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
 display_unit: g
+extends: onion

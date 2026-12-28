@@ -1,6 +1,9 @@
 id: dried_lemon
-name_en: dried lemon
-name_fr: citron séché
+names:
+  en:
+    name: dried lemon
+  fr:
+    name: citron séché
 serving_mode: weight
 food_group: fruit
 states:

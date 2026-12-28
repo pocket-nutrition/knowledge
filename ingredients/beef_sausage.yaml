@@ -1,12 +1,17 @@
 id: beef_sausage
-name_en: beef sausage
-name_fr: saucisse de bœuf
-name_en_plural: beef sausages
-name_fr_plural: saucisses de bœuf
+names:
+  en:
+    name: beef sausage
+    plural: beef sausages
+    unit_label: sausage
+  fr:
+    name: saucisse de bœuf
+    plural: saucisses de bœuf
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
+foodex2: A024J
+variant_of: sausage
 states:
   raw:
     portion_g: 56.0

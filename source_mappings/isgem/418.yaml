@@ -1,0 +1,9 @@
+source: isgem
+source_id: '418'
+label: Oats, rolled
+meta:
+  foodex2: A00DH
+  name_original: HAFRAR, hafraflögur
+canonical_ingredient_id: rolled_oat
+confidence: 0.8
+match_method: name_en_exact

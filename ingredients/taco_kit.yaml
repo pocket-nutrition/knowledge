@@ -1,9 +1,12 @@
 id: taco_kit
-name_en: taco kit
-name_fr: kit à tacos
+names:
+  en:
+    name: taco kit
+    unit_label: kit
+  fr:
+    name: kit à tacos
+    unit_label: kit
 serving_mode: item
-unit_label_en: kit
-unit_label_fr: kit
 food_group: other
 states:
   raw:

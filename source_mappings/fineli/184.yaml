@@ -1,0 +1,9 @@
+source: fineli
+source_id: '184'
+label: TORTILLA CHIPS, TACO SHELL
+meta:
+  foodex2: A00FD
+  name_original: MAISSILASTU, TACOKUORI
+canonical_ingredient_id: tortilla_chips
+confidence: 0.8
+match_method: foodex2

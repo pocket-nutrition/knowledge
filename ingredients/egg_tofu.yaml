@@ -1,6 +1,9 @@
 id: egg_tofu
-name_en: egg tofu
-name_fr: tofu aux œufs
+names:
+  en:
+    name: egg tofu
+  fr:
+    name: tofu aux œufs
 serving_mode: weight
 food_group: legume
 states:

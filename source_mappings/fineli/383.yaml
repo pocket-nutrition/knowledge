@@ -1,0 +1,9 @@
+source: fineli
+source_id: '383'
+label: NUT, PEANUT, SALT
+meta:
+  foodex2: A015H
+  name_original: PÄHKINÄ, SUOLAPÄHKINÄ
+canonical_ingredient_id: peanut
+confidence: 0.8
+match_method: foodex2

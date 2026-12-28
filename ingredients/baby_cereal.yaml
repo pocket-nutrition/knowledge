@@ -1,6 +1,9 @@
 id: baby_cereal
-name_en: baby cereal
-name_fr: céréales pour bébé
+names:
+  en:
+    name: baby cereal
+  fr:
+    name: céréales pour bébé
 serving_mode: weight
 food_group: cereal
 states:

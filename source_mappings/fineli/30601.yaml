@@ -1,0 +1,14 @@
+source: fineli
+source_id: '30601'
+label: SWEET POTATO, FRIED / BATAATTI, PAISTETTU
+canonical_ingredient_id: sweet_potato
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: sweet_potato
+  verdict: added_fat
+  reason: Fried; fat 5.3 g against 0.1 raw shows added oil
+  reader: ai
+  rechecked_by: ai

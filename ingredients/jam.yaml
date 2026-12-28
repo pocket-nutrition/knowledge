@@ -1,8 +1,12 @@
 id: jam
-name_en: jam
-name_fr: confiture
+names:
+  en:
+    name: jam
+  fr:
+    name: confiture
 serving_mode: measure
 food_group: sweetener
+foodex2: A01NH
 states:
   raw:
     portion_g: 20.0

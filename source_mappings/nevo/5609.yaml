@@ -1,0 +1,14 @@
+source: nevo
+source_id: '5609'
+label: Mushroom fried wo fat / Champignon gebakken z vet
+canonical_ingredient_id: button_mushroom
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reader: ai
+  reason: 'Copy of the fried mushroom of Ciqual: most values are identical, it is not a second measurement.'
+  rechecked_by: ai
+ignored: 'Copy of the fried mushroom of Ciqual: most values are identical, it is not a second measurement.'

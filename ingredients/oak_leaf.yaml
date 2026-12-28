@@ -1,7 +1,12 @@
 id: oak_leaf
-name_en: oak leaf lettuce
-name_fr: laitue feuille de chêne
+names:
+  en:
+    name: oak leaf lettuce
+  fr:
+    name: laitue feuille de chêne
 food_group: vegetable
+foodex2: A00KX
+variant_of: lettuce
 states:
   raw:
     portion_g: 80.0

@@ -1,6 +1,9 @@
 id: butternut_squash_noodle
-name_en: butternut squash noodle
-name_fr: nouilles de courge butternut
+names:
+  en:
+    name: butternut squash noodle
+  fr:
+    name: nouilles de courge butternut
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,6 +1,9 @@
 id: cream_of_wheat
-name_en: cream of wheat
-name_fr: crème de blé
+names:
+  en:
+    name: cream of wheat
+  fr:
+    name: crème de blé
 serving_mode: weight
 food_group: cereal
 states:

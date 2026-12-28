@@ -1,0 +1,9 @@
+source: isgem
+source_id: '432'
+label: Coffee, beverage
+meta:
+  foodex2: A03KC
+  name_original: KAFFI, uppáhelt
+canonical_ingredient_id: coffee
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: fried
+ignored: 'cooked with an added ingredient: the cooked weight includes it'
+notes: Livsmedelsverket weight yield factor, recipe "Spinach fried w/ oil or liquid margarine salt" (455), with food 5303
+raw_id: spinach
+source: livsmedelsverket_yield
+yield_factor: 0.7843

@@ -1,0 +1,13 @@
+source: nevo
+source_id: '1392'
+label: Chicken fillet prepared / Kipfilet bereid
+canonical_ingredient_id: chicken_breast
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Cooked chicken fillet, method unnamed; fat close to other cooked rows
+  reader: ai
+  rechecked_by: ai

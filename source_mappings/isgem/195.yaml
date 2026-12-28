@@ -1,0 +1,9 @@
+source: isgem
+source_id: '195'
+label: Tomato, raw
+meta:
+  foodex2: A0DMX
+  name_original: TÓMATAR, hráir
+canonical_ingredient_id: tomato
+confidence: 0.8
+match_method: foodex2

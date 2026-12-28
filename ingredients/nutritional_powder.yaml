@@ -1,6 +1,9 @@
 id: nutritional_powder
-name_en: nutritional powder mix
-name_fr: poudre nutritionnelle
+names:
+  en:
+    name: nutritional powder mix
+  fr:
+    name: poudre nutritionnelle
 serving_mode: measure
 food_group: other
 states:
@@ -15,3 +18,4 @@ serving_unit_types:
 - scoop
 - tablespoon
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

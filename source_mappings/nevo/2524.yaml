@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2524'
+label: Chili pepper raw
+meta:
+  foodex2: A0DMM
+  name_original: Peper Spaanse rauw
+canonical_ingredient_id: chili_pepper
+confidence: 0.8
+match_method: name_en_exact

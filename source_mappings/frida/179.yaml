@@ -1,0 +1,9 @@
+source: frida
+source_id: '179'
+label: Rice starch
+meta:
+  foodex2: A003G
+  name_original: Risstivelse
+canonical_ingredient_id: rice_starch
+confidence: 0.8
+match_method: foodex2

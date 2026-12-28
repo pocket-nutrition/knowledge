@@ -1,6 +1,9 @@
 id: acorn_squash
-name_en: acorn squash
-name_fr: courgeron
+names:
+  en:
+    name: acorn squash
+  fr:
+    name: courgeron
 serving_mode: weight
 food_group: vegetable
 states:

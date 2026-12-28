@@ -1,0 +1,10 @@
+source: bls
+source_id: T207232
+label: Saithe/pollack, deep-frozen, poached
+meta:
+  group: T
+  name_de: Köhler/Seelachs, tiefgefroren, pochiert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

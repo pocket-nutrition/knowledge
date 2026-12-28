@@ -1,0 +1,9 @@
+source: crea
+source_id: '005140'
+label: Cardoon, raw
+meta:
+  foodex2: A00RX
+  name_original: Cardi, crudi
+canonical_ingredient_id: cardoon
+confidence: 0.8
+match_method: foodex2

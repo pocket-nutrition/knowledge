@@ -1,0 +1,10 @@
+source: bls
+source_id: D735100
+label: '"Spitzbuben" sandwich biscuit (shortcrust pastry) filled with jam'
+meta:
+  group: D
+  name_de: Spitzbuben (Mürbeteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

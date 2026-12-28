@@ -1,4 +1,4 @@
-canonical_ingredient_id: mullet
+canonical_ingredient_id: null
 confidence: 0.9
 label: Fish, mullet
 match_method: auto_ai

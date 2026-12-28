@@ -1,8 +1,18 @@
 id: mahi_mahi
-name_en: mahi-mahi
-name_fr: mahi-mahi
+names:
+  en:
+    name: mahi-mahi
+    aliases:
+    - dolphinfish
+    - dorado
+  fr:
+    name: mahi-mahi
+    aliases:
+    - dorade coryphène
+    - coryphène
 serving_mode: weight
 food_group: fish
+foodex2: A02BQ
 states:
   cooked:
     portion_g: 130.0
@@ -10,10 +20,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_en:
-- dolphinfish
-- dorado
-aliases_fr:
-- dorade coryphène
-- coryphène
 display_unit: g

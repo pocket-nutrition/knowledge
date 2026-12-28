@@ -1,19 +1,27 @@
 id: nopales
-name_en: nopales
-name_fr: nopal
+names:
+  en:
+    name: nopales
+    aliases:
+    - nopal
+    - prickly pear cactus
+    - cactus pad
+    - cactus
+  fr:
+    name: nopal
+    aliases:
+    - nopales
+    - figuier de Barbarie (raquette)
+    - cactus
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 86.0
+    density_g_ml: 0.36
+  cooked:
+    density_g_ml: 0.63
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- nopal
-- prickly pear cactus
-- cactus pad
-aliases_fr:
-- nopales
-- figuier de Barbarie (raquette)
 display_unit: g

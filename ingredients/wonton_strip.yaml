@@ -1,6 +1,9 @@
 id: wonton_strip
-name_en: wonton strip
-name_fr: lanière de wonton frite
+names:
+  en:
+    name: wonton strip
+  fr:
+    name: lanière de wonton frite
 serving_mode: weight
 food_group: baked_good
 states:

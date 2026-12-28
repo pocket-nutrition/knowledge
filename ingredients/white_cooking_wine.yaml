@@ -1,6 +1,9 @@
 id: white_cooking_wine
-name_en: white cooking wine
-name_fr: vin blanc de cuisine
+names:
+  en:
+    name: white cooking wine
+  fr:
+    name: vin blanc de cuisine
 serving_mode: volume
 food_group: alcohol
 states:

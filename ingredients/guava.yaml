@@ -1,14 +1,18 @@
 id: guava
-name_en: guava
-name_fr: goyave
+names:
+  en:
+    name: guava
+    unit_label: guava
+  fr:
+    name: goyave
+    unit_label: goyave
 serving_mode: item
-unit_label_en: guava
-unit_label_fr: goyave
 food_group: fruit
+foodex2: A0CGD
 states:
   raw:
     portion_g: 120.0
-    density_g_ml: 1.067
+    density_g_ml: 0.7
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

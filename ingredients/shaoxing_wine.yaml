@@ -1,6 +1,9 @@
 id: shaoxing_wine
-name_en: shaoxing wine
-name_fr: vin de Shaoxing
+names:
+  en:
+    name: shaoxing wine
+  fr:
+    name: vin de Shaoxing
 serving_mode: volume
 food_group: alcohol
 states:

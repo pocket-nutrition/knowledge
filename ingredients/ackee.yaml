@@ -1,6 +1,9 @@
 id: ackee
-name_en: ackee
-name_fr: akée
+names:
+  en:
+    name: ackee
+  fr:
+    name: akée
 serving_mode: weight
 food_group: fruit
 states:

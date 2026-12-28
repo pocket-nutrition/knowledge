@@ -1,6 +1,9 @@
 id: apple_brandy
-name_en: apple brandy
-name_fr: brandy de pomme
+names:
+  en:
+    name: apple brandy
+  fr:
+    name: brandy de pomme
 serving_mode: volume
 food_group: alcohol
 states:

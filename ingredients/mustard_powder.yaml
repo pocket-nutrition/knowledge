@@ -1,6 +1,9 @@
 id: mustard_powder
-name_en: mustard powder
-name_fr: moutarde en poudre
+names:
+  en:
+    name: mustard powder
+  fr:
+    name: moutarde en poudre
 serving_mode: measure
 food_group: spice_herb
 states:

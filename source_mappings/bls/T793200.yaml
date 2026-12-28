@@ -1,0 +1,10 @@
+source: bls
+source_id: T793200
+label: Scallop deep-frozen
+meta:
+  group: T
+  name_de: Pilgermuschel/Jakobsmuschel, tiefgefroren
+canonical_ingredient_id: scallop
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

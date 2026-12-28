@@ -1,8 +1,12 @@
 id: veal_brain
-name_en: veal brain
-name_fr: cervelle de veau
+names:
+  en:
+    name: veal brain
+  fr:
+    name: cervelle de veau
 serving_mode: weight
 food_group: meat
+foodex2: A020R
 states:
   raw:
     portion_g: 150.0

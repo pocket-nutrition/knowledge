@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705868'
-canonical_ingredient_id: pork_chop
+canonical_ingredient_id: null
 label: Pork, chop, lean only eaten
 cooking_method: cooked
 match_method: auto_ai

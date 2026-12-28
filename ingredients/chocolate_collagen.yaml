@@ -1,6 +1,9 @@
 id: chocolate_collagen
-name_en: chocolate collagen
-name_fr: collagène au chocolat
+names:
+  en:
+    name: chocolate collagen
+  fr:
+    name: collagène au chocolat
 serving_mode: measure
 food_group: other
 states:

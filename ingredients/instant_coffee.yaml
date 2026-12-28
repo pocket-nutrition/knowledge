@@ -1,0 +1,25 @@
+id: instant_coffee
+names:
+  en:
+    name: instant coffee
+    aliases:
+    - instant coffee powder
+    - soluble coffee
+  fr:
+    name: café soluble
+    aliases:
+    - café instantané
+    - café en poudre
+serving_mode: measure
+food_group: beverage
+states:
+  raw:
+    portion_g: 2.0
+    density_g_ml: 0.2
+can_eat_raw: true
+can_eat_cooked: false
+typical_state: processed
+serving_unit_types:
+- teaspoon
+- tablespoon
+display_unit: g

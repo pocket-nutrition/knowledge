@@ -1,6 +1,9 @@
 id: cajeta
-name_en: cajeta
-name_fr: cajeta
+names:
+  en:
+    name: cajeta
+  fr:
+    name: cajeta
 serving_mode: measure
 food_group: sweetener
 states:

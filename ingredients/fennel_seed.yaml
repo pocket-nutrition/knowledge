@@ -1,10 +1,14 @@
 id: fennel_seed
-name_en: fennel seed
-name_fr: graine de fenouil
-name_en_plural: fennel seeds
-name_fr_plural: graines de fenouil
+names:
+  en:
+    name: fennel seed
+    plural: fennel seeds
+  fr:
+    name: graine de fenouil
+    plural: graines de fenouil
 serving_mode: measure
 food_group: spice_herb
+foodex2: A018G
 states:
   raw:
     portion_g: 6.0

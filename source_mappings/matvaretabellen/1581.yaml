@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1581'
+label: Cod roe, raw
+meta:
+  foodex2: A02EP
+  name_original: Rogn, torsk, rå
+canonical_ingredient_id: cod_roe
+confidence: 0.8
+match_method: foodex2

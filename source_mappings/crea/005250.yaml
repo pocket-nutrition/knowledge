@@ -1,0 +1,9 @@
+source: crea
+source_id: '005250'
+label: Chicory, witloof, raw
+meta:
+  foodex2: A00NE
+  name_original: Cicoria, witloof o indivia belga, cruda
+canonical_ingredient_id: belgian_endive
+confidence: 0.8
+match_method: foodex2

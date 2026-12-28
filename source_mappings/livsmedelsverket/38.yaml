@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '38'
+label: Sesame oil
+meta:
+  foodex2: A037C
+  name_original: Sesamolja
+canonical_ingredient_id: sesame_oil
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: bls
+source_id: M176800
+label: Creme fraiche 30 % fat
+meta:
+  group: M
+  name_de: Sauerrahm/Creme fraiche, 30 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,6 +1,11 @@
 id: panela_cheese
-name_en: panela cheese
-name_fr: fromage panela
+names:
+  en:
+    name: panela cheese
+    aliases:
+    - queso panela
+  fr:
+    name: fromage panela
 serving_mode: weight
 food_group: dairy
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- queso panela
 display_unit: g

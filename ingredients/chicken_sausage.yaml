@@ -1,10 +1,14 @@
 id: chicken_sausage
-name_en: chicken sausage
-name_fr: saucisse de poulet
+names:
+  en:
+    name: chicken sausage
+    unit_label: sausage
+  fr:
+    name: saucisse de poulet
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
+variant_of: sausage
 states:
   cooked:
     portion_g: 75.0

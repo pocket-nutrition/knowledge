@@ -3,9 +3,19 @@
   "type": "object",
   "required": [
     "raw_id",
-    "cooking_method",
-    "yield_factor"
+    "cooking_method"
   ],
+  "anyOf": [
+    { "required": ["yield_factor"] },
+    { "required": ["nutrient_retention"] }
+  ],
+  "if": {
+    "required": ["source"],
+    "properties": { "source": { "pattern": "_pair$" } }
+  },
+  "then": {
+    "properties": { "yield_factor": false }
+  },
   "additionalProperties": false,
   "properties": {
     "raw_id": {
@@ -24,6 +34,7 @@
       ]
     },
     "yield_factor": {
+      "description": "Cooked weight / raw weight. Absent when nobody measured it: ingest computes it from the raw and cooked table rows. Never present on a *_pair file.",
       "type": "number",
       "minimum": 0.1,
       "maximum": 5.0
@@ -38,13 +49,22 @@
       "enum": [
         "ciqual_pair",
         "mccance_pair",
-        "usda_pair",
         "usda_sr_pair",
         "usda_foundation_pair",
+        "bls_pair",
+        "fsanz_npc",
+        "usda_ah102",
+        "variant",
         "usda_yield",
         "usda_yield_mp_r2",
+        "livsmedelsverket_yield",
         "manual"
       ]
+    },
+    "ignored": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Why this study does not count in the yield of the pair (e.g. cooked with added fat). The file stays as a record of the study."
     },
     "notes": {
       "type": "string"

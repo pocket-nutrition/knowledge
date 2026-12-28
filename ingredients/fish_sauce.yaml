@@ -1,6 +1,9 @@
 id: fish_sauce
-name_en: fish sauce
-name_fr: sauce de poisson
+names:
+  en:
+    name: fish sauce
+  fr:
+    name: sauce de poisson
 serving_mode: measure
 food_group: sauce
 states:

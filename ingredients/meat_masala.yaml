@@ -1,6 +1,9 @@
 id: meat_masala
-name_en: meat masala
-name_fr: mélange masala pour viande
+names:
+  en:
+    name: meat masala
+  fr:
+    name: mélange masala pour viande
 serving_mode: measure
 food_group: spice_herb
 states:

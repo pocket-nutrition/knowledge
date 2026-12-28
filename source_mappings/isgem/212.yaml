@@ -1,0 +1,9 @@
+source: isgem
+source_id: '212'
+label: Rhubarb, raw
+meta:
+  foodex2: A00SD
+  name_original: RABARBARI, hrár
+canonical_ingredient_id: rhubarb
+confidence: 0.8
+match_method: foodex2

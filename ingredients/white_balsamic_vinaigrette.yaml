@@ -1,6 +1,9 @@
 id: white_balsamic_vinaigrette
-name_en: white balsamic vinaigrette
-name_fr: vinaigrette au balsamique blanc
+names:
+  en:
+    name: white balsamic vinaigrette
+  fr:
+    name: vinaigrette au balsamique blanc
 serving_mode: measure
 food_group: sauce
 states:

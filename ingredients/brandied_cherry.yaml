@@ -1,9 +1,12 @@
 id: brandied_cherry
-name_en: brandied cherry
-name_fr: cerise à l'eau-de-vie
+names:
+  en:
+    name: brandied cherry
+    unit_label: cherry
+  fr:
+    name: cerise à l’eau-de-vie
+    unit_label: cerise
 serving_mode: item
-unit_label_en: cherry
-unit_label_fr: cerise
 food_group: fruit
 states:
   processed:

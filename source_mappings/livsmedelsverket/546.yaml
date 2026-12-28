@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '546'
+label: Honeydew melon
+meta:
+  foodex2: A00KF
+  name_original: Honungsmelon
+canonical_ingredient_id: honeydew_melon
+confidence: 0.8
+match_method: name_en_exact

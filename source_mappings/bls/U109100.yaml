@@ -1,0 +1,10 @@
+source: bls
+source_id: U109100
+label: Beef oxtail, raw
+meta:
+  group: U
+  name_de: Rind Ochsenschwanz, roh
+canonical_ingredient_id: oxtail
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

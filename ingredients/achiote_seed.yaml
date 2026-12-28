@@ -1,6 +1,9 @@
 id: achiote_seed
-name_en: achiote seed
-name_fr: graines de rocou
+names:
+  en:
+    name: achiote seed
+  fr:
+    name: graines de rocou
 serving_mode: measure
 food_group: spice_herb
 states:

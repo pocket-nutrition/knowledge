@@ -1,12 +1,16 @@
 id: lamb_neck
-name_en: lamb neck
-name_fr: cou d'agneau
+names:
+  en:
+    name: lamb neck
+  fr:
+    name: cou d’agneau
 food_group: meat
+foodex2: A01RK
 states:
   raw:
     portion_g: 100.0
     density_g_ml: 1.034
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

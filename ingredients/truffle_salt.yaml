@@ -1,6 +1,9 @@
 id: truffle_salt
-name_en: truffle salt
-name_fr: sel à la truffe
+names:
+  en:
+    name: truffle salt
+  fr:
+    name: sel à la truffe
 serving_mode: measure
 food_group: spice_herb
 states:

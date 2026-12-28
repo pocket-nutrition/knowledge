@@ -1,6 +1,9 @@
 id: lobster_tail
-name_en: lobster tail
-name_fr: queue de homard
+names:
+  en:
+    name: lobster tail
+  fr:
+    name: queue de homard
 serving_mode: weight
 food_group: shellfish
 states:

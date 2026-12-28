@@ -1,6 +1,9 @@
 id: walnut_milk
-name_en: walnut milk
-name_fr: lait de noix
+names:
+  en:
+    name: walnut milk
+  fr:
+    name: lait de noix
 serving_mode: volume
 food_group: beverage
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: W269200
+label: Leberkaese sausage with goose liver and pork, truffled
+meta:
+  group: W
+  name_de: Gänseleberkäse mit Schweinefleisch, getrüffelt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

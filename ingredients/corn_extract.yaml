@@ -1,6 +1,9 @@
 id: corn_extract
-name_en: corn extract
-name_fr: extrait de maïs
+names:
+  en:
+    name: corn extract
+  fr:
+    name: extrait de maïs
 serving_mode: measure
 food_group: spice_herb
 states:

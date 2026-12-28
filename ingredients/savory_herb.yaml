@@ -1,8 +1,12 @@
 id: savory_herb
-name_en: savory
-name_fr: sarriette
+names:
+  en:
+    name: savory
+  fr:
+    name: sarriette
 serving_mode: measure
 food_group: spice_herb
+foodex2: A017M
 states:
   processed:
     portion_g: 1.0

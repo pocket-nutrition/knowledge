@@ -1,7 +1,11 @@
 id: squash
-name_en: squash
-name_fr: courge
+names:
+  en:
+    name: squash
+  fr:
+    name: courge
 food_group: vegetable
+foodex2: A0DLV
 states:
   raw:
     portion_g: 286.0

@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '3841'
+label: Egg yolk raw organic
+meta:
+  foodex2: A031S
+  name_original: Äggula rå eko.
+canonical_ingredient_id: egg_yolk
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg_yolk
+  verdict: variety
+  reason: Organic raw egg yolk; a variety of yolk.
+  reader: ai

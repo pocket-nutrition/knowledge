@@ -1,0 +1,9 @@
+source: isgem
+source_id: '445'
+label: Corn flour
+meta:
+  foodex2: A002Q
+  name_original: MAÍSMJÖL
+canonical_ingredient_id: corn_flour
+confidence: 0.8
+match_method: foodex2

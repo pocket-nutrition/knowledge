@@ -1,8 +1,12 @@
 id: lobster
-name_en: lobster
-name_fr: homard
+names:
+  en:
+    name: lobster
+  fr:
+    name: homard
 serving_mode: weight
 food_group: shellfish
+foodex2: A02FP
 states:
   raw:
     portion_g: 100.0

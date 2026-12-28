@@ -1,9 +1,15 @@
 source: mccance
 source_id: 18-378
-canonical_ingredient_id: grouse
+canonical_ingredient_id: null
 label: Grouse, meat only, roasted, weighed with bone
 cooking_method: roasted
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: MCG
+review:
+  ingredient: grouse
+  verdict: other_food
+  reason: Weighed with bone; values are not per 100 g of meat.
+  reader: ai
+  rechecked_by: ai

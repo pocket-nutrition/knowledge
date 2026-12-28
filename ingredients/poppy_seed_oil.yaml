@@ -1,8 +1,16 @@
 id: poppy_seed_oil
-name_en: poppy seed oil
-name_fr: huile de pavot
+names:
+  en:
+    name: poppy seed oil
+    aliases:
+    - poppyseed oil
+  fr:
+    name: huile de pavot
+    aliases:
+    - huile de graines de pavot
 serving_mode: volume
 food_group: fat
+foodex2: A036T
 states:
   raw:
     portion_g: 15.0

@@ -1,0 +1,10 @@
+source: bls
+source_id: T730100
+label: Lobster raw
+meta:
+  group: T
+  name_de: Hummer roh
+canonical_ingredient_id: lobster
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

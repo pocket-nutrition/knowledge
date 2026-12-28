@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34245'
+label: SESAME SEED, WHITE, WITHOUT HULL
+meta:
+  foodex2: A015K
+  name_original: SEESAMINSIEMEN, VALKOINEN, KOKONAINEN, KUORITTU
+canonical_ingredient_id: sesame_seed
+confidence: 0.8
+match_method: foodex2

@@ -5,3 +5,8 @@ label: Black gram, urad gram, whole, dried, boiled in unsalted water
 cooking_method: boiled
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: black_gram
+  verdict: same_food
+  reason: Whole black gram soaked and boiled; values fit.
+  reader: ai

@@ -1,8 +1,17 @@
 id: wheat_berry
-name_en: wheat berry
-name_fr: grain de blé
+names:
+  en:
+    name: wheat berry
+    aliases:
+    - whole-wheat
+    - whole wheat
+  fr:
+    name: grain de blé
+    aliases:
+    - blé complet
 serving_mode: weight
 food_group: cereal
+foodex2: A001N
 states:
   raw:
     portion_g: 50.0

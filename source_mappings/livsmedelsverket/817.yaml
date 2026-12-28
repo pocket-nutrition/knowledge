@@ -1,0 +1,13 @@
+source: livsmedelsverket
+source_id: '817'
+label: Wild rice dried / Ris vildris okokt
+canonical_ingredient_id: wild_rice
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: wild_rice
+  verdict: same_food
+  reason: Uncooked dry wild rice; values match the other raw rows.
+  reader: ai
+  rechecked_by: ai

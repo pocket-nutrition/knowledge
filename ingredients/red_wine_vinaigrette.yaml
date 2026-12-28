@@ -1,6 +1,9 @@
 id: red_wine_vinaigrette
-name_en: red wine vinaigrette
-name_fr: vinaigrette de vin rouge
+names:
+  en:
+    name: red wine vinaigrette
+  fr:
+    name: vinaigrette de vin rouge
 serving_mode: measure
 food_group: sauce
 states:

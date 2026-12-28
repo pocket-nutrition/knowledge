@@ -1,0 +1,9 @@
+source: bls
+source_id: M886000
+label: Buttermilk powder
+meta:
+  group: M
+  name_de: Buttermilchpulver
+canonical_ingredient_id: buttermilk_powder
+confidence: 0.95
+match_method: auto_precise

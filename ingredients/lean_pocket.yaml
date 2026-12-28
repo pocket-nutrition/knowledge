@@ -1,9 +1,12 @@
 id: lean_pocket
-name_en: lean pocket
-name_fr: chausson fourré (lean pocket)
+names:
+  en:
+    name: lean pocket
+    unit_label: pocket
+  fr:
+    name: chausson fourré (lean pocket)
+    unit_label: chausson
 serving_mode: item
-unit_label_en: pocket
-unit_label_fr: chausson
 food_group: prepared_dish
 states:
   cooked:
@@ -12,5 +15,5 @@ states:
     portion_g: 150.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

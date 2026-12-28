@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706133'
-canonical_ingredient_id: ground_turkey
+canonical_ingredient_id: null
 label: Turkey, ground
 cooking_method: raw
 match_method: auto_ai

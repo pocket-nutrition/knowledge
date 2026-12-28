@@ -1,13 +1,19 @@
 id: almond
-name_en: almond
-name_fr: amande
-name_en_plural: almonds
+names:
+  en:
+    name: almond
+    plural: almonds
+  fr:
+    name: amande
 serving_mode: weight
 food_group: nut_seed
+foodex2: A014D
 states:
   raw:
     portion_g: 30.0
     density_g_ml: 0.6
+  cooked:
+    density_g_ml: 0.66
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

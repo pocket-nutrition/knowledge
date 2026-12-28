@@ -1,6 +1,9 @@
 id: cotija_cheese
-name_en: cotija cheese
-name_fr: fromage cotija
+names:
+  en:
+    name: cotija cheese
+  fr:
+    name: fromage cotija
 serving_mode: weight
 food_group: dairy
 states:

@@ -1,6 +1,11 @@
 id: pectin
-name_en: pectin
-name_fr: pectine
+names:
+  en:
+    name: pectin
+    aliases:
+    - fruit pectin
+  fr:
+    name: pectine
 serving_mode: measure
 food_group: other
 states:
@@ -13,8 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- fruit pectin
 serving_unit_types:
 - teaspoon
 - tablespoon

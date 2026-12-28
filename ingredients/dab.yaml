@@ -1,6 +1,12 @@
 id: dab
-name_en: dab
-name_fr: limande
+names:
+  en:
+    name: dab
+    aliases:
+    - limande
+    - common dab
+  fr:
+    name: limande
 serving_mode: weight
 food_group: fish
 states:

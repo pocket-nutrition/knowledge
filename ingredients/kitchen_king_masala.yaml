@@ -1,6 +1,9 @@
 id: kitchen_king_masala
-name_en: kitchen king masala
-name_fr: mélange kitchen king masala
+names:
+  en:
+    name: kitchen king masala
+  fr:
+    name: mélange kitchen king masala
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: G680152
+label: Radish stewed
+meta:
+  group: G
+  name_de: Rettich gedünstet
+canonical_ingredient_id: daikon
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed

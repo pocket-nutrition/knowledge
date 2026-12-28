@@ -1,4 +1,4 @@
-canonical_ingredient_id: red_snapper
+canonical_ingredient_id: null
 confidence: 0.9
 label: Fish, snapper
 match_method: auto_ai

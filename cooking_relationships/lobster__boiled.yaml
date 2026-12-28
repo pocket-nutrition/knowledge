@@ -1,0 +1,11 @@
+confidence: 0.8
+cooking_method: boiled
+notes: 'USDA Agriculture Handbook 102 (1975), item 1448: Lobster, northern, Whole,
+  in shell, live, boiled, yield 92 %'
+nutrient_retention:
+  iron_mg: 0.9
+  vitamin_b12_ug: 0.72
+  zinc_mg: 0.88
+raw_id: lobster
+source: usda_ah102
+yield_factor: 0.92

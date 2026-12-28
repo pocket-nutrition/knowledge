@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1250'
+label: Nuts, pine nuts
+meta:
+  foodex2: A01BV
+  name_original: HNETUR, furuhnetur
+canonical_ingredient_id: pine_nut
+confidence: 0.8
+match_method: foodex2

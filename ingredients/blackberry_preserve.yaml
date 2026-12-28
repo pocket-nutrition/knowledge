@@ -1,6 +1,9 @@
 id: blackberry_preserve
-name_en: blackberry preserve
-name_fr: confiture de mûres
+names:
+  en:
+    name: blackberry preserve
+  fr:
+    name: confiture de mûres
 serving_mode: measure
 food_group: sweetener
 states:

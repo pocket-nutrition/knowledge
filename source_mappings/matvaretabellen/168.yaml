@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '168'
+label: Beef, roast of nuckle, raw
+meta:
+  foodex2: A01QX
+  name_original: Storfe, rundstek, rå
+canonical_ingredient_id: beef_roast
+confidence: 0.8
+match_method: manual

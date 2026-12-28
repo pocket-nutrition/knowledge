@@ -1,15 +1,22 @@
 id: romaine_lettuce
-name_en: romaine lettuce
-name_fr: laitue romaine
+names:
+  en:
+    name: romaine lettuce
+    aliases:
+    - cos lettuce
+  fr:
+    name: laitue romaine
 serving_mode: weight
 food_group: vegetable
+foodex2: A00LC
+variant_of: lettuce
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.014
+    density_g_ml: 0.15
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- cos lettuce
+serving_unit_types:
+- leaf_handful
 display_unit: g

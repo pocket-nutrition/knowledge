@@ -1,8 +1,12 @@
 id: wheat_semolina
-name_en: wheat semolina
-name_fr: semoule de blé
+names:
+  en:
+    name: wheat semolina
+  fr:
+    name: semoule de blé
 serving_mode: weight
 food_group: cereal
+variant_of: semolina
 states:
   raw:
     portion_g: 60.0

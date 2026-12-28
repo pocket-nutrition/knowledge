@@ -1,6 +1,9 @@
 id: mafalde
-name_en: mafalde
-name_fr: mafaldine
+names:
+  en:
+    name: mafalde
+  fr:
+    name: mafaldine
 serving_mode: weight
 food_group: cereal
 states:

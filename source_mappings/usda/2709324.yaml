@@ -1,4 +1,4 @@
-canonical_ingredient_id: cranberry_juice
+canonical_ingredient_id: null
 confidence: 0.75
 label: Cranberry juice, 100%, not a blend
 match_method: name_en_before_comma

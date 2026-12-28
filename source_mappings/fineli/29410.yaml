@@ -1,0 +1,12 @@
+source: fineli
+source_id: '29410'
+label: PORCINI, RAW / HERKKUTATTI
+canonical_ingredient_id: porcini
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: porcini
+  verdict: same_food
+  reason: Raw porcini; values fit a raw mushroom.
+  reader: ai

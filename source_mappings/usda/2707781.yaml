@@ -1,4 +1,4 @@
-canonical_ingredient_id: bread
+canonical_ingredient_id: null
 confidence: 0.75
 label: Bread, multigrain, reduced calorie and/or high fiber, toasted
 match_method: name_en_before_comma

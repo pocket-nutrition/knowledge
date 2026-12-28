@@ -1,0 +1,9 @@
+source: frida
+source_id: '63'
+label: Okra, raw
+meta:
+  foodex2: A00JF
+  name_original: Okra, rå
+canonical_ingredient_id: okra
+confidence: 0.8
+match_method: foodex2

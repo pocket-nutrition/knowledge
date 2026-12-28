@@ -1,0 +1,10 @@
+source: bls
+source_id: G093132
+label: Mirepoix boiled
+meta:
+  group: G
+  name_de: Suppengrün/Suppenkraut, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

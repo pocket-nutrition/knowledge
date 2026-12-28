@@ -1,6 +1,9 @@
 id: tamarind_leaves
-name_en: Tamarind leaves
-name_fr: Feuilles de tamarin
+names:
+  en:
+    name: Tamarind leaves
+  fr:
+    name: Feuilles de tamarin
 serving_mode: weight
 food_group: vegetable
 states:

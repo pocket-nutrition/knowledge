@@ -1,0 +1,9 @@
+source: isgem
+source_id: '10'
+label: Chocolate wafer, Prince Polo
+meta:
+  foodex2: A0BYR
+  name_original: SÚKKULAÐI, Prins Póló
+canonical_ingredient_id: wafer
+confidence: 0.8
+match_method: foodex2

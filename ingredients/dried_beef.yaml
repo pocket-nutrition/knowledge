@@ -1,6 +1,9 @@
 id: dried_beef
-name_en: dried beef
-name_fr: bœuf séché
+names:
+  en:
+    name: dried beef
+  fr:
+    name: bœuf séché
 food_group: processed_meat
 states:
   raw:

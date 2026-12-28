@@ -1,12 +1,17 @@
 id: soy_chip
-name_en: soy chips
-name_fr: chips de soja
+names:
+  en:
+    name: soy chips
+  fr:
+    name: chips de soja
 serving_mode: weight
 food_group: legume
 states:
   processed:
     portion_g: 30.0
     density_g_ml: 0.2
+  cooked:
+    density_g_ml: 0.13
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried

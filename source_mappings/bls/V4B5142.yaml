@@ -1,0 +1,10 @@
+source: bls
+source_id: V4B5142
+label: Chicken drumstick, with skin, braised without fat
+meta:
+  group: V
+  name_de: Hähnchen Unterschenkel, mit Haut, geschmort ohne Fett
+canonical_ingredient_id: chicken_drumstick
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

@@ -1,0 +1,9 @@
+source: bls
+source_id: R931000
+label: Chocolate butter cream with egg, light, for pastry/tortes
+meta:
+  group: R
+  name_de: Schokoladenbuttercreme eihaltig, gestreckt, für Gebäck/Torten
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

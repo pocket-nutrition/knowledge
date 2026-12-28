@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '673'
+label: Rice, Jasmin, uncooked
+meta:
+  foodex2: A003D
+  name_original: Ris, polert, jasminris, tørr
+canonical_ingredient_id: rice_white
+confidence: 0.8
+match_method: foodex2

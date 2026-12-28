@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: canned_sweet_potato
+confidence: 0.9
 label: Sweet potato, canned, vacuum pack
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168485'
+review:
+  ingredient: canned_sweet_potato
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

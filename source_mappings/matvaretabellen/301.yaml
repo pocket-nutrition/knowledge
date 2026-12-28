@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '301'
+label: Cod liver, raw
+meta:
+  foodex2: A02EL
+  name_original: Lever, torsk, rå
+canonical_ingredient_id: cod_liver
+confidence: 0.8
+match_method: foodex2

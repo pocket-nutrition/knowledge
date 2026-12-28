@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707289'
-canonical_ingredient_id: egg_white
+canonical_ingredient_id: null
 label: Egg white omelet, scrambled, or fried, no added fat
 cooking_method: fried
 match_method: ai_review

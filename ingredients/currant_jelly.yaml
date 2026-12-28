@@ -1,6 +1,9 @@
 id: currant_jelly
-name_en: currant jelly
-name_fr: gelée à la groseille
+names:
+  en:
+    name: currant jelly
+  fr:
+    name: gelée à la groseille
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: M524582
+label: Halloumi cheese fried without fat (pan)
+meta:
+  group: M
+  name_de: Halloumi Grillkäse, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: halloumi_cheese
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

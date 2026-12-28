@@ -1,0 +1,9 @@
+source: bls
+source_id: P287000
+label: Cold duck (punch made from wine and sparkling wine)
+meta:
+  group: P
+  name_de: Kalte Ente (Bowle aus Wein und Sekt)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

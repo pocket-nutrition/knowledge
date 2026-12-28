@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707494'
-canonical_ingredient_id: cashews
+canonical_ingredient_id: null
 label: Cashews, unroasted
 cooking_method: raw
 match_method: auto_ai

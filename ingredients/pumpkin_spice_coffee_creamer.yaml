@@ -1,6 +1,9 @@
 id: pumpkin_spice_coffee_creamer
-name_en: pumpkin spice coffee creamer
-name_fr: crème à café épicé à la citrouille
+names:
+  en:
+    name: pumpkin spice coffee creamer
+  fr:
+    name: crème à café épicé à la citrouille
 serving_mode: measure
 food_group: dairy
 states:

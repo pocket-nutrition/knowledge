@@ -1,0 +1,10 @@
+source: bls
+source_id: F306100
+label: Loganberry raw
+meta:
+  group: F
+  name_de: Loganbeere roh
+canonical_ingredient_id: loganberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,10 @@
+source: bls
+source_id: G613100
+label: Beetroot raw
+meta:
+  group: G
+  name_de: Rote Rübe/Rote Bete, roh
+canonical_ingredient_id: beetroot
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

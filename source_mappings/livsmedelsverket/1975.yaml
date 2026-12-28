@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1975'
+label: Table salt w/ iodine
+meta:
+  foodex2: A042R
+  name_original: Salt m. jod
+canonical_ingredient_id: salt
+confidence: 0.8
+match_method: foodex2

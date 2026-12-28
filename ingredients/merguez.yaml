@@ -1,7 +1,11 @@
 id: merguez
-name_en: merguez
-name_fr: merguez
+names:
+  en:
+    name: merguez
+  fr:
+    name: merguez
 food_group: processed_meat
+foodex2: A024J
 states:
   raw:
     portion_g: 150.0

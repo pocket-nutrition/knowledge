@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '268'
+label: Chicken, fillet, simmered / Kylling, filet, kokt
+canonical_ingredient_id: chicken_breast
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Fillet simmered; values fit boiled breast.
+  reader: ai

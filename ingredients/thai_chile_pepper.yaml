@@ -1,9 +1,12 @@
 id: thai_chile_pepper
-name_en: thai chile pepper
-name_fr: piment thaï
+names:
+  en:
+    name: thai chile pepper
+    unit_label: chile
+  fr:
+    name: piment thaï
+    unit_label: piment
 serving_mode: item
-unit_label_en: chile
-unit_label_fr: piment
 food_group: vegetable
 states:
   raw:

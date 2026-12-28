@@ -1,14 +1,19 @@
 id: conch
-name_en: conch
-name_fr: conque
+names:
+  en:
+    name: conch
+  fr:
+    name: conque
+    aliases:
+    - lambi
 serving_mode: weight
 food_group: shellfish
 states:
   raw:
     portion_g: 100.0
+  cooked:
+    density_g_ml: 0.54
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- lambi
 display_unit: g

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1923'
+label: Rum vol. % 40
+meta:
+  foodex2: A03PJ
+  name_original: Rom vol. % 40
+canonical_ingredient_id: rum
+confidence: 0.8
+match_method: foodex2

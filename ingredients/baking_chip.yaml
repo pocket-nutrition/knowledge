@@ -1,6 +1,9 @@
 id: baking_chip
-name_en: baking chip
-name_fr: pépites à pâtisser
+names:
+  en:
+    name: baking chip
+  fr:
+    name: pépites à pâtisser
 serving_mode: weight
 food_group: sweetener
 states:

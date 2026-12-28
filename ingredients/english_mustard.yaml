@@ -1,6 +1,9 @@
 id: english_mustard
-name_en: english mustard
-name_fr: moutarde anglaise
+names:
+  en:
+    name: english mustard
+  fr:
+    name: moutarde anglaise
 serving_mode: measure
 food_group: sauce
 states:

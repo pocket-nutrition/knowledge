@@ -1,6 +1,9 @@
 id: angel_hair_pasta
-name_en: angel hair pasta
-name_fr: cheveux d'ange
+names:
+  en:
+    name: angel hair pasta
+  fr:
+    name: cheveux d’ange
 serving_mode: weight
 food_group: cereal
 states:
@@ -11,3 +14,4 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
 display_unit: g
+extends: pasta

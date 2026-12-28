@@ -1,0 +1,9 @@
+source: bls
+source_id: P162000
+label: Pale export beer
+meta:
+  group: P
+  name_de: Export hell
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

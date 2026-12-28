@@ -1,0 +1,10 @@
+source: bls
+source_id: T309100
+label: Sole raw
+meta:
+  group: T
+  name_de: Seezunge roh
+canonical_ingredient_id: sole
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

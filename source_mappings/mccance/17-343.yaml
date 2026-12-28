@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: chutney
+confidence: 0.9
 label: Chutney, mango, sweet
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   group: WE
 source: mccance
 source_id: 17-343
+review:
+  ingredient: chutney
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

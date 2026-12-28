@@ -1,6 +1,12 @@
 id: sloe_gin
-name_en: sloe gin
-name_fr: gin à la prunelle
+names:
+  en:
+    name: sloe gin
+  fr:
+    name: gin à la prunelle
+    aliases:
+    - sloe gin
+    - liqueur de prunelle
 serving_mode: volume
 food_group: alcohol
 states:
@@ -11,9 +17,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- sloe gin
-- liqueur de prunelle
 serving_unit_types:
 - shot
 display_unit: ml

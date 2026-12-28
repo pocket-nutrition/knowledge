@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172183'
+review:
+  ingredient: egg_white
+  verdict: same_food
+  reason: Raw fresh egg white; values match.
+  reader: ai

@@ -1,8 +1,12 @@
 id: buttermilk_powder
-name_en: buttermilk powder
-name_fr: babeurre en poudre
+names:
+  en:
+    name: buttermilk powder
+  fr:
+    name: babeurre en poudre
 serving_mode: weight
 food_group: dairy
+foodex2: A02MV
 states:
   raw:
     portion_g: 125.0

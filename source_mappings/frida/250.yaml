@@ -1,0 +1,9 @@
+source: frida
+source_id: '250'
+label: Sherry, dry
+meta:
+  foodex2: A03NJ
+  name_original: Sherry, tør
+canonical_ingredient_id: sherry
+confidence: 0.8
+match_method: foodex2

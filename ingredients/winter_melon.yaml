@@ -1,18 +1,25 @@
 id: winter_melon
-name_en: winter melon
-name_fr: courge cireuse
+names:
+  en:
+    name: winter melon
+    aliases:
+    - waxgourd
+    - wax gourd
+    - ash gourd
+  fr:
+    name: courge cireuse
+    aliases:
+    - melon d’hiver
+    - courge à la cire
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.56
+  cooked:
+    density_g_ml: 0.74
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- wax gourd
-- ash gourd
-aliases_fr:
-- melon d'hiver
-- courge à la cire
 display_unit: g

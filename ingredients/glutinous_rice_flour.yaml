@@ -1,6 +1,9 @@
 id: glutinous_rice_flour
-name_en: glutinous rice flour
-name_fr: farine de riz gluant
+names:
+  en:
+    name: glutinous rice flour
+  fr:
+    name: farine de riz gluant
 serving_mode: weight
 food_group: cereal
 states:

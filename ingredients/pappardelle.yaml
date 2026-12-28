@@ -1,6 +1,9 @@
 id: pappardelle
-name_en: pappardelle
-name_fr: pappardelle
+names:
+  en:
+    name: pappardelle
+  fr:
+    name: pappardelle
 serving_mode: weight
 food_group: cereal
 states:

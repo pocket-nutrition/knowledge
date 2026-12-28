@@ -1,0 +1,9 @@
+source: nevo
+source_id: '200'
+label: Hazelnuts unsalted
+meta:
+  foodex2: A014L
+  name_original: Noten hazel- ongezouten
+canonical_ingredient_id: hazelnut
+confidence: 0.8
+match_method: foodex2

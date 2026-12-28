@@ -1,0 +1,9 @@
+source: nevo
+source_id: '176'
+label: Apricots in syrup tinned
+meta:
+  foodex2: A01NS
+  name_original: Abrikozen op siroop blik/glas
+canonical_ingredient_id: canned_apricot
+confidence: 0.8
+match_method: manual

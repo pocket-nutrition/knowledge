@@ -1,0 +1,10 @@
+source: bls
+source_id: C352000
+label: White rice raw
+meta:
+  group: C
+  name_de: Reis poliert, roh
+canonical_ingredient_id: rice_white
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

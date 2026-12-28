@@ -1,6 +1,9 @@
 id: dark_couverture_chocolate
-name_en: dark couverture chocolate
-name_fr: chocolat noir de couverture
+names:
+  en:
+    name: dark couverture chocolate
+  fr:
+    name: chocolat noir de couverture
 serving_mode: weight
 food_group: sweetener
 states:

@@ -1,0 +1,12 @@
+source: isgem
+source_id: '776'
+label: Macaroni, raw / MAKKARÓNUR, hráar
+canonical_ingredient_id: macaroni
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: macaroni
+  verdict: same_food
+  reason: Dried macaroni counted as raw; values fit.
+  reader: ai

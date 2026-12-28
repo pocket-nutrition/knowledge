@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '388'
+label: Redfish, fillet, simmered / Uer, kokt
+canonical_ingredient_id: redfish
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: redfish
+  verdict: same_food
+  reason: Simmered redfish fillet; values fit cooked fish.
+  reader: ai

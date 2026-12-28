@@ -1,0 +1,9 @@
+source: crea
+source_id: 009630
+label: Rapeseed Oil
+meta:
+  foodex2: A036V
+  name_original: Olio di colza
+canonical_ingredient_id: canola_oil
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: hemp_milk
-name_en: hemp milk
-name_fr: lait de chanvre
+names:
+  en:
+    name: hemp milk
+  fr:
+    name: lait de chanvre
 serving_mode: volume
 food_group: beverage
 states:

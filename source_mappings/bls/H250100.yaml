@@ -1,0 +1,10 @@
+source: bls
+source_id: H250100
+label: Pistachio nut
+meta:
+  group: H
+  name_de: Pistazie
+canonical_ingredient_id: pistachio
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

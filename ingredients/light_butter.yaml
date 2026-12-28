@@ -1,0 +1,28 @@
+id: light_butter
+names:
+  en:
+    name: light butter
+    aliases:
+    - reduced fat butter
+    - low fat butter
+    - half fat butter
+  fr:
+    name: beurre allégé
+    aliases:
+    - beurre léger
+    - beurre à teneur réduite en matière grasse
+    - beurre 41 %
+    - beurre 60 %
+serving_mode: measure
+food_group: dairy
+states:
+  raw:
+    portion_g: 14.0
+    density_g_ml: 0.9
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: processed
+serving_unit_types:
+- teaspoon
+- tablespoon
+display_unit: g

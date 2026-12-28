@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '471'
+label: Periwinkle, common, Norwegian
+meta:
+  foodex2: A0CTY
+  name_original: Strandsnegle, norsk
+canonical_ingredient_id: bigorneau
+confidence: 0.8
+match_method: manual

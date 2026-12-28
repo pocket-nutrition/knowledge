@@ -1,6 +1,9 @@
 id: blueberry_jam
-name_en: blueberry jam
-name_fr: confiture de myrtilles
+names:
+  en:
+    name: blueberry jam
+  fr:
+    name: confiture de myrtilles
 serving_mode: measure
 food_group: sweetener
 states:

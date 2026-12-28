@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34234'
+label: ONION, RED ONION
+meta:
+  foodex2: A00HC
+  name_original: SIPULI, PUNASIPULI
+canonical_ingredient_id: onion
+confidence: 0.8
+match_method: foodex2

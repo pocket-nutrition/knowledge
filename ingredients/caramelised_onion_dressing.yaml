@@ -1,6 +1,9 @@
 id: caramelised_onion_dressing
-name_en: caramelised onion dressing
-name_fr: vinaigrette à l'oignon caramélisé
+names:
+  en:
+    name: caramelised onion dressing
+  fr:
+    name: vinaigrette à l’oignon caramélisé
 serving_mode: measure
 food_group: sauce
 states:

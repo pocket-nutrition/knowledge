@@ -1,6 +1,9 @@
 id: horseradish_mustard
-name_en: horseradish mustard
-name_fr: moutarde au raifort
+names:
+  en:
+    name: horseradish mustard
+  fr:
+    name: moutarde au raifort
 serving_mode: measure
 food_group: sauce
 states:

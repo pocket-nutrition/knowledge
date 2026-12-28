@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '894'
+label: Rosemary, raw
+meta:
+  foodex2: A00YF
+  name_original: Rosmarin, rå
+canonical_ingredient_id: rosemary
+confidence: 0.8
+match_method: foodex2

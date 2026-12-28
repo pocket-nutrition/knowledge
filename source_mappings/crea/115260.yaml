@@ -1,0 +1,12 @@
+source: crea
+source_id: '115260'
+label: Heart, turkey, raw / Cuore di tacchino
+canonical_ingredient_id: turkey_heart
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: turkey_heart
+  verdict: same_food
+  reason: Raw turkey heart; values fit raw organ meat.
+  reader: ai

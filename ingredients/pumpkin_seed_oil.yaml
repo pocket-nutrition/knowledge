@@ -1,8 +1,12 @@
 id: pumpkin_seed_oil
-name_en: pumpkin seed oil
-name_fr: huile de graines de courge
+names:
+  en:
+    name: pumpkin seed oil
+  fr:
+    name: huile de graines de courge
 serving_mode: measure
 food_group: fat
+foodex2: A037H
 states:
   raw:
     portion_g: 15.0

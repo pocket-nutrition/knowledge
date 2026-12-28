@@ -1,6 +1,9 @@
 id: green_peppercorn
-name_en: green peppercorn
-name_fr: Grain de poivre vert
+names:
+  en:
+    name: green peppercorn
+  fr:
+    name: Grain de poivre vert
 serving_mode: measure
 food_group: spice_herb
 states:

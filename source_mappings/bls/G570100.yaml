@@ -1,0 +1,10 @@
+source: bls
+source_id: G570100
+label: Sweetcorn raw
+meta:
+  group: G
+  name_de: Zuckermais roh
+canonical_ingredient_id: sweet_corn
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

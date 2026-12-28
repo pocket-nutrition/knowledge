@@ -1,0 +1,12 @@
+source: nevo
+source_id: '670'
+label: Tannia raw / Pomtajer rauw
+canonical_ingredient_id: tannia
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: tannia
+  verdict: same_food
+  reason: Tannia label; kcal and carbs higher than other tables.
+  reader: ai

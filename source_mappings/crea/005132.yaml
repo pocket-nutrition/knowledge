@@ -1,0 +1,9 @@
+source: crea
+source_id: '005132'
+label: Artichokes, green, premature
+meta:
+  foodex2: A00RS
+  name_original: Carciofo, verde, precoce
+canonical_ingredient_id: artichoke
+confidence: 0.8
+match_method: foodex2

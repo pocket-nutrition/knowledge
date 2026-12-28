@@ -1,6 +1,9 @@
 id: acini_di_pepe
-name_en: acini di pepe
-name_fr: acini di pepe
+names:
+  en:
+    name: acini di pepe
+  fr:
+    name: acini di pepe
 serving_mode: weight
 food_group: cereal
 states:

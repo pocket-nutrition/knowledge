@@ -1,6 +1,9 @@
 id: strawberry_syrup
-name_en: strawberry syrup
-name_fr: sirop de fraise
+names:
+  en:
+    name: strawberry syrup
+  fr:
+    name: sirop de fraise
 serving_mode: measure
 food_group: sweetener
 states:

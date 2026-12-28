@@ -1,0 +1,10 @@
+source: bls
+source_id: F501152
+label: Pineapple stewed
+meta:
+  group: F
+  name_de: Ananas gedünstet
+canonical_ingredient_id: pineapple
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

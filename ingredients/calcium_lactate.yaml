@@ -1,6 +1,9 @@
 id: calcium_lactate
-name_en: calcium lactate
-name_fr: lactate de calcium
+names:
+  en:
+    name: calcium lactate
+  fr:
+    name: lactate de calcium
 serving_mode: measure
 food_group: other
 states:

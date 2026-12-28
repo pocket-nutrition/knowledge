@@ -1,6 +1,9 @@
 id: yuzu_juice
-name_en: yuzu juice
-name_fr: jus de yuzu
+names:
+  en:
+    name: yuzu juice
+  fr:
+    name: jus de yuzu
 serving_mode: measure
 food_group: sauce
 states:

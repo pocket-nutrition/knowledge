@@ -1,0 +1,9 @@
+source: bls
+source_id: N419000
+label: Turkish mocha (infusion)
+meta:
+  group: N
+  name_de: Türkischer Mokka (Getränk)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

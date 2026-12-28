@@ -1,6 +1,9 @@
 id: canned_clam
-name_en: canned clam
-name_fr: palourde en conserve
+names:
+  en:
+    name: canned clam
+  fr:
+    name: palourde en conserve
 serving_mode: weight
 food_group: shellfish
 states:

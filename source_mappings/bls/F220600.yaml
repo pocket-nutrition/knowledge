@@ -1,0 +1,10 @@
+source: bls
+source_id: F220600
+label: Plum juice
+meta:
+  group: F
+  name_de: Pflaumensaft
+canonical_ingredient_id: plum_juice
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

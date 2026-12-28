@@ -1,6 +1,13 @@
 id: butter_oil
-name_en: butter oil
-name_fr: beurre clarifié
+names:
+  en:
+    name: butter oil
+    aliases:
+    - anhydrous milkfat
+  fr:
+    name: beurre clarifié
+    aliases:
+    - matière grasse laitière anhydre
 serving_mode: measure
 food_group: fat
 states:
@@ -11,10 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- anhydrous milkfat
-aliases_fr:
-- matière grasse laitière anhydre
 serving_unit_types:
 - teaspoon
 - tablespoon

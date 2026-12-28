@@ -1,0 +1,9 @@
+source: nevo
+source_id: '58'
+label: Bean sprouts raw
+meta:
+  foodex2: A00SR
+  name_original: Tauge rauw
+canonical_ingredient_id: bean_sprout
+confidence: 0.8
+match_method: foodex2

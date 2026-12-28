@@ -1,6 +1,9 @@
 id: dried_anchovy
-name_en: dried anchovy
-name_fr: anchois séché
+names:
+  en:
+    name: dried anchovy
+  fr:
+    name: anchois séché
 serving_mode: weight
 food_group: fish
 states:

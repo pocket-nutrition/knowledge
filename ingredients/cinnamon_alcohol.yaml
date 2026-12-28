@@ -1,6 +1,9 @@
 id: cinnamon_alcohol
-name_en: cinnamon alcohol
-name_fr: liqueur de cannelle
+names:
+  en:
+    name: cinnamon alcohol
+  fr:
+    name: liqueur de cannelle
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,6 +1,9 @@
 id: blackberry_brandy
-name_en: blackberry brandy
-name_fr: brandy de mûre
+names:
+  en:
+    name: blackberry brandy
+  fr:
+    name: brandy de mûre
 serving_mode: volume
 food_group: alcohol
 states:

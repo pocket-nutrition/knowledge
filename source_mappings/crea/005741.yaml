@@ -1,0 +1,12 @@
+source: crea
+source_id: '005741'
+label: Zucchini Squash (ligth green), steaming, no salt / Zucchine chiare, cotte, al vapore
+canonical_ingredient_id: zucchini
+cooking_method: steamed
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: zucchini
+  verdict: same_food
+  reason: Light green zucchini steamed, no salt; values fit.
+  reader: ai

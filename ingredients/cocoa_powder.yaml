@@ -1,8 +1,18 @@
 id: cocoa_powder
-name_en: cocoa powder
-name_fr: cacao en poudre
+names:
+  en:
+    name: cocoa powder
+    aliases:
+    - cocoa
+    - unsweetened cocoa
+  fr:
+    name: cacao en poudre
+    aliases:
+    - cacao
+    - poudre de cacao
 serving_mode: measure
 food_group: sweetener
+foodex2: A03HH
 states:
   raw:
     portion_g: 5.0

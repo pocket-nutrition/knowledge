@@ -1,6 +1,9 @@
 id: gilt_head_bream
-name_en: gilt-head bream
-name_fr: dorade royale
+names:
+  en:
+    name: gilt-head bream
+  fr:
+    name: dorade royale
 serving_mode: weight
 food_group: fish
 states:

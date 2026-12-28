@@ -1,0 +1,9 @@
+source: nevo
+source_id: '867'
+label: Linseeds
+meta:
+  foodex2: A015G
+  name_original: Lijnzaad
+canonical_ingredient_id: flax
+confidence: 0.8
+match_method: foodex2

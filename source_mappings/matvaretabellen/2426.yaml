@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2426'
+label: Ice cream, dairy, liquorice
+meta:
+  foodex2: A02QA
+  name_original: Iskrem, fløte, lakris
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

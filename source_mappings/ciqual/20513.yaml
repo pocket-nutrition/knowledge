@@ -1,9 +1,14 @@
 source: ciqual
 source_id: '20513'
-canonical_ingredient_id: flageolet_bean
+canonical_ingredient_id: flageolet
 label: Haricot flageolet, bouilli/cuit à l'eau
 cooking_method: boiled
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: flageolet
+  verdict: same_food
+  reason: Boiled flageolet; label fits, values match boiled haricot blanc.
+  reader: ai

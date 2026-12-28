@@ -1,13 +1,20 @@
 id: egg_white
-name_en: egg white
-name_fr: blanc d'œuf
+names:
+  en:
+    name: egg white
+  fr:
+    name: blanc d’œuf
 serving_mode: weight
 food_group: egg
+foodex2: A031T
 states:
   raw:
     portion_g: 28.0
-    density_g_ml: 1.029
+    density_g_ml: 1.04
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
 display_unit: g
+part_of: egg

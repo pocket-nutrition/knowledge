@@ -1,0 +1,9 @@
+source: fineli
+source_id: '604'
+label: MILK, GOAT MILK
+meta:
+  foodex2: A02MB
+  name_original: MAITO, KUTUNMAITO, VUOHENMAITO
+canonical_ingredient_id: goat_milk
+confidence: 0.8
+match_method: foodex2

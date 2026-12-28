@@ -1,6 +1,9 @@
 id: falafel_mix
-name_en: falafel mix
-name_fr: préparation pour falafel
+names:
+  en:
+    name: falafel mix
+  fr:
+    name: préparation pour falafel
 serving_mode: weight
 food_group: other
 states:

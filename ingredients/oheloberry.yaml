@@ -1,10 +1,14 @@
 id: oheloberry
-name_en: Oheloberry
-name_fr: baie d'ohelo
+names:
+  en:
+    name: Oheloberry
+  fr:
+    name: baie d’ohelo
 food_group: fruit
 states:
   raw:
     portion_g: 100.0
+    density_g_ml: 0.59
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

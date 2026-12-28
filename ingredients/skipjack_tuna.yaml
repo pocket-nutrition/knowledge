@@ -1,8 +1,12 @@
 id: skipjack_tuna
-name_en: skipjack tuna
-name_fr: bonite à ventre rayé
+names:
+  en:
+    name: skipjack tuna
+  fr:
+    name: bonite à ventre rayé
 serving_mode: weight
 food_group: fish
+variant_of: tuna
 states:
   cooked:
     portion_g: 130.0

@@ -1,0 +1,9 @@
+source: frida
+source_id: '1591'
+label: Granola bar
+meta:
+  foodex2: A0EQR
+  name_original: Müslibar
+canonical_ingredient_id: granola_bar
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: canned_mackerel
-name_en: canned mackerel
-name_fr: maquereau en boîte
+names:
+  en:
+    name: canned mackerel
+  fr:
+    name: maquereau en boîte
 serving_mode: weight
 food_group: fish
 states:

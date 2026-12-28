@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '551'
+label: Orange
+meta:
+  foodex2: A01CR
+  name_original: Apelsin
+canonical_ingredient_id: orange
+confidence: 0.8
+match_method: name_en_exact

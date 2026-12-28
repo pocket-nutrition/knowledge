@@ -1,0 +1,10 @@
+source: bls
+source_id: T890100
+label: Surimi (crab meat imitation)
+meta:
+  group: T
+  name_de: Surimi (Krebsfleischimitat aus Fischmuskeleiweiß geformt)
+canonical_ingredient_id: surimi
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,12 @@
+source: isgem
+source_id: '448'
+label: Spaghetti, raw / SPAGHETTÍ, hrátt
+canonical_ingredient_id: spaghetti
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: spaghetti
+  verdict: same_food
+  reason: Dried spaghetti counted as raw; values fit.
+  reader: ai

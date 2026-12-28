@@ -1,8 +1,12 @@
 id: bok_choy
-name_en: bok choy
-name_fr: pak choï
+names:
+  en:
+    name: bok choy
+  fr:
+    name: pak choï
 serving_mode: weight
 food_group: vegetable
+foodex2: A00GJ
 states:
   raw:
     portion_g: 80.0

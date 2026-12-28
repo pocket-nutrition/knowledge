@@ -1,0 +1,14 @@
+source: fineli
+source_id: '30802'
+label: SQUASH, ZUCCHINI, FRIED / KESÄKURPITSA, PAISTETTU
+canonical_ingredient_id: zucchini
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: zucchini
+  verdict: added_fat
+  reason: Fried; fat 20.3 g shows much added oil
+  reader: ai
+  rechecked_by: ai

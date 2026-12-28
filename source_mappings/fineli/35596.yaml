@@ -1,0 +1,9 @@
+source: fineli
+source_id: '35596'
+label: BLUEBERRY
+meta:
+  foodex2: A01EY
+  name_original: MUSTIKKA, PENSASMUSTIKKA
+canonical_ingredient_id: blueberry
+confidence: 0.8
+match_method: foodex2

@@ -1,8 +1,14 @@
 id: ginger_ale
-name_en: ginger ale
-name_fr: ginger ale
+names:
+  en:
+    name: ginger ale
+  fr:
+    name: ginger ale
+    aliases:
+    - soda au gingembre
 serving_mode: volume
 food_group: beverage
+foodex2: A03EY
 states:
   raw:
     portion_g: 250.0
@@ -10,8 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw
-aliases_fr:
-- soda au gingembre
 serving_unit_types:
 - glass
 - cup

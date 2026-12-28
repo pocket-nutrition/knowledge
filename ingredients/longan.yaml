@@ -1,7 +1,11 @@
 id: longan
-name_en: longan
-name_fr: longane
+names:
+  en:
+    name: longan
+  fr:
+    name: longane
 food_group: fruit
+foodex2: A01KQ
 states:
   raw:
     portion_g: 120.0

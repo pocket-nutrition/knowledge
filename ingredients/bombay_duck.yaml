@@ -1,6 +1,9 @@
 id: bombay_duck
-name_en: bombay duck
-name_fr: scopelidé
+names:
+  en:
+    name: bombay duck
+  fr:
+    name: scopelidé
 serving_mode: weight
 food_group: fish
 states:

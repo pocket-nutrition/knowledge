@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11053'
+label: PLUM, WITHOUT STONE
+meta:
+  foodex2: A01GQ
+  name_original: LUUMU, KIVETÖN
+canonical_ingredient_id: plum
+confidence: 0.8
+match_method: foodex2

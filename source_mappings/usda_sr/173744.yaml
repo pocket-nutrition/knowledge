@@ -1,8 +1,14 @@
-canonical_ingredient_id: null
-confidence: 0.9
+canonical_ingredient_id: red_bean
+confidence: 0.8
 label: Beans, kidney, red, mature seeds, raw
-match_method: auto_ai
+match_method: manual
 meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '173744'
+cooking_method: dry
+review:
+  ingredient: red_bean
+  verdict: variety
+  reason: Red kidney bean, a red bean variety; values fit.
+  reader: ai

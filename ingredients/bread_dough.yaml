@@ -1,6 +1,9 @@
 id: bread_dough
-name_en: bread dough
-name_fr: pâte à pain
+names:
+  en:
+    name: bread dough
+  fr:
+    name: pâte à pain
 serving_mode: weight
 food_group: baked_good
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: U672272
+label: Pork foreshank (hock) deep-frozen, grilled
+meta:
+  group: U
+  name_de: Schwein Vordereisbein/Vorderhaxe, tiefgefroren, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

@@ -1,0 +1,10 @@
+source: bls
+source_id: W442000
+label: Black Forest ham, raw cured, smoked
+meta:
+  group: W
+  name_de: Schwarzwälder Schinken, Rohpökelware, geräuchert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

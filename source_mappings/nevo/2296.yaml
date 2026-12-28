@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2296'
+label: Pollack (Atlantic) raw
+meta:
+  foodex2: A02CE
+  name_original: Koolvis (Atlantisch) rauw
+canonical_ingredient_id: pollack
+confidence: 0.8
+match_method: manual

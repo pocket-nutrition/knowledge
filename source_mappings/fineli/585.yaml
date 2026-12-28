@@ -1,0 +1,9 @@
+source: fineli
+source_id: '585'
+label: BUTTER, HIGH-SODIUM
+meta:
+  foodex2: A039C
+  name_original: VOI, VOIMAKASSUOLAINEN
+canonical_ingredient_id: butter
+confidence: 0.8
+match_method: foodex2

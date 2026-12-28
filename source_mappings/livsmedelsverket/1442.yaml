@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1442'
+label: Veal kidney raw
+meta:
+  foodex2: A01YL
+  name_original: Kalv njure rå
+canonical_ingredient_id: veal_kidney
+confidence: 0.8
+match_method: foodex2

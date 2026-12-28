@@ -1,6 +1,17 @@
 id: beef_shortribs
-name_en: Beef short ribs
-name_fr: Plat de côtes de bœuf
+names:
+  en:
+    name: Beef short ribs
+    aliases:
+    - short ribs
+    - beef ribs
+    - flank beef cut
+    - beef plat de cotes
+  fr:
+    name: Plat de côtes de bœuf
+    aliases:
+    - short ribs de bœuf
+    - travers de bœuf
 serving_mode: weight
 food_group: meat
 states:
@@ -9,10 +20,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- short ribs
-- beef ribs
-aliases_fr:
-- short ribs de bœuf
-- travers de bœuf
 display_unit: g

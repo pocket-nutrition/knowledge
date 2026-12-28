@@ -1,6 +1,9 @@
 id: non_dairy_cream
-name_en: non-dairy cream
-name_fr: crème végétale
+names:
+  en:
+    name: non-dairy cream
+  fr:
+    name: crème végétale
 serving_mode: volume
 food_group: other
 states:

@@ -1,6 +1,9 @@
 id: rose_oil
-name_en: rose oil
-name_fr: huile de rose
+names:
+  en:
+    name: rose oil
+  fr:
+    name: huile de rose
 serving_mode: measure
 food_group: other
 states:

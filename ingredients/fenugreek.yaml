@@ -1,8 +1,12 @@
 id: fenugreek
-name_en: fenugreek
-name_fr: fenugrec
+names:
+  en:
+    name: fenugreek
+  fr:
+    name: fenugrec
 serving_mode: measure
 food_group: spice_herb
+foodex2: A018H
 states:
   raw:
     portion_g: 3.0

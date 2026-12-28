@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706135'
-canonical_ingredient_id: turkey_bacon
+canonical_ingredient_id: null
 label: Turkey bacon, cooked
 cooking_method: cooked
 match_method: auto_before_comma

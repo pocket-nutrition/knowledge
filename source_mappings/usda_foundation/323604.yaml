@@ -6,3 +6,9 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '323604'
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Plain raw whole egg, frozen and pasteurised; values match raw.
+  reader: ai
+  rechecked_by: ai

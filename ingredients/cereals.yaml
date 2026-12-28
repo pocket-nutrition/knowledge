@@ -1,6 +1,9 @@
 id: cereals
-name_en: cereals
-name_fr: céréales
+names:
+  en:
+    name: cereals
+  fr:
+    name: céréales
 serving_mode: weight
 food_group: cereal
 states:
@@ -10,8 +13,9 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

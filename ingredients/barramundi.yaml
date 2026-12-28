@@ -1,6 +1,12 @@
 id: barramundi
-name_en: barramundi
-name_fr: barramundi
+names:
+  en:
+    name: barramundi
+  fr:
+    name: barramundi
+    aliases:
+    - perche géante
+    - bar asiatique
 serving_mode: weight
 food_group: fish
 states:
@@ -11,7 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_fr:
-- perche géante
-- bar asiatique
 display_unit: g

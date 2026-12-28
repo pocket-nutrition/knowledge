@@ -1,0 +1,9 @@
+source: frida
+source_id: '517'
+label: Cheese, cottage, 20 % fidm.
+meta:
+  foodex2: A02QG
+  name_original: Hytteost, 20+
+canonical_ingredient_id: cottage_cheese
+confidence: 0.8
+match_method: foodex2

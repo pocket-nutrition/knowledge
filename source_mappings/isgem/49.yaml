@@ -1,0 +1,12 @@
+source: isgem
+source_id: '49'
+label: Cod, roe, boiled / ÞORSKHROGN, soðin
+canonical_ingredient_id: cod_roe
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cod_roe
+  verdict: same_food
+  reason: Boiled cod roe counted as boiled; values fit.
+  reader: ai

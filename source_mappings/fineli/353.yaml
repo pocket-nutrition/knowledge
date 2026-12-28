@@ -1,0 +1,9 @@
+source: fineli
+source_id: '353'
+label: TOMATO KETCHUP
+meta:
+  foodex2: A044P
+  name_original: KETSUPPI
+canonical_ingredient_id: ketchup
+confidence: 0.8
+match_method: foodex2

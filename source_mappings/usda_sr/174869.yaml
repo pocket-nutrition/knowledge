@@ -1,8 +1,13 @@
-canonical_ingredient_id: freeze_dried_strawberry_powder
+canonical_ingredient_id: null
 confidence: 0.65
 label: Strawberry-flavor beverage mix, powder
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Beverages
 source: usda_sr
 source_id: '174869'
+review:
+  ingredient: freeze_dried_strawberry_powder
+  verdict: other_food
+  reader: ai
+  reason: sugar powder with strawberry flavour, not strawberries

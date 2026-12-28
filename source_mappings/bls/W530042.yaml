@@ -1,0 +1,10 @@
+source: bls
+source_id: W530042
+label: Pork loin chop raw cured, smoked, braised without fat
+meta:
+  group: W
+  name_de: Kasseler, Rohpökelware, geräuchert, geschmort ohne Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

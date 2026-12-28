@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706352'
-canonical_ingredient_id: oyster
+canonical_ingredient_id: null
 label: Oysters, baked or broiled
 cooking_method: roasted
 match_method: auto_before_comma

@@ -1,0 +1,10 @@
+source: bls
+source_id: F517100
+label: Papaya raw
+meta:
+  group: F
+  name_de: Papaya roh
+canonical_ingredient_id: papaya
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

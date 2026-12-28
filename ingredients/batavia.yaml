@@ -1,8 +1,14 @@
 id: batavia
-name_en: batavia
-name_fr: batavia
+names:
+  en:
+    name: batavia
+    aliases:
+    - batavia lettuce
+  fr:
+    name: batavia
 serving_mode: weight
 food_group: vegetable
+foodex2: A00KX
 states:
   raw:
     portion_g: 80.0
@@ -10,6 +16,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- batavia lettuce
 display_unit: g

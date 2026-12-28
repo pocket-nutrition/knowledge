@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1386'
+label: Oyster
+meta:
+  foodex2: A02HG
+  name_original: Ostron
+canonical_ingredient_id: oyster
+confidence: 0.8
+match_method: name_en_exact

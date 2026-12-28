@@ -1,0 +1,9 @@
+source: frida
+source_id: '341'
+label: Cheese, hard, Gruyere, 45 % fidm.
+meta:
+  foodex2: A02YP
+  name_original: Gruyere, 45+
+canonical_ingredient_id: gruyere_cheese
+confidence: 0.8
+match_method: foodex2

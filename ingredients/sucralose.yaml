@@ -1,6 +1,9 @@
 id: sucralose
-name_en: sucralose
-name_fr: sucralose
+names:
+  en:
+    name: sucralose
+  fr:
+    name: sucralose
 serving_mode: measure
 food_group: sweetener
 states:

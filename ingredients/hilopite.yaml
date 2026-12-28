@@ -1,6 +1,9 @@
 id: hilopite
-name_en: hilopites
-name_fr: hilopites
+names:
+  en:
+    name: hilopites
+  fr:
+    name: hilopites
 serving_mode: weight
 food_group: cereal
 states:

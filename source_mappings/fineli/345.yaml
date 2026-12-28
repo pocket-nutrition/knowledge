@@ -1,0 +1,12 @@
+source: fineli
+source_id: '345'
+label: CHAMPIGNON, RAW / HERKKUSIENI
+canonical_ingredient_id: button_mushroom
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Raw cultivated mushroom; values fit raw button mushroom.
+  reader: ai

@@ -1,4 +1,4 @@
-canonical_ingredient_id: artichoke
+canonical_ingredient_id: canned_artichoke
 confidence: 0.8
 label: Artichaut, appertisé, égoutté
 match_method: auto_before_comma

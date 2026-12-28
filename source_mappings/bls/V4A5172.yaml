@@ -1,0 +1,10 @@
+source: bls
+source_id: V4A5172
+label: Chicken thigh, with skin, grilled
+meta:
+  group: V
+  name_de: Hähnchen Oberschenkel, mit Haut, gegrillt
+canonical_ingredient_id: chicken_thigh
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

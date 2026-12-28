@@ -1,6 +1,9 @@
 id: boletu
-name_en: boletus
-name_fr: bolet
+names:
+  en:
+    name: boletus
+  fr:
+    name: bolet
 serving_mode: weight
 food_group: vegetable
 states:

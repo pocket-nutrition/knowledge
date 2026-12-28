@@ -1,6 +1,9 @@
 id: corn_salsa
-name_en: corn salsa
-name_fr: salsa de maïs
+names:
+  en:
+    name: corn salsa
+  fr:
+    name: salsa de maïs
 serving_mode: measure
 food_group: sauce
 states:

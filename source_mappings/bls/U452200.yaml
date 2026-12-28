@@ -1,0 +1,10 @@
+source: bls
+source_id: U452200
+label: Veal breast, deep-frozen
+meta:
+  group: U
+  name_de: Kalb Brust, tiefgefroren
+canonical_ingredient_id: veal_breast
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

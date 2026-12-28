@@ -1,6 +1,9 @@
 id: chipotle_in_adobo
-name_en: chipotle in adobo
-name_fr: chipotle en adobo
+names:
+  en:
+    name: chipotle in adobo
+  fr:
+    name: chipotle en adobo
 serving_mode: measure
 food_group: sauce
 states:

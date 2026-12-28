@@ -1,0 +1,10 @@
+source: bls
+source_id: Q991000
+label: Mayonnaise (ready-made product)
+meta:
+  group: Q
+  name_de: Mayonnaise (Fertigprodukt)
+canonical_ingredient_id: mayonnaise
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

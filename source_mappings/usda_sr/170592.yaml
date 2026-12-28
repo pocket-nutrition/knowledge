@@ -1,8 +1,15 @@
-canonical_ingredient_id: null
-confidence: 0.0
+canonical_ingredient_id: pinon_nut
+confidence: 0.9
 label: Nuts, pine nuts, pinyon, dried
-match_method: auto_name
+match_method: ai_review
 meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '170592'
+cooking_method: raw
+review:
+  ingredient: pinon_nut
+  verdict: same_food
+  reader: ai
+  reason: 'Pinyon pine nuts, dried as sold: the raw row of the same table.'
+  rechecked_by: ai

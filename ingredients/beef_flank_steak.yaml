@@ -1,8 +1,17 @@
 id: beef_flank_steak
-name_en: flank steak
-name_fr: bavette de bœuf
+names:
+  en:
+    name: flank steak
+    aliases:
+    - bavette
+  fr:
+    name: bavette de bœuf
+    aliases:
+    - bavette
+    - flanchet de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 150.0
@@ -10,9 +19,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- bavette
-aliases_fr:
-- bavette
-- flanchet de bœuf
 display_unit: g

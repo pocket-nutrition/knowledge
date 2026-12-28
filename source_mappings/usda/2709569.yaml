@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709569'
-canonical_ingredient_id: taro
+canonical_ingredient_id: null
 label: Taro chips
 cooking_method: fried
 match_method: auto_ai

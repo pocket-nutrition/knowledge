@@ -1,9 +1,16 @@
-canonical_ingredient_id: _composite
-confidence: 0.8
+canonical_ingredient_id: lamb_brain
+confidence: 0.9
 label: Cervelle, agneau, crue
-match_method: auto_name
+match_method: ai_review
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
 source: ciqual
 source_id: '40002'
+cooking_method: raw
+review:
+  ingredient: lamb_brain
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

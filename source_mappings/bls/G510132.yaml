@@ -1,0 +1,10 @@
+source: bls
+source_id: G510132
+label: Aubergine boiled
+meta:
+  group: G
+  name_de: Aubergine gekocht
+canonical_ingredient_id: eggplant
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

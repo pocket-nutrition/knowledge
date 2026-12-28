@@ -1,6 +1,9 @@
 id: horse_gram
-name_en: horse gram
-name_fr: dolique biflore
+names:
+  en:
+    name: horse gram
+  fr:
+    name: dolique biflore
 serving_mode: weight
 food_group: legume
 states:

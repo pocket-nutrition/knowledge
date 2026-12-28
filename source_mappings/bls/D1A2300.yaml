@@ -1,0 +1,10 @@
+source: bls
+source_id: D1A2300
+label: Rhubarb crumble cake (shortcrust pastry)
+meta:
+  group: D
+  name_de: Rhabarber-Streuselkuchen (Mürbeteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

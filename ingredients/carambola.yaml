@@ -1,19 +1,25 @@
 id: carambola
-name_en: starfruit
-name_fr: carambole
+names:
+  en:
+    name: starfruit
+    aliases:
+    - carambola
+    - star fruit
+    unit_label: fruit
+  fr:
+    name: carambole
+    aliases:
+    - fruit étoile
+    - starfruit
+    unit_label: fruit
 serving_mode: item
-unit_label_en: fruit
-unit_label_fr: fruit
 food_group: fruit
+foodex2: A01HM
 states:
   raw:
     portion_g: 90.0
+    density_g_ml: 0.46
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- carambola
-- star fruit
-aliases_fr:
-- fruit étoile
 display_unit: g

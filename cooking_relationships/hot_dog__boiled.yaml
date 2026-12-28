@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor -3 % for "Frankfurts and saveloys" (Boiled)
+raw_id: hot_dog
+source: fsanz_npc
+yield_factor: 0.97

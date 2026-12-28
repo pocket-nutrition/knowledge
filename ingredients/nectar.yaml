@@ -1,6 +1,9 @@
 id: nectar
-name_en: nectar
-name_fr: nectar
+names:
+  en:
+    name: nectar
+  fr:
+    name: nectar
 serving_mode: volume
 food_group: beverage
 states:

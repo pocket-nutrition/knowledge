@@ -1,0 +1,12 @@
+source: crea
+source_id: '115219'
+label: Heart, bovine, cooked / Cuore di bovini, cotto
+canonical_ingredient_id: beef_heart
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: beef_heart
+  verdict: same_food
+  reason: Cooked bovine heart; values fit cooking.
+  reader: ai

@@ -1,6 +1,9 @@
 id: diced_green_chile
-name_en: diced green chile
-name_fr: piment vert en dés
+names:
+  en:
+    name: diced green chile
+  fr:
+    name: piment vert en dés
 serving_mode: weight
 food_group: vegetable
 states:

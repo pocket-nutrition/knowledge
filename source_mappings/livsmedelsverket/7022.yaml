@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '7022'
+label: Ricotta cheese approx. 10% fat
+meta:
+  foodex2: A02QL
+  name_original: Färskost ricotta fett ca 10%
+canonical_ingredient_id: ricotta
+confidence: 0.8
+match_method: foodex2

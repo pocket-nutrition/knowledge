@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '295'
+label: Tuna, raw
+meta:
+  foodex2: A02EB
+  name_original: Tunfisk, makrellstørje, rå
+canonical_ingredient_id: tuna
+confidence: 0.8
+match_method: name_en_exact

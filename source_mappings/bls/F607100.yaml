@@ -1,0 +1,10 @@
+source: bls
+source_id: F607100
+label: Clementine raw
+meta:
+  group: F
+  name_de: Clementine roh
+canonical_ingredient_id: clementine
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

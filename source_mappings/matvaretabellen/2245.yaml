@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2245'
+label: Beans, brown, cooked / Brune bønner, kokt
+canonical_ingredient_id: brown_bean
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brown_bean
+  verdict: same_food
+  reason: Cooked brown beans; values fit boiled state.
+  reader: ai

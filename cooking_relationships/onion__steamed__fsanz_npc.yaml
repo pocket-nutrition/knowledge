@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor -13 % for "Onion (cooked transparent),
+  leek and garlic" (Boiled, Baked, Pan Fried, Stewed)
+raw_id: onion
+source: fsanz_npc
+yield_factor: 0.87

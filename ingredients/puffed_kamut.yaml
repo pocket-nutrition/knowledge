@@ -1,6 +1,9 @@
 id: puffed_kamut
-name_en: puffed kamut
-name_fr: kamut soufflé
+names:
+  en:
+    name: puffed kamut
+  fr:
+    name: kamut soufflé
 serving_mode: weight
 food_group: cereal
 states:
@@ -10,7 +13,7 @@ states:
   raw: {}
 can_eat_raw: true
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

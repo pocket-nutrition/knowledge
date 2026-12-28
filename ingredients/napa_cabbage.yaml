@@ -1,16 +1,22 @@
 id: napa_cabbage
-name_en: napa cabbage
-name_fr: chou chinois
+names:
+  en:
+    name: napa cabbage
+    aliases:
+    - chinese cabbage
+  fr:
+    name: chou chinois
+    aliases:
+    - chou nappa
 serving_mode: weight
 food_group: vegetable
+foodex2: A00GG
 states:
   raw:
     portion_g: 80.0
+  cooked:
+    density_g_ml: 0.46
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- chinese cabbage
-aliases_fr:
-- chou nappa
 display_unit: g

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '482'
+label: Peas, green, raw
+meta:
+  foodex2: A012J
+  name_original: BAUNIR, grænar, hráar
+canonical_ingredient_id: green_peas
+confidence: 0.8
+match_method: foodex2

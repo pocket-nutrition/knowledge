@@ -1,0 +1,9 @@
+source: isgem
+source_id: '781'
+label: Apricot, canned
+meta:
+  foodex2: A01NS
+  name_original: APRÍKÓSUR, niðursoðnar
+canonical_ingredient_id: canned_apricot
+confidence: 0.8
+match_method: manual

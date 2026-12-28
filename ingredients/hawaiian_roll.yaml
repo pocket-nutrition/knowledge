@@ -1,9 +1,12 @@
 id: hawaiian_roll
-name_en: hawaiian roll
-name_fr: petit pain hawaïen
+names:
+  en:
+    name: hawaiian roll
+    unit_label: roll
+  fr:
+    name: petit pain hawaïen
+    unit_label: petit pain
 serving_mode: item
-unit_label_en: roll
-unit_label_fr: petit pain
 food_group: baked_good
 states:
   raw:

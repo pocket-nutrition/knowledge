@@ -1,6 +1,9 @@
 id: german_mustard
-name_en: german mustard
-name_fr: moutarde allemande
+names:
+  en:
+    name: german mustard
+  fr:
+    name: moutarde allemande
 serving_mode: measure
 food_group: sauce
 states:

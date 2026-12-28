@@ -1,11 +1,15 @@
 id: pineapple
-name_en: pineapple
-name_fr: ananas
+names:
+  en:
+    name: pineapple
+  fr:
+    name: ananas
 food_group: fruit
+foodex2: A01LP
 states:
   raw:
     portion_g: 150.0
-    density_g_ml: 1.104
+    density_g_ml: 0.7
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

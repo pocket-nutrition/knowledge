@@ -1,11 +1,15 @@
 id: chocolate_candy
-name_en: chocolate candy
-name_fr: bonbon au chocolat
+names:
+  en:
+    name: chocolate candy
+  fr:
+    name: bonbon au chocolat
 serving_mode: weight
 food_group: sweetener
 states:
   raw:
     portion_g: 30.0
+    density_g_ml: 0.68
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

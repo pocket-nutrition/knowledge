@@ -1,6 +1,9 @@
 id: pepper_paste
-name_en: pepper paste
-name_fr: pâte de piment
+names:
+  en:
+    name: pepper paste
+  fr:
+    name: pâte de piment
 serving_mode: measure
 food_group: sauce
 states:

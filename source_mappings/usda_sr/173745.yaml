@@ -1,8 +1,14 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: navy_beans
 confidence: 0.9
 label: Beans, navy, mature seeds, raw
-match_method: auto_ai
+match_method: manual
 meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '173745'
+cooking_method: dry
+review:
+  ingredient: navy_beans
+  verdict: same_food
+  reason: Raw dry navy beans; values fit.
+  reader: ai

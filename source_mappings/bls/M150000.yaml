@@ -1,0 +1,9 @@
+source: bls
+source_id: M150000
+label: Buttermilk
+meta:
+  group: M
+  name_de: Buttermilch
+canonical_ingredient_id: buttermilk
+confidence: 0.95
+match_method: auto_precise

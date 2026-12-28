@@ -1,0 +1,10 @@
+source: bls
+source_id: H110700
+label: Peanut roasted, salted
+meta:
+  group: H
+  name_de: Erdnuss geröstet, gesalzen
+canonical_ingredient_id: peanut
+confidence: 0.92
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,12 @@
+source: fineli
+source_id: '34685'
+label: TOMATO, GRILLED / TOMAATTI, GRILLATTU
+canonical_ingredient_id: tomato
+cooking_method: grilled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: tomato
+  verdict: same_food
+  reason: Grilled tomato; values fit grilled tomato
+  reader: ai

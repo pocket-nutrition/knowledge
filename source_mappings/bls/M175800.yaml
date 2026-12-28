@@ -1,0 +1,9 @@
+source: bls
+source_id: M175800
+label: Spray cream/whipping cream, sweetened, min. 30 % fat
+meta:
+  group: M
+  name_de: Sprühsahne/Schlagsahne, gesüßt, mind. 30 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

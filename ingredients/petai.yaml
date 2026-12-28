@@ -1,6 +1,9 @@
 id: petai
-name_en: petai
-name_fr: pétai
+names:
+  en:
+    name: petai
+  fr:
+    name: pétai
 serving_mode: weight
 food_group: legume
 states:

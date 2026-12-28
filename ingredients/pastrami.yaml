@@ -1,6 +1,9 @@
 id: pastrami
-name_en: pastrami
-name_fr: pastrami
+names:
+  en:
+    name: pastrami
+  fr:
+    name: pastrami
 serving_mode: weight
 food_group: processed_meat
 states:

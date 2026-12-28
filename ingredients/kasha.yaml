@@ -1,6 +1,9 @@
 id: kasha
-name_en: kasha
-name_fr: kacha (sarrasin grillé)
+names:
+  en:
+    name: kasha
+  fr:
+    name: kacha (sarrasin grillé)
 serving_mode: weight
 food_group: cereal
 states:

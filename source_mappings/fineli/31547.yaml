@@ -1,0 +1,12 @@
+source: fineli
+source_id: '31547'
+label: BEAN, GREEN BEAN, STRING BEAN, BOILED WITHOUT SALT / PAPU, VIHREÄ PAPU, KEITETTY, SUOLATON
+canonical_ingredient_id: green_bean
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Boiled green beans without salt; values fit.
+  reader: ai

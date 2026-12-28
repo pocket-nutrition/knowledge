@@ -1,6 +1,9 @@
 id: cream_of_asparagus
-name_en: cream of asparagus
-name_fr: crème d'asperge
+names:
+  en:
+    name: cream of asparagus
+  fr:
+    name: crème d’asperge
 serving_mode: volume
 food_group: prepared_dish
 states:

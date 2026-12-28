@@ -1,0 +1,10 @@
+source: bls
+source_id: F220152
+label: Plum stewed
+meta:
+  group: F
+  name_de: Pflaume gedünstet
+canonical_ingredient_id: plum
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

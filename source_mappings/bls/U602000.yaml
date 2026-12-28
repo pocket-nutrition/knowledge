@@ -1,0 +1,10 @@
+source: bls
+source_id: U602000
+label: Pork meat, fat and tendon free (S I) raw
+meta:
+  group: U
+  name_de: Schwein Fleisch, fett- und sehnenfrei (S I) roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

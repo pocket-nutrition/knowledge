@@ -1,0 +1,10 @@
+source: bls
+source_id: K717152
+label: Orange birch bolete stewed
+meta:
+  group: K
+  name_de: Rotkappe gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

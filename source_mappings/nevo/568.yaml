@@ -1,0 +1,9 @@
+source: nevo
+source_id: '568'
+label: Black pudding
+meta:
+  foodex2: A025S
+  name_original: Worst bloed-
+canonical_ingredient_id: blood_sausage
+confidence: 0.8
+match_method: foodex2

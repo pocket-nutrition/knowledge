@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1278'
+label: Red onion
+meta:
+  foodex2: A00HC
+  name_original: RAUÐLAUKUR
+canonical_ingredient_id: onion
+confidence: 0.8
+match_method: foodex2

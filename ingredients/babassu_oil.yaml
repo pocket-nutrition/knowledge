@@ -1,6 +1,9 @@
 id: babassu_oil
-name_en: babassu oil
-name_fr: huile de babassu
+names:
+  en:
+    name: babassu oil
+  fr:
+    name: huile de babassu
 serving_mode: volume
 food_group: fat
 states:

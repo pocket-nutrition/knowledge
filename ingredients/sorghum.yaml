@@ -1,8 +1,12 @@
 id: sorghum
-name_en: sorghum
-name_fr: sorgho
+names:
+  en:
+    name: sorghum
+  fr:
+    name: sorgho
 serving_mode: weight
 food_group: cereal
+foodex2: A001L
 states:
   raw:
     portion_g: 75.0

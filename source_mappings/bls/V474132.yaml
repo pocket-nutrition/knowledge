@@ -1,0 +1,10 @@
+source: bls
+source_id: V474132
+label: Goose meat, with skin, boiled
+meta:
+  group: V
+  name_de: Gans Fleisch, mit Haut, gekocht
+canonical_ingredient_id: goose
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

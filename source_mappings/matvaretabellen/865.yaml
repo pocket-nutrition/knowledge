@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '865'
+label: Shallot, raw
+meta:
+  foodex2: A00HF
+  name_original: Sjalottløk, rå
+canonical_ingredient_id: shallot
+confidence: 0.8
+match_method: foodex2

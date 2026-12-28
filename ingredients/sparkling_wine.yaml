@@ -1,8 +1,15 @@
 id: sparkling_wine
-name_en: sparkling wine
-name_fr: vin mousseux
+names:
+  en:
+    name: sparkling wine
+  fr:
+    name: vin mousseux
+    aliases:
+    - vin pétillant
+    - mousseux
 serving_mode: volume
 food_group: alcohol
+foodex2: A03MZ
 states:
   processed:
     portion_g: 120.0
@@ -11,9 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- vin pétillant
-- mousseux
 serving_unit_types:
 - glass
 display_unit: ml

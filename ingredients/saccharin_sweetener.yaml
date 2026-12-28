@@ -1,8 +1,16 @@
 id: saccharin_sweetener
-name_en: Saccharin sweetener
-name_fr: Édulcorant à la saccharine
+names:
+  en:
+    name: Saccharin sweetener
+    aliases:
+    - saccharin
+  fr:
+    name: Édulcorant à la saccharine
+    aliases:
+    - saccharine
 serving_mode: measure
 food_group: sweetener
+foodex2: A0F7R
 states:
   processed:
     portion_g: 1.0
@@ -11,10 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- saccharin
-aliases_fr:
-- saccharine
 serving_unit_types:
 - pinch
 - teaspoon

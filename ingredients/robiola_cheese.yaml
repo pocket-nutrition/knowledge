@@ -1,6 +1,9 @@
 id: robiola_cheese
-name_en: robiola cheese
-name_fr: fromage robiola
+names:
+  en:
+    name: robiola cheese
+  fr:
+    name: fromage robiola
 serving_mode: weight
 food_group: dairy
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: W221072
+label: Rhenish bratwurst grilled
+meta:
+  group: W
+  name_de: Rheinische Bratwurst gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

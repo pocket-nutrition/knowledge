@@ -1,6 +1,9 @@
 id: mud_crab
-name_en: mud crab
-name_fr: crabe de mangrove
+names:
+  en:
+    name: mud crab
+  fr:
+    name: crabe de mangrove
 serving_mode: weight
 food_group: shellfish
 states:

@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1634'
+label: Chicken fillet raw / Kipfilet rauw
+canonical_ingredient_id: chicken_breast
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Raw fillet; values fit raw breast.
+  reader: ai

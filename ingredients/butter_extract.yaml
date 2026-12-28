@@ -1,6 +1,9 @@
 id: butter_extract
-name_en: butter extract
-name_fr: extrait de beurre
+names:
+  en:
+    name: butter extract
+  fr:
+    name: extrait de beurre
 serving_mode: measure
 food_group: spice_herb
 states:

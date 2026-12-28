@@ -1,6 +1,9 @@
 id: pumpkin_spice_syrup
-name_en: pumpkin spice syrup
-name_fr: sirop épicé de citrouille
+names:
+  en:
+    name: pumpkin spice syrup
+  fr:
+    name: sirop épicé de citrouille
 serving_mode: measure
 food_group: sweetener
 states:

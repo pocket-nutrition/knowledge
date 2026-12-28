@@ -1,6 +1,9 @@
 id: red_miso
-name_en: red miso
-name_fr: miso rouge
+names:
+  en:
+    name: red miso
+  fr:
+    name: miso rouge
 serving_mode: measure
 food_group: other
 states:

@@ -1,0 +1,9 @@
+source: crea
+source_id: '005710'
+label: Spinach, leaves, frozen
+meta:
+  foodex2: A00MJ
+  name_original: Spinaci, surgelati
+canonical_ingredient_id: spinach
+confidence: 0.8
+match_method: foodex2

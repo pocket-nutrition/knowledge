@@ -1,6 +1,9 @@
 id: chicken_rib
-name_en: chicken rib
-name_fr: côtes de poulet
+names:
+  en:
+    name: chicken rib
+  fr:
+    name: côtes de poulet
 serving_mode: weight
 food_group: meat
 states:

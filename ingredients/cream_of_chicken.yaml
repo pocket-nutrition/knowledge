@@ -1,6 +1,9 @@
 id: cream_of_chicken
-name_en: cream of chicken
-name_fr: velouté de poulet
+names:
+  en:
+    name: cream of chicken
+  fr:
+    name: velouté de poulet
 serving_mode: volume
 food_group: prepared_dish
 states:

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '736'
+label: HARE
+meta:
+  foodex2: A01SJ
+  name_original: JÄNIS
+canonical_ingredient_id: hare
+confidence: 0.8
+match_method: foodex2

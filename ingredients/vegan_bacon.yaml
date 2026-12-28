@@ -1,9 +1,12 @@
 id: vegan_bacon
-name_en: vegan bacon
-name_fr: bacon végétalien
+names:
+  en:
+    name: vegan bacon
+    unit_label: slice
+  fr:
+    name: bacon végétalien
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: processed_meat
 states:
   cooked:
@@ -12,5 +15,5 @@ states:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

@@ -1,0 +1,9 @@
+source: bls
+source_id: M503700
+label: Steinbuscher cheese min. 50 % fat in dry matter
+meta:
+  group: M
+  name_de: Steinbuscher mind. 50 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

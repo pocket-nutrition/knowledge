@@ -1,12 +1,15 @@
 confidence: 0.85
 cooking_method: boiled
 nutrient_retention:
-  magnesium_mg: 0.78
-  niacin_mg: 0.78
-  phosphorus_mg: 0.78
-  potassium_mg: 0.75
-  vitamin_b6_mg: 0.68
-  vitamin_c_mg: 0.6
+  iron_mg: 0.99
+  magnesium_mg: 0.89
+  niacin_mg: 0.77
+  phosphorus_mg: 0.86
+  potassium_mg: 0.72
+  sodium_mg: 0.85
+  vitamin_b12_ug: 0.88
+  vitamin_b6_mg: 0.59
+  vitamin_c_mg: 0.65
+  zinc_mg: 0.97
 raw_id: pearl_barley
 source: mccance_pair
-yield_factor: 3.0

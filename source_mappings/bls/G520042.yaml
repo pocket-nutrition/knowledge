@@ -1,0 +1,10 @@
+source: bls
+source_id: G520042
+label: Cucumber braised without fat
+meta:
+  group: G
+  name_de: Gurke geschmort ohne Fett
+canonical_ingredient_id: cucumber
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

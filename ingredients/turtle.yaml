@@ -1,6 +1,9 @@
 id: turtle
-name_en: turtle
-name_fr: tortue
+names:
+  en:
+    name: turtle
+  fr:
+    name: tortue
 serving_mode: weight
 food_group: meat
 states:

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709735'
-canonical_ingredient_id: ketchup
+canonical_ingredient_id: null
 label: Tomato chili sauce
 match_method: ai_review
 confidence: 0.9

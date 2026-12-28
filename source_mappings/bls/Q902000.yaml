@@ -1,0 +1,10 @@
+source: bls
+source_id: Q902000
+label: Plant-based lard substitute, vegetable fat based, vegan
+meta:
+  group: Q
+  name_de: Schmalz/Schmelz, Basis Pflanzenfett, vegan
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

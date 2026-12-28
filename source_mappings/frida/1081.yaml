@@ -1,0 +1,9 @@
+source: frida
+source_id: '1081'
+label: Rice bran
+meta:
+  foodex2: A0F6P
+  name_original: Risklid
+canonical_ingredient_id: rice_bran
+confidence: 0.8
+match_method: foodex2

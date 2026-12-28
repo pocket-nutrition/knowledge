@@ -2,8 +2,11 @@ can_eat_cooked: false
 can_eat_raw: true
 food_group: vegetable
 id: mixed_fruit
-name_en: mixed fruit
-name_fr: mélange de fruits
+names:
+  en:
+    name: mixed fruit
+  fr:
+    name: mélange de fruits
 states:
   raw:
     density_g_ml: 1.014

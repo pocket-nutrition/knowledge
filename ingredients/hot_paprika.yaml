@@ -1,6 +1,9 @@
 id: hot_paprika
-name_en: hot paprika
-name_fr: paprika fort
+names:
+  en:
+    name: hot paprika
+  fr:
+    name: paprika fort
 serving_mode: measure
 food_group: spice_herb
 states:

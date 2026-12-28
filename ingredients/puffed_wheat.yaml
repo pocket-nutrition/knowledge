@@ -1,6 +1,9 @@
 id: puffed_wheat
-name_en: puffed wheat
-name_fr: blé soufflé
+names:
+  en:
+    name: puffed wheat
+  fr:
+    name: blé soufflé
 serving_mode: weight
 food_group: cereal
 states:

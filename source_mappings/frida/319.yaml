@@ -1,0 +1,9 @@
+source: frida
+source_id: '319'
+label: Yeast, baker`s, compressed
+meta:
+  foodex2: A049A
+  name_original: Bagegær, presset, rå
+canonical_ingredient_id: yeast
+confidence: 0.8
+match_method: foodex2

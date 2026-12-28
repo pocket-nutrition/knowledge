@@ -1,4 +1,4 @@
-canonical_ingredient_id: mixed_ground_meat
+canonical_ingredient_id: null
 confidence: 0.9
 label: Baby Toddler meat, NFS
 match_method: auto_ai

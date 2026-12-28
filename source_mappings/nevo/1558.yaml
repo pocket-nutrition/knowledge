@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1558'
+label: Pork loin chop prepared / Varkenshaaskarbonade bereid
+canonical_ingredient_id: pork_loin_chops
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pork_loin_chops
+  verdict: same_food
+  reason: Cooked loin chop; no added fat stated.
+  reader: ai

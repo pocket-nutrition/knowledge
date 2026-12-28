@@ -1,4 +1,4 @@
-canonical_ingredient_id: peanut
+canonical_ingredient_id: null
 confidence: 0.9
 label: Peanuts, NFS
 match_method: auto_ai

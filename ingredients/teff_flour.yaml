@@ -1,6 +1,9 @@
 id: teff_flour
-name_en: teff flour
-name_fr: farine de teff
+names:
+  en:
+    name: teff flour
+  fr:
+    name: farine de teff
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1576'
+label: Walnuts
+meta:
+  foodex2: A0F0N
+  name_original: Valnötter
+canonical_ingredient_id: walnut
+confidence: 0.8
+match_method: name_en_exact

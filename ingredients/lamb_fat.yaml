@@ -1,6 +1,9 @@
 id: lamb_fat
-name_en: lamb fat
-name_fr: graisse d'agneau
+names:
+  en:
+    name: lamb fat
+  fr:
+    name: graisse d’agneau
 serving_mode: weight
 food_group: fat
 states:

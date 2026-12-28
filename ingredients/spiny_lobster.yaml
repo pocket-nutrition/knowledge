@@ -1,8 +1,13 @@
 id: spiny_lobster
-name_en: spiny lobster
-name_fr: langouste
+names:
+  en:
+    name: spiny lobster
+  fr:
+    name: langouste
 serving_mode: weight
 food_group: shellfish
+foodex2: A02FV
+variant_of: lobster
 states:
   raw:
     portion_g: 100.0

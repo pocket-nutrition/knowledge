@@ -1,0 +1,10 @@
+source: bls
+source_id: H030432
+label: Glass noodles made from mung bean starch, boiled
+meta:
+  group: H
+  name_de: Glasnudeln aus Mungbohnenstärke, gekocht
+canonical_ingredient_id: glass_noodle
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

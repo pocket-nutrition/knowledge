@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709209'
-canonical_ingredient_id: dried_persimmon
+canonical_ingredient_id: null
 label: Persimmon, dried
 cooking_method: dry
 match_method: ai_review

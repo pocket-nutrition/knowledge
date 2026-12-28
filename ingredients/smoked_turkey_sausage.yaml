@@ -1,9 +1,12 @@
 id: smoked_turkey_sausage
-name_en: smoked turkey sausage
-name_fr: saucisse de dinde fumée
+names:
+  en:
+    name: smoked turkey sausage
+    unit_label: sausage
+  fr:
+    name: saucisse de dinde fumée
+    unit_label: saucisse
 serving_mode: item
-unit_label_en: sausage
-unit_label_fr: saucisse
 food_group: processed_meat
 states:
   cooked:

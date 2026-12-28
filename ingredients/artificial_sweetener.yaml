@@ -1,6 +1,9 @@
 id: artificial_sweetener
-name_en: artificial sweetener
-name_fr: édulcorant de synthèse
+names:
+  en:
+    name: artificial sweetener
+  fr:
+    name: édulcorant de synthèse
 serving_mode: measure
 food_group: sweetener
 states:

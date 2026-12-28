@@ -1,0 +1,10 @@
+source: bls
+source_id: G331132
+label: Kohlrabi boiled
+meta:
+  group: G
+  name_de: Kohlrabi gekocht
+canonical_ingredient_id: kohl_rabi
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

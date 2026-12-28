@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '6666'
+label: Nutmeg ground
+meta:
+  foodex2: A018J
+  name_original: Muskotnöt malen
+canonical_ingredient_id: nutmeg
+confidence: 0.8
+match_method: foodex2

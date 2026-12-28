@@ -1,8 +1,12 @@
 id: smoked_pork_chop
-name_en: smoked pork chop
-name_fr: côte de porc fumée
+names:
+  en:
+    name: smoked pork chop
+  fr:
+    name: côte de porc fumée
 serving_mode: weight
 food_group: processed_meat
+foodex2: A022S
 states:
   raw:
     portion_g: 100.0

@@ -1,0 +1,9 @@
+source: frida
+source_id: '261'
+label: Cheese, hard, Emmentaler, 45 % fidm.
+meta:
+  foodex2: A02YM
+  name_original: Emmentaler, 45+
+canonical_ingredient_id: swiss_cheese
+confidence: 0.8
+match_method: foodex2

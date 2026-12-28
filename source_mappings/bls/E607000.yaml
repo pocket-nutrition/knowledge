@@ -1,0 +1,10 @@
+source: bls
+source_id: E607000
+label: Semolina dumplings raw
+meta:
+  group: E
+  name_de: Grießklößchen roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

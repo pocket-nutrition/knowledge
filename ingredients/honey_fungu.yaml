@@ -1,6 +1,9 @@
 id: honey_fungu
-name_en: honey fungus
-name_fr: armillaire
+names:
+  en:
+    name: honey fungus
+  fr:
+    name: armillaire
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,6 +1,9 @@
 id: french_cheese
-name_en: French cheese
-name_fr: Fromage de montagne français
+names:
+  en:
+    name: French cheese
+  fr:
+    name: Fromage de montagne français
 serving_mode: weight
 food_group: dairy
 states:

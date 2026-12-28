@@ -1,6 +1,9 @@
 id: egg_noodle
-name_en: egg noodle
-name_fr: nouille aux oeufs
+names:
+  en:
+    name: egg noodle
+  fr:
+    name: nouille aux oeufs
 serving_mode: weight
 food_group: cereal
 states:

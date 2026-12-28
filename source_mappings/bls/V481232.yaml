@@ -1,0 +1,10 @@
+source: bls
+source_id: V481232
+label: Turkey meat, without skin, deep-frozen, boiled
+meta:
+  group: V
+  name_de: Pute Fleisch, ohne Haut, tiefgefroren, gekocht
+canonical_ingredient_id: turkey_meat
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

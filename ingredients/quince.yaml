@@ -1,10 +1,16 @@
 id: quince
-name_en: quince
-name_fr: coing
+names:
+  en:
+    name: quince
+    unit_label: quince
+  fr:
+    name: coing
+    aliases:
+    - coing commun
+    unit_label: coing
 serving_mode: item
-unit_label_en: quince
-unit_label_fr: coing
 food_group: fruit
+foodex2: A01DR
 states:
   raw:
     portion_g: 220.0
@@ -12,6 +18,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_fr:
-- coing commun
 display_unit: g

@@ -1,8 +1,16 @@
 id: risotto_rice
-name_en: risotto rice
-name_fr: riz à risotto
+names:
+  en:
+    name: risotto rice
+    aliases:
+    - arborio rice
+  fr:
+    name: riz à risotto
+    aliases:
+    - riz arborio
 serving_mode: weight
 food_group: cereal
+variant_of: rice_white
 states:
   raw:
     portion_g: 80.0
@@ -10,8 +18,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- arborio rice
-aliases_fr:
-- riz arborio
 display_unit: g

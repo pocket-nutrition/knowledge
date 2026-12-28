@@ -1,6 +1,9 @@
 id: lemon_juice_concentrate
-name_en: lemon juice concentrate
-name_fr: concentré de jus de citron
+names:
+  en:
+    name: lemon juice concentrate
+  fr:
+    name: concentré de jus de citron
 serving_mode: volume
 food_group: fruit
 states:

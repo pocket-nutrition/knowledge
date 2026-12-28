@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710735'
-canonical_ingredient_id: chocolate_protein_powder
+canonical_ingredient_id: null
 label: Nutritional powder mix (Muscle Milk)
 match_method: ai_review
 confidence: 0.9

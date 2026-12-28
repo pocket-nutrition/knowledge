@@ -1,6 +1,9 @@
 id: goat_kefir
-name_en: goat kefir
-name_fr: kéfir de chèvre
+names:
+  en:
+    name: goat kefir
+  fr:
+    name: kéfir de chèvre
 serving_mode: volume
 food_group: dairy
 states:

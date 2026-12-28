@@ -1,6 +1,14 @@
 id: fire_roasted_tomato
-name_en: fire-roasted tomato
-name_fr: tomates grillées
+names:
+  en:
+    name: fire-roasted tomato
+    aliases:
+    - roasted tomato
+    - fire roasted tomatoes
+  fr:
+    name: tomates grillées
+    aliases:
+    - tomates rôties
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,9 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted
-aliases_en:
-- roasted tomato
-- fire roasted tomatoes
-aliases_fr:
-- tomates rôties
 display_unit: g

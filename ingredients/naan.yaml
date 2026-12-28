@@ -1,14 +1,17 @@
 id: naan
-name_en: naan
-name_fr: naan
+names:
+  en:
+    name: naan
+    unit_label: naan
+  fr:
+    name: naan
+    unit_label: naan
 serving_mode: item
-unit_label_en: naan
-unit_label_fr: naan
 food_group: baked_good
 states:
   raw:
     portion_g: 90.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

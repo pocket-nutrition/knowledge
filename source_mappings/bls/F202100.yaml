@@ -1,0 +1,10 @@
+source: bls
+source_id: F202100
+label: Nectarine raw
+meta:
+  group: F
+  name_de: Nektarine roh
+canonical_ingredient_id: nectarine
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

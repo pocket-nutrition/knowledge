@@ -1,6 +1,9 @@
 id: mexican_hot_sauce
-name_en: mexican hot sauce
-name_fr: sauce piquante mexicaine
+names:
+  en:
+    name: mexican hot sauce
+  fr:
+    name: sauce piquante mexicaine
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,6 +1,9 @@
 id: food_coloring
-name_en: food coloring
-name_fr: colorant alimentaire
+names:
+  en:
+    name: food coloring
+  fr:
+    name: colorant alimentaire
 serving_mode: measure
 food_group: other
 states:

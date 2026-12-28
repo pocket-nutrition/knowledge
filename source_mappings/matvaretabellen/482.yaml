@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '482'
+label: Rice, brown, long-grain, uncooked
+meta:
+  foodex2: A001E
+  name_original: Ris, upolert, naturris, langkornet, tørr
+canonical_ingredient_id: brown_rice
+confidence: 0.8
+match_method: foodex2

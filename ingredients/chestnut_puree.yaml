@@ -1,6 +1,9 @@
 id: chestnut_puree
-name_en: chestnut purée
-name_fr: purée de châtaignes
+names:
+  en:
+    name: chestnut purée
+  fr:
+    name: purée de châtaignes
 serving_mode: measure
 food_group: other
 states:

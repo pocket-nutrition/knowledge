@@ -1,0 +1,10 @@
+source: bls
+source_id: T780252
+label: European oyster deep-frozen, steamed
+meta:
+  group: T
+  name_de: Europäische Auster tiefgefroren, gedämpft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

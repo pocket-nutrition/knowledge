@@ -1,0 +1,18 @@
+confidence: 0.8
+cooking_method: fried
+notes: FSANZ NPC 2026 weight change factor -29 % for "Beef, steak, medium" (Pan-fried)
+nutrient_retention:
+  calcium_mg: 0.95
+  iron_mg: 0.95
+  magnesium_mg: 0.93
+  niacin_mg: 0.77
+  phosphorus_mg: 0.84
+  potassium_mg: 0.73
+  sodium_mg: 0.93
+  vitamin_b12_ug: 0.77
+  vitamin_b6_mg: 0.62
+  vitamin_d_ug: 0.86
+  zinc_mg: 0.96
+raw_id: beef_sirloin
+source: fsanz_npc
+yield_factor: 0.71

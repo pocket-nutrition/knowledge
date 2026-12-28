@@ -1,6 +1,9 @@
 id: biryani_masala
-name_en: biryani masala
-name_fr: mélange biryani masala
+names:
+  en:
+    name: biryani masala
+  fr:
+    name: mélange biryani masala
 serving_mode: measure
 food_group: spice_herb
 states:

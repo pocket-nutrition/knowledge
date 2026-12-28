@@ -1,6 +1,9 @@
 id: sun_dried_tomato_pesto
-name_en: sun-dried tomato pesto
-name_fr: pesto de tomates séchées
+names:
+  en:
+    name: sun-dried tomato pesto
+  fr:
+    name: pesto de tomates séchées
 serving_mode: measure
 food_group: sauce
 states:

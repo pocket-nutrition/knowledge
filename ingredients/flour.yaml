@@ -1,8 +1,12 @@
 id: flour
-name_en: flour
-name_fr: farine
+names:
+  en:
+    name: flour
+  fr:
+    name: farine
 serving_mode: weight
 food_group: cereal
+foodex2: A16RD
 states:
   cooked: {}
   processed:

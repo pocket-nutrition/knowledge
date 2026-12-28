@@ -1,0 +1,9 @@
+source: bls
+source_id: N331000
+label: Cola beverage caffeinated, with artificial sweeteners
+meta:
+  group: N
+  name_de: Colagetränk koffeinhaltig, mit Süßungsmitteln
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

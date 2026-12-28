@@ -1,8 +1,12 @@
 id: palm_oil
-name_en: palm oil
-name_fr: huile de palme
+names:
+  en:
+    name: palm oil
+  fr:
+    name: huile de palme
 serving_mode: measure
 food_group: fat
+foodex2: A037N
 states:
   raw:
     portion_g: 14.0

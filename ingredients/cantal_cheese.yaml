@@ -1,8 +1,14 @@
 id: cantal_cheese
-name_en: Cantal cheese
-name_fr: Cantal
+names:
+  en:
+    name: Cantal cheese
+    aliases:
+    - cantal
+  fr:
+    name: Cantal
 serving_mode: weight
 food_group: dairy
+foodex2: A02TJ
 states:
   raw:
     portion_g: 30.0

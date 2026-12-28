@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: tortellini
+confidence: 0.9
 label: Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Meals, Entrees, and Side Dishes
 source: usda_sr
 source_id: '172094'
+review:
+  ingredient: tortellini
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

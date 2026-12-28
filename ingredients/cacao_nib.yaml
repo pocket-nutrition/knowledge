@@ -1,6 +1,9 @@
 id: cacao_nib
-name_en: cacao nib
-name_fr: éclats de cacao
+names:
+  en:
+    name: cacao nib
+  fr:
+    name: éclats de cacao
 serving_mode: weight
 food_group: sweetener
 states:

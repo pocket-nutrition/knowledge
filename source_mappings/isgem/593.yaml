@@ -1,0 +1,9 @@
+source: isgem
+source_id: '593'
+label: Pita bread
+meta:
+  foodex2: A006S
+  name_original: PÍTUBRAUÐ, án fyllingar
+canonical_ingredient_id: pita
+confidence: 0.8
+match_method: foodex2

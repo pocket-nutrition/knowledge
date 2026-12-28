@@ -1,8 +1,12 @@
 id: mascarpone_cheese
-name_en: mascarpone cheese
-name_fr: mascarpone
+names:
+  en:
+    name: mascarpone cheese
+  fr:
+    name: mascarpone
 serving_mode: weight
 food_group: dairy
+foodex2: A02QH
 states:
   raw:
     portion_g: 30.0

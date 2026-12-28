@@ -1,6 +1,9 @@
 id: picante_sauce
-name_en: picante sauce
-name_fr: sauce picante
+names:
+  en:
+    name: picante sauce
+  fr:
+    name: sauce picante
 serving_mode: measure
 food_group: sauce
 states:

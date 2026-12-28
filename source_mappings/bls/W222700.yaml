@@ -1,0 +1,10 @@
+source: bls
+source_id: W222700
+label: Beef-Bratwurst
+meta:
+  group: W
+  name_de: Rindsbratwurst
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: kalabasu
-name_en: kalabasu
-name_fr: kalabasu
+names:
+  en:
+    name: kalabasu
+  fr:
+    name: kalabasu
 food_group: fish
 states:
   raw:

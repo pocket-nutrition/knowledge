@@ -1,6 +1,9 @@
 id: hibiscus
-name_en: hibiscus
-name_fr: hibiscus
+names:
+  en:
+    name: hibiscus
+  fr:
+    name: hibiscus
 serving_mode: measure
 food_group: spice_herb
 states:

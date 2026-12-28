@@ -1,9 +1,14 @@
 id: bergamot_orange
-name_en: bergamot orange
-name_fr: bergamote
+names:
+  en:
+    name: bergamot orange
+    unit_label: bergamot
+  fr:
+    name: bergamote
+    aliases:
+    - bergamote
+    unit_label: bergamote
 serving_mode: item
-unit_label_en: bergamot
-unit_label_fr: bergamote
 food_group: fruit
 states:
   raw:
@@ -11,6 +16,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- bergamote
 display_unit: g

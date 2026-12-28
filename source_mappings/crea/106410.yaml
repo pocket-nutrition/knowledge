@@ -1,0 +1,12 @@
+source: crea
+source_id: '106410'
+label: Chicken, drumstick, no skin, raw / Pollo, fuso, senza pelle, crudo
+canonical_ingredient_id: chicken_drumstick
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_drumstick
+  verdict: variety
+  reason: Drumstick without skin, raw; skin removed.
+  reader: ai

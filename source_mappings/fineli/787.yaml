@@ -1,0 +1,9 @@
+source: fineli
+source_id: '787'
+label: LIVER, PORK
+meta:
+  foodex2: A01XJ
+  name_original: MAKSA, SIAN
+canonical_ingredient_id: pork_liver
+confidence: 0.8
+match_method: foodex2

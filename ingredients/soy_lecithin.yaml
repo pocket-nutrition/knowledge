@@ -1,8 +1,12 @@
 id: soy_lecithin
-name_en: soy lecithin
-name_fr: Lécithine de soja
+names:
+  en:
+    name: soy lecithin
+  fr:
+    name: Lécithine de soja
 serving_mode: measure
 food_group: fat
+foodex2: A047V
 states:
   processed:
     portion_g: 7.0

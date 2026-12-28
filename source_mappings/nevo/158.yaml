@@ -1,0 +1,9 @@
+source: nevo
+source_id: '158'
+label: Lemon
+meta:
+  foodex2: A01BY
+  name_original: Citroen
+canonical_ingredient_id: lemon
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '619'
+label: Apricot canned w/ sugar syrup
+meta:
+  foodex2: A01NS
+  name_original: Aprikos konserv. m. sockerlag
+canonical_ingredient_id: canned_apricot
+confidence: 0.8
+match_method: manual

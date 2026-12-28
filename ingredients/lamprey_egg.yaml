@@ -1,7 +1,11 @@
 id: lamprey_egg
-name_en: lumpfish roe
-name_fr: œuf de lompe
+names:
+  en:
+    name: lumpfish roe
+  fr:
+    name: œuf de lompe
 food_group: fish
+foodex2: A0EYR
 states:
   raw:
     portion_g: 130.0

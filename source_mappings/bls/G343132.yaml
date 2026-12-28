@@ -1,0 +1,10 @@
+source: bls
+source_id: G343132
+label: Savoy cabbage boiled
+meta:
+  group: G
+  name_de: Wirsing gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

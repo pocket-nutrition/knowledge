@@ -1,0 +1,11 @@
+source: bls
+source_id: G090142
+label: Mixed vegetables (carrots, cauliflower and broccoli florets) braised without
+  fat
+meta:
+  group: G
+  name_de: Gemüsemischung Kaisergemüse, geschmort ohne Fett
+canonical_ingredient_id: mixed_vegetables
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

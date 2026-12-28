@@ -1,6 +1,9 @@
 id: canned_tuna
-name_en: canned tuna
-name_fr: thon en conserve
+names:
+  en:
+    name: canned tuna
+  fr:
+    name: thon en conserve
 serving_mode: weight
 food_group: fish
 states:

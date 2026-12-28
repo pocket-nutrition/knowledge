@@ -1,6 +1,9 @@
 id: gluten_free_self_raising_flour
-name_en: gluten-free self-raising flour
-name_fr: farine sans gluten à levure incorporée
+names:
+  en:
+    name: gluten-free self-raising flour
+  fr:
+    name: farine sans gluten à levure incorporée
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: U342272
+label: Veal schnitzel (round) deep-frozen, grilled
+meta:
+  group: U
+  name_de: Kalb Schnitzel (Keule) tiefgefroren, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

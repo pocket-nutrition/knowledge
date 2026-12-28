@@ -1,0 +1,10 @@
+source: bls
+source_id: V476172
+label: Goose meat, without skin, grilled
+meta:
+  group: V
+  name_de: Gans Fleisch, ohne Haut, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

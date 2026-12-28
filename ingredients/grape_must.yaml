@@ -1,6 +1,9 @@
 id: grape_must
-name_en: Grape must
-name_fr: moût de raisin
+names:
+  en:
+    name: Grape must
+  fr:
+    name: moût de raisin
 serving_mode: measure
 food_group: fruit
 states:

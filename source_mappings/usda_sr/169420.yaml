@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Nut and Seed Products
+review:
+  ingredient: almond
+  verdict: added_fat
+  reader: ai
+  reason: 'Roasted in oil: fat was added.'
+  rechecked_by: ai
+ignored: 'Roasted in oil: fat was added.'

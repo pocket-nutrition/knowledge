@@ -1,0 +1,9 @@
+source: frida
+source_id: '711'
+label: Halibut, atlantic, raw
+meta:
+  foodex2: A02AZ
+  name_original: Helleflynder, rå
+canonical_ingredient_id: halibut
+confidence: 0.8
+match_method: foodex2

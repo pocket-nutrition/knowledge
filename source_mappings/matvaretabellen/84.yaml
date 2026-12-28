@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '84'
+label: Veal, chops, raw
+meta:
+  foodex2: A01QY
+  name_original: Kalv, koteletter, rå
+canonical_ingredient_id: veal_chop
+confidence: 0.8
+match_method: name_en_exact

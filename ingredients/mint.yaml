@@ -1,6 +1,13 @@
 id: mint
-name_en: mint
-name_fr: menthe
+names:
+  en:
+    name: mint
+    aliases:
+    - fresh mint
+  fr:
+    name: menthe
+    aliases:
+    - menthe fraîche
 serving_mode: weight
 food_group: spice_herb
 states:

@@ -1,6 +1,9 @@
 id: hara_chana
-name_en: hara chana
-name_fr: pois chiche vert
+names:
+  en:
+    name: hara chana
+  fr:
+    name: pois chiche vert
 serving_mode: weight
 food_group: legume
 states:

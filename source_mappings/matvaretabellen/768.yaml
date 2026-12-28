@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '768'
+label: Beans, brown, uncooked / Brune bønner, tørre
+canonical_ingredient_id: brown_bean
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brown_bean
+  verdict: same_food
+  reason: Dry brown beans, uncooked; values fit.
+  reader: ai

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706144'
-canonical_ingredient_id: cornish_hen
+canonical_ingredient_id: null
 label: Cornish game hen, cooked, skin not eaten
 cooking_method: cooked
 match_method: auto_token

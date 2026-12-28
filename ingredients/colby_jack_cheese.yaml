@@ -1,6 +1,9 @@
 id: colby_jack_cheese
-name_en: colby-jack cheese
-name_fr: fromage Colby-Jack
+names:
+  en:
+    name: colby-jack cheese
+  fr:
+    name: fromage Colby-Jack
 serving_mode: weight
 food_group: dairy
 states:
@@ -10,3 +13,4 @@ can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
 display_unit: g
+extends: colby_cheese

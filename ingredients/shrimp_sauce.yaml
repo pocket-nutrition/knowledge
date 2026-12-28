@@ -1,6 +1,9 @@
 id: shrimp_sauce
-name_en: shrimp sauce
-name_fr: sauce aux crevettes
+names:
+  en:
+    name: shrimp sauce
+  fr:
+    name: sauce aux crevettes
 serving_mode: measure
 food_group: sauce
 states:

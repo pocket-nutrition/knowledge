@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '640'
+label: Rice, brown, long-grain, cooked / Ris, upolert, naturris, langkornet, kokt
+canonical_ingredient_id: brown_rice
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brown_rice
+  verdict: same_food
+  reason: Long-grain brown rice, cooked; values fit.
+  reader: ai

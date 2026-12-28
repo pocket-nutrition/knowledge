@@ -1,6 +1,9 @@
 id: pineapple_salsa
-name_en: pineapple salsa
-name_fr: salsa d'ananas
+names:
+  en:
+    name: pineapple salsa
+  fr:
+    name: salsa d’ananas
 serving_mode: measure
 food_group: sauce
 states:

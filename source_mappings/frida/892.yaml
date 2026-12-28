@@ -1,0 +1,14 @@
+source: frida
+source_id: '892'
+label: Cooking banana, Plantain, raw
+meta:
+  foodex2: A01LE
+  name_original: Melbanan, plantain, rå
+canonical_ingredient_id: plantain
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: plantain
+  verdict: same_food
+  reason: Raw cooking banana plantain; values consistent.
+  reader: ai

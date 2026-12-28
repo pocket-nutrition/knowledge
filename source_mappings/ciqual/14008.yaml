@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '14008'
-canonical_ingredient_id: venison
+canonical_ingredient_id: deer_meat
 label: Gibier à poil, cuit (aliment moyen)
 cooking_method: cooked
 match_method: ai_review

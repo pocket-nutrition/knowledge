@@ -1,6 +1,9 @@
 id: canned_artichoke
-name_en: canned artichoke
-name_fr: artichaut en conserve
+names:
+  en:
+    name: canned artichoke
+  fr:
+    name: artichaut en conserve
 serving_mode: weight
 food_group: vegetable
 states:

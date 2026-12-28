@@ -1,6 +1,9 @@
 id: chermoula
-name_en: chermoula
-name_fr: chermoula
+names:
+  en:
+    name: chermoula
+  fr:
+    name: chermoula
 serving_mode: measure
 food_group: sauce
 states:

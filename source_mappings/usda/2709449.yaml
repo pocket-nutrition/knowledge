@@ -1,4 +1,4 @@
-canonical_ingredient_id: potato
+canonical_ingredient_id: _composite
 confidence: 0.75
 label: Potato, scalloped, from fast food or restaurant
 match_method: name_en_before_comma

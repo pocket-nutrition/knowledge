@@ -1,6 +1,9 @@
 id: condensed_chicken_gumbo_soup
-name_en: condensed chicken gumbo soup
-name_fr: soupe condensée au gombo et au poulet
+names:
+  en:
+    name: condensed chicken gumbo soup
+  fr:
+    name: soupe condensée au gombo et au poulet
 serving_mode: volume
 food_group: prepared_dish
 states:

@@ -1,8 +1,15 @@
 id: tome
-name_en: tomme cheese
-name_fr: tomme de vache
+names:
+  en:
+    name: tomme cheese
+  fr:
+    name: tomme de vache
+    aliases:
+    - tomme
+    - tomme des Pyrénées
 serving_mode: weight
 food_group: dairy
+foodex2: A02SV
 states:
   raw:
     portion_g: 30.0
@@ -10,7 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- tomme
-- tomme des Pyrénées
 display_unit: g

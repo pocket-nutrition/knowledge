@@ -1,9 +1,12 @@
 id: ready_made_falafel
-name_en: ready-made falafel
-name_fr: falafel prêt à l'emploi
+names:
+  en:
+    name: ready-made falafel
+    unit_label: falafel
+  fr:
+    name: falafel prêt à l’emploi
+    unit_label: falafel
 serving_mode: item
-unit_label_en: falafel
-unit_label_fr: falafel
 food_group: other
 states:
   raw:

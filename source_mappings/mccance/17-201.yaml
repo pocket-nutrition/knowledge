@@ -1,8 +1,13 @@
-canonical_ingredient_id: lime_cordial
+canonical_ingredient_id: null
 confidence: 0.65
 label: Lime juice cordial, diluted
-match_method: auto_token
+match_method: ai_review
 meta:
   group: PCC
 source: mccance
 source_id: 17-201
+review:
+  ingredient: lime_cordial
+  verdict: prepared_form
+  reader: ai
+  reason: cordial diluted with water

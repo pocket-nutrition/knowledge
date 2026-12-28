@@ -1,6 +1,9 @@
 id: salad_cheese
-name_en: Salad cheese
-name_fr: Fromage à salade
+names:
+  en:
+    name: Salad cheese
+  fr:
+    name: Fromage à salade
 serving_mode: weight
 food_group: dairy
 states:

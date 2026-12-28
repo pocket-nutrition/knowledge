@@ -1,6 +1,9 @@
 id: gluten_free_baking_flour
-name_en: gluten-free baking flour
-name_fr: farine sans gluten
+names:
+  en:
+    name: gluten-free baking flour
+  fr:
+    name: farine sans gluten
 food_group: cereal
 states:
   cooked:

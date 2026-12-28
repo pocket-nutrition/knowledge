@@ -1,4 +1,4 @@
-canonical_ingredient_id: papaya
+canonical_ingredient_id: null
 confidence: 0.65
 label: Papaya juice, 100%
 match_method: name_en_partial

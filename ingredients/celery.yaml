@@ -1,11 +1,17 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: vegetable
+foodex2: A00RY
 id: celery
-name_en: celery
-name_fr: céleri
+names:
+  en:
+    name: celery
+  fr:
+    name: céleri
 states:
   raw:
-    density_g_ml: 1.018
+    density_g_ml: 0.49
     portion_g: 110
+  cooked:
+    density_g_ml: 0.63
 typical_state: raw

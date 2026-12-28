@@ -1,15 +1,19 @@
 id: pacific_cod
-name_en: Pacific cod
-name_fr: morue du Pacifique
+names:
+  en:
+    name: Pacific cod
+    aliases:
+    - true cod
+    - grey cod
+  fr:
+    name: morue du Pacifique
 serving_mode: weight
 food_group: fish
+variant_of: cod
 states:
   raw:
     portion_g: 130.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_en:
-- true cod
-- grey cod
 display_unit: g

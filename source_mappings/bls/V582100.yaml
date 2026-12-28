@@ -1,0 +1,10 @@
+source: bls
+source_id: V582100
+label: Veal sweetbread, raw
+meta:
+  group: V
+  name_de: Kalb Bries, roh
+canonical_ingredient_id: veal_sweetbread
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,8 +1,14 @@
 id: tome_des_bauges
-name_en: Tome des Bauges cheese
-name_fr: Tome des Bauges
+names:
+  en:
+    name: Tome des Bauges cheese
+  fr:
+    name: Tome des Bauges
+    aliases:
+    - tomme des Bauges
 serving_mode: weight
 food_group: dairy
+foodex2: A02SV
 states:
   processed:
     portion_g: 30.0
@@ -11,6 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- tomme des Bauges
 display_unit: g

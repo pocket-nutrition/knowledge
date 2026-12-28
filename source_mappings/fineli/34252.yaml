@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34252'
+label: POWAN, WHITEFISH, POLLAN, LAVARET, FARMED
+meta:
+  foodex2: A029Q
+  name_original: SIIKA, KASVATETTU
+canonical_ingredient_id: whitefish
+confidence: 0.8
+match_method: foodex2

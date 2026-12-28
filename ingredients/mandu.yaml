@@ -1,14 +1,17 @@
 id: mandu
-name_en: mandu
-name_fr: mandu
+names:
+  en:
+    name: mandu
+    unit_label: dumpling
+  fr:
+    name: mandu
+    unit_label: raviole
 serving_mode: item
-unit_label_en: dumpling
-unit_label_fr: raviole
 food_group: other
 states:
   raw:
     portion_g: 25.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: steamed
 display_unit: g

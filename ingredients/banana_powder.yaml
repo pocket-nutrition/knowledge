@@ -1,12 +1,15 @@
 id: banana_powder
-name_en: banana powder
-name_fr: poudre de banane
+names:
+  en:
+    name: banana powder
+  fr:
+    name: poudre de banane
 serving_mode: weight
 food_group: fruit
 states:
   raw:
     portion_g: 20.0
-    density_g_ml: 0.423
+    density_g_ml: 0.42
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

@@ -1,0 +1,10 @@
+source: bls
+source_id: W410482
+label: Pork bacon (ham) raw cured, smoked, fried without fat (pan)
+meta:
+  group: W
+  name_de: Schwein Schinkenspeck, Rohpökelware, geräuchert, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

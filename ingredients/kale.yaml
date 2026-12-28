@@ -1,11 +1,19 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: vegetable
+foodex2: A00GM
 id: kale
-name_en: kale
-name_fr: chou kale
+names:
+  en:
+    name: kale
+  fr:
+    name: chou kale
 states:
   raw:
-    density_g_ml: 1.027
+    density_g_ml: 0.1
     portion_g: 118
+  cooked:
+    density_g_ml: 0.57
 typical_state: raw
+serving_unit_types:
+- leaf_handful

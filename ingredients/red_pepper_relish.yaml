@@ -1,6 +1,9 @@
 id: red_pepper_relish
-name_en: red pepper relish
-name_fr: relish de poivron rouge
+names:
+  en:
+    name: red pepper relish
+  fr:
+    name: relish de poivron rouge
 serving_mode: measure
 food_group: sauce
 states:

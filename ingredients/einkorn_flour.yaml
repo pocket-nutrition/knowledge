@@ -1,6 +1,9 @@
 id: einkorn_flour
-name_en: einkorn flour
-name_fr: farine de petit épeautre
+names:
+  en:
+    name: einkorn flour
+  fr:
+    name: farine de petit épeautre
 serving_mode: weight
 food_group: cereal
 states:

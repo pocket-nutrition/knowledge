@@ -1,0 +1,15 @@
+source: bls
+source_id: E112100
+label: Chicken egg yolk, raw
+meta:
+  group: E
+  name_de: Hühnerei Eigelb, roh
+canonical_ingredient_id: egg_yolk
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Raw chicken egg yolk; values match yolk.
+  reader: ai

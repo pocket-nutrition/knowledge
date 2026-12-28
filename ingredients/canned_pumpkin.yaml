@@ -1,6 +1,9 @@
 id: canned_pumpkin
-name_en: canned pumpkin
-name_fr: purée de citrouille en conserve
+names:
+  en:
+    name: canned pumpkin
+  fr:
+    name: purée de citrouille en conserve
 serving_mode: weight
 food_group: vegetable
 states:

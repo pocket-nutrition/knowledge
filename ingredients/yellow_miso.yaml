@@ -1,6 +1,9 @@
 id: yellow_miso
-name_en: yellow miso
-name_fr: miso jaune
+names:
+  en:
+    name: yellow miso
+  fr:
+    name: miso jaune
 serving_mode: measure
 food_group: other
 states:

@@ -1,6 +1,9 @@
 id: fettuccine
-name_en: fettuccine
-name_fr: fettuccine
+names:
+  en:
+    name: fettuccine
+  fr:
+    name: fettuccine
 serving_mode: weight
 food_group: cereal
 states:

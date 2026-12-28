@@ -1,6 +1,9 @@
 id: lavender
-name_en: lavender
-name_fr: lavande
+names:
+  en:
+    name: lavender
+  fr:
+    name: lavande
 serving_mode: measure
 food_group: spice_herb
 states:

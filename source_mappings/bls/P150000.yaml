@@ -1,0 +1,9 @@
+source: bls
+source_id: P150000
+label: Wheat beer filtered
+meta:
+  group: P
+  name_de: Weizenbier kristallklar
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

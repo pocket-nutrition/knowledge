@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710310'
-canonical_ingredient_id: jello
+canonical_ingredient_id: null
 label: Gelatin dessert
 match_method: ai_review
 confidence: 0.9

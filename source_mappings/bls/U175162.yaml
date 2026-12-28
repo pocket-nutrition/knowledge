@@ -1,0 +1,10 @@
+source: bls
+source_id: U175162
+label: Beef meat for roasting (sirloin) fried without fat (oven)
+meta:
+  group: U
+  name_de: Rind Rostbraten, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

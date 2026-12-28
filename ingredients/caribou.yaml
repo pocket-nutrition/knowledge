@@ -1,6 +1,9 @@
 id: caribou
-name_en: caribou
-name_fr: caribou
+names:
+  en:
+    name: caribou
+  fr:
+    name: caribou
 serving_mode: weight
 food_group: meat
 states:

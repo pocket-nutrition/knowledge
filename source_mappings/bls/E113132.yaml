@@ -1,0 +1,17 @@
+source: bls
+source_id: E113132
+label: Chicken egg white, boiled
+meta:
+  group: E
+  name_de: Hühnerei Eiklar, gekocht
+canonical_ingredient_id: egg_white
+confidence: 0.9
+match_method: ai_review
+cooking_method: boiled
+review:
+  ingredient: egg_white
+  verdict: same_food
+  reader: ai
+  reason: 'Copy of the raw row of its table: no cooking was measured.'
+  rechecked_by: ai
+ignored: 'Copy of the raw row of its table: no cooking was measured.'

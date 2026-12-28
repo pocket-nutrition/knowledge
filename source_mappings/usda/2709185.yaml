@@ -1,4 +1,4 @@
-canonical_ingredient_id: lime_juice
+canonical_ingredient_id: null
 confidence: 0.8
 label: Lime juice, 100%, canned or bottled
 match_method: auto_before_comma

@@ -1,11 +1,19 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: vegetable
+foodex2: A00JF
 id: okra
-name_en: okra
-name_fr: gombo
+names:
+  en:
+    name: okra
+    aliases:
+    - lady finger
+  fr:
+    name: gombo
 states:
   raw:
-    density_g_ml: 1.035
+    density_g_ml: 0.42
     portion_g: 255
+  cooked:
+    density_g_ml: 0.69
 typical_state: raw

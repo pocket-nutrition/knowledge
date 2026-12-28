@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '173484'
-canonical_ingredient_id: turkey
+canonical_ingredient_id: null
 label: Babyfood, meat, turkey sticks, junior
 cooking_method: cooked
 match_method: ai_review

@@ -1,6 +1,9 @@
 id: epoisses
-name_en: Époisses
-name_fr: Époisses
+names:
+  en:
+    name: Époisses
+  fr:
+    name: Époisses
 serving_mode: weight
 food_group: dairy
 states:

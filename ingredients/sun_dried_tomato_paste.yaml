@@ -1,6 +1,9 @@
 id: sun_dried_tomato_paste
-name_en: sun-dried tomato paste
-name_fr: pâte de tomates séchées
+names:
+  en:
+    name: sun-dried tomato paste
+  fr:
+    name: pâte de tomates séchées
 serving_mode: measure
 food_group: sauce
 states:

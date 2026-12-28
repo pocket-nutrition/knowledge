@@ -1,6 +1,9 @@
 id: plum_jam
-name_en: plum jam
-name_fr: confiture de prunes
+names:
+  en:
+    name: plum jam
+  fr:
+    name: confiture de prunes
 serving_mode: measure
 food_group: fruit
 states:

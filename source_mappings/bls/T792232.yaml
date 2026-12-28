@@ -1,0 +1,10 @@
+source: bls
+source_id: T792232
+label: Common mussel deep-frozen, boiled
+meta:
+  group: T
+  name_de: Miesmuschel tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

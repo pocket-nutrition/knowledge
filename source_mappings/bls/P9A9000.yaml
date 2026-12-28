@@ -1,0 +1,9 @@
+source: bls
+source_id: P9A9000
+label: Cocktail, Caipirinha
+meta:
+  group: P
+  name_de: Cocktail, Caipirinha
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

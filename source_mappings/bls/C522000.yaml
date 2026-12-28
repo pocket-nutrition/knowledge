@@ -1,0 +1,15 @@
+source: bls
+source_id: C522000
+label: Cereal flakes sweetened
+meta:
+  group: C
+  name_de: Getreideflakes gesüßt
+canonical_ingredient_id: cereal_flake
+confidence: 0.9
+match_method: ai_review
+cooking_method: raw
+review:
+  ingredient: cereal_flake
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

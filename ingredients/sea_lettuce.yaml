@@ -1,6 +1,9 @@
 id: sea_lettuce
-name_en: sea lettuce
-name_fr: laitue de mer
+names:
+  en:
+    name: sea lettuce
+  fr:
+    name: laitue de mer
 serving_mode: weight
 food_group: seaweed
 states:

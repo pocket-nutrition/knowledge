@@ -1,6 +1,9 @@
 id: dairy_fat_spread
-name_en: dairy fat spread
-name_fr: matière grasse laitière
+names:
+  en:
+    name: dairy fat spread
+  fr:
+    name: matière grasse laitière
 serving_mode: measure
 food_group: fat
 states:

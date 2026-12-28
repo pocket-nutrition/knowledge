@@ -1,0 +1,10 @@
+source: bls
+source_id: G614132
+label: Turnip boiled
+meta:
+  group: G
+  name_de: Weiße Rübe/Wasserrübe/Herbstrübe, gekocht
+canonical_ingredient_id: turnip
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

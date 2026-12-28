@@ -1,6 +1,9 @@
 id: bean_soup_mix
-name_en: bean soup mix
-name_fr: préparation pour soupe de haricots
+names:
+  en:
+    name: bean soup mix
+  fr:
+    name: préparation pour soupe de haricots
 serving_mode: weight
 food_group: legume
 states:

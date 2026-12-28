@@ -1,6 +1,9 @@
 id: soy_free_butter
-name_en: soy-free butter
-name_fr: beurre sans soja
+names:
+  en:
+    name: soy-free butter
+  fr:
+    name: beurre sans soja
 serving_mode: measure
 food_group: fat
 states:

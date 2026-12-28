@@ -1,0 +1,10 @@
+source: bls
+source_id: C352082
+label: White rice boiled, fried without fat (pan)
+meta:
+  group: C
+  name_de: Reis poliert, gekocht, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: rice_white
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

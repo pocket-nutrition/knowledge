@@ -1,6 +1,9 @@
 id: tea_tree_oil
-name_en: tea-tree oil
-name_fr: huile d'arbre à thé
+names:
+  en:
+    name: tea-tree oil
+  fr:
+    name: huile d’arbre à thé
 serving_mode: measure
 food_group: other
 states:

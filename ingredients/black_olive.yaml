@@ -1,7 +1,10 @@
 id: black_olive
-name_en: black olive
-name_fr: olive noire
-name_en_plural: black olives
+names:
+  en:
+    name: black olive
+    plural: black olives
+  fr:
+    name: olive noire
 food_group: vegetable
 states:
   raw:

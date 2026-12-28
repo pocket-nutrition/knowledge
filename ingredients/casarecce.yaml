@@ -1,6 +1,9 @@
 id: casarecce
-name_en: casarecce
-name_fr: casarecce
+names:
+  en:
+    name: casarecce
+  fr:
+    name: casarecce
 serving_mode: weight
 food_group: cereal
 states:

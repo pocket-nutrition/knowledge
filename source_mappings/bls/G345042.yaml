@@ -1,0 +1,10 @@
+source: bls
+source_id: G345042
+label: Sauerkraut drained, braised without fat
+meta:
+  group: G
+  name_de: Sauerkraut abgetropft, geschmort ohne Fett
+canonical_ingredient_id: sauerkraut
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

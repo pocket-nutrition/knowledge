@@ -1,4 +1,4 @@
-canonical_ingredient_id: milk
+canonical_ingredient_id: _composite
 confidence: 0.7
 label: Lait emprésuré aromatisé, rayon frais
 match_method: name_fr_partial

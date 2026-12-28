@@ -1,6 +1,9 @@
 id: butterscotch
-name_en: butterscotch
-name_fr: caramel écossais
+names:
+  en:
+    name: butterscotch
+  fr:
+    name: caramel écossais
 serving_mode: weight
 food_group: sweetener
 states:

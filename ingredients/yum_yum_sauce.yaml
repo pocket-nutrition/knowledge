@@ -1,6 +1,9 @@
 id: yum_yum_sauce
-name_en: yum yum sauce
-name_fr: sauce yum yum
+names:
+  en:
+    name: yum yum sauce
+  fr:
+    name: sauce yum yum
 serving_mode: measure
 food_group: sauce
 states:

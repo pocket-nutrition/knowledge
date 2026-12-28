@@ -1,0 +1,9 @@
+source: crea
+source_id: '166100'
+label: Cheese, semisoft, provolone
+meta:
+  foodex2: A02XE
+  name_original: Provolone
+canonical_ingredient_id: provolone_cheese
+confidence: 0.8
+match_method: foodex2

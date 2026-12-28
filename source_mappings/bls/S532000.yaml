@@ -1,0 +1,10 @@
+source: bls
+source_id: S532000
+label: Milk chocolate with puffed rice
+meta:
+  group: S
+  name_de: Milchschokolade mit Knusperreis
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: steak_tip
-name_en: steak tip
-name_fr: pointe de steak
+names:
+  en:
+    name: steak tip
+  fr:
+    name: pointe de steak
 serving_mode: weight
 food_group: meat
 states:

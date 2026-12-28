@@ -1,0 +1,9 @@
+source: bls
+source_id: P196000
+label: Berlin draught beer with fruit syrup
+meta:
+  group: P
+  name_de: Berliner Weisse mit Fruchtsirup
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

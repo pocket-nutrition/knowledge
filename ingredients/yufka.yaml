@@ -1,9 +1,12 @@
 id: yufka
-name_en: yufka
-name_fr: yufka
+names:
+  en:
+    name: yufka
+    unit_label: sheet
+  fr:
+    name: yufka
+    unit_label: feuille
 serving_mode: item
-unit_label_en: sheet
-unit_label_fr: feuille
 food_group: baked_good
 states:
   processed:

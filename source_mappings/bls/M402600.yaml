@@ -1,0 +1,9 @@
+source: bls
+source_id: M402600
+label: Gouda cheese 48 % fat in dry matter
+meta:
+  group: M
+  name_de: Gouda 48 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

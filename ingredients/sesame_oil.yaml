@@ -1,8 +1,12 @@
 id: sesame_oil
-name_en: sesame oil
-name_fr: huile de sésame
+names:
+  en:
+    name: sesame oil
+  fr:
+    name: huile de sésame
 serving_mode: measure
 food_group: fat
+foodex2: A037C
 states:
   raw:
     portion_g: 15.0

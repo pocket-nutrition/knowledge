@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708093'
-canonical_ingredient_id: granola_bar
+canonical_ingredient_id: null
 label: Cereal or granola bar (General Mills Nature Valley Sweet and Salty Granola Bar)
 match_method: ai_review
 confidence: 0.9

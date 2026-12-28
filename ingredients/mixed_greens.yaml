@@ -1,6 +1,9 @@
 id: mixed_greens
-name_en: mixed greens
-name_fr: mesclun
+names:
+  en:
+    name: mixed greens
+  fr:
+    name: mesclun
 serving_mode: weight
 food_group: vegetable
 states:

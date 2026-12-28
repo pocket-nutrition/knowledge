@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '329'
+label: Mung bean sprouts
+meta:
+  foodex2: A00SR
+  name_original: Mungbönsgroddar
+canonical_ingredient_id: bean_sprout
+confidence: 0.8
+match_method: foodex2

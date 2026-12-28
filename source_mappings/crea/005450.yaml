@@ -1,0 +1,9 @@
+source: crea
+source_id: '005450'
+label: Italian Chicory, radicchio, green, fresh
+meta:
+  foodex2: A00LG
+  name_original: Radicchio, verde, fresco
+canonical_ingredient_id: radicchio
+confidence: 0.8
+match_method: foodex2

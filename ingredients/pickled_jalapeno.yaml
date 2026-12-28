@@ -1,6 +1,9 @@
 id: pickled_jalapeno
-name_en: pickled jalapeño
-name_fr: jalapeño mariné
+names:
+  en:
+    name: pickled jalapeño
+  fr:
+    name: jalapeño mariné
 serving_mode: weight
 food_group: vegetable
 states:

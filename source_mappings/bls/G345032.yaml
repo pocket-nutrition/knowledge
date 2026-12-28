@@ -1,0 +1,10 @@
+source: bls
+source_id: G345032
+label: Sauerkraut drained, boiled
+meta:
+  group: G
+  name_de: Sauerkraut abgetropft, gekocht
+canonical_ingredient_id: sauerkraut
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

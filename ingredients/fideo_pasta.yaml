@@ -1,6 +1,9 @@
 id: fideo_pasta
-name_en: fideo pasta
-name_fr: pâtes fideo
+names:
+  en:
+    name: fideo pasta
+  fr:
+    name: pâtes fideo
 serving_mode: weight
 food_group: cereal
 states:
@@ -10,3 +13,4 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
 display_unit: g
+extends: pasta

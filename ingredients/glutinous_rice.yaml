@@ -1,6 +1,9 @@
 id: glutinous_rice
-name_en: glutinous rice
-name_fr: riz gluant
+names:
+  en:
+    name: glutinous rice
+  fr:
+    name: riz gluant
 serving_mode: weight
 food_group: cereal
 states:

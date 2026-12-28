@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706364'
-canonical_ingredient_id: shrimp
+canonical_ingredient_id: null
 label: Shrimp, fried
 cooking_method: fried
 match_method: auto_before_comma

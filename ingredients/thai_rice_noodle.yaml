@@ -1,8 +1,12 @@
 id: thai_rice_noodle
-name_en: thai rice noodle
-name_fr: nouilles de riz thaï
+names:
+  en:
+    name: thai rice noodle
+  fr:
+    name: nouilles de riz thaï
 serving_mode: weight
 food_group: cereal
+variant_of: rice_noodle
 states:
   raw:
     portion_g: 80.0

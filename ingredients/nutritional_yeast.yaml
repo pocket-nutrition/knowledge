@@ -1,6 +1,11 @@
 id: nutritional_yeast
-name_en: nutritional yeast
-name_fr: levure nutritionnelle
+names:
+  en:
+    name: nutritional yeast
+    aliases:
+    - nooch
+  fr:
+    name: levure nutritionnelle
 serving_mode: measure
 food_group: other
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- nooch
 serving_unit_types:
 - tablespoon
 display_unit: g

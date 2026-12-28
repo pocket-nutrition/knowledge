@@ -1,0 +1,9 @@
+source: bls
+source_id: M2H7300
+label: Milkshake 3.5 % fat, with cocoa/chocolate, sweetened
+meta:
+  group: M
+  name_de: Milchshake 3,5 % Fett, mit Kakao/Schokolade, gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

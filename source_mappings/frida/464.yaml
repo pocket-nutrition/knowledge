@@ -1,0 +1,9 @@
+source: frida
+source_id: '464'
+label: Lime, raw
+meta:
+  foodex2: A01CA
+  name_original: Lime, rå
+canonical_ingredient_id: lime
+confidence: 0.8
+match_method: foodex2

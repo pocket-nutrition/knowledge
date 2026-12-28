@@ -1,0 +1,10 @@
+source: bls
+source_id: S242400
+label: Ice cream mixed (chocolate, vanilla, fruit)
+meta:
+  group: S
+  name_de: Speiseeis (Frucht, Schoko, Vanille) gemischt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

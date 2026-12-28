@@ -1,11 +1,17 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: shellfish
+foodex2: A02HN
 id: scallop
-name_en: scallop
-name_fr: coquille Saint-Jacques
+names:
+  en:
+    name: scallop
+  fr:
+    name: coquille Saint-Jacques
 states:
   raw:
     density_g_ml: 1.055
     portion_g: 100
+  cooked:
+    density_g_ml: 0.57
 typical_state: raw

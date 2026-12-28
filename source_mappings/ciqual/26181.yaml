@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '26181'
-canonical_ingredient_id: albacore_tuna
+canonical_ingredient_id: canned_tuna
 label: Thon albacore, au naturel, appertisé, égoutté
-cooking_method: cooked
-match_method: auto_before_comma
-confidence: 0.8
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: canned_tuna
+  verdict: same_food
+  reader: ai
+  reason: Canned albacore tuna, drained.
+  rechecked_by: ai

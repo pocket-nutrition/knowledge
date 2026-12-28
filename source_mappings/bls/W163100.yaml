@@ -1,0 +1,10 @@
+source: bls
+source_id: W163100
+label: Schinkenplockwurst sausage air dried
+meta:
+  group: W
+  name_de: Schinkenplockwurst/Schinkenplockwurst luftgetrocknet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

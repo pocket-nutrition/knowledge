@@ -1,6 +1,9 @@
 id: white_clam_sauce
-name_en: white clam sauce
-name_fr: sauce blanche aux palourdes
+names:
+  en:
+    name: white clam sauce
+  fr:
+    name: sauce blanche aux palourdes
 serving_mode: volume
 food_group: sauce
 states:

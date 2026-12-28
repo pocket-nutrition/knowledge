@@ -3,7 +3,14 @@ source_id: 18-377
 canonical_ingredient_id: grouse
 label: Grouse, meat only, roasted
 cooking_method: roasted
-match_method: auto_before_comma
-confidence: 0.8
+match_method: ai_review
+confidence: 0.9
 meta:
   group: MCG
+review:
+  ingredient: grouse
+  verdict: same_food
+  reader: ai
+  reason: 'Red grouse without a raw row: against American ruffed grouse it would gain weight.'
+  rechecked_by: ai
+ignored: 'Red grouse without a raw row: against American ruffed grouse it would gain weight.'

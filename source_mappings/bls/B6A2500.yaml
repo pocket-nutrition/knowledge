@@ -1,0 +1,10 @@
+source: bls
+source_id: B6A2500
+label: Wholemeal rye crispbread with barley malt
+meta:
+  group: B
+  name_de: Roggenvollkornknäckebrot mit Gerstenmalz
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

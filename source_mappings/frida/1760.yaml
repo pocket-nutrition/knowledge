@@ -1,0 +1,9 @@
+source: frida
+source_id: '1760'
+label: Carrots, imported, without peel, raw
+meta:
+  foodex2: A00QH
+  name_original: Gulerødder, importeret, uden skræl, rå
+canonical_ingredient_id: carrot
+confidence: 0.8
+match_method: foodex2

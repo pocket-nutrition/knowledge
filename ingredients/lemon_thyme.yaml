@@ -1,6 +1,9 @@
 id: lemon_thyme
-name_en: lemon thyme
-name_fr: thym citron
+names:
+  en:
+    name: lemon thyme
+  fr:
+    name: thym citron
 serving_mode: measure
 food_group: spice_herb
 states:

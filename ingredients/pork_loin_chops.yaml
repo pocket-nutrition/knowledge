@@ -1,6 +1,9 @@
 id: pork_loin_chops
-name_en: pork loin chops
-name_fr: côtelettes de porc
+names:
+  en:
+    name: pork loin chops
+  fr:
+    name: côtelettes de porc
 food_group: meat
 states:
   raw:

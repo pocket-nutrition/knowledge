@@ -1,6 +1,9 @@
 id: hibiscus_syrup
-name_en: hibiscus syrup
-name_fr: sirop d'hibiscus
+names:
+  en:
+    name: hibiscus syrup
+  fr:
+    name: sirop d’hibiscus
 serving_mode: measure
 food_group: sweetener
 states:

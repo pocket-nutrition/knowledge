@@ -1,0 +1,10 @@
+source: bls
+source_id: S580000
+label: Chocolate white
+meta:
+  group: S
+  name_de: Schokolade weiß
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: dried_baby_sardine
-name_en: dried baby sardine
-name_fr: petite sardine séchée
+names:
+  en:
+    name: dried baby sardine
+  fr:
+    name: petite sardine séchée
 serving_mode: weight
 food_group: fish
 states:

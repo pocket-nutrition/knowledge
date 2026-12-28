@@ -1,0 +1,10 @@
+source: bls
+source_id: T213172
+label: Alaska pollock grilled
+meta:
+  group: T
+  name_de: Alaska-Pollack/Alaska-Seelachs, gegrillt
+canonical_ingredient_id: alaskan_white_fish
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

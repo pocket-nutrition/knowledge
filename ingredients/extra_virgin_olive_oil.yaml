@@ -1,8 +1,12 @@
 id: extra_virgin_olive_oil
-name_en: extra virgin olive oil
-name_fr: huile d'olive vierge extra
+names:
+  en:
+    name: extra virgin olive oil
+  fr:
+    name: huile d’olive vierge extra
 serving_mode: measure
 food_group: fat
+foodex2: A036Q
 states:
   raw:
     portion_g: 14.0

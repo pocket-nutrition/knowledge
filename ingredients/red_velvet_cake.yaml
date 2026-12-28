@@ -1,6 +1,9 @@
 id: red_velvet_cake
-name_en: red velvet cake
-name_fr: gâteau red velvet
+names:
+  en:
+    name: red velvet cake
+  fr:
+    name: gâteau red velvet
 food_group: baked_good
 states:
   cooked:
@@ -8,5 +11,6 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

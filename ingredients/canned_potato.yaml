@@ -1,6 +1,9 @@
 id: canned_potato
-name_en: canned potato
-name_fr: pomme de terre en conserve
+names:
+  en:
+    name: canned potato
+  fr:
+    name: pomme de terre en conserve
 serving_mode: weight
 food_group: vegetable
 states:

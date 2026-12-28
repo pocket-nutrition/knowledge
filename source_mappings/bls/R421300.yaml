@@ -1,0 +1,9 @@
+source: bls
+source_id: R421300
+label: Potash (99 % potassium carbonate, E 501)
+meta:
+  group: R
+  name_de: Pottasche (99 % Kaliumcarbonat, E 501)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

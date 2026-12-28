@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706011'
-canonical_ingredient_id: chicken_drumstick
+canonical_ingredient_id: null
 label: Chicken drumstick, grilled without sauce, skin not eaten
 cooking_method: grilled
 match_method: ai_review

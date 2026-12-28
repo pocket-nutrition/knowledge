@@ -1,6 +1,12 @@
 id: pimiento
-name_en: pimiento
-name_fr: piment doux
+names:
+  en:
+    name: pimiento
+    aliases:
+    - pimento pepper
+    - pimiento pepper
+  fr:
+    name: piment doux
 serving_mode: weight
 food_group: vegetable
 states:

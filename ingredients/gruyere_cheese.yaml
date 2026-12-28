@@ -1,8 +1,12 @@
 id: gruyere_cheese
-name_en: gruyere cheese
-name_fr: gruyère
+names:
+  en:
+    name: gruyere cheese
+  fr:
+    name: gruyère
 serving_mode: weight
 food_group: dairy
+foodex2: A02YP
 states:
   raw:
     portion_g: 30.0

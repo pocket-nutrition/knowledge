@@ -1,0 +1,10 @@
+source: bls
+source_id: T415152
+label: Chinook salmon stewed
+meta:
+  group: T
+  name_de: Königslachs gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

@@ -1,0 +1,10 @@
+source: bls
+source_id: K270000
+label: Gnocchi raw
+meta:
+  group: K
+  name_de: Gnocchi roh
+canonical_ingredient_id: gnocchi
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

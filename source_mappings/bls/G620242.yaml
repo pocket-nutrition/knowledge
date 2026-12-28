@@ -1,0 +1,10 @@
+source: bls
+source_id: G620242
+label: Carrot deep-frozen, braised without fat
+meta:
+  group: G
+  name_de: Karotte/Möhre, tiefgefroren, geschmort ohne Fett
+canonical_ingredient_id: carrot
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

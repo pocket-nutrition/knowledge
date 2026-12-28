@@ -1,12 +1,24 @@
 id: pork_spare_rib
-name_en: pork spare rib
-name_fr: travers de porc
+names:
+  en:
+    name: pork spare rib
+    aliases:
+    - pork back rib
+    - pork ribs
+    - spare ribs
+    - pork rib
+  fr:
+    name: travers de porc
+    aliases:
+    - ribs de porc
+    - côte de porc
 serving_mode: weight
 food_group: meat
+foodex2: A01RG
 states:
   raw:
     portion_g: 150.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

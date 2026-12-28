@@ -1,0 +1,15 @@
+source: bls
+source_id: G710152
+label: Bean green, stewed
+meta:
+  group: G
+  name_de: Bohne grün, gedünstet
+canonical_ingredient_id: green_bean
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Stewed green beans, counted steamed; values consistent.
+  reader: ai

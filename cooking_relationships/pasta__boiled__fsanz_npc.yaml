@@ -1,0 +1,8 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor +131 % for "Dried pasta, white or wholewheat,
+  including spaghetti, macaroni, fusilli, tagliatelle, penne, shells, twists, spirals,
+  etc." (Boiled)
+raw_id: pasta
+source: fsanz_npc
+yield_factor: 2.31

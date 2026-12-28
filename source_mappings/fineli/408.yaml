@@ -1,0 +1,9 @@
+source: fineli
+source_id: '408'
+label: APRICOT, CANNED, IN SYRUP
+meta:
+  foodex2: A01NS
+  name_original: APRIKOOSI, SOKERILIEMESSÄ
+canonical_ingredient_id: canned_apricot
+confidence: 0.8
+match_method: manual

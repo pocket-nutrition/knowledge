@@ -1,0 +1,10 @@
+source: bls
+source_id: G341162
+label: Red cabbage baked
+meta:
+  group: G
+  name_de: Rotkohl gebacken
+canonical_ingredient_id: red_cabbage
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

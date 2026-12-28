@@ -1,6 +1,9 @@
 id: strawberry_soda
-name_en: strawberry soda
-name_fr: soda à la fraise
+names:
+  en:
+    name: strawberry soda
+  fr:
+    name: soda à la fraise
 serving_mode: volume
 food_group: beverage
 states:

@@ -1,9 +1,12 @@
 id: dumpling_wrapper
-name_en: dumpling wrapper
-name_fr: pâte à raviolis
+names:
+  en:
+    name: dumpling wrapper
+    unit_label: wrapper
+  fr:
+    name: pâte à raviolis
+    unit_label: feuille
 serving_mode: item
-unit_label_en: wrapper
-unit_label_fr: feuille
 food_group: cereal
 states:
   raw:

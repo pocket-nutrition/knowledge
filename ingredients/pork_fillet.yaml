@@ -1,7 +1,11 @@
 id: pork_fillet
-name_en: pork fillet
-name_fr: filet de porc
+names:
+  en:
+    name: pork fillet
+  fr:
+    name: filet de porc
 food_group: meat
+foodex2: A01RG
 states:
   raw:
     portion_g: 100.0

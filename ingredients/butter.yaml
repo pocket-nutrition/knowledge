@@ -1,8 +1,12 @@
 id: butter
-name_en: butter
-name_fr: beurre
+names:
+  en:
+    name: butter
+  fr:
+    name: beurre
 serving_mode: measure
 food_group: dairy
+foodex2: A039C
 states:
   raw:
     portion_g: 14.0

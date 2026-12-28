@@ -1,6 +1,9 @@
 id: chocolate_syrup
-name_en: chocolate syrup
-name_fr: sirop de chocolat
+names:
+  en:
+    name: chocolate syrup
+  fr:
+    name: sirop de chocolat
 serving_mode: measure
 food_group: sweetener
 states:

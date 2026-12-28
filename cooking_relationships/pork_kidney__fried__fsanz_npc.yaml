@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: fried
+notes: FSANZ NPC 2026 weight change factor -30 % for "Kidney, pork" (Pan-fried)
+raw_id: pork_kidney
+source: fsanz_npc
+yield_factor: 0.7

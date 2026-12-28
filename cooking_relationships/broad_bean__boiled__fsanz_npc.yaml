@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor -7 % for "Green beans and broad beans,
+  fresh, frozen and canned" (Boiled, Steamed, Microwaved, Heated)
+raw_id: broad_bean
+source: fsanz_npc
+yield_factor: 0.93

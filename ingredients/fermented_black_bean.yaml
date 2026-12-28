@@ -1,6 +1,15 @@
 id: fermented_black_bean
-name_en: fermented black bean
-name_fr: haricot noir fermenté
+names:
+  en:
+    name: fermented black bean
+    aliases:
+    - douchi
+    - salted black bean
+  fr:
+    name: haricot noir fermenté
+    aliases:
+    - douchi
+    - soja noir fermenté
 serving_mode: measure
 food_group: legume
 states:
@@ -11,12 +20,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- douchi
-- salted black bean
-aliases_fr:
-- douchi
-- soja noir fermenté
 serving_unit_types:
 - teaspoon
 - tablespoon

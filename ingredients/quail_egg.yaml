@@ -1,10 +1,15 @@
 id: quail_egg
-name_en: quail egg
-name_fr: oeuf de caille
+names:
+  en:
+    name: quail egg
+    unit_label: egg
+  fr:
+    name: oeuf de caille
+    unit_label: oeuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: oeuf
 food_group: egg
+foodex2: A031K
+variant_of: egg
 states:
   raw:
     portion_g: 9.0

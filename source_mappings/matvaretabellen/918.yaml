@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '918'
+label: Plums, raw
+meta:
+  foodex2: A01GQ
+  name_original: Plomme, rå
+canonical_ingredient_id: plum
+confidence: 0.8
+match_method: foodex2

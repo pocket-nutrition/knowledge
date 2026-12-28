@@ -1,0 +1,12 @@
+source: crea
+source_id: '005200'
+label: Cabbage, green, raw / Cavolo cappuccio, verde, crudo
+canonical_ingredient_id: cabbage
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cabbage
+  verdict: same_food
+  reason: Green cabbage raw; values match raw cabbage rows.
+  reader: ai

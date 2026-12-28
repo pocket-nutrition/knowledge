@@ -1,0 +1,9 @@
+source: isgem
+source_id: '166'
+label: Cheese, Camembert
+meta:
+  foodex2: A02RX
+  name_original: OSTUR, Camembert
+canonical_ingredient_id: camembert_cheese
+confidence: 0.8
+match_method: foodex2

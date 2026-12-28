@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.0
+canonical_ingredient_id: corn_nut
+confidence: 0.9
 label: Snacks, KRAFT, CORNNUTS, plain
-match_method: auto_name
+match_method: ai_review
 meta:
   category: Snacks
 source: usda_sr
 source_id: '167950'
+review:
+  ingredient: corn_nut
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

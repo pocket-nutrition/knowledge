@@ -1,0 +1,10 @@
+source: bls
+source_id: Q260000
+label: Corn oil
+meta:
+  group: Q
+  name_de: Maiskeimöl
+canonical_ingredient_id: corn_oil
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

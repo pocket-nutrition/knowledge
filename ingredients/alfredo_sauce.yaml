@@ -1,6 +1,9 @@
 id: alfredo_sauce
-name_en: alfredo sauce
-name_fr: sauce Alfredo
+names:
+  en:
+    name: alfredo sauce
+  fr:
+    name: sauce Alfredo
 serving_mode: volume
 food_group: sauce
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - tablespoon
 - cup
 display_unit: ml
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

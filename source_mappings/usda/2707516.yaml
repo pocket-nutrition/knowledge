@@ -1,4 +1,4 @@
-canonical_ingredient_id: dry_roasted_peanut
+canonical_ingredient_id: null
 confidence: 0.9
 label: Peanuts, roasted, unsalted
 match_method: auto_ai

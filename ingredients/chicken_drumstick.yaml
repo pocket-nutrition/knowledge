@@ -1,15 +1,19 @@
 id: chicken_drumstick
-name_en: chicken drumstick
-name_fr: pilon de poulet
+names:
+  en:
+    name: chicken drumstick
+    unit_label: drumstick
+  fr:
+    name: pilon de poulet
+    unit_label: pilon
 serving_mode: item
-unit_label_en: drumstick
-unit_label_fr: pilon
 food_group: meat
+foodex2: A01SP
 states:
   cooked:
     portion_g: 90.0
-    density_g_ml: 1.053
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

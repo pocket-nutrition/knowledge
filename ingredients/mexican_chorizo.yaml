@@ -1,6 +1,9 @@
 id: mexican_chorizo
-name_en: mexican chorizo
-name_fr: chorizo mexicain
+names:
+  en:
+    name: mexican chorizo
+  fr:
+    name: chorizo mexicain
 serving_mode: weight
 food_group: processed_meat
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 60.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

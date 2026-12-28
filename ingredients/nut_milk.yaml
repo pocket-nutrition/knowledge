@@ -1,6 +1,9 @@
 id: nut_milk
-name_en: nut milk
-name_fr: lait de noix
+names:
+  en:
+    name: nut milk
+  fr:
+    name: lait de noix
 serving_mode: volume
 food_group: beverage
 states:

@@ -1,6 +1,9 @@
 id: mint_baking_chip
-name_en: mint baking chip
-name_fr: pépites de menthe
+names:
+  en:
+    name: mint baking chip
+  fr:
+    name: pépites de menthe
 serving_mode: weight
 food_group: sweetener
 states:

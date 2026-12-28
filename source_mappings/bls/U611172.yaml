@@ -1,0 +1,10 @@
+source: bls
+source_id: U611172
+label: Pork tenderloin, grilled
+meta:
+  group: U
+  name_de: Schwein Filet/Lende, gegrillt
+canonical_ingredient_id: pork_tenderloin
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

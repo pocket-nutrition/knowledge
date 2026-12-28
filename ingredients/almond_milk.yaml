@@ -1,8 +1,12 @@
 id: almond_milk
-name_en: almond milk
-name_fr: lait d'amande
+names:
+  en:
+    name: almond milk
+  fr:
+    name: lait d’amande
 serving_mode: volume
 food_group: nut_seed
+foodex2: A03TK
 states:
   raw:
     portion_g: 200.0

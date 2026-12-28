@@ -1,0 +1,10 @@
+source: bls
+source_id: V212100
+label: Venison meat, raw
+meta:
+  group: V
+  name_de: Hirsch Fleisch, roh
+canonical_ingredient_id: deer_meat
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: inulin
-name_en: inulin
-name_fr: inuline
+names:
+  en:
+    name: inulin
+  fr:
+    name: inuline
 serving_mode: measure
 food_group: other
 states:

@@ -1,8 +1,12 @@
 id: thyme
-name_en: thyme
-name_fr: thym
+names:
+  en:
+    name: thyme
+  fr:
+    name: thym
 serving_mode: measure
 food_group: spice_herb
+foodex2: A00YQ
 states:
   raw:
     portion_g: 2.0

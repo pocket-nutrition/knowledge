@@ -1,6 +1,9 @@
 id: tamarind_extract
-name_en: tamarind extract
-name_fr: extrait de tamarin
+names:
+  en:
+    name: tamarind extract
+  fr:
+    name: extrait de tamarin
 serving_mode: measure
 food_group: other
 states:

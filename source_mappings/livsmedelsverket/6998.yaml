@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '6998'
+label: Nutritional yeast
+meta:
+  foodex2: A048Z
+  name_original: Näringsjäst
+canonical_ingredient_id: nutritional_yeast
+confidence: 0.8
+match_method: name_en_exact

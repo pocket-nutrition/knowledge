@@ -1,0 +1,9 @@
+source: frida
+source_id: '79'
+label: Lard, pork
+meta:
+  foodex2: A037V
+  name_original: Grisefedt, afsmeltet
+canonical_ingredient_id: lard
+confidence: 0.8
+match_method: foodex2

@@ -1,4 +1,4 @@
-canonical_ingredient_id: cotija_cheese
+canonical_ingredient_id: null
 confidence: 0.9
 label: Queso cotija
 match_method: auto_ai

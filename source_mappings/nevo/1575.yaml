@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1575'
+label: Lamb leg prepared / Lamsbout bereid
+canonical_ingredient_id: leg_of_lamb
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: leg_of_lamb
+  verdict: same_food
+  reason: Cooked leg of lamb; values fit cooking concentration.
+  reader: ai

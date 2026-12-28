@@ -1,0 +1,10 @@
+source: bls
+source_id: T797282
+label: Venus clam deep-frozen, fried without fat (pan)
+meta:
+  group: T
+  name_de: Venusmuschel tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

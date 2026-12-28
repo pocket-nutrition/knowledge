@@ -1,0 +1,14 @@
+source: fineli
+source_id: '30641'
+label: EGG, OMEGA, WITHOUT SHELL
+meta:
+  foodex2: A031G
+  name_original: KANANMUNA, OMEGA, KUORETON
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: variety
+  reason: Omega-enriched egg, a variety of egg.
+  reader: ai

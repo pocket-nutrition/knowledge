@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34573'
+label: CHOCOLATE CHIP COOKIE, HOME-MADE
+meta:
+  foodex2: A009Z
+  name_original: KEKSI, COOKIE, SUKLAINEN KEKSI, KOTITEKOINEN
+canonical_ingredient_id: chocolate_chip_cookie
+confidence: 0.8
+match_method: foodex2

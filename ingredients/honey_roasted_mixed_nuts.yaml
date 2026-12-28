@@ -1,6 +1,9 @@
 id: honey_roasted_mixed_nuts
-name_en: honey-roasted mixed nuts
-name_fr: mélange de noix grillées au miel
+names:
+  en:
+    name: honey-roasted mixed nuts
+  fr:
+    name: mélange de noix grillées au miel
 serving_mode: weight
 food_group: nut_seed
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - small_handful
 - handful
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

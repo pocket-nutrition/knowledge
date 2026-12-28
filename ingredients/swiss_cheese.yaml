@@ -1,12 +1,24 @@
 id: swiss_cheese
-name_en: Swiss cheese
-name_fr: Fromage suisse
+names:
+  en:
+    name: swiss cheese
+    aliases:
+    - emmental
+    - emmenthal
+    - emmentaler
+  fr:
+    name: emmental
+    aliases:
+    - emmenthal
+    - fromage suisse
 serving_mode: weight
 food_group: dairy
+foodex2: A02YM
 states:
   raw:
     portion_g: 30.0
+    density_g_ml: 1.081
 can_eat_raw: true
 can_eat_cooked: true
-typical_state: processed
+typical_state: raw
 display_unit: g

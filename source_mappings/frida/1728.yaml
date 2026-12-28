@@ -1,0 +1,9 @@
+source: frida
+source_id: '1728'
+label: Chia seeds
+meta:
+  foodex2: A16FZ
+  name_original: Chiafrø
+canonical_ingredient_id: chia_seeds
+confidence: 0.8
+match_method: foodex2

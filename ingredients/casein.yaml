@@ -1,6 +1,9 @@
 id: casein
-name_en: casein
-name_fr: caséine
+names:
+  en:
+    name: casein
+  fr:
+    name: caséine
 serving_mode: measure
 food_group: dairy
 states:

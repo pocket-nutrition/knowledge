@@ -1,14 +1,17 @@
 id: turkey_rissole
-name_en: turkey rissole
-name_fr: rissolé de dinde
+names:
+  en:
+    name: turkey rissole
+    unit_label: rissole
+  fr:
+    name: rissolé de dinde
+    unit_label: rissole
 serving_mode: item
-unit_label_en: rissole
-unit_label_fr: rissole
 food_group: meat
 states:
   cooked:
     portion_g: 80.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

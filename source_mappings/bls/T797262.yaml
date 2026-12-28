@@ -1,0 +1,10 @@
+source: bls
+source_id: T797262
+label: Venus clam deep-frozen, gratinated without fat (oven)
+meta:
+  group: T
+  name_de: Venusmuschel tiefgefroren, gratiniert ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

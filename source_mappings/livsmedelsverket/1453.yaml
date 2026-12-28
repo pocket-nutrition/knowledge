@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1453'
+label: Chicken liver raw
+meta:
+  foodex2: A01XZ
+  name_original: Kyckling lever rå
+canonical_ingredient_id: chicken_liver
+confidence: 0.8
+match_method: foodex2

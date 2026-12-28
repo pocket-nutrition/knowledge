@@ -1,0 +1,12 @@
+source: crea
+source_id: 000855
+label: Pasta, wholemeal durum wheat, boiled in distilled water, no salt / Pasta di semola, integrale, cotta, bollita
+canonical_ingredient_id: whole_wheat_pasta
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: whole_wheat_pasta
+  verdict: same_food
+  reason: Boiled wholemeal durum pasta; values fit.
+  reader: ai

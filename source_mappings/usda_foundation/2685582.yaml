@@ -2,8 +2,14 @@ source: usda_foundation
 source_id: '2685582'
 canonical_ingredient_id: tomato_puree
 label: Tomato, puree, canned
-cooking_method: cooked
+cooking_method: raw
 match_method: ai_review
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: tomato_puree
+  verdict: same_food
+  reader: ai
+  reason: Tomato purée as sold.
+  rechecked_by: ai

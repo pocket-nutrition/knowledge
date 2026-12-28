@@ -1,0 +1,14 @@
+source: isgem
+source_id: '278'
+label: Egg, chicken, whole, raw
+meta:
+  foodex2: A031G
+  name_original: EGG, hænuegg, hrá
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Raw whole chicken egg; fat slightly high, within range.
+  reader: ai

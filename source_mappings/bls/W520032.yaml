@@ -1,0 +1,10 @@
+source: bls
+source_id: W520032
+label: Corned beef boiled
+meta:
+  group: W
+  name_de: Corned Beef gekocht
+canonical_ingredient_id: corned_beef
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

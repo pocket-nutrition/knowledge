@@ -1,0 +1,25 @@
+id: whole_wheat_bread
+names:
+  en:
+    name: whole wheat bread
+    aliases:
+    - wholemeal bread
+    - wholewheat bread
+    - whole grain bread
+    unit_label: slice
+  fr:
+    name: pain complet
+    aliases:
+    - pain intégral
+    - pain de mie complet
+    unit_label: tranche
+serving_mode: item
+food_group: baked_good
+foodex2: A005E
+states:
+  raw:
+    portion_g: 38.0
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: processed
+display_unit: g

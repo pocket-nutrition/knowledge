@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '33'
+label: Grapeseed oil
+meta:
+  foodex2: A037F
+  name_original: Druvkärnolja
+canonical_ingredient_id: grapeseed_oil
+confidence: 0.8
+match_method: name_en_exact

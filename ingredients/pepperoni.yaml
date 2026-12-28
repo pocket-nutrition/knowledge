@@ -1,8 +1,12 @@
 id: pepperoni
-name_en: pepperoni
-name_fr: pepperoni
+names:
+  en:
+    name: pepperoni
+  fr:
+    name: pepperoni
 serving_mode: weight
 food_group: processed_meat
+foodex2: A025B
 states:
   raw:
     portion_g: 100.0

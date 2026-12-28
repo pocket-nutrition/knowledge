@@ -1,6 +1,9 @@
 id: hummus
-name_en: hummus
-name_fr: houmous
+names:
+  en:
+    name: hummus
+  fr:
+    name: houmous
 serving_mode: measure
 food_group: other
 states:

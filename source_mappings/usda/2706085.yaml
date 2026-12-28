@@ -1,4 +1,4 @@
-canonical_ingredient_id: chicken_feet
+canonical_ingredient_id: null
 confidence: 0.9
 label: Chicken feet
 match_method: auto_ai

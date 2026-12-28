@@ -1,0 +1,9 @@
+source: crea
+source_id: 009799
+label: Vegetable Oils (Olive, soy, mais, etc.)
+meta:
+  foodex2: A036N
+  name_original: Oli vegetali
+canonical_ingredient_id: vegetable_oil
+confidence: 0.8
+match_method: foodex2

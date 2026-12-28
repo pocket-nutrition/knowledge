@@ -1,6 +1,9 @@
 id: soft_cheese
-name_en: soft cheese
-name_fr: fromage à pâte molle et croûte lavée
+names:
+  en:
+    name: soft cheese
+  fr:
+    name: fromage à pâte molle et croûte lavée
 serving_mode: weight
 food_group: dairy
 states:

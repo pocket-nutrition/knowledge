@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.65
+canonical_ingredient_id: canned_cherry
+confidence: 0.9
 label: Cherries, sweet, canned, light syrup pack, solids and liquids
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '173959'
+review:
+  ingredient: canned_cherry
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

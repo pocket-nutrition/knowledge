@@ -1,8 +1,14 @@
 id: cayenne_pepper
-name_en: cayenne pepper
-name_fr: piment de Cayenne
+names:
+  en:
+    name: cayenne pepper
+    aliases:
+    - cayenne
+  fr:
+    name: piment de Cayenne
 serving_mode: measure
 food_group: spice_herb
+foodex2: A019K
 states:
   raw:
     portion_g: 2.0

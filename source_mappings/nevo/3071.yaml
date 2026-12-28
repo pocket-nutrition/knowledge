@@ -1,0 +1,12 @@
+source: nevo
+source_id: '3071'
+label: Tilapia prepared wo fat / Tilapia bereid z vet
+canonical_ingredient_id: tilapia
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: tilapia
+  verdict: same_food
+  reason: Cooked tilapia without added fat; values fit cooking.
+  reader: ai

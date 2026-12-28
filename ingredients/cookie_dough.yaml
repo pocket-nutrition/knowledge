@@ -1,6 +1,9 @@
 id: cookie_dough
-name_en: cookie dough
-name_fr: pâte à cookie
+names:
+  en:
+    name: cookie dough
+  fr:
+    name: pâte à cookie
 serving_mode: weight
 food_group: baked_good
 states:

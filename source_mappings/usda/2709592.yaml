@@ -1,4 +1,4 @@
-canonical_ingredient_id: escarole
+canonical_ingredient_id: null
 confidence: 0.9
 label: Escarole, cooked
 match_method: auto_ai

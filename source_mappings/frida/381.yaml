@@ -1,0 +1,9 @@
+source: frida
+source_id: '381'
+label: Turnip, raw
+meta:
+  foodex2: A00RE
+  name_original: Majroe, rå
+canonical_ingredient_id: turnip
+confidence: 0.8
+match_method: foodex2

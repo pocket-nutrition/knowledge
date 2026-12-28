@@ -1,6 +1,9 @@
 id: jojoba_oil
-name_en: jojoba oil
-name_fr: huile de jojoba
+names:
+  en:
+    name: jojoba oil
+  fr:
+    name: huile de jojoba
 serving_mode: measure
 food_group: fat
 states:

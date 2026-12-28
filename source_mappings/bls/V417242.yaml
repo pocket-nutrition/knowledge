@@ -1,0 +1,10 @@
+source: bls
+source_id: V417242
+label: Chicken wings, with skin, deep-frozen, braised without fat
+meta:
+  group: V
+  name_de: Hähnchen Flügel, mit Haut, tiefgefroren, geschmort ohne Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

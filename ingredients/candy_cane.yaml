@@ -1,9 +1,12 @@
 id: candy_cane
-name_en: candy cane
-name_fr: sucre d'orge
+names:
+  en:
+    name: candy cane
+    unit_label: candy cane
+  fr:
+    name: sucre d’orge
+    unit_label: sucre d’orge
 serving_mode: item
-unit_label_en: candy cane
-unit_label_fr: sucre d'orge
 food_group: sweetener
 states:
   raw:

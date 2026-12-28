@@ -1,6 +1,9 @@
 id: flavored_syrup
-name_en: flavored syrup
-name_fr: sirop aromatisé
+names:
+  en:
+    name: flavored syrup
+  fr:
+    name: sirop aromatisé
 serving_mode: volume
 food_group: sweetener
 states:

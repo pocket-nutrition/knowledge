@@ -1,4 +1,4 @@
-canonical_ingredient_id: beef
+canonical_ingredient_id: null
 confidence: 0.9
 label: Beef, steak, sirloin, NS as to fat eaten
 match_method: auto_ai

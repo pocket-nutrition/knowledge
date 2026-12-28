@@ -1,0 +1,10 @@
+source: bls
+source_id: T306100
+label: Halibut/white halibut, raw
+meta:
+  group: T
+  name_de: Heilbutt/Weißer Heilbutt, roh
+canonical_ingredient_id: halibut
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

@@ -1,10 +1,14 @@
 id: chocolate_cookie
-name_en: chocolate cookie
-name_fr: cookie au chocolat
+names:
+  en:
+    name: chocolate cookie
+    unit_label: cookie
+  fr:
+    name: cookie au chocolat
+    unit_label: cookie
 serving_mode: item
-unit_label_en: cookie
-unit_label_fr: cookie
 food_group: baked_good
+foodex2: A00AE
 states:
   raw:
     portion_g: 25.0

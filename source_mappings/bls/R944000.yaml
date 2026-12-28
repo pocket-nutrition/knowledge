@@ -1,0 +1,9 @@
+source: bls
+source_id: R944000
+label: Truffle cream filling for pastry/tortes
+meta:
+  group: R
+  name_de: Trüffelfüllcreme für Gebäck/Torten
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,0 +1,10 @@
+source: bls
+source_id: V122162
+label: Goat meat, fried without fat (oven)
+meta:
+  group: V
+  name_de: Ziege Fleisch, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: goat_meat
+confidence: 0.92
+match_method: auto_precise
+cooking_method: roasted

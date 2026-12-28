@@ -1,4 +1,4 @@
-canonical_ingredient_id: coffee
+canonical_ingredient_id: null
 confidence: 0.65
 label: Coffee and chicory, brewed
 match_method: name_en_partial

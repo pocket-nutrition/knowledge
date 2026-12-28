@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709720'
-canonical_ingredient_id: tomato
+canonical_ingredient_id: null
 label: Tomatoes, NS as to form, cooked
 cooking_method: cooked
 match_method: ai_review

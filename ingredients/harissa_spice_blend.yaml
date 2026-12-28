@@ -1,6 +1,9 @@
 id: harissa_spice_blend
-name_en: harissa spice blend
-name_fr: mélange d'épices harissa
+names:
+  en:
+    name: harissa spice blend
+  fr:
+    name: mélange d’épices harissa
 serving_mode: measure
 food_group: spice_herb
 states:

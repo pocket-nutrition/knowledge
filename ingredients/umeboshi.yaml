@@ -1,9 +1,12 @@
 id: umeboshi
-name_en: umeboshi
-name_fr: umeboshi
+names:
+  en:
+    name: umeboshi
+    unit_label: umeboshi
+  fr:
+    name: umeboshi
+    unit_label: umeboshi
 serving_mode: item
-unit_label_en: umeboshi
-unit_label_fr: umeboshi
 food_group: other
 states:
   processed:

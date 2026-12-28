@@ -1,0 +1,9 @@
+source: nevo
+source_id: '669'
+label: Yam raw
+meta:
+  foodex2: A010D
+  name_original: Yam rauw
+canonical_ingredient_id: yam
+confidence: 0.8
+match_method: foodex2

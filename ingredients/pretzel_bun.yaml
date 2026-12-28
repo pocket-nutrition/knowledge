@@ -1,9 +1,12 @@
 id: pretzel_bun
-name_en: pretzel bun
-name_fr: pain bretzel
+names:
+  en:
+    name: pretzel bun
+    unit_label: bun
+  fr:
+    name: pain bretzel
+    unit_label: pain
 serving_mode: item
-unit_label_en: bun
-unit_label_fr: pain
 food_group: baked_good
 states:
   raw:

@@ -1,6 +1,9 @@
 id: smoked_mackerel
-name_en: smoked mackerel
-name_fr: maquereau fumé
+names:
+  en:
+    name: smoked mackerel
+  fr:
+    name: maquereau fumé
 serving_mode: weight
 food_group: fish
 states:

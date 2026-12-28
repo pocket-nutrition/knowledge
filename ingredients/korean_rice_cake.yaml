@@ -1,6 +1,9 @@
 id: korean_rice_cake
-name_en: korean rice cake
-name_fr: gâteau de riz coréen
+names:
+  en:
+    name: korean rice cake
+  fr:
+    name: gâteau de riz coréen
 serving_mode: weight
 food_group: cereal
 states:

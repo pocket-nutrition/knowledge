@@ -1,6 +1,9 @@
 id: green_pea_soup
-name_en: green pea soup
-name_fr: soupe aux pois cassés
+names:
+  en:
+    name: green pea soup
+  fr:
+    name: soupe aux pois cassés
 serving_mode: volume
 food_group: legume
 states:
@@ -9,5 +12,5 @@ states:
     density_g_ml: 1.096
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: ml

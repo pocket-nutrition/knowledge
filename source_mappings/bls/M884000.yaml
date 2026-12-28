@@ -1,0 +1,9 @@
+source: bls
+source_id: M884000
+label: Skimmed milk powder
+meta:
+  group: M
+  name_de: Magermilchpulver
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,0 +1,10 @@
+source: bls
+source_id: V592132
+label: Veal tongue, boiled
+meta:
+  group: V
+  name_de: Kalb Zunge, gekocht
+canonical_ingredient_id: veal_tongue
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '6333'
+label: Grapes green
+meta:
+  foodex2: A01DX
+  name_original: Vindruvor gröna
+canonical_ingredient_id: grape
+confidence: 0.8
+match_method: foodex2

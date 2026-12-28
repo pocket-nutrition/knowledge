@@ -1,11 +1,15 @@
 id: feijoa
-name_en: feijoa
-name_fr: goyave du Brésil
+names:
+  en:
+    name: feijoa
+  fr:
+    name: goyave du Brésil
 food_group: fruit
+foodex2: A01LY
 states:
   raw:
     portion_g: 205.0
-    density_g_ml: 1.054
+    density_g_ml: 0.95
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

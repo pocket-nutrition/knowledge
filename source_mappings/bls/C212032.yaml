@@ -1,0 +1,10 @@
+source: bls
+source_id: C212032
+label: Wheat coarse meal, Type 1700, boiled
+meta:
+  group: C
+  name_de: Weizen Backschrot, Type 1700, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

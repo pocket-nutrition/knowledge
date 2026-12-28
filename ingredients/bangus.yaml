@@ -1,6 +1,11 @@
 id: bangus
-name_en: milkfish
-name_fr: poisson-lait
+names:
+  en:
+    name: milkfish
+    aliases:
+    - bangus
+  fr:
+    name: poisson-lait
 serving_mode: weight
 food_group: fish
 states:
@@ -11,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_en:
-- bangus
 display_unit: g

@@ -1,6 +1,9 @@
 id: liver_sausage
-name_en: Liver sausage
-name_fr: saucisse de foie
+names:
+  en:
+    name: Liver sausage
+  fr:
+    name: saucisse de foie
 food_group: processed_meat
 states:
   raw:

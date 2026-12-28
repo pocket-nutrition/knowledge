@@ -1,6 +1,9 @@
 id: ganache
-name_en: ganache
-name_fr: ganache
+names:
+  en:
+    name: ganache
+  fr:
+    name: ganache
 serving_mode: measure
 food_group: sweetener
 states:

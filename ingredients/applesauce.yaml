@@ -1,6 +1,16 @@
 id: applesauce
-name_en: applesauce
-name_fr: compote de pommes
+names:
+  en:
+    name: applesauce
+    aliases:
+    - apple sauce
+    - apple puree
+  fr:
+    name: compote de pommes
+    aliases:
+    - compote
+    - compote de pomme
+    - purée de pomme
 serving_mode: weight
 food_group: fruit
 states:
@@ -10,11 +20,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- apple sauce
-- apple puree
-aliases_fr:
-- compote
-- compote de pomme
-- purée de pomme
 display_unit: g

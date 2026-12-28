@@ -1,12 +1,18 @@
 id: brown_bean
-name_en: brown bean
-name_fr: haricot brun
+names:
+  en:
+    name: brown bean
+  fr:
+    name: haricot brun
 serving_mode: weight
 food_group: legume
+variant_of: kidney_bean
 states:
   cooked:
+    portion_g: 170.0
+  raw:
     portion_g: 60.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

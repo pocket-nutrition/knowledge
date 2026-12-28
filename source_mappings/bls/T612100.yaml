@@ -1,0 +1,10 @@
+source: bls
+source_id: T612100
+label: Swordfish raw
+meta:
+  group: T
+  name_de: Schwertfisch roh
+canonical_ingredient_id: swordfish
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: limeade_concentrate
-name_en: limeade concentrate
-name_fr: concentré de limeade
+names:
+  en:
+    name: limeade concentrate
+  fr:
+    name: concentré de limeade
 serving_mode: volume
 food_group: beverage
 states:
@@ -13,3 +16,4 @@ typical_state: processed
 serving_unit_types:
 - tablespoon
 display_unit: ml
+unavailable: The tables only describe it already diluted with water.

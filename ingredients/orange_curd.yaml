@@ -1,6 +1,9 @@
 id: orange_curd
-name_en: orange curd
-name_fr: crème à l'orange
+names:
+  en:
+    name: orange curd
+  fr:
+    name: crème à l’orange
 serving_mode: measure
 food_group: sweetener
 states:

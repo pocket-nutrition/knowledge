@@ -1,8 +1,15 @@
-canonical_ingredient_id: cabbage
-confidence: 0.8
+canonical_ingredient_id: bok_choy
+confidence: 0.9
 label: Cabbage, bok choy, raw
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2685572'
+cooking_method: raw
+review:
+  ingredient: bok_choy
+  verdict: same_food
+  reader: ai
+  reason: Bok choy, not cabbage.
+  rechecked_by: ai

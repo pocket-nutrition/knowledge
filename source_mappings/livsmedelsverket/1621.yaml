@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1621'
+label: American chocolate chip cookie
+meta:
+  foodex2: A00AE
+  name_original: Cookie amerikansk m. choklad
+canonical_ingredient_id: chocolate_cookie
+confidence: 0.8
+match_method: foodex2

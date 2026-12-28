@@ -1,6 +1,9 @@
 id: beluga_flipper
-name_en: beluga flipper
-name_fr: nageoire de béluga
+names:
+  en:
+    name: beluga flipper
+  fr:
+    name: nageoire de béluga
 serving_mode: weight
 food_group: meat
 states:

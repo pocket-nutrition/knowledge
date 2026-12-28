@@ -1,9 +1,12 @@
 id: tater_tot
-name_en: tater tot
-name_fr: pomme de terre noisette
+names:
+  en:
+    name: tater tot
+    unit_label: tot
+  fr:
+    name: pomme de terre noisette
+    unit_label: pomme noisette
 serving_mode: item
-unit_label_en: tot
-unit_label_fr: pomme noisette
 food_group: vegetable
 states:
   cooked:

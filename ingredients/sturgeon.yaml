@@ -1,8 +1,12 @@
 id: sturgeon
-name_en: sturgeon
-name_fr: esturgeon
+names:
+  en:
+    name: sturgeon
+  fr:
+    name: esturgeon
 serving_mode: weight
 food_group: fish
+foodex2: A02FA
 states:
   cooked: {}
   raw:

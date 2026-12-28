@@ -1,7 +1,11 @@
 id: eel
-name_en: eel
-name_fr: anguille
+names:
+  en:
+    name: eel
+  fr:
+    name: anguille
 food_group: fish
+foodex2: A028G
 states:
   cooked:
     portion_g: 130.0

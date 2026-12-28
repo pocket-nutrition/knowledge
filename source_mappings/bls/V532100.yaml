@@ -1,0 +1,10 @@
+source: bls
+source_id: V532100
+label: Veal liver, raw
+meta:
+  group: V
+  name_de: Kalb Leber, roh
+canonical_ingredient_id: veal_liver
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

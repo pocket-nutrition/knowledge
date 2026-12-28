@@ -1,0 +1,10 @@
+source: bls
+source_id: W258000
+label: Touristenwurst sausage simple, scalded
+meta:
+  group: W
+  name_de: Touristenwurst einfach, gebrüht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

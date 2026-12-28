@@ -1,8 +1,12 @@
 id: cottonseed_oil
-name_en: cottonseed oil
-name_fr: huile de coton
+names:
+  en:
+    name: cottonseed oil
+  fr:
+    name: huile de coton
 serving_mode: measure
 food_group: fat
+foodex2: A036Z
 states:
   raw:
     portion_g: 14.0

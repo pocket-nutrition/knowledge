@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '371'
+label: Garlic
+meta:
+  foodex2: A00GZ
+  name_original: Vitlök
+canonical_ingredient_id: garlic
+confidence: 0.8
+match_method: foodex2

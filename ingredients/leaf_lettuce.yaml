@@ -1,8 +1,12 @@
 id: leaf_lettuce
-name_en: leaf lettuce
-name_fr: feuille de laitue
+names:
+  en:
+    name: leaf lettuce
+  fr:
+    name: feuille de laitue
 serving_mode: weight
 food_group: vegetable
+variant_of: lettuce
 states:
   raw:
     portion_g: 80.0

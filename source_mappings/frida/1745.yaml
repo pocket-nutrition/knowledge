@@ -1,0 +1,9 @@
+source: frida
+source_id: '1745'
+label: Butternut squash, raw
+meta:
+  foodex2: A0DLT
+  name_original: Græskar, butternut squash, rå
+canonical_ingredient_id: butternut_squash
+confidence: 0.8
+match_method: foodex2

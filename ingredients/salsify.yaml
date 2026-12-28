@@ -1,11 +1,17 @@
 id: salsify
-name_en: salsify
-name_fr: salsifis
+names:
+  en:
+    name: salsify
+  fr:
+    name: salsifis
 food_group: vegetable
+foodex2: A00RC
 states:
   raw:
     portion_g: 135.0
-    density_g_ml: 1.083
+    density_g_ml: 0.56
+  cooked:
+    density_g_ml: 0.59
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

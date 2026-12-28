@@ -1,6 +1,9 @@
 id: canola_mayonnaise
-name_en: canola mayonnaise
-name_fr: mayonnaise au canola
+names:
+  en:
+    name: canola mayonnaise
+  fr:
+    name: mayonnaise au canola
 serving_mode: measure
 food_group: sauce
 states:

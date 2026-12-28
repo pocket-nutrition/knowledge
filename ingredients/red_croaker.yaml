@@ -1,6 +1,9 @@
 id: red_croaker
-name_en: red croaker
-name_fr: baudroie rousse
+names:
+  en:
+    name: red croaker
+  fr:
+    name: baudroie rousse
 serving_mode: weight
 food_group: fish
 states:

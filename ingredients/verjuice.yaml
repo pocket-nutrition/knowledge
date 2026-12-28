@@ -1,6 +1,9 @@
 id: verjuice
-name_en: verjuice
-name_fr: verjus
+names:
+  en:
+    name: verjuice
+  fr:
+    name: verjus
 serving_mode: measure
 food_group: other
 states:

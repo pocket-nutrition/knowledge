@@ -1,8 +1,12 @@
 id: hakka_noodle
-name_en: hakka noodle
-name_fr: nouille hakka
+names:
+  en:
+    name: hakka noodle
+  fr:
+    name: nouille hakka
 serving_mode: weight
 food_group: cereal
+variant_of: noodle
 states:
   raw:
     portion_g: 80.0

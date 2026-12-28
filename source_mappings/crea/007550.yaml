@@ -1,0 +1,9 @@
+source: crea
+source_id: '007550'
+label: Feijoa, fresh
+meta:
+  foodex2: A01LY
+  name_original: Feijoa, fresca
+canonical_ingredient_id: feijoa
+confidence: 0.8
+match_method: foodex2

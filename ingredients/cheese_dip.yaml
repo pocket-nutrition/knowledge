@@ -1,6 +1,16 @@
 id: cheese_dip
-name_en: cheese dip
-name_fr: sauce au fromage
+names:
+  en:
+    name: cheese dip
+    aliases:
+    - queso dip
+    - salsa con queso
+  fr:
+    name: sauce au fromage
+    aliases:
+    - sauce queso
+    - dip au fromage
+    - sauce au fromage queso
 serving_mode: measure
 food_group: sauce
 states:

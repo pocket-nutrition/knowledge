@@ -1,6 +1,9 @@
 id: root_beer
-name_en: root beer
-name_fr: racinette
+names:
+  en:
+    name: root beer
+  fr:
+    name: racinette
 serving_mode: volume
 food_group: beverage
 states:

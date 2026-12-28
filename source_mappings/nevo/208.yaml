@@ -1,0 +1,9 @@
+source: nevo
+source_id: '208'
+label: Flour buckwheat
+meta:
+  foodex2: A002G
+  name_original: Meel boekweit-
+canonical_ingredient_id: buckwheat_flour
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: G450132
+label: Asparagus boiled
+meta:
+  group: G
+  name_de: Spargel gekocht
+canonical_ingredient_id: asparagus
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

@@ -1,0 +1,10 @@
+source: bls
+source_id: U693132
+label: Pork hindshank (hock) boiled
+meta:
+  group: U
+  name_de: Schwein Hintereisbein/Hinterhaxe, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

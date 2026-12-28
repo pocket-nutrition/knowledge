@@ -1,6 +1,11 @@
 id: carob_flour
-name_en: carob flour
-name_fr: farine de caroube
+names:
+  en:
+    name: carob flour
+    aliases:
+    - carob powder
+  fr:
+    name: farine de caroube
 serving_mode: weight
 food_group: cereal
 states:

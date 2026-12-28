@@ -1,0 +1,9 @@
+source: frida
+source_id: '143'
+label: Rye kernels, whole/cracked
+meta:
+  foodex2: A001K
+  name_original: Rugkerner, hele/knækkede
+canonical_ingredient_id: rye
+confidence: 0.8
+match_method: foodex2

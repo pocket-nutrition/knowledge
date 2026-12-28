@@ -1,0 +1,10 @@
+source: bls
+source_id: U323162
+label: Veal chop (loin) fried without fat (oven)
+meta:
+  group: U
+  name_de: Kalb Kotelett (Rücken) gebraten ohne Fett (Ofen)
+canonical_ingredient_id: veal_chop
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

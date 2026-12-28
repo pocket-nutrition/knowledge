@@ -1,6 +1,12 @@
 id: lemon_curd
-name_en: lemon curd
-name_fr: crème de citron
+names:
+  en:
+    name: lemon curd
+  fr:
+    name: crème de citron
+    aliases:
+    - lemon curd
+    - crème au citron
 serving_mode: measure
 food_group: other
 states:
@@ -10,9 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- lemon curd
-- crème au citron
 serving_unit_types:
 - teaspoon
 - tablespoon

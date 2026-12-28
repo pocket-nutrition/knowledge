@@ -1,0 +1,10 @@
+source: bls
+source_id: G613600
+label: Beetroot juice
+meta:
+  group: G
+  name_de: Gemüsesaft aus Rote Rübe/Rote Bete
+canonical_ingredient_id: beetroot_juice
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

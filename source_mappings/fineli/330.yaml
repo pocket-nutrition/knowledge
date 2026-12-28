@@ -1,0 +1,9 @@
+source: fineli
+source_id: '330'
+label: LETTUCE
+meta:
+  foodex2: A00KX
+  name_original: LEHTISALAATTI, RUUKKUSALAATTI, LOLLO ROSSO
+canonical_ingredient_id: lettuce
+confidence: 0.8
+match_method: name_en_exact

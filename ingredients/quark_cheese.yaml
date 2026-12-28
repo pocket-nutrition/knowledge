@@ -1,6 +1,9 @@
 id: quark_cheese
-name_en: quark cheese
-name_fr: fromage quark
+names:
+  en:
+    name: quark cheese
+  fr:
+    name: fromage quark
 serving_mode: weight
 food_group: dairy
 states:

@@ -1,11 +1,15 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: other
+foodex2: A01AB
 id: ginger_root
-name_en: ginger root
-name_fr: racine de gingembre
+names:
+  en:
+    name: ginger root
+  fr:
+    name: racine de gingembre
 states:
   raw:
-    density_g_ml: 1.025
+    density_g_ml: 0.41
     portion_g: 25
 typical_state: raw

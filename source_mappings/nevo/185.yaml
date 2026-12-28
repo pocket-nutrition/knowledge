@@ -1,0 +1,14 @@
+source: nevo
+source_id: '185'
+label: Currants dried
+meta:
+  foodex2: A01ME
+  name_original: Krenten gedroogd
+canonical_ingredient_id: dried_currant
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: dried_currant
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

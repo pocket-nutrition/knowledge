@@ -1,0 +1,12 @@
+source: nevo
+source_id: '961'
+label: Beans runner boiled / Bonen snij- gekookt
+canonical_ingredient_id: runner_beans
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: runner_beans
+  verdict: same_food
+  reason: Boiled runner beans; values fit cooked state.
+  reader: ai

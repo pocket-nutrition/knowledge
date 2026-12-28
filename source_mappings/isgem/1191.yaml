@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1191'
+label: Energy drink, Cult
+meta:
+  foodex2: A03GA
+  name_original: ORKUDRYKKUR, Cult
+canonical_ingredient_id: energy_drink
+confidence: 0.8
+match_method: foodex2

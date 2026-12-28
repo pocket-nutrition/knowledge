@@ -1,0 +1,9 @@
+confidence: 0.765
+cooking_method: roasted
+notes: 'Inherited from egg (bls_pair): variant_of in ingredients/guinea_fowl_egg.yaml'
+nutrient_retention:
+  niacin_mg: 0.78
+  vitamin_b12_ug: 0.82
+  vitamin_b6_mg: 0.72
+raw_id: guinea_fowl_egg
+source: variant

@@ -1,6 +1,9 @@
 id: gum_syrup
-name_en: gum syrup
-name_fr: Sirop de gomme
+names:
+  en:
+    name: gum syrup
+  fr:
+    name: Sirop de gomme
 serving_mode: measure
 food_group: sweetener
 states:

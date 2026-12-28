@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: fried
+ignored: 'cooked with an added ingredient: the cooked weight includes it'
+notes: Livsmedelsverket weight yield factor, recipe "Beef liver fried w/ salt" (1459), with Butter 80% fat
+raw_id: beef_liver
+source: livsmedelsverket_yield
+yield_factor: 0.7799

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32820'
+label: CAKE, MUFFIN, GLUTEN-FREE
+meta:
+  foodex2: A00BC
+  name_original: KAKKU, MUFFINI GLUTEENITON
+canonical_ingredient_id: muffin
+confidence: 0.8
+match_method: foodex2

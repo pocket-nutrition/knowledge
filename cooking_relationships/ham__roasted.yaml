@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: roasted
+notes: 'USDA Agriculture Handbook 102 (1975), item 1991: Pork, ham, Whole, bone in
+  or boneless, baked in conventional oven to 85 °c internal, yield 75 %'
+raw_id: ham
+source: usda_ah102
+yield_factor: 0.75

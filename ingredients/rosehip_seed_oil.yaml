@@ -1,6 +1,9 @@
 id: rosehip_seed_oil
-name_en: rosehip seed oil
-name_fr: huile de pépins d'églantier
+names:
+  en:
+    name: rosehip seed oil
+  fr:
+    name: huile de pépins d’églantier
 serving_mode: measure
 food_group: fat
 states:

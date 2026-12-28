@@ -1,7 +1,11 @@
 id: king_oyster_mushroom
-name_en: king oyster mushroom
-name_fr: pleurote royale
+names:
+  en:
+    name: king oyster mushroom
+  fr:
+    name: pleurote royale
 food_group: vegetable
+variant_of: oyster_mushroom
 states:
   cooked: {}
   raw:

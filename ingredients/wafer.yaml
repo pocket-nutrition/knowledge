@@ -1,8 +1,12 @@
 id: wafer
-name_en: wafer
-name_fr: gaufrette
+names:
+  en:
+    name: wafer
+  fr:
+    name: gaufrette
 serving_mode: weight
 food_group: baked_good
+foodex2: A0BYR
 states:
   raw:
     portion_g: 25.0

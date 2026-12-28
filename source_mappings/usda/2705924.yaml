@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705924'
-canonical_ingredient_id: beaver_meat
+canonical_ingredient_id: null
 label: Beaver
 match_method: ai_review
 confidence: 0.9

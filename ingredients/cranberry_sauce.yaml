@@ -1,6 +1,9 @@
 id: cranberry_sauce
-name_en: cranberry sauce
-name_fr: sauce aux canneberges
+names:
+  en:
+    name: cranberry sauce
+  fr:
+    name: sauce aux canneberges
 serving_mode: measure
 food_group: sauce
 states:

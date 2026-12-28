@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor -4 % for "Pumpkin" (Boiled)
+raw_id: pumpkin
+source: fsanz_npc
+yield_factor: 0.96

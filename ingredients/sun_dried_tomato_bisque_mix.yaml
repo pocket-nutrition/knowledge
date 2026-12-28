@@ -1,6 +1,9 @@
 id: sun_dried_tomato_bisque_mix
-name_en: sun-dried tomato bisque mix
-name_fr: préparation pour bisque de tomates séchées
+names:
+  en:
+    name: sun-dried tomato bisque mix
+  fr:
+    name: préparation pour bisque de tomates séchées
 serving_mode: measure
 food_group: other
 states:

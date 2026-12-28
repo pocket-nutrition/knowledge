@@ -1,8 +1,12 @@
 id: baking_powder
-name_en: baking powder
-name_fr: levure chimique
+names:
+  en:
+    name: baking powder
+  fr:
+    name: levure chimique
 serving_mode: measure
 food_group: other
+foodex2: A048Q
 states:
   cooked:
     portion_g: 5.0

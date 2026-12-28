@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709239'
-canonical_ingredient_id: kiwi
+canonical_ingredient_id: null
 label: Kiwi fruit, raw
 cooking_method: raw
 match_method: name_en_partial

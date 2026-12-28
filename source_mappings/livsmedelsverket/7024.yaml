@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '7024'
+label: Macadamia nuts
+meta:
+  foodex2: A0F0N
+  name_original: Macadamianötter
+canonical_ingredient_id: macadamia_nut
+confidence: 0.8
+match_method: name_en_exact

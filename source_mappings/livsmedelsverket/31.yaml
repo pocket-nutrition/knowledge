@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '31'
+label: Butter unsalted 80% fat
+meta:
+  foodex2: A039C
+  name_original: Smör osaltat fett 80%
+canonical_ingredient_id: butter
+confidence: 0.8
+match_method: foodex2

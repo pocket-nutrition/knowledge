@@ -1,0 +1,10 @@
+source: bls
+source_id: B551000
+label: Wheat-rye roll (> 50 % and < 90 % wheat)
+meta:
+  group: B
+  name_de: Weizenmischbrötchen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

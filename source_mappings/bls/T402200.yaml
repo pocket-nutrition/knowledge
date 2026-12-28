@@ -1,0 +1,10 @@
+source: bls
+source_id: T402200
+label: European smelt deep-frozen
+meta:
+  group: T
+  name_de: Stint tiefgefroren
+canonical_ingredient_id: eperlan
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

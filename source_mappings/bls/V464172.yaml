@@ -1,0 +1,10 @@
+source: bls
+source_id: V464172
+label: Duck meat, with skin, grilled
+meta:
+  group: V
+  name_de: Ente Fleisch, mit Haut, gegrillt
+canonical_ingredient_id: duck
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

@@ -1,6 +1,9 @@
 id: chipotle_seasoning
-name_en: chipotle seasoning
-name_fr: assaisonnement chipotle
+names:
+  en:
+    name: chipotle seasoning
+  fr:
+    name: assaisonnement chipotle
 serving_mode: measure
 food_group: spice_herb
 states:

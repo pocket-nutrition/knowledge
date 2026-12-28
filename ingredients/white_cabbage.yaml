@@ -1,8 +1,12 @@
 id: white_cabbage
-name_en: white cabbage
-name_fr: chou blanc
+names:
+  en:
+    name: white cabbage
+  fr:
+    name: chou blanc
 serving_mode: weight
 food_group: vegetable
+foodex2: A00GC
 states:
   raw:
     portion_g: 80.0

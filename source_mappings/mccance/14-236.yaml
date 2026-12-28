@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: FA
+review:
+  ingredient: prune
+  verdict: prepared_form
+  reader: ai
+  reason: 'Weighed with stones: not per 100 g eaten.'
+  rechecked_by: ai
+ignored: 'Weighed with stones: not per 100 g eaten.'

@@ -1,0 +1,15 @@
+source: bls
+source_id: T204282
+label: Cod deep-frozen, fried without fat (pan)
+meta:
+  group: T
+  name_de: Dorsch/Kabeljau, tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: cod
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Deep-frozen pan-fried cod without fat; values fit.
+  reader: ai

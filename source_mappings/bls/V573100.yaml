@@ -1,0 +1,10 @@
+source: bls
+source_id: V573100
+label: Pork kidney, raw
+meta:
+  group: V
+  name_de: Schwein Niere, roh
+canonical_ingredient_id: pork_kidney
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

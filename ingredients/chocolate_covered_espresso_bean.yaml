@@ -1,6 +1,11 @@
 id: chocolate_covered_espresso_bean
-name_en: chocolate-covered espresso bean
-name_fr: grain de café enrobé de chocolat
+names:
+  en:
+    name: chocolate-covered espresso bean
+    aliases:
+    - chocolate-covered coffee bean
+  fr:
+    name: grain de café enrobé de chocolat
 serving_mode: weight
 food_group: sweetener
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- chocolate-covered coffee bean
 serving_unit_types:
 - small_handful
 - handful

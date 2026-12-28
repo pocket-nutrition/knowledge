@@ -1,8 +1,12 @@
 id: peppermint_tea
-name_en: peppermint tea
-name_fr: infusion de menthe poivrée
+names:
+  en:
+    name: peppermint tea
+  fr:
+    name: infusion de menthe poivrée
 serving_mode: volume
 food_group: beverage
+foodex2: A16GQ
 states:
   raw:
     portion_g: 250.0

@@ -1,6 +1,9 @@
 id: indian_almond
-name_en: indian almond
-name_fr: amande indienne
+names:
+  en:
+    name: indian almond
+  fr:
+    name: amande indienne
 serving_mode: weight
 food_group: nut_seed
 states:

@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Dairy and Egg Products
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Raw whole large chicken egg.
+  reader: ai

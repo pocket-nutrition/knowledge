@@ -1,6 +1,13 @@
 id: enchilada_sauce
-name_en: enchilada sauce
-name_fr: sauce enchilada
+names:
+  en:
+    name: enchilada sauce
+    aliases:
+    - red enchilada sauce
+  fr:
+    name: sauce enchilada
+    aliases:
+    - sauce enchilada rouge
 serving_mode: volume
 food_group: sauce
 states:

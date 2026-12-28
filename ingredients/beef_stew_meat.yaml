@@ -1,6 +1,9 @@
 id: beef_stew_meat
-name_en: beef stew meat
-name_fr: bœuf à ragoût
+names:
+  en:
+    name: beef stew meat
+  fr:
+    name: bœuf à ragoût
 serving_mode: weight
 food_group: meat
 states:
@@ -9,5 +12,5 @@ states:
     density_g_ml: 0.828
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

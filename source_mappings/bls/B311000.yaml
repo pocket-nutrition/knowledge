@@ -1,0 +1,10 @@
+source: bls
+source_id: B311000
+label: White bread/wheat bread
+meta:
+  group: B
+  name_de: Weizenbrot/Weißbrot
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,10 @@
+source: bls
+source_id: Q860000
+label: Pork lard
+meta:
+  group: Q
+  name_de: Schweinefett/Schweineschmalz
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

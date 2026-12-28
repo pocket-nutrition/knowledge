@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2497'
+label: Potatoes, autumn, boiled / Potet, høstpotet, kokt
+canonical_ingredient_id: potato
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: potato
+  verdict: variety
+  reason: Autumn potato type, boiled; values fit
+  reader: ai

@@ -1,0 +1,12 @@
+source: crea
+source_id: '124013'
+label: Trout, deep frozen, baked in oven, no salt, no fat added, driped / Trota surgelata, cotta, in forno
+canonical_ingredient_id: trout
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: trout
+  verdict: same_food
+  reason: Baked trout, no salt or fat added; values fit.
+  reader: ai

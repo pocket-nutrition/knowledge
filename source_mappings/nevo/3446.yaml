@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3446'
+label: Hemp seed
+meta:
+  foodex2: A016B
+  name_original: Hennepzaad
+canonical_ingredient_id: hemp_seed
+confidence: 0.8
+match_method: foodex2

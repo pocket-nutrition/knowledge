@@ -1,0 +1,10 @@
+source: bls
+source_id: F523100
+label: Breadfruit raw
+meta:
+  group: F
+  name_de: Brotfrucht roh
+canonical_ingredient_id: breadfruit
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

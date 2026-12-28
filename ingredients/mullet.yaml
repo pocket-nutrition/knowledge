@@ -1,8 +1,12 @@
 id: mullet
-name_en: mullet
-name_fr: mulet
+names:
+  en:
+    name: mullet
+  fr:
+    name: mulet
 serving_mode: weight
 food_group: fish
+foodex2: A02AD
 states:
   cooked:
     portion_g: 130.0

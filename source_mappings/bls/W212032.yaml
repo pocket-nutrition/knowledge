@@ -1,0 +1,10 @@
+source: bls
+source_id: W212032
+label: Poultry Vienna sausage poached
+meta:
+  group: W
+  name_de: Geflügel-Wiener Würstchen gargezogen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

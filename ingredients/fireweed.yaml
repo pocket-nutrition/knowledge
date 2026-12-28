@@ -1,6 +1,9 @@
 id: fireweed
-name_en: Fireweed
-name_fr: épilobe
+names:
+  en:
+    name: Fireweed
+  fr:
+    name: épilobe
 food_group: vegetable
 states:
   raw:

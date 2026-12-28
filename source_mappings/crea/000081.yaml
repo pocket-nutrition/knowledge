@@ -1,0 +1,9 @@
+source: crea
+source_id: 000081
+label: Millet, decorticated, grain
+meta:
+  foodex2: A001B
+  name_original: Miglio, decorticato
+canonical_ingredient_id: millet
+confidence: 0.8
+match_method: foodex2

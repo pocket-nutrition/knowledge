@@ -1,18 +1,22 @@
 id: jackfruit
-name_en: jackfruit
-name_fr: jacquier
+names:
+  en:
+    name: jackfruit
+    aliases:
+    - jack fruit
+  fr:
+    name: jacquier
+    aliases:
+    - jacque
+    - jaque
 serving_mode: weight
 food_group: fruit
+foodex2: A01LR
 states:
   raw:
     portion_g: 158.0
-    density_g_ml: 0.62
+    density_g_ml: 0.67
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- jack fruit
-aliases_fr:
-- jacque
-- jaque
 display_unit: g

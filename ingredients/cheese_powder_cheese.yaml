@@ -1,6 +1,9 @@
 id: cheese_powder_cheese
-name_en: cheese powder
-name_fr: fromage en poudre
+names:
+  en:
+    name: cheese powder
+  fr:
+    name: fromage en poudre
 serving_mode: measure
 food_group: dairy
 states:

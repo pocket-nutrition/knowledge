@@ -1,6 +1,9 @@
 id: ssamjang
-name_en: ssamjang
-name_fr: ssamjang
+names:
+  en:
+    name: ssamjang
+  fr:
+    name: ssamjang
 serving_mode: measure
 food_group: sauce
 states:

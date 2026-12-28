@@ -1,0 +1,9 @@
+source: frida
+source_id: '1429'
+label: Oil, grapeseed
+meta:
+  foodex2: A037F
+  name_original: Vindruekerneolie
+canonical_ingredient_id: grapeseed_oil
+confidence: 0.8
+match_method: name_en_exact

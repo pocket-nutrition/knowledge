@@ -5,3 +5,8 @@ label: Haricot vert, surgelé, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Frozen but uncooked green beans; raw state.
+  reader: ai

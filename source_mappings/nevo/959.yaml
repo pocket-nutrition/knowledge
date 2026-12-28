@@ -1,0 +1,14 @@
+source: nevo
+source_id: '959'
+label: Kale curly raw
+meta:
+  foodex2: A00GM
+  name_original: Kool boeren- rauw
+canonical_ingredient_id: kale
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: kale
+  verdict: variety
+  reason: Boerenkool rauw, curly kale raw; values fit.
+  reader: ai

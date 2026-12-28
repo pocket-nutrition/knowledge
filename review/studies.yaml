@@ -1,0 +1,84 @@
+# What was concluded on the raw/cooked comparisons that need a look. The offline run of
+# ingest (`python -m pipeline.offline`) lists them and says which one has no conclusion here.
+
+# (food group, method) cells studied by BLS alone, a table computed from raw rows and fixed
+# factors. BLS stays in use where nothing contradicts it.
+bls_only_cells:
+- food_group: baked_good
+  method: roasted
+  conclusion: Kept. USDA's and Ciqual's baked rows, filed under "cooked", lose water too. Two foods, too few to estimate others.
+- food_group: cereal
+  method: fried
+  conclusion: Kept. The rows are grains boiled, then fried without fat, so they weigh a little less than boiled ones. No estimate is made from them.
+- food_group: cereal
+  method: roasted
+  conclusion: Kept. The rows are boiled, then baked, which is how a dry grain is roasted in a dish. No estimate is made from them.
+- food_group: dairy
+  method: fried
+  conclusion: Kept for halloumi, the only food. It hardly changes weight, as expected of a cheese that does not melt.
+- food_group: dairy
+  method: grilled
+  conclusion: Kept for halloumi, the only food, with a loss of 2 %.
+- food_group: dairy
+  method: roasted
+  conclusion: Kept for halloumi, the only food, with a loss of 5 %.
+- food_group: egg
+  method: roasted
+  conclusion: Kept. A loss of 15 % is close to the fried eggs of McCance, another dry heat.
+- food_group: fruit
+  method: fried
+  conclusion: Kept for plantain, the only food. A third of the weight is lost, as for fried vegetables.
+- food_group: fruit
+  method: steamed
+  conclusion: Kept, with less trust than the others. 18 fruits lose 3 to 17 % of their weight. Nothing contradicts it, nothing measured confirms it.
+- food_group: legume
+  method: roasted
+  conclusion: Kept. Green peas and tofu lose 20 to 25 %, as vegetables do in the oven.
+- food_group: prepared_dish
+  method: roasted
+  conclusion: Kept for ravioli, the only food. The row is boiled, then baked.
+- food_group: prepared_dish
+  method: steamed
+  conclusion: Kept for ravioli, the only food. The row repeats the boiled one, and fresh pasta takes in as much water in steam.
+- food_group: shellfish
+  method: fried
+  conclusion: Kept. Four foods lose 5 to 17 %. Too few to estimate others.
+
+# Cooked rows compared with the raw rows of other tables, because their own table has none:
+# the raw food is the same.
+borrowed_raw:
+- {ingredient: bacon, method: cooked, source: usda_foundation, conclusion: Same cured bacon.}
+- {ingredient: beef_roast, method: roasted, source: ciqual, conclusion: Same roasting cuts.}
+- {ingredient: beef_steak_raw, method: grilled, source: ciqual, conclusion: Same steak cuts.}
+- {ingredient: black_eyed_pea, method: boiled, source: mccance, conclusion: Same dried pulse.}
+- {ingredient: bok_choy, method: steamed, source: mccance, conclusion: Same vegetable. Its weight is not read from this row.}
+- {ingredient: button_mushroom, method: fried, source: mccance, conclusion: "Same mushroom, weight only. The weight served was measured."}
+- {ingredient: cashews, method: roasted, source: ciqual, conclusion: Same nut.}
+- {ingredient: chicken_drumstick, method: boiled, source: usda_foundation, conclusion: Same cut.}
+- {ingredient: cornmeal, method: boiled, source: mccance, conclusion: Polenta is cornmeal boiled in water.}
+- {ingredient: ground_beef, method: cooked, source: ciqual, conclusion: Same minced beef at 15 % fat.}
+- {ingredient: lobster, method: boiled, source: mccance, conclusion: Same shellfish.}
+- {ingredient: pistachio, method: roasted, source: ciqual, conclusion: Same nut.}
+- {ingredient: shiitake_mushroom, method: cooked, source: ciqual, conclusion: Same mushroom. Its weight is not read from this row.}
+- {ingredient: tetragone_cornue, method: cooked, source: ciqual, conclusion: Same vegetable. Its weight is not read from this row.}
+- {ingredient: turkey_giblet, method: boiled, source: mccance, conclusion: Same giblets.}
+- {ingredient: wild_shrimp, method: boiled, source: ciqual, conclusion: Same shrimp.}
+
+# Cooked rows that share half of their values with another row and are still a second opinion.
+alike_rows:
+- {ingredient: almond, method: roasted, source: usda_sr, conclusion: Ciqual took its minerals from USDA. Protein, fat and carbohydrate are its own.}
+- {ingredient: pineapple, method: steamed, source: bls, conclusion: Hardly changes in its own juice. Vitamins and water do change.}
+- {ingredient: sauerkraut, method: steamed, source: bls, conclusion: Already soft and drained. Vitamin C and water do change.}
+
+# Foods that weigh more once cooked without a yield measured for that method.
+weight_gains:
+- {ingredient: bean_sprout, method: boiled, conclusion: Takes the measured weight of steamed sprouts (FSANZ).}
+- {ingredient: cassava, method: steamed, conclusion: Takes the measured weight of boiled cassava.}
+- {ingredient: taro, method: steamed, conclusion: Takes the measured weight of boiled taro.}
+- {ingredient: chestnut, method: boiled, conclusion: "Starchy and half dry when raw: Ciqual and CREA find 63 to 68 % water once boiled, against 50 to 56 % raw."}
+- {ingredient: chestnut, method: steamed, conclusion: Takes the weight of boiled chestnuts.}
+- {ingredient: dried_chinese_mushroom, method: steamed, conclusion: A dried food takes water back.}
+- {ingredient: potato_flake, method: steamed, conclusion: A dried food takes water back.}
+- {ingredient: hemp_seed, method: grilled, conclusion: An estimate for a seed with hardly any water to lose. The 2 % is its margin of error.}
+- {ingredient: hemp_seed, method: roasted, conclusion: An estimate for a seed with hardly any water to lose. The 2 % is its margin of error.}
+- {ingredient: hemp_seed, method: fried, conclusion: An estimate for a seed with hardly any water to lose. The 2 % is its margin of error.}

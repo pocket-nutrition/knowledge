@@ -1,8 +1,12 @@
 id: rye
-name_en: Rye
-name_fr: Seigle
+names:
+  en:
+    name: Rye
+  fr:
+    name: Seigle
 serving_mode: weight
 food_group: cereal
+foodex2: A001K
 states:
   raw:
     portion_g: 60.0

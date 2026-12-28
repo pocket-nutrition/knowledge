@@ -1,6 +1,11 @@
 id: chicken_stock
-name_en: chicken stock
-name_fr: bouillon de poulet
+names:
+  en:
+    name: chicken stock
+    aliases:
+    - chicken broth
+  fr:
+    name: bouillon de poulet
 serving_mode: volume
 food_group: sauce
 states:

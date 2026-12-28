@@ -1,0 +1,9 @@
+source: nevo
+source_id: '671'
+label: Potato sweet raw
+meta:
+  foodex2: A010C
+  name_original: Aardappel zoete rauw
+canonical_ingredient_id: sweet_potato
+confidence: 0.8
+match_method: foodex2

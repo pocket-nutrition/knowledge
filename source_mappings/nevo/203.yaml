@@ -1,0 +1,9 @@
+source: nevo
+source_id: '203'
+label: Brazil nuts unsalted
+meta:
+  foodex2: A014G
+  name_original: Noten para- ongezouten
+canonical_ingredient_id: brazil_nut
+confidence: 0.8
+match_method: foodex2

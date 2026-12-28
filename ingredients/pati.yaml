@@ -1,6 +1,9 @@
 id: pati
-name_en: pati
-name_fr: pati
+names:
+  en:
+    name: pati
+  fr:
+    name: pati
 serving_mode: weight
 food_group: other
 states:

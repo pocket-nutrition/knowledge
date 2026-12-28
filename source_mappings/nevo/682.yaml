@@ -1,0 +1,12 @@
+source: nevo
+source_id: '682'
+label: Pumpkin raw / Pompoen rauw
+canonical_ingredient_id: pumpkin
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pumpkin
+  verdict: same_food
+  reason: Raw pumpkin; low energy and carbs but within range
+  reader: ai

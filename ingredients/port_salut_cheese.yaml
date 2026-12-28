@@ -1,6 +1,9 @@
 id: port_salut_cheese
-name_en: port salut cheese
-name_fr: fromage port salut
+names:
+  en:
+    name: port salut cheese
+  fr:
+    name: fromage port salut
 serving_mode: weight
 food_group: dairy
 states:

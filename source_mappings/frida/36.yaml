@@ -1,0 +1,9 @@
+source: frida
+source_id: '36'
+label: Watermelon, raw
+meta:
+  foodex2: A00KJ
+  name_original: Vandmelon, rå
+canonical_ingredient_id: watermelon
+confidence: 0.8
+match_method: foodex2

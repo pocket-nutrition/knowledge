@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707748'
-canonical_ingredient_id: whole_wheat_roll
+canonical_ingredient_id: null
 label: Roll, wheat or cracked wheat, hamburger bun
 match_method: ai_review
 confidence: 0.9

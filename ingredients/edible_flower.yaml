@@ -1,6 +1,9 @@
 id: edible_flower
-name_en: edible flower
-name_fr: fleur comestible
+names:
+  en:
+    name: edible flower
+  fr:
+    name: fleur comestible
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '4518'
+label: Potato boiled w/ salt e.g. Asterix / Potatis Asterix kokt m. salt
+canonical_ingredient_id: potato
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: potato
+  verdict: variety
+  reason: Asterix cultivar, boiled with salt; values fit
+  reader: ai

@@ -1,0 +1,9 @@
+source: crea
+source_id: 009010
+label: Peanut Butter
+meta:
+  foodex2: A01BN
+  name_original: Burro darachidi
+canonical_ingredient_id: peanut_butter
+confidence: 0.8
+match_method: foodex2

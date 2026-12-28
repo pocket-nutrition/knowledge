@@ -1,8 +1,12 @@
 id: corn_bran
-name_en: corn bran
-name_fr: son de maïs
+names:
+  en:
+    name: corn bran
+  fr:
+    name: son de maïs
 serving_mode: weight
 food_group: cereal
+foodex2: A002C
 states:
   raw:
     portion_g: 15.0

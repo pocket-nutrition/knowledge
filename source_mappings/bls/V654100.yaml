@@ -1,0 +1,10 @@
+source: bls
+source_id: V654100
+label: Chicken stomach, raw
+meta:
+  group: V
+  name_de: Hähnchen Magen, roh
+canonical_ingredient_id: chicken_gizzard
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

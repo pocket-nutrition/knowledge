@@ -1,0 +1,13 @@
+source: isgem
+source_id: '946'
+label: Broccoli, boiled / SPERGILKÁL, soðið
+canonical_ingredient_id: broccoli
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+ignored: 'Computed from the raw row isgem/811 with a fixed weight loss: its minerals are unchanged.'
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Icelandic broccoli, boiled; values plausible.
+  reader: ai

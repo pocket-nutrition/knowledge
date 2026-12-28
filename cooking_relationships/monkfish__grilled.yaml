@@ -11,4 +11,3 @@ nutrient_retention:
   zinc_mg: 0.95
 raw_id: monkfish
 source: ciqual_pair
-yield_factor: 0.6565

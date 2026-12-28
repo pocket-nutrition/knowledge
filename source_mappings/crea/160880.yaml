@@ -1,0 +1,9 @@
+source: crea
+source_id: '160880'
+label: Cheese, cheddar
+meta:
+  foodex2: A02YK
+  name_original: Cheddar
+canonical_ingredient_id: cheddar_cheese
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: S582200
+label: Chocolate kiss (chocolate coated egg meringue on waffle base)
+meta:
+  group: S
+  name_de: Schokoladen-Schaumkuss
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

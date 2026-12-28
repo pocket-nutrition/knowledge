@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor -2 % for "Potatoes, with or without peel"
+  (Boiled, Steamed)
+raw_id: potato
+source: fsanz_npc
+yield_factor: 0.98

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709928'
-canonical_ingredient_id: cucumber
+canonical_ingredient_id: null
 label: Cucumber, cooked
 cooking_method: cooked
 match_method: auto_before_comma

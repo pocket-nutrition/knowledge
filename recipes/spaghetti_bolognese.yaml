@@ -1,11 +1,14 @@
 id: spaghetti_bolognese
-name_en: spaghetti bolognese
-name_fr: spaghetti bolognaise
-aliases_en:
-- spaghetti with meat sauce
-aliases_fr:
-- pâtes bolognaise
-- spaghettis bolognaise
+names:
+  en:
+    name: spaghetti bolognese
+    aliases:
+    - spaghetti with meat sauce
+  fr:
+    name: spaghetti bolognaise
+    aliases:
+    - pâtes bolognaise
+    - spaghettis bolognaise
 components:
 - ingredient_id: pasta
   weight_g: 100

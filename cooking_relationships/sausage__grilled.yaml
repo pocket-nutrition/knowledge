@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: grilled
+notes: FSANZ NPC 2026 weight change factor -23 % for "Sausage" (Grilled, Pan-fried)
+raw_id: sausage
+source: fsanz_npc
+yield_factor: 0.77

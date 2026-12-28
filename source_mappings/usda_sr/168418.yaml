@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '168418'
-canonical_ingredient_id: pepeao
+canonical_ingredient_id: cloud_ear_fungus
 label: Pepeao, dried
 cooking_method: dry
 match_method: auto_ai

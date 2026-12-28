@@ -1,0 +1,13 @@
+source: isgem
+source_id: '557'
+label: Spaghetti, boiled / SPAGHETTÍ, soðið
+canonical_ingredient_id: spaghetti
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: spaghetti
+  verdict: same_food
+  reason: Plain boiled spaghetti; values match raw row diluted by water.
+  reader: ai
+  rechecked_by: ai

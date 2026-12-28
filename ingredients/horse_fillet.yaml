@@ -1,7 +1,11 @@
 id: horse_fillet
-name_en: horse fillet
-name_fr: faux-filet cheval
+names:
+  en:
+    name: horse fillet
+  fr:
+    name: faux-filet cheval
 food_group: meat
+foodex2: A01RN
 states:
   raw:
     portion_g: 150.0

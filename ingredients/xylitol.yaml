@@ -1,6 +1,9 @@
 id: xylitol
-name_en: xylitol
-name_fr: xylitol
+names:
+  en:
+    name: xylitol
+  fr:
+    name: xylitol
 serving_mode: measure
 food_group: sweetener
 states:

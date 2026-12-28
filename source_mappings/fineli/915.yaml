@@ -1,0 +1,9 @@
+source: fineli
+source_id: '915'
+label: MINERAL WATER
+meta:
+  foodex2: A03DX
+  name_original: KIVENNÄISVESI, MINERAALIVESI
+canonical_ingredient_id: mineral_water
+confidence: 0.8
+match_method: name_en_exact

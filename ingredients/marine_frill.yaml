@@ -1,7 +1,11 @@
 id: marine_frill
-name_en: rock samphire
-name_fr: criste marine
+names:
+  en:
+    name: rock samphire
+  fr:
+    name: criste marine
 food_group: vegetable
+foodex2: A0DJY
 states:
   raw:
     portion_g: 100.0

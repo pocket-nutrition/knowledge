@@ -1,6 +1,9 @@
 id: orgeat
-name_en: orgeat
-name_fr: sirop d'orgeat
+names:
+  en:
+    name: orgeat
+  fr:
+    name: sirop d’orgeat
 serving_mode: measure
 food_group: sweetener
 states:

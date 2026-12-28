@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11045'
+label: ORANGE WITHOUT SKIN
+meta:
+  foodex2: A0DZB
+  name_original: APPELSIINI, KUORITTU
+canonical_ingredient_id: orange
+confidence: 0.8
+match_method: foodex2

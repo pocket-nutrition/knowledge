@@ -1,0 +1,12 @@
+source: crea
+source_id: '004200'
+label: Beans, Cannellini, dried, raw / Fagioli, Cannellini, secchi
+canonical_ingredient_id: cannellini_bean
+cooking_method: dry
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cannellini_bean
+  verdict: same_food
+  reason: Dried cannellini beans counted as raw; values fit.
+  reader: ai

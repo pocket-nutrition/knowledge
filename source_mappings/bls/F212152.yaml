@@ -1,0 +1,10 @@
+source: bls
+source_id: F212152
+label: Sour cherry stewed
+meta:
+  group: F
+  name_de: Sauerkirsche gedünstet
+canonical_ingredient_id: sour_cherry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

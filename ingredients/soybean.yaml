@@ -1,13 +1,17 @@
 id: soybean
-name_en: soybean
-name_fr: soja
-name_en_plural: soybeans
-name_fr_plural: soja
+names:
+  en:
+    name: soybean
+    plural: soybeans
+  fr:
+    name: soja
+    plural: soja
 food_group: legume
+foodex2: A012F
 states:
   cooked:
     portion_g: 225.0
-    density_g_ml: 0.65
+    density_g_ml: 0.59
   raw:
     portion_g: 60.0
 can_eat_raw: false

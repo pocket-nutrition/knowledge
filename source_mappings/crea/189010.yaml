@@ -1,0 +1,9 @@
+source: crea
+source_id: '189010'
+label: Turkey Egg, whole
+meta:
+  foodex2: A031M
+  name_original: Uova di tacchina, intero
+canonical_ingredient_id: turkey_egg
+confidence: 0.8
+match_method: foodex2

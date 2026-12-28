@@ -1,8 +1,12 @@
 id: green_papaya
-name_en: green papaya
-name_fr: papaye verte
+names:
+  en:
+    name: green papaya
+  fr:
+    name: papaye verte
 serving_mode: weight
 food_group: vegetable
+foodex2: A01LG
 states:
   raw:
     portion_g: 120.0

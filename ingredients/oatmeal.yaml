@@ -1,12 +1,17 @@
 id: oatmeal
-name_en: oatmeal
-name_fr: gruau d'avoine
+names:
+  en:
+    name: oatmeal
+  fr:
+    name: gruau d’avoine
 serving_mode: weight
 food_group: cereal
 states:
   raw:
     portion_g: 60.0
     density_g_ml: 0.4
+  cooked:
+    density_g_ml: 1.01
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
@@ -14,3 +19,4 @@ serving_unit_types:
 - cup
 - bowl
 display_unit: g
+extends: rolled_oat

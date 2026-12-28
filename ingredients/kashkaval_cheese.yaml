@@ -1,6 +1,9 @@
 id: kashkaval_cheese
-name_en: kashkaval cheese
-name_fr: fromage kachkaval
+names:
+  en:
+    name: kashkaval cheese
+  fr:
+    name: fromage kachkaval
 serving_mode: weight
 food_group: dairy
 states:

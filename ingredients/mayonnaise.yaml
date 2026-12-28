@@ -1,8 +1,12 @@
 id: mayonnaise
-name_en: mayonnaise
-name_fr: mayonnaise
+names:
+  en:
+    name: mayonnaise
+  fr:
+    name: mayonnaise
 serving_mode: measure
 food_group: sauce
+foodex2: A044X
 states:
   raw:
     portion_g: 15.0

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706053'
-canonical_ingredient_id: chicken_thigh
+canonical_ingredient_id: null
 label: Chicken thigh, fried, coated, skin / coating not eaten, from restaurant
 cooking_method: fried
 match_method: auto_before_comma

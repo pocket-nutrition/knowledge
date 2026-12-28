@@ -1,6 +1,9 @@
 id: soy_chorizo
-name_en: soy chorizo
-name_fr: chorizo de soja
+names:
+  en:
+    name: soy chorizo
+  fr:
+    name: chorizo de soja
 serving_mode: weight
 food_group: legume
 states:

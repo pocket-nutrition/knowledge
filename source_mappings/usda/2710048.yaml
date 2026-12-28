@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710048'
-canonical_ingredient_id: eggplant
+canonical_ingredient_id: null
 label: Fried eggplant
 cooking_method: fried
 match_method: auto_ai

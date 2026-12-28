@@ -1,6 +1,9 @@
 id: french_onion_dip
-name_en: french onion dip
-name_fr: sauce à l'oignon
+names:
+  en:
+    name: french onion dip
+  fr:
+    name: sauce à l’oignon
 serving_mode: measure
 food_group: sauce
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

@@ -1,8 +1,7 @@
 source: usda
 source_id: '2709232'
-canonical_ingredient_id: canned_cherry
+canonical_ingredient_id: null
 label: Cherries, canned
-cooking_method: cooked
 match_method: auto_ai
 confidence: 0.9
 meta:

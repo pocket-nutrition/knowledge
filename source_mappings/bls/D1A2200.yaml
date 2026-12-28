@@ -1,0 +1,10 @@
+source: bls
+source_id: D1A2200
+label: Shortcrust pastry base with fruit, pudding and gelatin glaze
+meta:
+  group: D
+  name_de: Kuchenboden (Mürbeteig) belegt mit Früchten, Pudding und Klarguss
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

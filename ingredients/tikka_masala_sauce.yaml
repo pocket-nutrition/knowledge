@@ -1,8 +1,16 @@
 id: tikka_masala_sauce
-name_en: tikka masala sauce
-name_fr: sauce tikka masala
+names:
+  en:
+    name: tikka masala sauce
+    aliases:
+    - tandoori sauce
+  fr:
+    name: sauce tikka masala
+    aliases:
+    - sauce tandoori
 serving_mode: volume
 food_group: sauce
+foodex2: A044C
 states:
   processed:
     portion_g: 100.0
@@ -11,10 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- tandoori sauce
-aliases_fr:
-- sauce tandoori
 serving_unit_types:
 - tablespoon
 - cup

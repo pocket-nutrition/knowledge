@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1194'
+label: Chocolate, dark, 70 % cocoa
+meta:
+  foodex2: A034G
+  name_original: Sjokolade, mørk, 70 % kakao
+canonical_ingredient_id: dark_chocolate
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,19 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor -2 % for "Stalk vegetables including asparagus,
+  celery, rhubarb, dill etc." (Boiled, Steamed, Pressure cooked, Microwaved, Stewed)
+nutrient_retention:
+  calcium_mg: 0.93
+  iron_mg: 0.82
+  magnesium_mg: 0.68
+  niacin_mg: 0.71
+  phosphorus_mg: 0.82
+  potassium_mg: 0.59
+  sodium_mg: 0.72
+  vitamin_b12_ug: 0.82
+  vitamin_b6_mg: 0.66
+  vitamin_c_mg: 0.54
+  zinc_mg: 0.82
+raw_id: asparagus
+source: fsanz_npc
+yield_factor: 0.98

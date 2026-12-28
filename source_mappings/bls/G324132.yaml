@@ -1,0 +1,10 @@
+source: bls
+source_id: G324132
+label: Pak choi boiled
+meta:
+  group: G
+  name_de: Pak Choi gekocht
+canonical_ingredient_id: bok_choy
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

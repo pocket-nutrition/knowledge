@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11052'
+label: CHERRY WITHOUT STONE
+meta:
+  foodex2: A01GK
+  name_original: KIRSIKKA, KIVETÖN
+canonical_ingredient_id: cherry
+confidence: 0.8
+match_method: foodex2

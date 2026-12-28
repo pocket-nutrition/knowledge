@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: turtle
+confidence: 0.9
 label: Turtle, green, raw
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Finfish and Shellfish Products
 source: usda_sr
 source_id: '167745'
+review:
+  ingredient: turtle
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '70'
+label: Cottage cheese plain 4% fat
+meta:
+  foodex2: A02QG
+  name_original: Färskost cottage cheese naturell fett 4%
+canonical_ingredient_id: cottage_cheese
+confidence: 0.8
+match_method: foodex2

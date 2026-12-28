@@ -1,6 +1,9 @@
 id: polar_bear_meat
-name_en: polar bear meat
-name_fr: viande d'ours polaire
+names:
+  en:
+    name: polar bear meat
+  fr:
+    name: viande d’ours polaire
 serving_mode: weight
 food_group: meat
 states:

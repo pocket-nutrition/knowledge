@@ -1,0 +1,9 @@
+source: frida
+source_id: '273'
+label: Port
+meta:
+  foodex2: A03NL
+  name_original: Portvin
+canonical_ingredient_id: port_wine
+confidence: 0.8
+match_method: foodex2

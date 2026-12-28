@@ -1,10 +1,13 @@
 id: fruit_bread
-name_en: fruit bread
-name_fr: pain aux fruits
-name_fr_plural: pains aux fruits
+names:
+  en:
+    name: fruit bread
+    unit_label: slice
+  fr:
+    name: pain aux fruits
+    plural: pains aux fruits
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: baked_good
 states:
   raw:

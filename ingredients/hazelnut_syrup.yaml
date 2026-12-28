@@ -1,6 +1,9 @@
 id: hazelnut_syrup
-name_en: hazelnut syrup
-name_fr: sirop de noisette
+names:
+  en:
+    name: hazelnut syrup
+  fr:
+    name: sirop de noisette
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,6 +1,9 @@
 id: miso_dressing
-name_en: miso dressing
-name_fr: vinaigrette au miso
+names:
+  en:
+    name: miso dressing
+  fr:
+    name: vinaigrette au miso
 serving_mode: measure
 food_group: sauce
 states:

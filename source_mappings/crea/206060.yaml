@@ -1,0 +1,9 @@
+source: crea
+source_id: '206060'
+label: Ice Cream, hazelnut, packed in dish
+meta:
+  foodex2: A02QA
+  name_original: Gelato confezionato, nocciola, in vaschetta
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

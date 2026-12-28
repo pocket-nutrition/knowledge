@@ -1,0 +1,10 @@
+source: bls
+source_id: D752100
+label: Danish swirl (yeast dough) with raisins and almonds
+meta:
+  group: D
+  name_de: Rosinen-Mandel-Schnecken (Hefeteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

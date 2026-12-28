@@ -1,4 +1,4 @@
-canonical_ingredient_id: potato
+canonical_ingredient_id: _composite
 confidence: 0.9
 label: Pomme de terre noisette, surgelée, à cuire
 match_method: auto_ai

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '408'
+label: Rum
+meta:
+  foodex2: A03PJ
+  name_original: Rum
+canonical_ingredient_id: rum
+confidence: 0.8
+match_method: foodex2

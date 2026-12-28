@@ -1,0 +1,9 @@
+source: bls
+source_id: P353100
+label: Cider
+meta:
+  group: P
+  name_de: Apfelwein
+canonical_ingredient_id: cider
+confidence: 0.95
+match_method: auto_precise

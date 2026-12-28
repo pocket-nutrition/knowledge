@@ -1,0 +1,10 @@
+source: bls
+source_id: K762400
+label: Yeast flakes/nutritional yeast
+meta:
+  group: K
+  name_de: Hefe Flocken/Nährhefe
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

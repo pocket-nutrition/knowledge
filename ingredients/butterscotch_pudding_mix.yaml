@@ -1,6 +1,9 @@
 id: butterscotch_pudding_mix
-name_en: butterscotch pudding mix
-name_fr: préparation pour pudding au caramel écossais
+names:
+  en:
+    name: butterscotch pudding mix
+  fr:
+    name: préparation pour pudding au caramel écossais
 serving_mode: weight
 food_group: other
 states:

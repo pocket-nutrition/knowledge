@@ -1,6 +1,9 @@
 id: chana_masala
-name_en: chana masala
-name_fr: mélange chana masala
+names:
+  en:
+    name: chana masala
+  fr:
+    name: mélange chana masala
 serving_mode: measure
 food_group: spice_herb
 states:

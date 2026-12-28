@@ -1,6 +1,9 @@
 id: roasted_chickpea
-name_en: roasted chickpea
-name_fr: pois chiche grillé
+names:
+  en:
+    name: roasted chickpea
+  fr:
+    name: pois chiche grillé
 serving_mode: weight
 food_group: legume
 states:

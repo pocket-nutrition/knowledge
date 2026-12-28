@@ -1,0 +1,9 @@
+source: bls
+source_id: M827800
+label: Cream cheese preparation min. 60 % fat in dry matter, with vegetables/herbs
+meta:
+  group: M
+  name_de: Frischkäsezubereitung mind. 60 % Fett i. Tr., mit Gemüse/Kräutern
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

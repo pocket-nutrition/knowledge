@@ -1,0 +1,12 @@
+source: crea
+source_id: '004000'
+label: Chickpeas, dried, raw / Ceci, secchi
+canonical_ingredient_id: chickpea
+cooking_method: dry
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chickpea
+  verdict: same_food
+  reason: Dried chickpeas counted as raw; values fit.
+  reader: ai

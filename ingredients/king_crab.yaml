@@ -1,6 +1,9 @@
 id: king_crab
-name_en: king crab
-name_fr: crabe royal
+names:
+  en:
+    name: king crab
+  fr:
+    name: crabe royal
 serving_mode: weight
 food_group: shellfish
 states:

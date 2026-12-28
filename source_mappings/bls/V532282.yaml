@@ -1,0 +1,10 @@
+source: bls
+source_id: V532282
+label: Veal liver, deep-frozen, fried without fat (pan)
+meta:
+  group: V
+  name_de: Kalb Leber, tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: veal_liver
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

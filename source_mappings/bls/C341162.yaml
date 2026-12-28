@@ -1,0 +1,10 @@
+source: bls
+source_id: C341162
+label: Maize boiled, baked
+meta:
+  group: C
+  name_de: Mais gekocht, gebacken
+canonical_ingredient_id: maize
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

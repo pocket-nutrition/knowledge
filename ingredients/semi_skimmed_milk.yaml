@@ -1,8 +1,12 @@
 id: semi_skimmed_milk
-name_en: semi-skimmed milk
-name_fr: lait demi-écrémé
+names:
+  en:
+    name: semi-skimmed milk
+  fr:
+    name: lait demi-écrémé
 serving_mode: volume
 food_group: dairy
+foodex2: A02LZ
 states:
   raw:
     portion_g: 200.0

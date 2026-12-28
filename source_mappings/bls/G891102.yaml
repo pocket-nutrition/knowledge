@@ -1,0 +1,10 @@
+source: bls
+source_id: G891102
+label: Sweet cucumber pickled, canned, drained
+meta:
+  group: G
+  name_de: Honiggurke gesäuert, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

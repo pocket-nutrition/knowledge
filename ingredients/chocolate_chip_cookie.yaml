@@ -1,10 +1,14 @@
 id: chocolate_chip_cookie
-name_en: chocolate chip cookie
-name_fr: cookie aux pépites de chocolat
+names:
+  en:
+    name: chocolate chip cookie
+    unit_label: cookie
+  fr:
+    name: cookie aux pépites de chocolat
+    unit_label: cookie
 serving_mode: item
-unit_label_en: cookie
-unit_label_fr: cookie
 food_group: baked_good
+foodex2: A009Z
 states:
   raw:
     portion_g: 51.0

@@ -1,0 +1,12 @@
+source: crea
+source_id: '004400'
+label: Broad beans, raw / Fave, fresche
+canonical_ingredient_id: broad_bean
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: broad_bean
+  verdict: same_food
+  reason: Raw fresh broad beans; values fit.
+  reader: ai

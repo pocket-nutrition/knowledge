@@ -1,0 +1,10 @@
+source: bls
+source_id: K430100
+label: Jerusalem artichoke/topinambur, raw
+meta:
+  group: K
+  name_de: Topinambur/Erdartischocke, roh
+canonical_ingredient_id: jerusalem_artichoke
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

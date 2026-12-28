@@ -1,0 +1,10 @@
+source: bls
+source_id: G482132
+label: Spring onion boiled
+meta:
+  group: G
+  name_de: Frühlingszwiebel/Lauchzwiebel, gekocht
+canonical_ingredient_id: spring_onion
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

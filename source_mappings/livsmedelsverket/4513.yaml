@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4513'
+label: Potato raw e.g. Inova
+meta:
+  foodex2: A00ZT
+  name_original: Potatis Inova rå
+canonical_ingredient_id: potato
+confidence: 0.8
+match_method: foodex2

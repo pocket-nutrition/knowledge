@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: roasted
+notes: FSANZ NPC 2026 weight change factor -43 % for "Turkey, whole, leg" (Baked,
+  Roasted)
+raw_id: turkey_leg
+source: fsanz_npc
+yield_factor: 0.57

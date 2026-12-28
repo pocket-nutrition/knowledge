@@ -1,0 +1,10 @@
+source: bls
+source_id: V487172
+label: Turkey wings, with skin, grilled
+meta:
+  group: V
+  name_de: Pute Flügel, mit Haut, gegrillt
+canonical_ingredient_id: turkey_wing
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

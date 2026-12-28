@@ -1,0 +1,9 @@
+source: bls
+source_id: M7A6800
+label: Mascarpone min. 80 % fat in dry matter
+meta:
+  group: M
+  name_de: Mascarpone mind. 80 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

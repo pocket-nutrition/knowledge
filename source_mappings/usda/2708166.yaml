@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708166'
-canonical_ingredient_id: rice_paper
+canonical_ingredient_id: null
 label: Rice paper
 cooking_method: dry
 match_method: name_en_exact

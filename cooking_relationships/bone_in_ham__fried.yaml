@@ -1,0 +1,6 @@
+confidence: 0.72
+cooking_method: fried
+notes: 'Inherited from ham (usda_ah102): variant_of in ingredients/bone_in_ham.yaml'
+raw_id: bone_in_ham
+source: variant
+yield_factor: 0.63

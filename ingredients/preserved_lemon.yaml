@@ -1,9 +1,12 @@
 id: preserved_lemon
-name_en: preserved lemon
-name_fr: citron confit
+names:
+  en:
+    name: preserved lemon
+    unit_label: lemon
+  fr:
+    name: citron confit
+    unit_label: citron
 serving_mode: item
-unit_label_en: lemon
-unit_label_fr: citron
 food_group: fruit
 states:
   raw:

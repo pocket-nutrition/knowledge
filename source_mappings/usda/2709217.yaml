@@ -1,7 +1,6 @@
 source: usda
 source_id: '2709217'
-canonical_ingredient_id: applesauce
+canonical_ingredient_id: null
 label: Applesauce, unsweetened
-cooking_method: cooked
 match_method: manual
 confidence: 1.0

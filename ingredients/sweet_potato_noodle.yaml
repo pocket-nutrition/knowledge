@@ -1,6 +1,9 @@
 id: sweet_potato_noodle
-name_en: sweet potato noodle
-name_fr: nouilles de patate douce
+names:
+  en:
+    name: sweet potato noodle
+  fr:
+    name: nouilles de patate douce
 serving_mode: weight
 food_group: cereal
 states:

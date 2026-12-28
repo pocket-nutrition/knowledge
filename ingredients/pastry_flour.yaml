@@ -1,6 +1,9 @@
 id: pastry_flour
-name_en: pastry flour
-name_fr: farine pâtissière
+names:
+  en:
+    name: pastry flour
+  fr:
+    name: farine pâtissière
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '364'
+label: Apple, raw
+meta:
+  foodex2: A01DJ
+  name_original: EPLI
+canonical_ingredient_id: apple
+confidence: 0.8
+match_method: foodex2

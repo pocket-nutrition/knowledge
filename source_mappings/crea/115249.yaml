@@ -1,0 +1,12 @@
+source: crea
+source_id: '115249'
+label: Heart, chicken, cooked / Cuore di pollo, cotto
+canonical_ingredient_id: chicken_heart
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_heart
+  verdict: same_food
+  reason: Cooked chicken heart; values fit cooked heart rows.
+  reader: ai

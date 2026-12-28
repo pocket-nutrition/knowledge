@@ -1,8 +1,12 @@
 id: hokkaido_squash
-name_en: hokkaido squash
-name_fr: courge hokkaïdo
+names:
+  en:
+    name: hokkaido squash
+  fr:
+    name: courge hokkaïdo
 serving_mode: weight
 food_group: vegetable
+variant_of: squash
 states:
   raw:
     portion_g: 80.0

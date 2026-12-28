@@ -1,4 +1,4 @@
-canonical_ingredient_id: oat_milk
+canonical_ingredient_id: null
 confidence: 0.9
 label: Oat milk
 match_method: name_en_exact

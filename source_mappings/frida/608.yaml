@@ -1,0 +1,9 @@
+source: frida
+source_id: '608'
+label: Cod, liver, raw
+meta:
+  foodex2: A02EL
+  name_original: Torsk, lever, rå
+canonical_ingredient_id: cod_liver
+confidence: 0.8
+match_method: foodex2

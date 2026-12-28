@@ -1,0 +1,11 @@
+source: bls
+source_id: T410252
+label: Salmon deep-frozen, stewed
+meta:
+  group: T
+  name_de: Lachs tiefgefroren, gedünstet
+canonical_ingredient_id: salmon
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed
+ignored: "BLS gives fish and seafood cooked in water a weight gain (11 % at the median against its own raw row); measured yields and the other tables show a loss"

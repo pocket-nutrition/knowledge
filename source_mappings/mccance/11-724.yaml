@@ -1,9 +1,16 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: egg_noodle
+confidence: 0.9
 label: Noodles, egg, medium, dried, boiled in unsalted water
-match_method: auto_name
+match_method: ai_review
 meta:
   description: 6 samples, 2 products
   food_group: AD
 source: mccance
 source_id: 11-724
+cooking_method: boiled
+review:
+  ingredient: egg_noodle
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

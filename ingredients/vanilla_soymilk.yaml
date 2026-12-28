@@ -1,6 +1,9 @@
 id: vanilla_soymilk
-name_en: vanilla soymilk
-name_fr: lait de soja à la vanille
+names:
+  en:
+    name: vanilla soymilk
+  fr:
+    name: lait de soja à la vanille
 serving_mode: volume
 food_group: beverage
 states:

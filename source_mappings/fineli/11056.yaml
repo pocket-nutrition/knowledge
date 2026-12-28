@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11056'
+label: PINEAPPLE, WITHOUT SKIN
+meta:
+  foodex2: A01LP
+  name_original: ANANAS, KUORITTU
+canonical_ingredient_id: pineapple
+confidence: 0.8
+match_method: foodex2

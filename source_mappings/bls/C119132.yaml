@@ -1,0 +1,10 @@
+source: bls
+source_id: C119132
+label: Bulgur (durum wheat) boiled
+meta:
+  group: C
+  name_de: Bulgur (Hartweizen) gekocht
+canonical_ingredient_id: bulgur
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

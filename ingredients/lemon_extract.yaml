@@ -1,6 +1,9 @@
 id: lemon_extract
-name_en: lemon extract
-name_fr: extrait de citron
+names:
+  en:
+    name: lemon extract
+  fr:
+    name: extrait de citron
 serving_mode: measure
 food_group: spice_herb
 states:

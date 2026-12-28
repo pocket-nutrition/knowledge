@@ -1,8 +1,13 @@
 id: nile_perch
-name_en: Nile perch
-name_fr: perche du Nil
+names:
+  en:
+    name: Nile perch
+  fr:
+    name: perche du Nil
 serving_mode: weight
 food_group: fish
+foodex2: A028N
+variant_of: perch
 states:
   cooked:
     portion_g: 130.0

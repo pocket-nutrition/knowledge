@@ -1,0 +1,9 @@
+source: frida
+source_id: '538'
+label: Rhubarb, frozen
+meta:
+  foodex2: A00SD
+  name_original: Rabarber, dybfrost
+canonical_ingredient_id: rhubarb
+confidence: 0.8
+match_method: foodex2

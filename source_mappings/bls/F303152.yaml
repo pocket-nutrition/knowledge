@@ -1,0 +1,10 @@
+source: bls
+source_id: F303152
+label: Blackberry stewed
+meta:
+  group: F
+  name_de: Brombeere gedünstet
+canonical_ingredient_id: blackberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

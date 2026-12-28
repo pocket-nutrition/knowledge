@@ -1,0 +1,10 @@
+source: bls
+source_id: U554182
+label: Pork goulash (shoulder strips) fried without fat (pan)
+meta:
+  group: U
+  name_de: Schwein Gulasch (Restbug) gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

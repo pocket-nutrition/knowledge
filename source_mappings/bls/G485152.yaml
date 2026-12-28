@@ -1,0 +1,10 @@
+source: bls
+source_id: G485152
+label: Shalot stewed
+meta:
+  group: G
+  name_de: Schalotte gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

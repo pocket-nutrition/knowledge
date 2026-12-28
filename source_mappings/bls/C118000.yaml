@@ -1,0 +1,10 @@
+source: bls
+source_id: C118000
+label: Quinoa white, raw
+meta:
+  group: C
+  name_de: Quinoa weiß, roh
+canonical_ingredient_id: quinoa
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

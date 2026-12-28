@@ -1,18 +1,22 @@
 id: radicchio
-name_en: radicchio
-name_fr: trévise
+names:
+  en:
+    name: radicchio
+    aliases:
+    - Italian chicory
+  fr:
+    name: trévise
+    aliases:
+    - chicorée rouge
+    - radicchio
 serving_mode: weight
 food_group: vegetable
+foodex2: A00LG
 states:
   raw:
     portion_g: 24.0
-    density_g_ml: 0.169
+    density_g_ml: 0.17
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- Italian chicory
-aliases_fr:
-- chicorée rouge
-- radicchio
 display_unit: g

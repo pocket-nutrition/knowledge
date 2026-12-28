@@ -1,12 +1,17 @@
 id: pork
-name_en: pork
-name_fr: porc
+names:
+  en:
+    name: pork
+  fr:
+    name: porc
 serving_mode: weight
 food_group: meat
 states:
   raw:
     portion_g: 241.0
     density_g_ml: 1.051
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled

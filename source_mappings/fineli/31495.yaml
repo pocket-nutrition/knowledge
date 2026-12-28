@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31495'
+label: LINSEED OIL, FLAXSEED OIL
+meta:
+  foodex2: A037G
+  name_original: PELLAVAÖLJY
+canonical_ingredient_id: flaxseed_oil
+confidence: 0.8
+match_method: foodex2

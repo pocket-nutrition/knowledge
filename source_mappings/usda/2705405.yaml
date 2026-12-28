@@ -1,4 +1,4 @@
-canonical_ingredient_id: soy_milk
+canonical_ingredient_id: null
 confidence: 0.75
 label: Soy milk, unsweetened
 match_method: name_en_before_comma

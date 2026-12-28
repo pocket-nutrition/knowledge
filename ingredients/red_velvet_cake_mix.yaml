@@ -1,6 +1,9 @@
 id: red_velvet_cake_mix
-name_en: red velvet cake mix
-name_fr: préparation pour gâteau red velvet
+names:
+  en:
+    name: red velvet cake mix
+  fr:
+    name: préparation pour gâteau red velvet
 serving_mode: weight
 food_group: cereal
 states:

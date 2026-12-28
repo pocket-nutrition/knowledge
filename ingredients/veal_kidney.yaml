@@ -1,13 +1,17 @@
 id: veal_kidney
-name_en: veal kidney
-name_fr: rognon de veau
+names:
+  en:
+    name: veal kidney
+  fr:
+    name: rognon de veau
 serving_mode: weight
 food_group: meat
+foodex2: A01YL
 states:
   cooked:
     portion_g: 150.0
     density_g_ml: 1.061
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

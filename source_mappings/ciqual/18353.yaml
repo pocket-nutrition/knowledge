@@ -1,8 +1,13 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: sugar_free_energy_drink
+confidence: 0.9
 label: Boisson énergisante, sans sucres ajoutés, avec édulcorants, enrichie en vitamines
-match_method: auto_name
+match_method: ai_review
 meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18353'
+review:
+  ingredient: sugar_free_energy_drink
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

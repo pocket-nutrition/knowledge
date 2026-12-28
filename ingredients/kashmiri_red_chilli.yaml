@@ -1,6 +1,9 @@
 id: kashmiri_red_chilli
-name_en: kashmiri red chilli
-name_fr: piment kashmiri rouge
+names:
+  en:
+    name: kashmiri red chilli
+  fr:
+    name: piment kashmiri rouge
 serving_mode: measure
 food_group: spice_herb
 states:

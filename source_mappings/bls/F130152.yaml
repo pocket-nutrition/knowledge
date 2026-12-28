@@ -1,0 +1,10 @@
+source: bls
+source_id: F130152
+label: Pear stewed
+meta:
+  group: F
+  name_de: Birne gedünstet
+canonical_ingredient_id: pear
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

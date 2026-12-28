@@ -1,8 +1,12 @@
 id: kluski_noodle
-name_en: kluski noodle
-name_fr: nouilles kluski
+names:
+  en:
+    name: kluski noodle
+  fr:
+    name: nouilles kluski
 serving_mode: weight
 food_group: cereal
+variant_of: noodle
 states:
   raw:
     portion_g: 80.0

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2731'
+label: Tomato cherry raw
+meta:
+  foodex2: A00HY
+  name_original: Tomaat kers- rauw
+canonical_ingredient_id: cherry_tomato
+confidence: 0.8
+match_method: foodex2

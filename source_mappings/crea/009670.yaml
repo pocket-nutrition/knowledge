@@ -1,0 +1,9 @@
+source: crea
+source_id: 009670
+label: Almond Sweet Oil
+meta:
+  foodex2: A037E
+  name_original: Olio di mandorle dolci
+canonical_ingredient_id: almond_oil
+confidence: 0.8
+match_method: foodex2

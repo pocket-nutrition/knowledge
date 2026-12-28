@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3377'
+label: Cheese Ricotta
+meta:
+  foodex2: A02QL
+  name_original: Kaas Ricotta
+canonical_ingredient_id: ricotta
+confidence: 0.8
+match_method: foodex2

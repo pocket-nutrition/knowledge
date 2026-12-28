@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '324'
+label: Dogfish, raw
+meta:
+  foodex2: A02DP
+  name_original: Pigghå, håbrann, rå
+canonical_ingredient_id: dogfish
+confidence: 0.8
+match_method: foodex2

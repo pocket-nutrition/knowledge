@@ -1,0 +1,10 @@
+source: bls
+source_id: T933182
+label: Carp in frying batter, fried without fat (pan)
+meta:
+  group: T
+  name_de: Karpfen im Backteig, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

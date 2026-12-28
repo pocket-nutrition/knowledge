@@ -1,8 +1,12 @@
 id: coulommiers
-name_en: coulommiers cheese
-name_fr: coulommiers
+names:
+  en:
+    name: coulommiers cheese
+  fr:
+    name: coulommiers
 serving_mode: weight
 food_group: dairy
+foodex2: A02SA
 states:
   raw:
     portion_g: 30.0

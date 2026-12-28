@@ -1,4 +1,4 @@
-canonical_ingredient_id: leek
+canonical_ingredient_id: null
 confidence: 0.9
 label: Leeks
 match_method: auto_ai

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707892'
-canonical_ingredient_id: angel_food_cake_mix
+canonical_ingredient_id: null
 label: Cake or cupcake, white with white icing, from mix
 cooking_method: cooked
 match_method: auto_token

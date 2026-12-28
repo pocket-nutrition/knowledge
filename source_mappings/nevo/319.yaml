@@ -1,0 +1,9 @@
+source: nevo
+source_id: '319'
+label: Corned beef
+meta:
+  foodex2: A0B9G
+  name_original: Cornedbeef
+canonical_ingredient_id: corned_beef
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: U205800
+label: Beef fatty tissue, intermuscular, raw
+meta:
+  group: U
+  name_de: Rind Fettgewebe, intermuskulär roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

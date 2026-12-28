@@ -1,0 +1,10 @@
+source: bls
+source_id: U235100
+label: Beef forerib/prime rib, raw
+meta:
+  group: U
+  name_de: Rind Hochrippe, roh
+canonical_ingredient_id: beef_rib
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

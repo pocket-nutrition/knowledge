@@ -1,6 +1,9 @@
 id: spring_greens
-name_en: spring greens
-name_fr: chou vert printanier
+names:
+  en:
+    name: spring greens
+  fr:
+    name: chou vert printanier
 serving_mode: weight
 food_group: vegetable
 states:

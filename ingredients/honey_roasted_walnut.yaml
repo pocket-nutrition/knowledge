@@ -1,6 +1,9 @@
 id: honey_roasted_walnut
-name_en: honey-roasted walnut
-name_fr: noix grillée au miel
+names:
+  en:
+    name: honey-roasted walnut
+  fr:
+    name: noix grillée au miel
 serving_mode: weight
 food_group: nut_seed
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - small_handful
 - handful
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

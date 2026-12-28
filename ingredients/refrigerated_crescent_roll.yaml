@@ -1,9 +1,12 @@
 id: refrigerated_crescent_roll
-name_en: refrigerated crescent roll
-name_fr: pâte à croissant réfrigérée
+names:
+  en:
+    name: refrigerated crescent roll
+    unit_label: roll
+  fr:
+    name: pâte à croissant réfrigérée
+    unit_label: croissant
 serving_mode: item
-unit_label_en: roll
-unit_label_fr: croissant
 food_group: baked_good
 states:
   raw:

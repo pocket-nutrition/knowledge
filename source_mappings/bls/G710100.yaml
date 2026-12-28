@@ -1,0 +1,15 @@
+source: bls
+source_id: G710100
+label: Bean green, raw
+meta:
+  group: G
+  name_de: Bohne grün, roh
+canonical_ingredient_id: green_bean
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Raw green beans; values match raw beans.
+  reader: ai

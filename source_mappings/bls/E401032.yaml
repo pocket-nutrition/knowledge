@@ -1,0 +1,15 @@
+source: bls
+source_id: E401032
+label: Pasta egg-free, boiled
+meta:
+  group: E
+  name_de: Teigwaren eifrei, gekocht
+canonical_ingredient_id: pasta
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled
+review:
+  ingredient: pasta
+  verdict: same_food
+  reason: Boiled egg-free pasta, values fit.
+  reader: ai

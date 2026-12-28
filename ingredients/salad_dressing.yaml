@@ -1,6 +1,9 @@
 id: salad_dressing
-name_en: salad dressing
-name_fr: sauce pour salade
+names:
+  en:
+    name: salad dressing
+  fr:
+    name: sauce pour salade
 serving_mode: measure
 food_group: sauce
 states:

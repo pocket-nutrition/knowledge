@@ -1,0 +1,10 @@
+source: bls
+source_id: G440132
+label: Palm heart, boiled
+meta:
+  group: G
+  name_de: Palmenherz gekocht
+canonical_ingredient_id: hearts_of_palm
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

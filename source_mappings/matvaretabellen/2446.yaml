@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2446'
+label: Pineapple, frozen
+meta:
+  foodex2: A01LP
+  name_original: Ananas, fryst
+canonical_ingredient_id: pineapple
+confidence: 0.8
+match_method: foodex2

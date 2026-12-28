@@ -1,0 +1,10 @@
+source: bls
+source_id: W255382
+label: Small scalded sausage filled with cheese, fried without fat (pan)
+meta:
+  group: W
+  name_de: Käsekrainer/Käsewürstchen, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

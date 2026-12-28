@@ -1,0 +1,9 @@
+source: bls
+source_id: M2I5200
+label: Milk drink 1.5 % fat, with coffee, unsweetened
+meta:
+  group: M
+  name_de: Milchmischgetränk 1,5 % Fett, mit Kaffee, ungesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

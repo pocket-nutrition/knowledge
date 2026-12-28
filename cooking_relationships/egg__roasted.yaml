@@ -1,0 +1,8 @@
+confidence: 0.85
+cooking_method: roasted
+nutrient_retention:
+  niacin_mg: 0.78
+  vitamin_b12_ug: 0.82
+  vitamin_b6_mg: 0.72
+raw_id: egg
+source: bls_pair

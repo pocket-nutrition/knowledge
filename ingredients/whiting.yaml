@@ -1,8 +1,12 @@
 id: whiting
-name_en: whiting
-name_fr: merlan
+names:
+  en:
+    name: whiting
+  fr:
+    name: merlan
 serving_mode: weight
 food_group: fish
+foodex2: A02CG
 states:
   cooked:
     portion_g: 130.0

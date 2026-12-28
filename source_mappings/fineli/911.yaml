@@ -1,0 +1,9 @@
+source: fineli
+source_id: '911'
+label: CIDER, SWEET, 3% VOLUME
+meta:
+  foodex2: A03ND
+  name_original: SIIDERI, MAKEA, 3 TIL% ALKOHOLIA
+canonical_ingredient_id: cider
+confidence: 0.8
+match_method: foodex2

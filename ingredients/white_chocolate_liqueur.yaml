@@ -1,6 +1,9 @@
 id: white_chocolate_liqueur
-name_en: white chocolate liqueur
-name_fr: liqueur de chocolat blanc
+names:
+  en:
+    name: white chocolate liqueur
+  fr:
+    name: liqueur de chocolat blanc
 serving_mode: volume
 food_group: alcohol
 states:

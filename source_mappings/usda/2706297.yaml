@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706297'
-canonical_ingredient_id: fish_raw
+canonical_ingredient_id: null
 label: Fish, bass, baked or broiled, coated
 cooking_method: roasted
 match_method: auto_before_comma

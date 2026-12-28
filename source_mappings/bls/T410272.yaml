@@ -1,0 +1,10 @@
+source: bls
+source_id: T410272
+label: Salmon deep-frozen, grilled
+meta:
+  group: T
+  name_de: Lachs tiefgefroren, gegrillt
+canonical_ingredient_id: salmon
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

@@ -1,6 +1,9 @@
 id: spicy_mayo
-name_en: spicy mayo
-name_fr: mayonnaise épicée
+names:
+  en:
+    name: spicy mayo
+  fr:
+    name: mayonnaise épicée
 serving_mode: measure
 food_group: sauce
 states:

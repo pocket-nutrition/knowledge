@@ -1,0 +1,10 @@
+source: bls
+source_id: H430100
+label: Sunflower seed
+meta:
+  group: H
+  name_de: Sonnenblumenkern
+canonical_ingredient_id: sunflower_seed
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

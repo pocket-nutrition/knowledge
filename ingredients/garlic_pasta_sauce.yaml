@@ -1,6 +1,9 @@
 id: garlic_pasta_sauce
-name_en: garlic pasta sauce
-name_fr: sauce pour pâtes à l'ail
+names:
+  en:
+    name: garlic pasta sauce
+  fr:
+    name: sauce pour pâtes à l’ail
 serving_mode: volume
 food_group: sauce
 states:

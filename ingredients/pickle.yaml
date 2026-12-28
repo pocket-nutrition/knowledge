@@ -1,8 +1,15 @@
 id: pickle
-name_en: pickle
-name_fr: cornichon
+names:
+  en:
+    name: pickle
+    aliases:
+    - gherkin
+    - pickled cucumber
+  fr:
+    name: cornichon
 serving_mode: weight
 food_group: vegetable
+foodex2: A00JP
 states:
   raw:
     portion_g: 30.0
@@ -10,7 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- gherkin
-- pickled cucumber
 display_unit: g

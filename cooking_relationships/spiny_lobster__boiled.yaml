@@ -1,0 +1,10 @@
+confidence: 0.72
+cooking_method: boiled
+notes: 'Inherited from lobster (usda_ah102): variant_of in ingredients/spiny_lobster.yaml'
+nutrient_retention:
+  iron_mg: 0.9
+  vitamin_b12_ug: 0.72
+  zinc_mg: 0.88
+raw_id: spiny_lobster
+source: variant
+yield_factor: 0.92

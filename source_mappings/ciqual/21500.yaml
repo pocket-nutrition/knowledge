@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '21500'
-canonical_ingredient_id: lamb_cutlet
+canonical_ingredient_id: lamb_chop
 label: Agneau, côtelette crue
 cooking_method: raw
 match_method: auto_ai

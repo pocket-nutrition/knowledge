@@ -1,6 +1,9 @@
 id: cranberry_raspberry_juice
-name_en: cranberry-raspberry juice
-name_fr: jus de canneberge et framboise
+names:
+  en:
+    name: cranberry-raspberry juice
+  fr:
+    name: jus de canneberge et framboise
 serving_mode: volume
 food_group: beverage
 states:

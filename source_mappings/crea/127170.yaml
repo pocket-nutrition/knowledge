@@ -1,0 +1,9 @@
+source: crea
+source_id: '127170'
+label: Clam, fresh
+meta:
+  foodex2: A02HA
+  name_original: Vongola
+canonical_ingredient_id: clam
+confidence: 0.8
+match_method: foodex2

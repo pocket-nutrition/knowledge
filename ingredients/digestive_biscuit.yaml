@@ -1,9 +1,12 @@
 id: digestive_biscuit
-name_en: digestive biscuit
-name_fr: biscuit digestif
+names:
+  en:
+    name: digestive biscuit
+    unit_label: biscuit
+  fr:
+    name: biscuit digestif
+    unit_label: biscuit
 serving_mode: item
-unit_label_en: biscuit
-unit_label_fr: biscuit
 food_group: baked_good
 states:
   processed:

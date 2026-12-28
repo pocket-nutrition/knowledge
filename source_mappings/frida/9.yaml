@@ -1,0 +1,9 @@
+source: frida
+source_id: '9'
+label: Pear, raw
+meta:
+  foodex2: A01DP
+  name_original: Pære, rå
+canonical_ingredient_id: pear
+confidence: 0.8
+match_method: foodex2

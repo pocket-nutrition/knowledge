@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.65
+canonical_ingredient_id: cream_of_coconut
+confidence: 0.9
 label: Nuts, coconut cream, canned, sweetened
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '170171'
+review:
+  ingredient: cream_of_coconut
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

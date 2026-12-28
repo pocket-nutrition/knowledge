@@ -1,6 +1,9 @@
 id: canned_pimento
-name_en: canned pimento
-name_fr: piment doux en conserve
+names:
+  en:
+    name: canned pimento
+  fr:
+    name: piment doux en conserve
 serving_mode: weight
 food_group: vegetable
 states:

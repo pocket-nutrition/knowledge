@@ -1,8 +1,12 @@
 id: herring_oil
-name_en: herring oil
-name_fr: huile de hareng
+names:
+  en:
+    name: herring oil
+  fr:
+    name: huile de hareng
 serving_mode: volume
 food_group: fat
+foodex2: A038N
 states:
   raw:
     portion_g: 5.0

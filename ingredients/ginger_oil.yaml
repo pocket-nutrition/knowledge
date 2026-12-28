@@ -1,6 +1,9 @@
 id: ginger_oil
-name_en: ginger oil
-name_fr: huile de gingembre
+names:
+  en:
+    name: ginger oil
+  fr:
+    name: huile de gingembre
 serving_mode: measure
 food_group: fat
 states:

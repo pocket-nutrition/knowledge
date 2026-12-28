@@ -1,0 +1,10 @@
+source: bls
+source_id: G342182
+label: White cabbage fried without fat (pan)
+meta:
+  group: G
+  name_de: Weißkohl gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: white_cabbage
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

@@ -1,0 +1,9 @@
+source: bls
+source_id: R231000
+label: Basil dried
+meta:
+  group: R
+  name_de: Basilikum getrocknet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

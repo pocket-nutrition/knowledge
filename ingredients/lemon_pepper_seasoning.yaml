@@ -1,6 +1,9 @@
 id: lemon_pepper_seasoning
-name_en: lemon & pepper seasoning
-name_fr: assaisonnement au citron et au poivre
+names:
+  en:
+    name: lemon & pepper seasoning
+  fr:
+    name: assaisonnement au citron et au poivre
 serving_mode: measure
 food_group: spice_herb
 states:

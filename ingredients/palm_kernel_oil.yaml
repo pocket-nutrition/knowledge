@@ -1,8 +1,12 @@
 id: palm_kernel_oil
-name_en: palm kernel oil
-name_fr: huile de palmiste
+names:
+  en:
+    name: palm kernel oil
+  fr:
+    name: huile de palmiste
 serving_mode: volume
 food_group: fat
+foodex2: A037N
 states:
   processed:
     portion_g: 15.0

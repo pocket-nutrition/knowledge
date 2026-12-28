@@ -1,0 +1,10 @@
+source: bls
+source_id: K724100
+label: Shiitake mushroom raw
+meta:
+  group: K
+  name_de: Shiitakepilz roh
+canonical_ingredient_id: shiitake_mushroom
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

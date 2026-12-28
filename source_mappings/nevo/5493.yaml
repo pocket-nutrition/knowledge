@@ -1,0 +1,14 @@
+source: nevo
+source_id: '5493'
+label: Asparagus green boiled / Asperge groene gekookt
+canonical_ingredient_id: asparagus
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reader: ai
+  reason: 'Copy of the boiled asparagus of Ciqual: most values are identical, it is not a second measurement.'
+  rechecked_by: ai
+ignored: 'Copy of the boiled asparagus of Ciqual: most values are identical, it is not a second measurement.'

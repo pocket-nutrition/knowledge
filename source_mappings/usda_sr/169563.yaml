@@ -1,9 +1,14 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: beef_flank_steak
+confidence: 0.9
 label: Beef, flank, steak, separable lean and fat, trimmed to 0" fat, all grades,
   raw
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Beef Products
 source: usda_sr
 source_id: '169563'
+review:
+  ingredient: beef_flank_steak
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

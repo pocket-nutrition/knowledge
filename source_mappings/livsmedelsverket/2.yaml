@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '2'
+label: Pork lard 85% fat
+meta:
+  foodex2: A037V
+  name_original: Gris späck
+canonical_ingredient_id: lard
+confidence: 0.8
+match_method: foodex2

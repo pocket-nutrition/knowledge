@@ -1,0 +1,9 @@
+source: bls
+source_id: N005000
+label: Sparkling wine alcohol-free
+meta:
+  group: N
+  name_de: Sekt alkoholfrei
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

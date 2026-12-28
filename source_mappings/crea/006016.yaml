@@ -1,0 +1,12 @@
+source: crea
+source_id: '006016'
+label: Mushrooms, pleurotes, pan-fried, no salt, no fat added / Funghi coltivati, pleurotes, cotti, in padella
+canonical_ingredient_id: oyster_mushroom
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: oyster_mushroom
+  verdict: same_food
+  reason: Pan-fried pleurotes, no added fat; values plausible.
+  reader: ai

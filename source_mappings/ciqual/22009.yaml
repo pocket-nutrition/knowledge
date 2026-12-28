@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Cooked yolk counted as boiled; values match.
+  reader: ai

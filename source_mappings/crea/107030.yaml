@@ -1,0 +1,9 @@
+source: crea
+source_id: '107030'
+label: Rabbit, thigh
+meta:
+  foodex2: A01RQ
+  name_original: Coniglio, coscio, crudo
+canonical_ingredient_id: rabbit
+confidence: 0.8
+match_method: foodex2

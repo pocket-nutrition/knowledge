@@ -1,6 +1,9 @@
 id: date_syrup
-name_en: date syrup
-name_fr: sirop de datte
+names:
+  en:
+    name: date syrup
+  fr:
+    name: sirop de datte
 serving_mode: measure
 food_group: sweetener
 states:

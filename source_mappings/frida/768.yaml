@@ -1,0 +1,9 @@
+source: frida
+source_id: '768'
+label: Whitefish, raw
+meta:
+  foodex2: A029Q
+  name_original: Helt, rå
+canonical_ingredient_id: whitefish
+confidence: 0.8
+match_method: foodex2

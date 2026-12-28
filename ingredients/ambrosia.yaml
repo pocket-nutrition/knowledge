@@ -1,6 +1,9 @@
 id: ambrosia
-name_en: Ambrosia
-name_fr: Ambroisie
+names:
+  en:
+    name: Ambrosia
+  fr:
+    name: Ambroisie
 food_group: vegetable
 states:
   raw:

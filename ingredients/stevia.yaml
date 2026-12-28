@@ -1,8 +1,14 @@
 id: stevia
-name_en: stevia
-name_fr: Édulcorant à base d'extrait de stévia
+names:
+  en:
+    name: stevia
+  fr:
+    name: Édulcorant à base d’extrait de stévia
+    aliases:
+    - stévia
 serving_mode: measure
 food_group: sweetener
+foodex2: A0F7R
 states:
   raw:
     portion_g: 1.0
@@ -10,8 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- stévia
 serving_unit_types:
 - pinch
 - teaspoon

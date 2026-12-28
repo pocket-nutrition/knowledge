@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '569'
+label: Quince
+meta:
+  foodex2: A01DR
+  name_original: Kvitten
+canonical_ingredient_id: quince
+confidence: 0.8
+match_method: foodex2

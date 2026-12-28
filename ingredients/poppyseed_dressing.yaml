@@ -1,6 +1,9 @@
 id: poppyseed_dressing
-name_en: poppyseed dressing
-name_fr: vinaigrette au pavot
+names:
+  en:
+    name: poppyseed dressing
+  fr:
+    name: vinaigrette au pavot
 serving_mode: measure
 food_group: sauce
 states:

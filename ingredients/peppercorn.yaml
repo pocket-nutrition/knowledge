@@ -1,6 +1,9 @@
 id: peppercorn
-name_en: peppercorn
-name_fr: poivre en grains
+names:
+  en:
+    name: peppercorn
+  fr:
+    name: poivre en grains
 serving_mode: measure
 food_group: spice_herb
 states:

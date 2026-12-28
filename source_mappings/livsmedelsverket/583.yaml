@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '583'
+label: Pear
+meta:
+  foodex2: A01DP
+  name_original: Päron
+canonical_ingredient_id: pear
+confidence: 0.8
+match_method: foodex2

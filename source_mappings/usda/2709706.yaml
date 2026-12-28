@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709706'
-canonical_ingredient_id: sweet_potato
+canonical_ingredient_id: null
 label: Sweet potato, canned, no added fat
 cooking_method: cooked
 match_method: auto_before_comma

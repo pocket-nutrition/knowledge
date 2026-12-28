@@ -1,0 +1,10 @@
+source: bls
+source_id: U733162
+label: Sheep fillet steak, fried without fat (oven)
+meta:
+  group: U
+  name_de: Schaf Filetsteak, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

@@ -1,6 +1,9 @@
 id: bacon_jam
-name_en: bacon jam
-name_fr: confiture de bacon
+names:
+  en:
+    name: bacon jam
+  fr:
+    name: confiture de bacon
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,0 +1,9 @@
+source: bls
+source_id: P742000
+label: Arrack
+meta:
+  group: P
+  name_de: Arrak
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

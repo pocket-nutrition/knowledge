@@ -1,0 +1,9 @@
+source: frida
+source_id: '600'
+label: Lettuce, Cos or romaine, raw
+meta:
+  foodex2: A00LC
+  name_original: Salat, Romaine, romersk, rå
+canonical_ingredient_id: romaine_lettuce
+confidence: 0.8
+match_method: foodex2

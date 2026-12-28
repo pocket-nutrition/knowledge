@@ -1,7 +1,11 @@
 food_group: vegetable
 id: waterchestnut
-name_en: Waterchestnut
-name_fr: Germes de waterchestnuts
+names:
+  en:
+    name: Waterchestnut
+  fr:
+    name: Germes de waterchestnuts
 states:
   raw:
     portion_g: 80
+typical_state: raw

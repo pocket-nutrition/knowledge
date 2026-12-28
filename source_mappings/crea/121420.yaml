@@ -1,0 +1,12 @@
+source: crea
+source_id: '121420'
+label: Cod, deep frozen, raw / Merluzzo o nasello, surgelato
+canonical_ingredient_id: cod
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Frozen raw cod; values fit raw cod
+  reader: ai

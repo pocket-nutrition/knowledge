@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '910'
+label: Anise seeds
+meta:
+  foodex2: A017Y
+  name_original: Anisfrø
+canonical_ingredient_id: anise_seed
+confidence: 0.8
+match_method: foodex2

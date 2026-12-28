@@ -1,9 +1,14 @@
 source: ciqual
 source_id: '20539'
-canonical_ingredient_id: flageolet_bean
+canonical_ingredient_id: flageolet
 label: Haricot flageolet, vert, sec
 cooking_method: dry
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: flageolet
+  verdict: variety
+  reason: Dried green-seeded flageolet; a flageolet variety.
+  reader: ai

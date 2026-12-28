@@ -1,0 +1,9 @@
+source: fineli
+source_id: '334'
+label: NETTLE, STINGING NETTLE
+meta:
+  foodex2: A00PA
+  name_original: NOKKONEN
+canonical_ingredient_id: stinging_nettle
+confidence: 0.8
+match_method: foodex2

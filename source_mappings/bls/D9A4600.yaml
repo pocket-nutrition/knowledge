@@ -1,0 +1,10 @@
+source: bls
+source_id: D9A4600
+label: Wholemeal Danish pastry with pudding, fruit and gelatin glaze
+meta:
+  group: D
+  name_de: Pudding-Vollkornplunder belegt mit Früchten und Klarguss
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

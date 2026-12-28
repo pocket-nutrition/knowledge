@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '304'
+label: Lobster, boiled / Hummer, kokt
+canonical_ingredient_id: lobster
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lobster
+  verdict: same_food
+  reason: Boiled lobster; values plausible
+  reader: ai

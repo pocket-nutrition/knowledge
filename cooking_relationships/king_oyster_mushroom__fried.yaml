@@ -1,0 +1,10 @@
+confidence: 0.765
+cooking_method: fried
+notes: 'Inherited from oyster_mushroom (bls_pair): variant_of in ingredients/king_oyster_mushroom.yaml'
+nutrient_retention:
+  niacin_mg: 0.8
+  potassium_mg: 0.8
+  vitamin_b6_mg: 0.7
+  vitamin_c_mg: 0.6
+raw_id: king_oyster_mushroom
+source: variant

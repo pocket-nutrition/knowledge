@@ -1,8 +1,12 @@
 id: cognac
-name_en: cognac
-name_fr: cognac
+names:
+  en:
+    name: cognac
+  fr:
+    name: cognac
 serving_mode: volume
 food_group: alcohol
+foodex2: A03PE
 states:
   raw:
     portion_g: 40.0

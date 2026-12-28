@@ -1,8 +1,12 @@
 id: vodka
-name_en: vodka
-name_fr: vodka
+names:
+  en:
+    name: vodka
+  fr:
+    name: vodka
 serving_mode: volume
 food_group: alcohol
+foodex2: A03PH
 states:
   raw:
     portion_g: 100.0

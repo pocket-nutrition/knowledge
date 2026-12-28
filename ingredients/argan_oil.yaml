@@ -1,8 +1,12 @@
 id: argan_oil
-name_en: argan oil
-name_fr: Huile d'argan ou d'argane
+names:
+  en:
+    name: argan oil
+  fr:
+    name: Huile d’argan ou d’argane
 serving_mode: volume
 food_group: fat
+foodex2: A036T
 states:
   raw:
     portion_g: 15.0

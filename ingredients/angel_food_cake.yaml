@@ -1,6 +1,9 @@
 id: angel_food_cake
-name_en: angel food cake
-name_fr: gâteau des anges
+names:
+  en:
+    name: angel food cake
+  fr:
+    name: gâteau des anges
 serving_mode: weight
 food_group: baked_good
 states:

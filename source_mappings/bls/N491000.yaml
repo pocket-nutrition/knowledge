@@ -1,0 +1,9 @@
+source: bls
+source_id: N491000
+label: Coffee (infusion) half and half, with milk 3.5 % fat
+meta:
+  group: N
+  name_de: Kaffee (Getränk) halb und halb, mit Milch 3,5 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

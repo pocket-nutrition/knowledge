@@ -1,6 +1,9 @@
 id: taucheo
-name_en: taucheo
-name_fr: taucheo
+names:
+  en:
+    name: taucheo
+  fr:
+    name: taucheo
 serving_mode: measure
 food_group: sauce
 states:

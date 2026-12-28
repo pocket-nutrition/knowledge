@@ -1,0 +1,9 @@
+source: isgem
+source_id: '470'
+label: Grapes
+meta:
+  foodex2: A01DX
+  name_original: VÍNBER
+canonical_ingredient_id: grape
+confidence: 0.8
+match_method: foodex2

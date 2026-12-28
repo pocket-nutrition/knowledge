@@ -1,7 +1,11 @@
 id: mutton
-name_en: mutton
-name_fr: mouton
+names:
+  en:
+    name: mutton
+  fr:
+    name: mouton
 food_group: meat
+foodex2: A01RJ
 states:
   raw:
     portion_g: 114.0

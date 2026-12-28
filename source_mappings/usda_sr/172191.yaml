@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172191'
+review:
+  ingredient: quail_egg
+  verdict: same_food
+  reason: Raw whole fresh quail egg.
+  reader: ai

@@ -1,6 +1,9 @@
 id: chicken_rice_soup
-name_en: chicken rice soup
-name_fr: soupe au poulet et au riz
+names:
+  en:
+    name: chicken rice soup
+  fr:
+    name: soupe au poulet et au riz
 food_group: prepared_dish
 states:
   raw:
@@ -8,4 +11,4 @@ states:
     density_g_ml: 1.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed

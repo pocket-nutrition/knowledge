@@ -1,0 +1,9 @@
+source: crea
+source_id: 008000
+label: Oranges, fresh
+meta:
+  foodex2: A0DZB
+  name_original: Arance, fresche
+canonical_ingredient_id: orange
+confidence: 0.8
+match_method: foodex2

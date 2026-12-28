@@ -1,6 +1,9 @@
 id: vegan_mozzarella
-name_en: vegan mozzarella
-name_fr: mozzarella végane
+names:
+  en:
+    name: vegan mozzarella
+  fr:
+    name: mozzarella végane
 serving_mode: weight
 food_group: other
 states:

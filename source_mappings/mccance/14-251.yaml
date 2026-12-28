@@ -1,6 +1,6 @@
 source: mccance
 source_id: 14-251
-canonical_ingredient_id: redcurrant
+canonical_ingredient_id: currant
 label: Redcurrants, stewed without sugar
 cooking_method: boiled
 match_method: auto_ai

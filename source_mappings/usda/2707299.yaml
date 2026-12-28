@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707299'
-canonical_ingredient_id: liquid_egg_substitute
+canonical_ingredient_id: null
 label: Egg substitute, omelet, scrambled, or fried, no added fat
 cooking_method: cooked
 match_method: auto_token

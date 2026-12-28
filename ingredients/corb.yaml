@@ -1,8 +1,12 @@
 id: corb
-name_en: brown meagre
-name_fr: corb
+names:
+  en:
+    name: brown meagre
+  fr:
+    name: corb
 serving_mode: weight
 food_group: fish
+foodex2: A02BM
 states:
   raw:
     portion_g: 130.0

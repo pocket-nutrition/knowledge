@@ -1,0 +1,10 @@
+source: bls
+source_id: U461142
+label: Veal shoulder, braised without fat
+meta:
+  group: U
+  name_de: Kalb Bug/Schulter, geschmort ohne Fett
+canonical_ingredient_id: veal_shoulder
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

@@ -1,20 +1,24 @@
 id: green_lentil
-name_en: green lentil
-name_fr: lentille verte
-name_en_plural: green lentils
-name_fr_plural: lentilles vertes
+names:
+  en:
+    name: green lentil
+    plural: green lentils
+  fr:
+    name: lentille verte
+    plural: lentilles vertes
 serving_mode: weight
 food_group: legume
+foodex2: A013Q
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 140.0
     density_g_ml: 1.116
   raw:
     portion_g: 50.0
     density_g_ml: 0.85
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: raw
+typical_state: boiled
 serving_unit_types:
 - tablespoon
 - cup

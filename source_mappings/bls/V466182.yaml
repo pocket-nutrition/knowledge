@@ -1,0 +1,10 @@
+source: bls
+source_id: V466182
+label: Duck breast, with skin, fried without fat (pan)
+meta:
+  group: V
+  name_de: Ente Brust, mit Haut, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: duck_breast
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

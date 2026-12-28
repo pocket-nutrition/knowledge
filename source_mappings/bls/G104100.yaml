@@ -1,0 +1,10 @@
+source: bls
+source_id: G104100
+label: Lamb's lettuce raw
+meta:
+  group: G
+  name_de: Feldsalat/Rapunzel, roh
+canonical_ingredient_id: mache
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

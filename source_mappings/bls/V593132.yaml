@@ -1,0 +1,10 @@
+source: bls
+source_id: V593132
+label: Pork tongue, boiled
+meta:
+  group: V
+  name_de: Schwein Zunge, gekocht
+canonical_ingredient_id: pork_tongue
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

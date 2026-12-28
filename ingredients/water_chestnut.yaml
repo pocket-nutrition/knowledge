@@ -1,11 +1,19 @@
 id: water_chestnut
-name_en: water chestnut
-name_fr: châtaigne d'eau
+names:
+  en:
+    name: water chestnut
+    aliases:
+    - chinese water chestnut
+    - chinese waterchestnut
+  fr:
+    name: châtaigne d’eau
 serving_mode: weight
 food_group: vegetable
+foodex2: A16FL
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.52
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

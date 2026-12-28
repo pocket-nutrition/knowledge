@@ -1,0 +1,9 @@
+source: frida
+source_id: '344'
+label: Sherry, sweet
+meta:
+  foodex2: A03NJ
+  name_original: Sherry, sød
+canonical_ingredient_id: sherry
+confidence: 0.8
+match_method: foodex2

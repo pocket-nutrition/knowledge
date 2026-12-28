@@ -1,12 +1,24 @@
 id: rice_noodle
-name_en: rice noodle
-name_fr: nouille de riz
+names:
+  en:
+    name: rice noodle
+    aliases:
+    - ricenoodle
+    - banh pho
+  fr:
+    name: nouille de riz
+    aliases:
+    - nouilles de riz
+    - banh pho
 serving_mode: weight
 food_group: cereal
+foodex2: A008F
 states:
   raw:
     portion_g: 75.0
     density_g_ml: 0.6
+  cooked:
+    density_g_ml: 0.74
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

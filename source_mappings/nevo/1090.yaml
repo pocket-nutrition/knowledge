@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1090'
+label: Lychees
+meta:
+  foodex2: A01JV
+  name_original: Lychee
+canonical_ingredient_id: lychee
+confidence: 0.8
+match_method: foodex2

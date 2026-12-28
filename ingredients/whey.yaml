@@ -1,6 +1,12 @@
 id: whey
-name_en: whey
-name_fr: lactosérum
+names:
+  en:
+    name: whey
+  fr:
+    name: lactosérum
+    aliases:
+    - petit-lait
+    - whey
 serving_mode: volume
 food_group: dairy
 states:
@@ -10,9 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- petit-lait
-- whey
 serving_unit_types:
 - glass
 - cup

@@ -1,0 +1,10 @@
+source: bls
+source_id: F201152
+label: Apricot stewed
+meta:
+  group: F
+  name_de: Aprikose gedünstet
+canonical_ingredient_id: apricot
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

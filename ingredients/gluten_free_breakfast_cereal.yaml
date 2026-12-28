@@ -1,6 +1,9 @@
 id: gluten_free_breakfast_cereal
-name_en: gluten-free breakfast cereal
-name_fr: céréale pour petit-déjeuner sans gluten
+names:
+  en:
+    name: gluten-free breakfast cereal
+  fr:
+    name: céréale pour petit-déjeuner sans gluten
 food_group: cereal
 states:
   raw:

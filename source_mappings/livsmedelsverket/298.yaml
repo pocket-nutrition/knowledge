@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '298'
+label: Black salsify
+meta:
+  foodex2: A00RC
+  name_original: Svartrot
+canonical_ingredient_id: salsify
+confidence: 0.8
+match_method: foodex2

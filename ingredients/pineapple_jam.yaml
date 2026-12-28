@@ -1,6 +1,9 @@
 id: pineapple_jam
-name_en: pineapple jam
-name_fr: confiture d'ananas
+names:
+  en:
+    name: pineapple jam
+  fr:
+    name: confiture d’ananas
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,8 +1,16 @@
 id: dry_sausage
-name_en: dry sausage
-name_fr: saucisson sec
+names:
+  en:
+    name: dry sausage
+    aliases:
+    - cured sausage
+  fr:
+    name: saucisson sec
+    aliases:
+    - saucisse sèche
 serving_mode: weight
 food_group: processed_meat
+foodex2: A024V
 states:
   raw:
     portion_g: 150.0
@@ -10,10 +18,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- salami
-- cured sausage
-aliases_fr:
-- salami
-- saucisse sèche
 display_unit: g

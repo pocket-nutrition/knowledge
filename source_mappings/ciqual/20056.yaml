@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '20056'
-canonical_ingredient_id: mixed_mushroom
+canonical_ingredient_id: button_mushroom
 label: Champignon de Paris ou champignon de couche, cru
 cooking_method: raw
-match_method: name_fr_partial
-confidence: 0.7
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reader: ai
+  reason: Champignon de Paris is the button mushroom.
+  rechecked_by: ai

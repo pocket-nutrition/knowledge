@@ -1,0 +1,10 @@
+source: bls
+source_id: M241100
+label: Yogurt mild, max. 1 % fat, with fruit preparation, sweetened
+meta:
+  group: M
+  name_de: Joghurt mild, aus entrahmter Milch, max. 1 % Fett, mit Fruchtzubereitung,
+    gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

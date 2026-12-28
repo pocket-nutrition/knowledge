@@ -1,0 +1,10 @@
+source: bls
+source_id: H520800
+label: Olives blackened, in brine, drained
+meta:
+  group: H
+  name_de: Oliven geschwärzt, in Salzlake, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

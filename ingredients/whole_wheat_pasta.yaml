@@ -1,8 +1,13 @@
 id: whole_wheat_pasta
-name_en: whole wheat pasta
-name_fr: pâtes de blé complet
+names:
+  en:
+    name: whole wheat pasta
+  fr:
+    name: pâtes de blé complet
 serving_mode: weight
 food_group: cereal
+foodex2: A04LC
+variant_of: pasta
 states:
   raw:
     portion_g: 60.0

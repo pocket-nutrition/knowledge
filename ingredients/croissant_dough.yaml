@@ -1,6 +1,9 @@
 id: croissant_dough
-name_en: croissant dough
-name_fr: pâte à croissant
+names:
+  en:
+    name: croissant dough
+  fr:
+    name: pâte à croissant
 serving_mode: weight
 food_group: baked_good
 states:

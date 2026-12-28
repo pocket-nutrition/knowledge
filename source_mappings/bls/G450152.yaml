@@ -1,0 +1,10 @@
+source: bls
+source_id: G450152
+label: Asparagus stewed
+meta:
+  group: G
+  name_de: Spargel gedünstet
+canonical_ingredient_id: asparagus
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

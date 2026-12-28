@@ -1,0 +1,10 @@
+source: bls
+source_id: H650100
+label: Mung bean sprouts raw
+meta:
+  group: H
+  name_de: Mungbohnensprossen/Mungbohnenkeimlinge, roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

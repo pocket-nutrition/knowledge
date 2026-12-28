@@ -7,3 +7,4 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+ignored: "Ciqual gives boiled sole a weight gain (29 % against its own raw rows: 84 g of water for 80 g raw); fish loses weight when cooked"

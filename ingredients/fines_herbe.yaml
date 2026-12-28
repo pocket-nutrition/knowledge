@@ -1,6 +1,9 @@
 id: fines_herbe
-name_en: fines herbes
-name_fr: fines herbes
+names:
+  en:
+    name: fines herbes
+  fr:
+    name: fines herbes
 serving_mode: weight
 food_group: spice_herb
 states:

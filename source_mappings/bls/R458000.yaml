@@ -1,0 +1,9 @@
+source: bls
+source_id: R458000
+label: Baker's yeast dried
+meta:
+  group: R
+  name_de: Backhefe getrocknet (Trockenbackhefe)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

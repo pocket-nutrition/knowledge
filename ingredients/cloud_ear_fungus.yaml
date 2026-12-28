@@ -1,18 +1,29 @@
 id: cloud_ear_fungus
-name_en: cloud ear fungus
-name_fr: oreilles de nuage
+names:
+  en:
+    name: cloud ear fungus
+    aliases:
+    - wood ear
+    - black fungus
+    - wood ear mushroom
+    - pepeao
+    - jelly ear fungus
+    - jewses ear
+    - jew's ear
+  fr:
+    name: oreilles de nuage
+    aliases:
+    - champignon noir
+    - oreille de Judas
+    - oreille de judas séchée
 serving_mode: weight
 food_group: vegetable
+foodex2: A00TY
 states:
   raw:
     portion_g: 28.0
+    density_g_ml: 0.12
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- wood ear
-- black fungus
-aliases_fr:
-- champignon noir
-- oreille de Judas
 display_unit: g

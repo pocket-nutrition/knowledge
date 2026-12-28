@@ -1,6 +1,9 @@
 id: liquid_smoke
-name_en: liquid smoke
-name_fr: fumée liquide
+names:
+  en:
+    name: liquid smoke
+  fr:
+    name: fumée liquide
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,8 +1,15 @@
 id: seitan
-name_en: seitan
-name_fr: seitan
+names:
+  en:
+    name: seitan
+    aliases:
+    - wheat gluten
+    - wheat meat
+  fr:
+    name: seitan
 serving_mode: weight
 food_group: other
+foodex2: A16GN
 states:
   processed:
     portion_g: 100.0
@@ -11,9 +18,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- wheat gluten
-- wheat meat
-aliases_fr:
-- gluten de blé
 display_unit: g

@@ -1,6 +1,9 @@
 id: candied_peel
-name_en: candied peel
-name_fr: écorce confite
+names:
+  en:
+    name: candied peel
+  fr:
+    name: écorce confite
 serving_mode: weight
 food_group: sweetener
 states:

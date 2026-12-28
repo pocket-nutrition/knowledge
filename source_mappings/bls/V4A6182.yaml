@@ -1,0 +1,10 @@
+source: bls
+source_id: V4A6182
+label: Chicken breast, without skin, fried without fat (pan)
+meta:
+  group: V
+  name_de: Hähnchen Brust, ohne Haut, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: chicken_breast
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

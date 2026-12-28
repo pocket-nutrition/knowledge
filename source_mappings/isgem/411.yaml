@@ -1,0 +1,14 @@
+source: isgem
+source_id: '411'
+label: Egg, chicken, yolk, raw
+meta:
+  foodex2: A031S
+  name_original: EGGJARAUÐUR, hænu-, hráar
+canonical_ingredient_id: egg_yolk
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Raw chicken egg yolk; values match.
+  reader: ai

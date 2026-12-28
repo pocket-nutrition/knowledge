@@ -1,0 +1,9 @@
+source: isgem
+source_id: '431'
+label: Strawberry, raw
+meta:
+  foodex2: A01EA
+  name_original: JARÐARBER
+canonical_ingredient_id: strawberry
+confidence: 0.8
+match_method: foodex2

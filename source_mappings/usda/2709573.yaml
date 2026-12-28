@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709573'
-canonical_ingredient_id: broccoli_rabe
+canonical_ingredient_id: null
 label: Broccoli raab, cooked
 cooking_method: cooked
 match_method: auto_ai

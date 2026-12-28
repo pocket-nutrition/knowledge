@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '1225'
+label: Egg raw
+meta:
+  foodex2: A031G
+  name_original: Ägg rått
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Raw whole chicken egg.
+  reader: ai

@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2381'
+label: Pork, tenderloin, roasted without fat / Svin, indrefilet, stekt uten fett
+canonical_ingredient_id: pork_tenderloin
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pork_tenderloin
+  verdict: same_food
+  reason: Roasted tenderloin without added fat; values fit.
+  reader: ai

@@ -1,8 +1,12 @@
 id: dry_vermouth
-name_en: dry vermouth
-name_fr: vermouth sec
+names:
+  en:
+    name: dry vermouth
+  fr:
+    name: vermouth sec
 serving_mode: volume
 food_group: alcohol
+foodex2: A03NH
 states:
   raw:
     portion_g: 80.0

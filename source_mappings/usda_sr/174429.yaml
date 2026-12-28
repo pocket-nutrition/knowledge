@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '174429'
-canonical_ingredient_id: elk_meat
+canonical_ingredient_id: elk
 label: Game meat, elk, tenderloin, separable lean only, cooked, broiled
 cooking_method: grilled
 match_method: auto_ai

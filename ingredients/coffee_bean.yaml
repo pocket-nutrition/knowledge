@@ -1,6 +1,9 @@
 id: coffee_bean
-name_en: coffee bean
-name_fr: grain de café
+names:
+  en:
+    name: coffee bean
+  fr:
+    name: grain de café
 serving_mode: weight
 food_group: other
 states:

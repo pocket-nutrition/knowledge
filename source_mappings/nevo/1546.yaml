@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1546'
+label: Beef shank prepared / Runderschenkel bereid
+canonical_ingredient_id: beef_shank
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: beef_shank
+  verdict: same_food
+  reason: Cooked beef shank counted as cooked; values fit boiled shank.
+  reader: ai

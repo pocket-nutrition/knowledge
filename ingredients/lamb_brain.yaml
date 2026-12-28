@@ -1,7 +1,13 @@
 id: lamb_brain
-name_en: lamb brain
-name_fr: cervelle d'agneau
+names:
+  en:
+    name: lamb brain
+    aliases:
+    - mutton brain
+  fr:
+    name: cervelle d’agneau
 food_group: meat
+foodex2: A021H
 states:
   raw:
     portion_g: 100.0

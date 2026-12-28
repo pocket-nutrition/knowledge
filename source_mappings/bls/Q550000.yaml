@@ -1,0 +1,10 @@
+source: bls
+source_id: Q550000
+label: Coconut oil
+meta:
+  group: Q
+  name_de: Kokosöl
+canonical_ingredient_id: coconut_oil
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: egg_candy
-name_en: egg candy
-name_fr: egg candy
+names:
+  en:
+    name: egg candy
+  fr:
+    name: egg candy
 serving_mode: weight
 food_group: sweetener
 states:

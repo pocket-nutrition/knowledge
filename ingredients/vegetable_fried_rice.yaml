@@ -1,6 +1,9 @@
 id: vegetable_fried_rice
-name_en: vegetable fried rice
-name_fr: riz cantonais aux légumes
+names:
+  en:
+    name: vegetable fried rice
+  fr:
+    name: riz cantonais aux légumes
 food_group: other
 states:
   raw:

@@ -1,9 +1,12 @@
 id: vegan_chicken_nugget
-name_en: vegan chicken nugget
-name_fr: nugget végan de poulet
+names:
+  en:
+    name: vegan chicken nugget
+    unit_label: nugget
+  fr:
+    name: nugget végan de poulet
+    unit_label: nugget
 serving_mode: item
-unit_label_en: nugget
-unit_label_fr: nugget
 food_group: other
 states:
   cooked:
@@ -12,5 +15,5 @@ states:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

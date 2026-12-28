@@ -1,0 +1,10 @@
+source: bls
+source_id: F304152
+label: Blueberry stewed
+meta:
+  group: F
+  name_de: Heidelbeere gedünstet
+canonical_ingredient_id: blueberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

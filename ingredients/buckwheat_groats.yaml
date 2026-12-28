@@ -1,12 +1,18 @@
 id: buckwheat_groats
-name_en: buckwheat groats
-name_fr: Sarrasin décortiqué (grains)
+names:
+  en:
+    name: buckwheat groats
+  fr:
+    name: Sarrasin décortiqué (grains)
 serving_mode: weight
 food_group: cereal
+foodex2: A002H
 states:
   raw:
     portion_g: 75.0
     density_g_ml: 0.7
+  cooked:
+    density_g_ml: 0.71
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

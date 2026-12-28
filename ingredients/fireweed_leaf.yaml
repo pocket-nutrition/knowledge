@@ -1,6 +1,9 @@
 id: fireweed_leaf
-name_en: fireweed leaf
-name_fr: feuille d'épilobe
+names:
+  en:
+    name: fireweed leaf
+  fr:
+    name: feuille d’épilobe
 serving_mode: weight
 food_group: vegetable
 states:

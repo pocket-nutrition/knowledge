@@ -1,6 +1,9 @@
 id: candy_sprinkle
-name_en: candy sprinkle
-name_fr: vermicelles en sucre
+names:
+  en:
+    name: candy sprinkle
+  fr:
+    name: vermicelles en sucre
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,13 +1,18 @@
 id: duck_egg
-name_en: duck egg
-name_fr: œuf de canard
+names:
+  en:
+    name: duck egg
+    unit_label: egg
+  fr:
+    name: œuf de canard
+    unit_label: oeuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: oeuf
 food_group: egg
 states:
   raw:
     portion_g: 70.0
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

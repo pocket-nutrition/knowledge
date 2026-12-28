@@ -1,0 +1,10 @@
+source: bls
+source_id: S114000
+label: Vanilla sugar
+meta:
+  group: S
+  name_de: Vanillezucker
+canonical_ingredient_id: vanilla_sugar
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

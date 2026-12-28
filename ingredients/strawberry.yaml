@@ -1,13 +1,19 @@
 id: strawberry
-name_en: strawberry
-name_fr: fraise
-name_en_plural: Strawberries
-name_fr_plural: fraises
+names:
+  en:
+    name: strawberry
+    plural: Strawberries
+  fr:
+    name: fraise
+    plural: fraises
 food_group: fruit
+foodex2: A01EA
 states:
   raw:
     portion_g: 185.0
-    density_g_ml: 1.032
+    density_g_ml: 0.63
+  cooked:
+    density_g_ml: 1.06
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

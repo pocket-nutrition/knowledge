@@ -1,6 +1,9 @@
 id: almond_flour
-name_en: almond flour
-name_fr: farine d'amande
+names:
+  en:
+    name: almond flour
+  fr:
+    name: farine d’amande
 serving_mode: weight
 food_group: cereal
 states:

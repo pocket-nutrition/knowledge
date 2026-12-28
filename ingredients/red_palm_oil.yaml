@@ -1,6 +1,9 @@
 id: red_palm_oil
-name_en: red palm oil
-name_fr: huile de palme rouge
+names:
+  en:
+    name: red palm oil
+  fr:
+    name: huile de palme rouge
 serving_mode: volume
 food_group: fat
 states:

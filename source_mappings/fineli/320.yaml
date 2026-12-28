@@ -1,0 +1,9 @@
+source: fineli
+source_id: '320'
+label: WHITE CABBAGE
+meta:
+  foodex2: A00GC
+  name_original: VALKOKAALI, KERÄKAALI
+canonical_ingredient_id: white_cabbage
+confidence: 0.8
+match_method: foodex2

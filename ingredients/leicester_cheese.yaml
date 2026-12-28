@@ -1,6 +1,11 @@
 id: leicester_cheese
-name_en: leicester cheese
-name_fr: leicester rouge
+names:
+  en:
+    name: leicester cheese
+    aliases:
+    - red leicester
+  fr:
+    name: leicester rouge
 serving_mode: weight
 food_group: dairy
 states:
@@ -12,6 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- red leicester
 display_unit: g

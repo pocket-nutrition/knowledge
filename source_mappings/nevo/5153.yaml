@@ -1,0 +1,14 @@
+source: nevo
+source_id: '5153'
+label: Sauce oyster
+meta:
+  foodex2: A044S
+  name_original: Saus oester-
+canonical_ingredient_id: oyster_sauce
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: oyster_sauce
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

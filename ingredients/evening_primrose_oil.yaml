@@ -1,6 +1,9 @@
 id: evening_primrose_oil
-name_en: evening primrose oil
-name_fr: huile d'onagre
+names:
+  en:
+    name: evening primrose oil
+  fr:
+    name: huile d’onagre
 serving_mode: volume
 food_group: fat
 states:

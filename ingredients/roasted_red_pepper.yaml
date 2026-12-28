@@ -1,6 +1,9 @@
 id: roasted_red_pepper
-name_en: roasted red pepper
-name_fr: poivron rouge grillé
+names:
+  en:
+    name: roasted red pepper
+  fr:
+    name: poivron rouge grillé
 serving_mode: weight
 food_group: vegetable
 states:

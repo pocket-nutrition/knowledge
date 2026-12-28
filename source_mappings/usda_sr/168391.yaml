@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '168391'
-canonical_ingredient_id: bitter_gourd
+canonical_ingredient_id: null
 label: Balsam-pear (bitter gourd), leafy tips, raw
 cooking_method: raw
 match_method: auto_ai

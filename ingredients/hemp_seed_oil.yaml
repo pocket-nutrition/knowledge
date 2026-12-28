@@ -2,8 +2,11 @@ can_eat_cooked: false
 can_eat_raw: true
 food_group: fat
 id: hemp_seed_oil
-name_en: hemp seed oil
-name_fr: hemp seed oil
+names:
+  en:
+    name: hemp seed oil
+  fr:
+    name: hemp seed oil
 states:
   raw:
     density_g_ml: 0.676

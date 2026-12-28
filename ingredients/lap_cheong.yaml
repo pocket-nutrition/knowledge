@@ -1,6 +1,11 @@
 id: lap_cheong
-name_en: lap cheong
-name_fr: saucisse chinoise
+names:
+  en:
+    name: lap cheong
+    aliases:
+    - chinese sausage
+  fr:
+    name: saucisse chinoise
 serving_mode: weight
 food_group: processed_meat
 states:
@@ -10,6 +15,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- chinese sausage
 display_unit: g

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '559'
+label: Swede raw
+meta:
+  foodex2: A00RD
+  name_original: Koolraap rauw
+canonical_ingredient_id: rutabaga
+confidence: 0.8
+match_method: name_en_exact

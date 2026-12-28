@@ -1,8 +1,12 @@
 id: djon_djon_mushroom
-name_en: djon djon mushroom
-name_fr: champignon Djondjon
+names:
+  en:
+    name: djon djon mushroom
+  fr:
+    name: champignon Djondjon
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked:
     portion_g: 80.0

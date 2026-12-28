@@ -1,6 +1,9 @@
 id: ranch_dressing_packet
-name_en: ranch dressing packet
-name_fr: sachet de sauce ranch
+names:
+  en:
+    name: ranch dressing packet
+  fr:
+    name: sachet de sauce ranch
 serving_mode: measure
 food_group: sauce
 states:

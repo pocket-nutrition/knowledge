@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '343'
+label: Kohlrabi
+meta:
+  foodex2: A00GV
+  name_original: Kålrabbi
+canonical_ingredient_id: kohl_rabi
+confidence: 0.8
+match_method: foodex2

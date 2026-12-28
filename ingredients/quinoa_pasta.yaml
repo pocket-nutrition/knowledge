@@ -1,7 +1,11 @@
 id: quinoa_pasta
-name_en: quinoa pasta
-name_fr: pâtes au quinoa
+names:
+  en:
+    name: quinoa pasta
+  fr:
+    name: pâtes au quinoa
 food_group: cereal
+variant_of: pasta
 states:
   raw:
     portion_g: 80.0

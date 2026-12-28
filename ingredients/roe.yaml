@@ -1,6 +1,9 @@
 id: roe
-name_en: roe
-name_fr: rogue
+names:
+  en:
+    name: roe
+  fr:
+    name: rogue
 serving_mode: weight
 food_group: fish
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 50.0
 can_eat_raw: true
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

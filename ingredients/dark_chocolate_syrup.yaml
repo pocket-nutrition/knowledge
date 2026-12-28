@@ -1,6 +1,9 @@
 id: dark_chocolate_syrup
-name_en: dark chocolate syrup
-name_fr: sirop de chocolat noir
+names:
+  en:
+    name: dark chocolate syrup
+  fr:
+    name: sirop de chocolat noir
 serving_mode: measure
 food_group: sweetener
 states:

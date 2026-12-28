@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706121'
-canonical_ingredient_id: turkey_drumstick
+canonical_ingredient_id: null
 label: Turkey, drumstick, cooked, skin not eaten
 cooking_method: cooked
 match_method: ai_review

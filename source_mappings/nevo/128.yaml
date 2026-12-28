@@ -1,0 +1,9 @@
+source: nevo
+source_id: '128'
+label: Parsley fresh
+meta:
+  foodex2: A00YE
+  name_original: Peterselie vers
+canonical_ingredient_id: parsley
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: cooking_wine
-name_en: cooking wine
-name_fr: vin de cuisine
+names:
+  en:
+    name: cooking wine
+  fr:
+    name: vin de cuisine
 serving_mode: volume
 food_group: alcohol
 states:

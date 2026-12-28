@@ -1,6 +1,9 @@
 id: chaga_mushroom_powder
-name_en: chaga mushroom powder
-name_fr: poudre de champignon chaga
+names:
+  en:
+    name: chaga mushroom powder
+  fr:
+    name: poudre de champignon chaga
 serving_mode: measure
 food_group: spice_herb
 states:

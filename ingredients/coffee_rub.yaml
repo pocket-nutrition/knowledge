@@ -1,6 +1,9 @@
 id: coffee_rub
-name_en: coffee rub
-name_fr: mélange d'épices au café
+names:
+  en:
+    name: coffee rub
+  fr:
+    name: mélange d’épices au café
 serving_mode: measure
 food_group: spice_herb
 states:

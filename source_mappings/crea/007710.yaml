@@ -1,0 +1,9 @@
+source: crea
+source_id: '007710'
+label: Cherry, fresh
+meta:
+  foodex2: A01GK
+  name_original: Ciliege, fresche
+canonical_ingredient_id: cherry
+confidence: 0.8
+match_method: foodex2

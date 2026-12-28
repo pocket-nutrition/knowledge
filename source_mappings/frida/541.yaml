@@ -1,0 +1,9 @@
+source: frida
+source_id: '541'
+label: Lemon sole, raw
+meta:
+  foodex2: A02AR
+  name_original: Rødtunge, rå
+canonical_ingredient_id: lemon_sole
+confidence: 0.8
+match_method: foodex2

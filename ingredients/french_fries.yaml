@@ -1,11 +1,22 @@
 id: french_fries
-name_en: french fries
-name_fr: frites
+names:
+  en:
+    name: french fries
+    aliases:
+    - french fry
+    - fries
+    - chips
+  fr:
+    name: frites
+    aliases:
+    - frite
+    - pommes frites
 serving_mode: weight
 food_group: vegetable
+foodex2: A0BYV
 states:
   raw:
-    portion_g: 80.0
+    portion_g: 150.0
     density_g_ml: 1.097
 can_eat_raw: false
 can_eat_cooked: true

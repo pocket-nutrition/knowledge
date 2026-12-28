@@ -1,6 +1,9 @@
 id: brown_butter_syrup
-name_en: brown butter syrup
-name_fr: sirop de beurre brun
+names:
+  en:
+    name: brown butter syrup
+  fr:
+    name: sirop de beurre brun
 serving_mode: measure
 food_group: sweetener
 states:

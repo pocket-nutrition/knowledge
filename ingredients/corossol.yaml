@@ -1,15 +1,22 @@
 id: corossol
-name_en: soursop
-name_fr: corossol
+names:
+  en:
+    name: soursop
+    aliases:
+    - soursop
+    - graviola
+  fr:
+    name: corossol
+    aliases:
+    - corossol épineux
+    - graviola
 food_group: fruit
+foodex2: A0BY4
 states:
   raw:
     portion_g: 120.0
-    density_g_ml: 1.096
+    density_g_ml: 0.95
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- soursop
-- graviola
 display_unit: g

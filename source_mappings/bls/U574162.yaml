@@ -1,0 +1,10 @@
+source: bls
+source_id: U574162
+label: Pork meat for roasting (shoulder without fat and rind) fried without fat (oven)
+meta:
+  group: U
+  name_de: Schwein Bratenfleisch (Bug ohne Fett und Schwarte) gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

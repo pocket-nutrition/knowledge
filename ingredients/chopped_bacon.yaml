@@ -1,13 +1,18 @@
 id: chopped_bacon
-name_en: chopped bacon
-name_fr: bacon haché
+names:
+  en:
+    name: chopped bacon
+  fr:
+    name: bacon haché
 serving_mode: weight
 food_group: processed_meat
+foodex2: A023A
 states:
   raw:
     portion_g: 30.0
     density_g_ml: 1.058
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g
+extends: bacon

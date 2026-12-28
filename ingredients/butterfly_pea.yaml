@@ -1,7 +1,11 @@
 food_group: vegetable
 id: butterfly_pea
-name_en: butterfly pea
-name_fr: Orphie commun
+names:
+  en:
+    name: butterfly pea
+  fr:
+    name: Orphie commun
 states:
   raw:
     portion_g: 80
+typical_state: raw

@@ -1,0 +1,10 @@
+source: bls
+source_id: G410732
+label: Artichokes in oil, canned, drained boiled
+meta:
+  group: G
+  name_de: Artischocke in Öl, Konserve, abgetropft gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

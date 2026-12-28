@@ -1,0 +1,10 @@
+source: bls
+source_id: C456000
+label: Rice starch
+meta:
+  group: C
+  name_de: Reis Stärke
+canonical_ingredient_id: rice_starch
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

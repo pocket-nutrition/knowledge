@@ -1,12 +1,19 @@
 id: oat
-name_en: oats
-name_fr: avoine
+names:
+  en:
+    name: oats
+    aliases:
+    - oat
+  fr:
+    name: avoine
 serving_mode: weight
 food_group: cereal
 states:
   raw:
     portion_g: 60.0
-    density_g_ml: 0.4
+    density_g_ml: 0.34
+  cooked:
+    density_g_ml: 1.01
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

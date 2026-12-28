@@ -1,8 +1,19 @@
 id: cracked_wheat
-name_en: cracked wheat
-name_fr: blé concassé
+names:
+  en:
+    name: cracked wheat
+    aliases:
+    - wheat groats
+    - broken wheat
+    - coarse cracked wheat
+  fr:
+    name: blé concassé
+    aliases:
+    - frik
+    - blé dur concassé
 serving_mode: weight
 food_group: cereal
+foodex2: A001P
 states:
   raw:
     portion_g: 75.0
@@ -10,10 +21,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- wheat groats
-- broken wheat
-aliases_fr:
-- frik
-- blé dur concassé
 display_unit: g

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '772'
+label: Sheeps milk, raw
+meta:
+  foodex2: A02MC
+  name_original: SAUÐAMJÓLK
+canonical_ingredient_id: sheep_milk
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: C341032
+label: Maize boiled
+meta:
+  group: C
+  name_de: Mais gekocht
+canonical_ingredient_id: maize
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

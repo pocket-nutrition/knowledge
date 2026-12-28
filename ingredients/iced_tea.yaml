@@ -1,6 +1,9 @@
 id: iced_tea
-name_en: iced tea
-name_fr: thé glacé
+names:
+  en:
+    name: iced tea
+  fr:
+    name: thé glacé
 serving_mode: volume
 food_group: beverage
 states:

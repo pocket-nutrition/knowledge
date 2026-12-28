@@ -1,0 +1,9 @@
+source: fineli
+source_id: '908'
+label: LIQUEUR, 20-30% VOLUME
+meta:
+  foodex2: A03NS
+  name_original: LIKÖÖRI, 20-30 TIL% ALKOHOLIA
+canonical_ingredient_id: liqueur
+confidence: 0.8
+match_method: foodex2

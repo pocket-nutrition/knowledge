@@ -1,6 +1,9 @@
 id: giardiniera
-name_en: giardiniera
-name_fr: giardiniera
+names:
+  en:
+    name: giardiniera
+  fr:
+    name: giardiniera
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: D771700
+label: Danish pastry croissant, filled with nut nougat cream
+meta:
+  group: D
+  name_de: Croissant (Hefeblätterteig/Plunderteig) gefüllt mit Nuss-Nougat-Creme
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

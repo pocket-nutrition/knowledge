@@ -1,6 +1,9 @@
 id: boal
-name_en: boal
-name_fr: boal
+names:
+  en:
+    name: boal
+  fr:
+    name: boal
 serving_mode: weight
 food_group: fish
 states:

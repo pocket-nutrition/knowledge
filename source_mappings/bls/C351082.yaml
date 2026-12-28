@@ -1,0 +1,10 @@
+source: bls
+source_id: C351082
+label: Brown rice boiled, fried without fat (pan)
+meta:
+  group: C
+  name_de: Reis unpoliert, gekocht, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: brown_rice
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

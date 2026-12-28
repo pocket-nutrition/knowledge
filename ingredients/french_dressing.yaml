@@ -1,6 +1,9 @@
 id: french_dressing
-name_en: french dressing
-name_fr: sauce vinaigrette française
+names:
+  en:
+    name: french dressing
+  fr:
+    name: sauce vinaigrette française
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,8 +1,18 @@
 id: cornmeal
-name_en: cornmeal
-name_fr: semoule de maïs
+names:
+  en:
+    name: cornmeal
+    aliases:
+    - polenta
+    - cornmeal mush
+  fr:
+    name: semoule de maïs
+    aliases:
+    - polenta
+    - polente
 serving_mode: weight
 food_group: cereal
+foodex2: A002N
 states:
   cooked:
     portion_g: 122.0
@@ -13,8 +23,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- polenta
 serving_unit_types:
 - tablespoon
 - cup

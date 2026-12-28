@@ -1,7 +1,11 @@
 id: rascase_fillet
-name_en: sea bream fillet
-name_fr: rascasse
+names:
+  en:
+    name: scorpionfish
+  fr:
+    name: rascasse
 food_group: fish
+foodex2: A02AN
 states:
   raw:
     portion_g: 130.0

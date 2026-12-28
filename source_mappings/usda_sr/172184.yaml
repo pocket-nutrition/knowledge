@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172184'
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Raw fresh egg yolk; values match.
+  reader: ai

@@ -1,6 +1,9 @@
 id: safflower_seed
-name_en: safflower seed
-name_fr: graines de carthame
+names:
+  en:
+    name: safflower seed
+  fr:
+    name: graines de carthame
 serving_mode: weight
 food_group: nut_seed
 states:

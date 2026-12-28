@@ -1,0 +1,10 @@
+source: bls
+source_id: W510082
+label: Pork loin chop, raw cured, smoked, fried without fat (pan)
+meta:
+  group: W
+  name_de: Kasseler, Rohpökelware, geräuchert, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

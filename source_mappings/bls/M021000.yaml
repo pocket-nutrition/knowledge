@@ -1,0 +1,9 @@
+source: bls
+source_id: M021000
+label: Goat's milk min. 3 % fat
+meta:
+  group: M
+  name_de: Ziegenmilch mind. 3 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

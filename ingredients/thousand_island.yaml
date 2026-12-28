@@ -1,6 +1,9 @@
 id: thousand_island
-name_en: thousand island
-name_fr: sauce mille-îles
+names:
+  en:
+    name: thousand island
+  fr:
+    name: sauce mille-îles
 serving_mode: measure
 food_group: sauce
 states:

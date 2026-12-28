@@ -1,0 +1,15 @@
+source: bls
+source_id: T204172
+label: Cod grilled
+meta:
+  group: T
+  name_de: Dorsch/Kabeljau, gegrillt
+canonical_ingredient_id: cod
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Grilled cod; values fit.
+  reader: ai

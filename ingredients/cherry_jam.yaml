@@ -1,6 +1,9 @@
 id: cherry_jam
-name_en: cherry jam
-name_fr: confiture de cerises
+names:
+  en:
+    name: cherry jam
+  fr:
+    name: confiture de cerises
 serving_mode: measure
 food_group: sweetener
 states:

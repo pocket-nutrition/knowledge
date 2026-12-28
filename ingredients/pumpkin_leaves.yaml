@@ -1,11 +1,22 @@
 id: pumpkin_leaves
-name_en: pumpkin leaves
-name_fr: feuilles de potiron
+names:
+  en:
+    name: pumpkin leaves
+    aliases:
+    - pumpkin leaf
+  fr:
+    name: feuilles de potiron
+    aliases:
+    - feuille de courge
+    - feuilles de courge
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 71.0
+    density_g_ml: 0.16
+  cooked:
+    density_g_ml: 0.3
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

@@ -1,6 +1,9 @@
 id: blue_corn
-name_en: blue corn
-name_fr: maïs bleu
+names:
+  en:
+    name: blue corn
+  fr:
+    name: maïs bleu
 serving_mode: weight
 food_group: cereal
 states:

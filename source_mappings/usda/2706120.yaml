@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706120'
-canonical_ingredient_id: turkey
+canonical_ingredient_id: null
 label: Turkey, light or dark meat, smoked, skin not eaten
 cooking_method: cooked
 match_method: auto_before_comma

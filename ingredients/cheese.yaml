@@ -1,6 +1,9 @@
 id: cheese
-name_en: cheese
-name_fr: fromage
+names:
+  en:
+    name: cheese
+  fr:
+    name: fromage
 serving_mode: weight
 food_group: dairy
 states:

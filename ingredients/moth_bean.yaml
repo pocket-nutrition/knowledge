@@ -1,13 +1,23 @@
 id: moth_bean
-name_en: moth bean
-name_fr: haricot mat
+names:
+  en:
+    name: moth bean
+    aliases:
+    - mothbeans
+  fr:
+    name: haricot mat
+    aliases:
+    - haricot moth
 serving_mode: weight
 food_group: legume
+variant_of: black_eyed_pea
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 195.0
+    density_g_ml: 0.75
   raw:
     portion_g: 70.0
+    density_g_ml: 0.83
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

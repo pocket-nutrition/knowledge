@@ -1,6 +1,9 @@
 id: mare_milk
-name_en: mare milk
-name_fr: lait de jument
+names:
+  en:
+    name: mare milk
+  fr:
+    name: lait de jument
 serving_mode: volume
 food_group: dairy
 states:

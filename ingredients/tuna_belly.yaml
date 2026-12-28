@@ -1,6 +1,9 @@
 id: tuna_belly
-name_en: tuna belly
-name_fr: ventrèche de thon
+names:
+  en:
+    name: tuna belly
+  fr:
+    name: ventrèche de thon
 serving_mode: weight
 food_group: fish
 states:

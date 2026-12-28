@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '167754'
-canonical_ingredient_id: pumelo
+canonical_ingredient_id: pomelo
 label: Pummelo, raw
 cooking_method: raw
 match_method: auto_ai

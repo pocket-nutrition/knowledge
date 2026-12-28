@@ -1,8 +1,12 @@
 id: octopus
-name_en: octopus
-name_fr: poulpe
+names:
+  en:
+    name: octopus
+  fr:
+    name: poulpe
 serving_mode: weight
 food_group: fish
+foodex2: A02JE
 states:
   raw:
     portion_g: 100.0

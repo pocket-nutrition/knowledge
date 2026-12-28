@@ -1,0 +1,10 @@
+source: bls
+source_id: U042232
+label: Pork/beef, mince mixed, deep-frozen, boiled
+meta:
+  group: U
+  name_de: Schwein/Rind, Hackfleisch gemischt, tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

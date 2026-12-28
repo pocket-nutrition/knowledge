@@ -1,6 +1,9 @@
 id: psyllium_husk
-name_en: psyllium husk
-name_fr: téguments de psyllium
+names:
+  en:
+    name: psyllium husk
+  fr:
+    name: téguments de psyllium
 serving_mode: measure
 food_group: other
 states:

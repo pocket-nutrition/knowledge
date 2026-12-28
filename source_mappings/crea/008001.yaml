@@ -1,0 +1,9 @@
+source: crea
+source_id: 008001
+label: Oranges blondes, fresh
+meta:
+  foodex2: A0DZB
+  name_original: Arance bionde, fresche
+canonical_ingredient_id: orange
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: bison
-name_en: bison
-name_fr: bison
+names:
+  en:
+    name: bison
+  fr:
+    name: bison
 food_group: meat
 states:
   raw:

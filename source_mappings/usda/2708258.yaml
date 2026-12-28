@@ -1,4 +1,4 @@
-canonical_ingredient_id: pretzel
+canonical_ingredient_id: null
 confidence: 0.65
 label: Pretzel chips, hard, gluten free
 match_method: name_en_partial

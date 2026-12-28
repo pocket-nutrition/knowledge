@@ -1,6 +1,9 @@
 id: slivered_almond
-name_en: slivered almond
-name_fr: amandes effilées
+names:
+  en:
+    name: slivered almond
+  fr:
+    name: amandes effilées
 serving_mode: weight
 food_group: nut_seed
 states:

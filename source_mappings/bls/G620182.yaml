@@ -1,0 +1,10 @@
+source: bls
+source_id: G620182
+label: Carrot fried without fat (pan)
+meta:
+  group: G
+  name_de: Karotte/Möhre, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: carrot
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

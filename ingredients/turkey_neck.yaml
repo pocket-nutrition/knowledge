@@ -1,6 +1,9 @@
 id: turkey_neck
-name_en: turkey neck
-name_fr: cou de dinde
+names:
+  en:
+    name: turkey neck
+  fr:
+    name: cou de dinde
 serving_mode: weight
 food_group: meat
 states:
@@ -11,5 +14,5 @@ states:
     density_g_ml: 1.05
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

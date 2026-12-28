@@ -1,6 +1,9 @@
 id: pasta_salad_mix
-name_en: pasta salad mix
-name_fr: salade de pâtes
+names:
+  en:
+    name: pasta salad mix
+  fr:
+    name: salade de pâtes
 serving_mode: weight
 food_group: cereal
 states:

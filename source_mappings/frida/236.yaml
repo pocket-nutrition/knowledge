@@ -1,0 +1,9 @@
+source: frida
+source_id: '236'
+label: Pepper, black
+meta:
+  foodex2: A019C
+  name_original: Peber, sort
+canonical_ingredient_id: black_pepper
+confidence: 0.8
+match_method: foodex2

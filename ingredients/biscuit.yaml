@@ -1,6 +1,9 @@
 id: biscuit
-name_en: biscuit
-name_fr: biscuit
+names:
+  en:
+    name: biscuit
+  fr:
+    name: biscuit
 serving_mode: weight
 food_group: baked_good
 states:

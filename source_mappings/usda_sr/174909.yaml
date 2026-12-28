@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: cornbread
+confidence: 0.9
 label: Bread, cornbread, dry mix, prepared with 2% milk, 80% margarine, and eggs
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Baked Products
 source: usda_sr
 source_id: '174909'
+review:
+  ingredient: cornbread
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

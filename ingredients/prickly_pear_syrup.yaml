@@ -1,6 +1,9 @@
 id: prickly_pear_syrup
-name_en: prickly pear syrup
-name_fr: sirop de figue de Barbarie
+names:
+  en:
+    name: prickly pear syrup
+  fr:
+    name: sirop de figue de Barbarie
 serving_mode: measure
 food_group: sweetener
 states:

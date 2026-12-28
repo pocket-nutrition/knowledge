@@ -1,8 +1,12 @@
 id: apple_butter
-name_en: apple butter
-name_fr: beurre de pommes
+names:
+  en:
+    name: apple butter
+  fr:
+    name: beurre de pommes
 serving_mode: measure
 food_group: fruit
+foodex2: A04MN
 states:
   raw:
     portion_g: 20.0

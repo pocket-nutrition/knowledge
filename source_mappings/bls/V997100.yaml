@@ -1,0 +1,10 @@
+source: bls
+source_id: V997100
+label: Chicken breast fillet in its own juice, canned
+meta:
+  group: V
+  name_de: Hähnchenbrustfilet im eigenen Saft, Konserve
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

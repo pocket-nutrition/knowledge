@@ -1,0 +1,10 @@
+source: bls
+source_id: U471172
+label: Veal shank, grilled
+meta:
+  group: U
+  name_de: Kalb Haxe, gegrillt
+canonical_ingredient_id: veal_shank
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

@@ -1,0 +1,12 @@
+source: crea
+source_id: '006000'
+label: Mushrooms, prataioli, raw / Funghi coltivati, prataioli, crudi
+canonical_ingredient_id: button_mushroom
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Prataioli is Agaricus bisporus, the common cultivated mushroom.
+  reader: ai

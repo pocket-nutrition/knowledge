@@ -1,6 +1,9 @@
 id: spice_cake_mix
-name_en: spice cake mix
-name_fr: préparation pour gâteau aux épices
+names:
+  en:
+    name: spice cake mix
+  fr:
+    name: préparation pour gâteau aux épices
 serving_mode: weight
 food_group: cereal
 states:

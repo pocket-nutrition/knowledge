@@ -1,6 +1,9 @@
 id: chamoy
-name_en: chamoy
-name_fr: chamoy
+names:
+  en:
+    name: chamoy
+  fr:
+    name: chamoy
 serving_mode: measure
 food_group: sauce
 states:

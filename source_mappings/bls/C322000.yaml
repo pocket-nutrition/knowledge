@@ -1,0 +1,10 @@
+source: bls
+source_id: C322000
+label: Buckwheat raw
+meta:
+  group: C
+  name_de: Buchweizen roh
+canonical_ingredient_id: buckwheat
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

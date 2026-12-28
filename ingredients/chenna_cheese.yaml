@@ -1,6 +1,12 @@
 id: chenna_cheese
-name_en: chenna cheese
-name_fr: chhena
+names:
+  en:
+    name: chenna cheese
+    aliases:
+    - chhena
+    - chhana
+  fr:
+    name: chhena
 serving_mode: weight
 food_group: dairy
 states:
@@ -9,7 +15,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- chhena
-- chhana
 display_unit: g

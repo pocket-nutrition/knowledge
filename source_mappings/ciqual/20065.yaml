@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20065'
-canonical_ingredient_id: kohlrabi
+canonical_ingredient_id: kohl_rabi
 label: Chou-rave, cru
 cooking_method: raw
 match_method: name_fr_before_comma

@@ -1,6 +1,9 @@
 id: soft_ripened_cheese
-name_en: soft-ripened cheese
-name_fr: fromage à pâte molle
+names:
+  en:
+    name: soft-ripened cheese
+  fr:
+    name: fromage à pâte molle
 serving_mode: weight
 food_group: dairy
 states:

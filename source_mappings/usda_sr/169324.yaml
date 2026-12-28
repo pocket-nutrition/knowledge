@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '169324'
-canonical_ingredient_id: yellow_snap_beans
+canonical_ingredient_id: wax_bean
 label: Beans, snap, yellow, frozen, all styles, unprepared
 cooking_method: raw
 match_method: auto_ai

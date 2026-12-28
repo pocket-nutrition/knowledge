@@ -1,0 +1,12 @@
+source: crea
+source_id: '004500'
+label: Lentils, dried, raw / Lenticchie, secche
+canonical_ingredient_id: lentil
+cooking_method: dry
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lentil
+  verdict: same_food
+  reason: Dried lentils uncooked; raw counting accepted for pulses.
+  reader: ai

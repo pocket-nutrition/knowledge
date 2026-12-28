@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '2617'
+label: White cabbage pan-fried or stir-fried / Kål stekt el. wokad
+canonical_ingredient_id: white_cabbage
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: white_cabbage
+  verdict: added_fat
+  reason: Pan-fried; fat 3.8 g against 0.1 raw shows added fat
+  reader: ai
+  rechecked_by: ai

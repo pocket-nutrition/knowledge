@@ -1,6 +1,9 @@
 id: bar_sugar
-name_en: bar sugar
-name_fr: sucre semoule fin
+names:
+  en:
+    name: bar sugar
+  fr:
+    name: sucre semoule fin
 serving_mode: measure
 food_group: sweetener
 states:

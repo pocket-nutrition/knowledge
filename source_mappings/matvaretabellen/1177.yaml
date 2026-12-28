@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1177'
+label: Vanilla sugar
+meta:
+  foodex2: A032R
+  name_original: Vaniljesukker
+canonical_ingredient_id: vanilla_sugar
+confidence: 0.8
+match_method: name_en_exact

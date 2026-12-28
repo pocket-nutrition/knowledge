@@ -1,0 +1,14 @@
+source: nevo
+source_id: '665'
+label: Plantain ripe raw
+meta:
+  foodex2: A01LE
+  name_original: Banaan bak- rijp rauw
+canonical_ingredient_id: plantain
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: plantain
+  verdict: same_food
+  reason: Ripe raw plantain; same food, ripeness stage.
+  reader: ai

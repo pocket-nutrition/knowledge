@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '830'
+label: Beans, white, uncooked / Hvite bønner, tørre
+canonical_ingredient_id: white_bean
+cooking_method: dry
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: white_bean
+  verdict: same_food
+  reason: Dried white beans counted as raw; water high but acceptable.
+  reader: ai

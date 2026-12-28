@@ -1,0 +1,9 @@
+source: isgem
+source_id: '363'
+label: Kiwi fruit, raw
+meta:
+  foodex2: A01JT
+  name_original: KÍVÍ
+canonical_ingredient_id: kiwi
+confidence: 0.8
+match_method: name_en_exact

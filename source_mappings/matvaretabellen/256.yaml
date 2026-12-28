@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '256'
+label: Sausage, chorizo
+meta:
+  foodex2: A025C
+  name_original: Chorizo, pølse
+canonical_ingredient_id: chorizo
+confidence: 0.8
+match_method: foodex2

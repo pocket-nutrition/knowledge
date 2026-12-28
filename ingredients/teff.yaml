@@ -1,12 +1,17 @@
 id: teff
-name_en: teff
-name_fr: teff
+names:
+  en:
+    name: teff
+  fr:
+    name: teff
 serving_mode: weight
 food_group: cereal
 states:
   raw:
     portion_g: 50.0
-    density_g_ml: 0.8
+    density_g_ml: 0.82
+  cooked:
+    density_g_ml: 1.07
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

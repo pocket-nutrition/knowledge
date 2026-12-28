@@ -1,0 +1,10 @@
+source: bls
+source_id: C141000
+label: Barley whole grain, raw
+meta:
+  group: C
+  name_de: Gerste ganzes Korn, roh
+canonical_ingredient_id: barley
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

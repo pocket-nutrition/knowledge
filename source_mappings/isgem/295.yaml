@@ -1,0 +1,9 @@
+source: isgem
+source_id: '295'
+label: Turbot, fillet, raw
+meta:
+  foodex2: A02BG
+  name_original: SANDHVERFA, hrá
+canonical_ingredient_id: turbot
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1099'
+label: Kumquat
+meta:
+  foodex2: A0DRT
+  name_original: Kumquat
+canonical_ingredient_id: kumquat
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: U452132
+label: Veal breast, boiled
+meta:
+  group: U
+  name_de: Kalb Brust, gekocht
+canonical_ingredient_id: veal_breast
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

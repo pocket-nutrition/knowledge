@@ -1,6 +1,9 @@
 id: ginger_garlic_paste
-name_en: ginger-garlic paste
-name_fr: pâte gingembre-ail
+names:
+  en:
+    name: ginger-garlic paste
+  fr:
+    name: pâte gingembre-ail
 serving_mode: measure
 food_group: spice_herb
 states:

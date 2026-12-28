@@ -1,6 +1,9 @@
 id: sprite
-name_en: sprite
-name_fr: sprite
+names:
+  en:
+    name: sprite
+  fr:
+    name: sprite
 serving_mode: volume
 food_group: beverage
 states:

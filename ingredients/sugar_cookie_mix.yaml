@@ -1,6 +1,9 @@
 id: sugar_cookie_mix
-name_en: sugar cookie mix
-name_fr: préparation pour biscuits au sucre
+names:
+  en:
+    name: sugar cookie mix
+  fr:
+    name: préparation pour biscuits au sucre
 serving_mode: weight
 food_group: cereal
 states:

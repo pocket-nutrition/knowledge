@@ -1,4 +1,4 @@
-canonical_ingredient_id: coffee
+canonical_ingredient_id: instant_coffee
 confidence: 0.8
 label: Café, poudre soluble
 match_method: auto_before_comma

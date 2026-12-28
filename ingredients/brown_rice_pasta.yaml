@@ -1,17 +1,21 @@
 id: brown_rice_pasta
-name_en: brown rice pasta
-name_fr: pâtes de riz complet
-name_fr_plural: pâtes de riz complet
+names:
+  en:
+    name: brown rice pasta
+    aliases:
+    - rice pasta
+  fr:
+    name: pâtes de riz complet
+    plural: pâtes de riz complet
+    aliases:
+    - pâtes de riz
 serving_mode: weight
 food_group: cereal
+variant_of: pasta
 states:
   raw:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- rice pasta
-aliases_fr:
-- pâtes de riz
 display_unit: g

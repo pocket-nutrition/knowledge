@@ -1,6 +1,9 @@
 id: chicken_soup
-name_en: chicken soup
-name_fr: soupe au poulet
+names:
+  en:
+    name: chicken soup
+  fr:
+    name: soupe au poulet
 serving_mode: volume
 food_group: prepared_dish
 states:
@@ -10,7 +13,7 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

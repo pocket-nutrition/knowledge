@@ -1,0 +1,13 @@
+confidence: 0.85
+cooking_method: boiled
+nutrient_retention:
+  calcium_mg: 0.9
+  iron_mg: 0.9
+  magnesium_mg: 0.75
+  niacin_mg: 0.75
+  phosphorus_mg: 0.75
+  potassium_mg: 0.7
+  vitamin_b6_mg: 0.65
+  vitamin_c_mg: 0.55
+raw_id: quince
+source: bls_pair

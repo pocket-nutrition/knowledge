@@ -1,20 +1,25 @@
 id: bitter_melon
-name_en: Bitter Melon
-name_fr: Melon amer
+names:
+  en:
+    name: Bitter Melon
+    aliases:
+    - bitter gourd
+    - karela
+  fr:
+    name: Melon amer
+    aliases:
+    - margose
+    - momordique
+    - karela
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 124.0
     density_g_ml: 0.524
+  cooked:
+    density_g_ml: 0.55
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- bitter gourd
-- karela
-aliases_fr:
-- margose
-- momordique
-- karela
 display_unit: g

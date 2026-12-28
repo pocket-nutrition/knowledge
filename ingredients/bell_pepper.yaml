@@ -2,10 +2,17 @@ can_eat_cooked: true
 can_eat_raw: true
 food_group: vegetable
 id: bell_pepper
-name_en: bell pepper
-name_fr: poivron
+names:
+  en:
+    name: bell pepper
+    aliases:
+    - sweet pepper
+  fr:
+    name: poivron
 states:
   raw:
-    density_g_ml: 1.03
+    density_g_ml: 0.63
     portion_g: 106
+  cooked:
+    density_g_ml: 0.66
 typical_state: raw

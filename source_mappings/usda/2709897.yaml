@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709897'
-canonical_ingredient_id: cauliflower
+canonical_ingredient_id: null
 label: Cauliflower, fresh, cooked, no added fat
 cooking_method: cooked
 match_method: auto_before_comma

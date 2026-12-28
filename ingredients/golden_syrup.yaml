@@ -1,8 +1,12 @@
 id: golden_syrup
-name_en: golden syrup
-name_fr: mélasse claire
+names:
+  en:
+    name: golden syrup
+  fr:
+    name: mélasse claire
 serving_mode: volume
 food_group: sweetener
+foodex2: A034D
 states:
   raw:
     portion_g: 20.0

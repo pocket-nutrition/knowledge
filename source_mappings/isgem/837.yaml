@@ -1,0 +1,9 @@
+source: isgem
+source_id: '837'
+label: Marzipan
+meta:
+  foodex2: A034Y
+  name_original: MARSIPAN
+canonical_ingredient_id: marzipan
+confidence: 0.8
+match_method: foodex2

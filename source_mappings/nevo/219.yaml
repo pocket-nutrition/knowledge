@@ -1,0 +1,9 @@
+source: nevo
+source_id: '219'
+label: Tapioca pearls dry
+meta:
+  foodex2: A011J
+  name_original: Tapioca parels droog
+canonical_ingredient_id: tapioca_pearl
+confidence: 0.8
+match_method: foodex2

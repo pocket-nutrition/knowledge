@@ -1,6 +1,11 @@
 id: canned_black_eyed_pea
-name_en: canned black-eyed pea
-name_fr: haricots à œil noir en conserve
+names:
+  en:
+    name: canned black-eyed pea
+  fr:
+    name: haricots à œil noir en conserve
+    aliases:
+    - cornille en conserve
 serving_mode: weight
 food_group: legume
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- cornille en conserve
 display_unit: g

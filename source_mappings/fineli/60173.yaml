@@ -1,0 +1,9 @@
+source: fineli
+source_id: '60173'
+label: TORTILLA CHIPS, CHEESE FLACOUR, DORITOS
+meta:
+  foodex2: A00FD
+  name_original: TORTILLASIPSI, MAISSILASTU, MAUSTETTU JUUSTOLLA, DORITOS
+canonical_ingredient_id: tortilla_chips
+confidence: 0.8
+match_method: foodex2

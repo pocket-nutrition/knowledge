@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709672'
-canonical_ingredient_id: carrot
+canonical_ingredient_id: null
 label: Carrots, canned, cooked, fat added, NS as to fat type
 cooking_method: cooked
 match_method: auto_ai

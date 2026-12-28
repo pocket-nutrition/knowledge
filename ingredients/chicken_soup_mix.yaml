@@ -1,6 +1,9 @@
 id: chicken_soup_mix
-name_en: chicken soup mix
-name_fr: préparation pour soupe au poulet
+names:
+  en:
+    name: chicken soup mix
+  fr:
+    name: préparation pour soupe au poulet
 serving_mode: measure
 food_group: prepared_dish
 states:

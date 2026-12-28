@@ -1,8 +1,12 @@
 id: apple_cider_vinegar
-name_en: apple cider vinegar
-name_fr: vinaigre de cidre de pomme
+names:
+  en:
+    name: apple cider vinegar
+  fr:
+    name: vinaigre de cidre de pomme
 serving_mode: measure
 food_group: sauce
+foodex2: A044N
 states:
   raw:
     portion_g: 15.0

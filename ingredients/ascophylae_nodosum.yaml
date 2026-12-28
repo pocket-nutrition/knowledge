@@ -1,8 +1,12 @@
 id: ascophylae_nodosum
-name_en: Ascophyllum nodosum
-name_fr: Ascophylle noueux
+names:
+  en:
+    name: Ascophyllum nodosum
+  fr:
+    name: Ascophylle noueux
 serving_mode: weight
 food_group: seaweed
+foodex2: A00ZQ
 states:
   raw:
     portion_g: 100.0

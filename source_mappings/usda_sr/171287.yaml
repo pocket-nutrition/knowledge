@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '171287'
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Raw whole fresh chicken egg.
+  reader: ai

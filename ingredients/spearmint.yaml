@@ -1,11 +1,17 @@
 id: spearmint
-name_en: spearmint
-name_fr: menthe verte
+names:
+  en:
+    name: spearmint
+  fr:
+    name: menthe verte
 serving_mode: weight
 food_group: spice_herb
 states:
   raw:
     portion_g: 5.0
+    density_g_ml: 0.39
+  cooked:
+    density_g_ml: 0.1
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

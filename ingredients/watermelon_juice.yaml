@@ -1,6 +1,9 @@
 id: watermelon_juice
-name_en: watermelon juice
-name_fr: jus de pastèque
+names:
+  en:
+    name: watermelon juice
+  fr:
+    name: jus de pastèque
 serving_mode: volume
 food_group: beverage
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - glass
 - cup
 display_unit: ml
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

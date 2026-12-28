@@ -1,6 +1,9 @@
 id: eucalyptus_oil
-name_en: eucalyptus oil
-name_fr: huile d'eucalyptus
+names:
+  en:
+    name: eucalyptus oil
+  fr:
+    name: huile d’eucalyptus
 serving_mode: measure
 food_group: other
 states:

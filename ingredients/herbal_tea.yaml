@@ -1,8 +1,12 @@
 id: herbal_tea
-name_en: herbal tea
-name_fr: tisane aux plantes
+names:
+  en:
+    name: herbal tea
+  fr:
+    name: tisane aux plantes
 serving_mode: volume
 food_group: beverage
+foodex2: A03LG
 states:
   raw:
     portion_g: 200.0

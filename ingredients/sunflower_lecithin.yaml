@@ -1,6 +1,9 @@
 id: sunflower_lecithin
-name_en: sunflower lecithin
-name_fr: lécithine de tournesol
+names:
+  en:
+    name: sunflower lecithin
+  fr:
+    name: lécithine de tournesol
 serving_mode: measure
 food_group: other
 states:

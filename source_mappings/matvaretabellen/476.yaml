@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '476'
+label: Wheat, grain
+meta:
+  foodex2: A001N
+  name_original: Hvete, helkorn
+canonical_ingredient_id: wheat_berry
+confidence: 0.8
+match_method: manual

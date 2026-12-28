@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4514'
+label: Potato raw e.g. King Edward
+meta:
+  foodex2: A00ZT
+  name_original: Potatis King Edward rå
+canonical_ingredient_id: potato
+confidence: 0.8
+match_method: foodex2

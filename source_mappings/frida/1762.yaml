@@ -1,0 +1,9 @@
+source: frida
+source_id: '1762'
+label: Parsnips, imported, raw
+meta:
+  foodex2: A00QR
+  name_original: Pastinak, importeret, rå
+canonical_ingredient_id: parsnip
+confidence: 0.8
+match_method: foodex2

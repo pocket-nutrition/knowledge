@@ -1,8 +1,11 @@
 id: salade_nicoise
-name_en: nicoise salad
-name_fr: salade niçoise
-aliases_fr:
-- salade nicoise
+names:
+  en:
+    name: nicoise salad
+  fr:
+    name: salade niçoise
+    aliases:
+    - salade nicoise
 components:
 - ingredient_id: lettuce
   weight_g: 50

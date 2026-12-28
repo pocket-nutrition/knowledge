@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31557'
+label: CHILI, GREEN, RAW
+meta:
+  foodex2: A00JB
+  name_original: CHILI, VIHREÄ, TUORE
+canonical_ingredient_id: chili_pepper
+confidence: 0.8
+match_method: foodex2

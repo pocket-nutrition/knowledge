@@ -1,8 +1,12 @@
 id: black_forest_ham
-name_en: black forest ham
-name_fr: jambon de la Forêt-Noire
+names:
+  en:
+    name: black forest ham
+  fr:
+    name: jambon de la Forêt-Noire
 serving_mode: weight
 food_group: processed_meat
+variant_of: ham
 states:
   raw:
     portion_g: 30.0

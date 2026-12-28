@@ -1,6 +1,9 @@
 id: maca_powder
-name_en: maca powder
-name_fr: poudre de maca
+names:
+  en:
+    name: maca powder
+  fr:
+    name: poudre de maca
 serving_mode: measure
 food_group: spice_herb
 states:

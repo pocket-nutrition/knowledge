@@ -1,6 +1,9 @@
 id: black_cardamom
-name_en: black cardamom
-name_fr: cardamome noire
+names:
+  en:
+    name: black cardamom
+  fr:
+    name: cardamome noire
 serving_mode: measure
 food_group: spice_herb
 states:

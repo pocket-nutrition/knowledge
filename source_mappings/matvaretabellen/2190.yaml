@@ -1,0 +1,15 @@
+source: matvaretabellen
+source_id: '2190'
+label: Kale, frozen, raw
+meta:
+  foodex2: A00GM
+  name_original: Grønnkål, fryst, rå
+canonical_ingredient_id: kale
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: kale
+  verdict: same_food
+  reason: Plain frozen uncooked kale; values close to fresh.
+  reader: ai
+  rechecked_by: ai

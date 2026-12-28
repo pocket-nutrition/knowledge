@@ -1,14 +1,19 @@
 id: quail
-name_en: quail
-name_fr: caille
+names:
+  en:
+    name: quail
+    unit_label: quail
+  fr:
+    name: caille
+    unit_label: caille
 serving_mode: item
-unit_label_en: quail
-unit_label_fr: caille
 food_group: meat
+foodex2: A01TB
 states:
   cooked:
     portion_g: 180.0
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

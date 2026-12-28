@@ -1,6 +1,9 @@
 id: sambar_powder
-name_en: sambar powder
-name_fr: poudre de sambar
+names:
+  en:
+    name: sambar powder
+  fr:
+    name: poudre de sambar
 serving_mode: measure
 food_group: spice_herb
 states:

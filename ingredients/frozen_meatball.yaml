@@ -1,11 +1,14 @@
 id: frozen_meatball
-name_en: frozen meatball
-name_fr: boulette de viande surgelée
-name_en_plural: frozen meatballs
-name_fr_plural: boulettes de viande surgelées
+names:
+  en:
+    name: frozen meatball
+    plural: frozen meatballs
+    unit_label: meatball
+  fr:
+    name: boulette de viande surgelée
+    plural: boulettes de viande surgelées
+    unit_label: boulette
 serving_mode: item
-unit_label_en: meatball
-unit_label_fr: boulette
 food_group: meat
 states:
   raw:

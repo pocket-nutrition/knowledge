@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31555'
+label: POMEGRANATE, WITHOUT SKIN
+meta:
+  foodex2: A01LH
+  name_original: GRANAATTIOMENA, KUORITTU
+canonical_ingredient_id: pomegranate
+confidence: 0.8
+match_method: foodex2

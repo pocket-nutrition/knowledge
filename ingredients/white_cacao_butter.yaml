@@ -1,6 +1,9 @@
 id: white_cacao_butter
-name_en: white cacao butter
-name_fr: beurre de cacao blanc
+names:
+  en:
+    name: white cacao butter
+  fr:
+    name: beurre de cacao blanc
 serving_mode: weight
 food_group: fat
 states:

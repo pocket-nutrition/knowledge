@@ -1,10 +1,14 @@
 id: ostrich_egg
-name_en: ostrich egg
-name_fr: œuf d'autruche
+names:
+  en:
+    name: ostrich egg
+    unit_label: egg
+  fr:
+    name: œuf d’autruche
+    unit_label: œuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: œuf
 food_group: egg
+variant_of: egg
 states:
   raw:
     portion_g: 125.0

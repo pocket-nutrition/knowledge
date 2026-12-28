@@ -1,0 +1,10 @@
+source: bls
+source_id: T424152
+label: Sea trout stewed
+meta:
+  group: T
+  name_de: Meerforelle gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

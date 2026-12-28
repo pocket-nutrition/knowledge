@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '4939'
+label: Broccoli boiled w/o salt frozen product / Broccoli kokt u. salt frysvara
+canonical_ingredient_id: broccoli
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Frozen broccoli boiled without salt; matches boiled state.
+  reader: ai

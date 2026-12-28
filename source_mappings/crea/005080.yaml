@@ -1,0 +1,12 @@
+source: crea
+source_id: 005080
+label: Beet, raw / Bieta, cruda
+canonical_ingredient_id: chard
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chard
+  verdict: same_food
+  reason: Labelled beet, but Italian 'bieta' is chard; carbs fit leaf.
+  reader: ai

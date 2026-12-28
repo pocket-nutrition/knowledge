@@ -1,8 +1,12 @@
 id: mont_d_or_vacherin
-name_en: mont d'or vacherin
-name_fr: Vacherin Mont D'Or
+names:
+  en:
+    name: mont d'or vacherin
+  fr:
+    name: Vacherin Mont D’Or
 serving_mode: weight
 food_group: dairy
+foodex2: A02RR
 states:
   raw:
     portion_g: 30.0

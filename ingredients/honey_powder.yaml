@@ -1,6 +1,9 @@
 id: honey_powder
-name_en: honey powder
-name_fr: poudre de miel
+names:
+  en:
+    name: honey powder
+  fr:
+    name: poudre de miel
 serving_mode: measure
 food_group: sweetener
 states:

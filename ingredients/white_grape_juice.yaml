@@ -1,6 +1,9 @@
 id: white_grape_juice
-name_en: white grape juice
-name_fr: jus de raisin blanc
+names:
+  en:
+    name: white grape juice
+  fr:
+    name: jus de raisin blanc
 serving_mode: volume
 food_group: beverage
 states:

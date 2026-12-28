@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '26025'
-canonical_ingredient_id: cod_fillet
+canonical_ingredient_id: cod
 label: Cabillaud, cuit à la vapeur
 cooking_method: steamed
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Plain steamed cod; energy fits its protein and water.
+  reader: ai
+  rechecked_by: ai

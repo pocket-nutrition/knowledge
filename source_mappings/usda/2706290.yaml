@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706290'
-canonical_ingredient_id: fish_raw
+canonical_ingredient_id: null
 label: Fish, salmon, steamed
 cooking_method: steamed
 match_method: auto_before_comma

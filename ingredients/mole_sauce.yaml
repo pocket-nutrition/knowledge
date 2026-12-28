@@ -1,6 +1,9 @@
 id: mole_sauce
-name_en: mole sauce
-name_fr: sauce mole
+names:
+  en:
+    name: mole sauce
+  fr:
+    name: sauce mole
 serving_mode: volume
 food_group: sauce
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - tablespoon
 - cup
 display_unit: ml
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

@@ -2,8 +2,11 @@ can_eat_cooked: true
 can_eat_raw: true
 food_group: cereal
 id: noodle
-name_en: noodle
-name_fr: nouille
+names:
+  en:
+    name: noodle
+  fr:
+    name: nouille
 states:
   raw:
     portion_g: 100

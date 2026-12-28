@@ -1,6 +1,9 @@
 id: corn_relish
-name_en: corn relish
-name_fr: relish de maïs
+names:
+  en:
+    name: corn relish
+  fr:
+    name: relish de maïs
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: G213132
+label: New Zealand spinach boiled
+meta:
+  group: G
+  name_de: Neuseeländer Spinat gekocht
+canonical_ingredient_id: tetragone_cornue
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

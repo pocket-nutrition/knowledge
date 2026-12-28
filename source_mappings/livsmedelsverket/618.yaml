@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '618'
+label: Apricot canned w/ juice
+meta:
+  foodex2: A01NS
+  name_original: Aprikos konserv. m. juice
+canonical_ingredient_id: canned_apricot
+confidence: 0.8
+match_method: manual

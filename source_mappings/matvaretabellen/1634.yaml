@@ -1,0 +1,14 @@
+source: matvaretabellen
+source_id: '1634'
+label: Cookie, sweet, biscotti
+meta:
+  foodex2: A009V
+  name_original: Biscotti
+canonical_ingredient_id: biscotti
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: biscotti
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

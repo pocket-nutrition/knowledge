@@ -1,0 +1,9 @@
+source: crea
+source_id: '122500'
+label: Salema, fresh
+meta:
+  foodex2: A029Y
+  name_original: Salpa
+canonical_ingredient_id: saupe
+confidence: 0.8
+match_method: foodex2

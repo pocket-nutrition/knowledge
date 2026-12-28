@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11054'
+label: APRICOT, AVERAGE, WITHOUT STONE
+meta:
+  foodex2: A01GF
+  name_original: APRIKOOSI, KESKIARVO, KIVETÖN
+canonical_ingredient_id: apricot
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '7026'
+label: Quinoa flour
+meta:
+  foodex2: A04KT
+  name_original: Quinoamjöl
+canonical_ingredient_id: quinoa_flour
+confidence: 0.8
+match_method: name_en_exact

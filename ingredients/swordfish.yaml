@@ -1,8 +1,12 @@
 id: swordfish
-name_en: swordfish
-name_fr: espadon
+names:
+  en:
+    name: swordfish
+  fr:
+    name: espadon
 serving_mode: weight
 food_group: fish
+foodex2: A07Y0
 states:
   cooked:
     portion_g: 130.0

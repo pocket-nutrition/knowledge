@@ -1,6 +1,11 @@
 id: chocolate_milk
-name_en: chocolate milk
-name_fr: lait chocolaté
+names:
+  en:
+    name: chocolate milk
+  fr:
+    name: lait chocolaté
+    aliases:
+    - lait au chocolat
 serving_mode: volume
 food_group: dairy
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- lait au chocolat
 serving_unit_types:
 - glass
 - cup

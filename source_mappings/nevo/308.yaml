@@ -1,0 +1,9 @@
+source: nevo
+source_id: '308'
+label: Oil peanut
+meta:
+  foodex2: A037A
+  name_original: Olie arachide-
+canonical_ingredient_id: peanut_oil
+confidence: 0.8
+match_method: foodex2

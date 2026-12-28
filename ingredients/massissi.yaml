@@ -1,7 +1,11 @@
 id: massissi
-name_en: Massissi
-name_fr: Massissi
+names:
+  en:
+    name: Massissi
+  fr:
+    name: Massissi
 food_group: vegetable
+foodex2: A00KA
 states:
   raw:
     portion_g: 150.0

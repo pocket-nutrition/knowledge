@@ -1,11 +1,15 @@
 id: goose
-name_en: goose
-name_fr: oie
+names:
+  en:
+    name: goose
+  fr:
+    name: oie
 food_group: meat
+foodex2: A01SS
 states:
   cooked:
     portion_g: 150.0
-    density_g_ml: 1.016
+    density_g_ml: 0.59
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted

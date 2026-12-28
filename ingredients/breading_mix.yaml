@@ -1,6 +1,9 @@
 id: breading_mix
-name_en: breading mix
-name_fr: chapelure assaisonnée
+names:
+  en:
+    name: breading mix
+  fr:
+    name: chapelure assaisonnée
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: T780172
+label: European oyster grilled
+meta:
+  group: T
+  name_de: Europäische Auster gegrillt
+canonical_ingredient_id: oyster
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

@@ -1,6 +1,14 @@
 id: willow_leaf
-name_en: willow leaf
-name_fr: feuille de saule
+names:
+  en:
+    name: willow leaf
+    aliases:
+    - willow leaves
+    - young willow leaves
+  fr:
+    name: feuille de saule
+    aliases:
+    - feuilles de saule
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,9 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- willow leaves
-- young willow leaves
-aliases_fr:
-- feuilles de saule
 display_unit: g

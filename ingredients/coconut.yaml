@@ -1,14 +1,18 @@
 id: coconut
-name_en: coconut
-name_fr: noix de coco
+names:
+  en:
+    name: coconut
+    unit_label: coconut
+  fr:
+    name: noix de coco
+    unit_label: noix de coco
 serving_mode: item
-unit_label_en: coconut
-unit_label_fr: noix de coco
 food_group: nut_seed
+foodex2: A014K
 states:
   raw:
     portion_g: 400.0
-    density_g_ml: 1.037
+    density_g_ml: 0.36
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

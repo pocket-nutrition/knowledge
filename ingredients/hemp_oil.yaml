@@ -1,8 +1,12 @@
 id: hemp_oil
-name_en: hemp oil
-name_fr: huile de chanvre
+names:
+  en:
+    name: hemp oil
+  fr:
+    name: huile de chanvre
 serving_mode: volume
 food_group: fat
+foodex2: A18FZ
 states:
   raw:
     portion_g: 15.0

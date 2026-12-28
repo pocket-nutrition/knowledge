@@ -1,0 +1,10 @@
+source: bls
+source_id: C113032
+label: Wheat flakes, boiled
+meta:
+  group: C
+  name_de: Weizen Flocken, gekocht
+canonical_ingredient_id: wheat_flakes
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

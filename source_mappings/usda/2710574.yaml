@@ -1,4 +1,4 @@
-canonical_ingredient_id: pina_colada_mix
+canonical_ingredient_id: null
 confidence: 0.65
 label: Pina Colada, nonalcoholic
 match_method: auto_token

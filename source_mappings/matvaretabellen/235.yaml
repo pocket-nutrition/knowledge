@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '235'
+label: Chicken, drumstick, without skin, raw / Kylling, lårklubbe (underlår), uten skinn, rå
+canonical_ingredient_id: chicken_drumstick
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_drumstick
+  verdict: variety
+  reason: Drumstick without skin, raw; fat lower.
+  reader: ai

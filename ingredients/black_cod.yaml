@@ -1,6 +1,13 @@
 id: black_cod
-name_en: black cod
-name_fr: charbonnier
+names:
+  en:
+    name: black cod
+    aliases:
+    - sablefish
+  fr:
+    name: charbonnier
+    aliases:
+    - morue charbonnière
 serving_mode: weight
 food_group: fish
 states:
@@ -10,8 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- sablefish
-aliases_fr:
-- morue charbonnière
 display_unit: g

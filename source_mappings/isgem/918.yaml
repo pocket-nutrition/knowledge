@@ -1,0 +1,14 @@
+source: isgem
+source_id: '918'
+label: Couscous, cooked / KÚSKÚS, soðið
+canonical_ingredient_id: couscous
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: couscous
+  verdict: same_food
+  reader: ai
+  reason: 'Copy of the cooked couscous of USDA SR: most values are identical, it is not a second measurement.'
+  rechecked_by: ai
+ignored: 'Copy of the cooked couscous of USDA SR: most values are identical, it is not a second measurement.'

@@ -1,0 +1,10 @@
+source: bls
+source_id: T710200
+label: Crayfish deep-frozen
+meta:
+  group: T
+  name_de: Edelkrebs/Flusskrebs, tiefgefroren
+canonical_ingredient_id: crayfish
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

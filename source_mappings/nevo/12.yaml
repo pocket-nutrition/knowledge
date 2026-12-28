@@ -1,0 +1,9 @@
+source: nevo
+source_id: '12'
+label: Beetroot raw
+meta:
+  foodex2: A00QG
+  name_original: Biet rode rauw
+canonical_ingredient_id: beetroot
+confidence: 0.8
+match_method: foodex2

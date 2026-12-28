@@ -1,6 +1,9 @@
 id: flax_milk
-name_en: flax milk
-name_fr: lait de lin
+names:
+  en:
+    name: flax milk
+  fr:
+    name: lait de lin
 serving_mode: volume
 food_group: beverage
 states:

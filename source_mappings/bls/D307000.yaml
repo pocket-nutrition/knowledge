@@ -1,0 +1,11 @@
+source: bls
+source_id: D307000
+label: Dark chocolate torte (shortcrust pastry and Viennese sponge cake light) with
+  apple wine-cream
+meta:
+  group: D
+  name_de: Herrentorte (Mürbeteig und Wiener Boden hell) mit Apfel-Weincreme
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

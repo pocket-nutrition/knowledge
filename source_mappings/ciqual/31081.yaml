@@ -1,8 +1,13 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: caramel_candy
+confidence: 0.9
 label: Bonbon tendre, au caramel
-match_method: auto_name
+match_method: ai_review
 meta:
   group: produits sucrés
 source: ciqual
 source_id: '31081'
+review:
+  ingredient: caramel_candy
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

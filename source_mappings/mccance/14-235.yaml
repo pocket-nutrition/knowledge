@@ -1,8 +1,15 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: prune
 confidence: 0.9
 label: Prunes, flesh and skin, stewed without sugar
-match_method: auto_ai
+match_method: ai_review
 meta:
   group: FA
 source: mccance
 source_id: 14-235
+cooking_method: boiled
+review:
+  ingredient: prune
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

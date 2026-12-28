@@ -1,0 +1,9 @@
+source: bls
+source_id: R963000
+label: Egg-herb spread
+meta:
+  group: R
+  name_de: Brotaufstrich Ei-Kräuter
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

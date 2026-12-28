@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32959'
+label: WHITE BREAD, WHEAT FLOUR, OLIVE OIL, HIGH SODIUM, ARINALEIPÄ, LEIPÄAITTA, LIDL
+meta:
+  foodex2: A005E
+  name_original: VAALEA LEIPÄ, ARINALEIPÄ, LEIPÄAITTA, LIDL, OLIIVIÖLJY, VOIMAKASSUOLAINEN
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

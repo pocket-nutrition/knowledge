@@ -1,7 +1,13 @@
 id: langoustine
-name_en: langoustine
-name_fr: Langoustine
+names:
+  en:
+    name: langoustine
+    aliases:
+    - scampi
+  fr:
+    name: Langoustine
 food_group: shellfish
+foodex2: A02FS
 states:
   raw:
     portion_g: 100.0

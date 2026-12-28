@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '745'
+label: Taco shells
+meta:
+  foodex2: A006V
+  name_original: Tacoskjell
+canonical_ingredient_id: taco_shell
+confidence: 0.8
+match_method: name_en_exact

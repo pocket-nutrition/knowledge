@@ -1,0 +1,12 @@
+source: fineli
+source_id: '362'
+label: AUBERGINE / MUNAKOISO
+canonical_ingredient_id: eggplant
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: eggplant
+  verdict: same_food
+  reason: Raw aubergine; values match raw eggplant rows.
+  reader: ai

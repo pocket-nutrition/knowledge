@@ -1,6 +1,12 @@
 id: gajjeralla
-name_en: gajrela
-name_fr: gajar halwa
+names:
+  en:
+    name: gajrela
+    aliases:
+    - gajar halwa
+    - carrot halwa
+  fr:
+    name: gajar halwa
 serving_mode: weight
 food_group: prepared_dish
 states:
@@ -9,7 +15,4 @@ states:
     density_g_ml: 0.9
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- gajar halwa
-- carrot halwa
+typical_state: processed

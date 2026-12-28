@@ -1,0 +1,10 @@
+confidence: 0.81
+cooking_method: roasted
+notes: 'Inherited from tomato (ciqual_pair): variant_of in ingredients/green_tomato.yaml'
+nutrient_retention:
+  niacin_mg: 0.82
+  potassium_mg: 0.82
+  vitamin_b6_mg: 0.72
+  vitamin_c_mg: 0.65
+raw_id: green_tomato
+source: variant

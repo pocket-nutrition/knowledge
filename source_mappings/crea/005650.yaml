@@ -1,0 +1,9 @@
+source: crea
+source_id: '005650'
+label: Leeks, raw
+meta:
+  foodex2: A00SB
+  name_original: Porri, crudi
+canonical_ingredient_id: leek
+confidence: 0.8
+match_method: foodex2

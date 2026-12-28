@@ -1,0 +1,17 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor -2 % for "Potatoes, with or without peel"
+  (Boiled, Steamed)
+nutrient_retention:
+  calcium_mg: 0.95
+  iron_mg: 0.95
+  magnesium_mg: 0.88
+  niacin_mg: 0.85
+  phosphorus_mg: 0.88
+  potassium_mg: 0.87
+  vitamin_b6_mg: 0.75
+  vitamin_c_mg: 0.72
+  zinc_mg: 0.95
+raw_id: potato
+source: fsanz_npc
+yield_factor: 0.98

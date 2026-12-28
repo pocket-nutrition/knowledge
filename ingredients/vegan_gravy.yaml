@@ -1,6 +1,9 @@
 id: vegan_gravy
-name_en: vegan gravy
-name_fr: sauce végétalienne
+names:
+  en:
+    name: vegan gravy
+  fr:
+    name: sauce végétalienne
 serving_mode: volume
 food_group: sauce
 states:
@@ -11,7 +14,7 @@ states:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - tablespoon
 - cup

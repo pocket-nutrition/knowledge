@@ -1,9 +1,16 @@
 id: choux_pastry_shell
-name_en: choux pastry shell
-name_fr: coque de pâte à choux
+names:
+  en:
+    name: choux pastry shell
+    aliases:
+    - cream puff shell
+    unit_label: shell
+  fr:
+    name: coque de pâte à choux
+    aliases:
+    - chou pâtissier
+    unit_label: coque
 serving_mode: item
-unit_label_en: shell
-unit_label_fr: coque
 food_group: baked_good
 states:
   cooked:
@@ -11,9 +18,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- cream puff shell
-aliases_fr:
-- chou pâtissier
+typical_state: processed
 display_unit: g

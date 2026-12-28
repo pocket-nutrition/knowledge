@@ -1,13 +1,17 @@
 id: soy_meal
-name_en: soy meal
-name_fr: Farine de soja
+names:
+  en:
+    name: soy meal
+  fr:
+    name: tourteau de soja
 serving_mode: weight
 food_group: legume
 states:
   processed:
     portion_g: 30.0
     density_g_ml: 0.55
-  raw: {}
+  raw:
+    density_g_ml: 0.52
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed

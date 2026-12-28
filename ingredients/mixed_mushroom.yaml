@@ -1,7 +1,11 @@
 id: mixed_mushroom
-name_en: mixed mushroom
-name_fr: champignon (mélange)
+names:
+  en:
+    name: mixed mushroom
+  fr:
+    name: champignon (mélange)
 food_group: vegetable
+foodex2: A0ETG
 states:
   cooked:
     portion_g: 80.0

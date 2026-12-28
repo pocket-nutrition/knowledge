@@ -1,6 +1,9 @@
 id: lemon_balm
-name_en: lemon balm
-name_fr: mélisse
+names:
+  en:
+    name: lemon balm
+  fr:
+    name: mélisse
 serving_mode: weight
 food_group: spice_herb
 states:

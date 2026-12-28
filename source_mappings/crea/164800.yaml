@@ -1,0 +1,9 @@
+source: crea
+source_id: '164800'
+label: Cheese, soft, mascarpone
+meta:
+  foodex2: A02QH
+  name_original: Mascarpone
+canonical_ingredient_id: mascarpone_cheese
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: crea
+source_id: '109010'
+label: Snail
+meta:
+  foodex2: A02LK
+  name_original: Lumaca, cruda
+canonical_ingredient_id: snail
+confidence: 0.8
+match_method: foodex2

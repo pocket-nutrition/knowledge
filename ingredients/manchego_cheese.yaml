@@ -1,6 +1,9 @@
 id: manchego_cheese
-name_en: manchego cheese
-name_fr: fromage manchego
+names:
+  en:
+    name: manchego cheese
+  fr:
+    name: fromage manchego
 serving_mode: weight
 food_group: dairy
 states:

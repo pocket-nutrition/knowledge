@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2996'
+label: Sausage Chorizo
+meta:
+  foodex2: A025C
+  name_original: Worst Chorizo
+canonical_ingredient_id: chorizo
+confidence: 0.8
+match_method: foodex2

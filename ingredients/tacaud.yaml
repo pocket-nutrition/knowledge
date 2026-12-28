@@ -1,8 +1,12 @@
 id: tacaud
-name_en: pouting
-name_fr: tacaud
+names:
+  en:
+    name: pouting
+  fr:
+    name: tacaud
 serving_mode: weight
 food_group: fish
+foodex2: A02CJ
 states:
   raw:
     portion_g: 80.0

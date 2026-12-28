@@ -1,6 +1,9 @@
 id: kashk
-name_en: kashk
-name_fr: kashk
+names:
+  en:
+    name: kashk
+  fr:
+    name: kashk
 serving_mode: measure
 food_group: dairy
 states:

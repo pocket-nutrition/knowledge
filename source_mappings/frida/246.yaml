@@ -1,0 +1,9 @@
+source: frida
+source_id: '246'
+label: Wine, white, sparkling, champagne
+meta:
+  foodex2: A03NA
+  name_original: Hvidvin, mousserende, champagne
+canonical_ingredient_id: champagne
+confidence: 0.8
+match_method: foodex2

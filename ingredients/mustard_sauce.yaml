@@ -1,6 +1,9 @@
 id: mustard_sauce
-name_en: mustard sauce
-name_fr: sauce moutarde
+names:
+  en:
+    name: mustard sauce
+  fr:
+    name: sauce moutarde
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,0 +1,15 @@
+confidence: 0.8
+cooking_method: roasted
+notes: 'USDA Agriculture Handbook 102 (1975), item 2132: Quail, Ready-to-cook carcass,
+  roasted at 163 °c for 35 to 40 min, yield 78 %'
+nutrient_retention:
+  iron_mg: 0.94
+  niacin_mg: 0.78
+  phosphorus_mg: 0.85
+  potassium_mg: 0.78
+  vitamin_b12_ug: 0.82
+  vitamin_b6_mg: 0.71
+  zinc_mg: 0.94
+raw_id: quail
+source: usda_ah102
+yield_factor: 0.78

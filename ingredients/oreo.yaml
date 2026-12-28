@@ -1,9 +1,12 @@
 id: oreo
-name_en: oreo
-name_fr: oreo
+names:
+  en:
+    name: oreo
+    unit_label: cookie
+  fr:
+    name: oreo
+    unit_label: biscuit
 serving_mode: item
-unit_label_en: cookie
-unit_label_fr: biscuit
 food_group: baked_good
 states:
   raw:

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2790'
+label: Wheat bread white pita
+meta:
+  foodex2: A006S
+  name_original: Tarwebrood wit pita
+canonical_ingredient_id: pita
+confidence: 0.8
+match_method: foodex2

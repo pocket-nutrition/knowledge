@@ -1,18 +1,24 @@
 id: chayote
-name_en: chayote
-name_fr: chayotte
+names:
+  en:
+    name: chayote
+    aliases:
+    - cho cho
+    - christophine
+    - chayote squash
+  fr:
+    name: chayotte
+    aliases:
+    - christophine
+    - chouchou
 food_group: vegetable
+foodex2: A00JZ
 states:
   raw:
     portion_g: 168.0
     density_g_ml: 1.059
+  cooked:
+    density_g_ml: 0.7
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- cho cho
-- christophine
-- chayote squash
-aliases_fr:
-- christophine
-- chouchou

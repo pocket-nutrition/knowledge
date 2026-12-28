@@ -1,0 +1,9 @@
+source: isgem
+source_id: '153'
+label: Cream, fat 36%
+meta:
+  foodex2: A02ML
+  name_original: RJÓMI
+canonical_ingredient_id: cream
+confidence: 0.8
+match_method: manual

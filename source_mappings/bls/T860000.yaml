@@ -1,0 +1,10 @@
+source: bls
+source_id: T860000
+label: Caviar paste
+meta:
+  group: T
+  name_de: Kaviarcreme/Kaviarpaste
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

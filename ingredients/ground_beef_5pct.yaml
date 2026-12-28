@@ -1,18 +1,22 @@
 id: ground_beef_5pct
-name_en: ground beef 5% fat
-name_fr: bœuf haché 5% MG
+names:
+  en:
+    name: ground beef 5% fat
+    aliases:
+    - lean ground beef
+    - lean minced beef
+  fr:
+    name: bœuf haché 5% MG
+    aliases:
+    - steak haché 5% MG
+    - viande hachée 5% MG
 serving_mode: weight
 food_group: meat
+foodex2: A049S
 states:
   raw:
     portion_g: 150.0
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- lean ground beef
-- lean minced beef
-aliases_fr:
-- steak haché 5% MG
-- viande hachée 5% MG
 display_unit: g

@@ -1,4 +1,4 @@
-canonical_ingredient_id: turkey
+canonical_ingredient_id: null
 confidence: 0.8
 label: Turkey, light meat, skin eaten
 match_method: auto_before_comma

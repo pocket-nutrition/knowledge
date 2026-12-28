@@ -1,6 +1,9 @@
 id: soy_cream
-name_en: soy cream
-name_fr: crème de soja
+names:
+  en:
+    name: soy cream
+  fr:
+    name: crème de soja
 serving_mode: volume
 food_group: legume
 states:

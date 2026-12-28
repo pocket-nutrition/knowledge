@@ -1,9 +1,12 @@
 id: samosa_sheet
-name_en: samosa sheet
-name_fr: pâte à samoussa
+names:
+  en:
+    name: samosa sheet
+    unit_label: sheet
+  fr:
+    name: pâte à samoussa
+    unit_label: feuille
 serving_mode: item
-unit_label_en: sheet
-unit_label_fr: feuille
 food_group: cereal
 states:
   raw:

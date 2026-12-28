@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11735'
+label: OYSTER MUSHROOM, RAW
+meta:
+  foodex2: A00TR
+  name_original: OSTERIVINOKAS
+canonical_ingredient_id: oyster_mushroom
+confidence: 0.8
+match_method: foodex2

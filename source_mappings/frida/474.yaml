@@ -1,0 +1,9 @@
+source: frida
+source_id: '474'
+label: Burbot, raw
+meta:
+  foodex2: A04RN
+  name_original: Knude, rå
+canonical_ingredient_id: burbot
+confidence: 0.8
+match_method: foodex2

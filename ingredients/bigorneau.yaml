@@ -1,20 +1,24 @@
 id: bigorneau
-name_en: periwinkle
-name_fr: Bigorneau
+names:
+  en:
+    name: periwinkle
+    aliases:
+    - periwinkle
+    - winkle
+    - winkles
+  fr:
+    name: Bigorneau
+    aliases:
+    - vignot
+    - littorine
 serving_mode: weight
 food_group: shellfish
+foodex2: A02GX
 states:
   raw:
     portion_g: 80.0
     density_g_ml: 1.065
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- periwinkle
-- winkle
-- sea snail
-aliases_fr:
-- vignot
-- littorine
+typical_state: boiled
 display_unit: g

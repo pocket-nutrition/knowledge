@@ -1,0 +1,10 @@
+source: bls
+source_id: V050232
+label: Snails edible/escargots, deep-frozen, boiled
+meta:
+  group: V
+  name_de: Schnecken tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

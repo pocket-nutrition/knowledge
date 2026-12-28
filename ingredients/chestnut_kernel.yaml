@@ -1,6 +1,9 @@
 id: chestnut_kernel
-name_en: chestnut kernel
-name_fr: châtaigne décortiquée
+names:
+  en:
+    name: chestnut kernel
+  fr:
+    name: châtaigne décortiquée
 serving_mode: weight
 food_group: nut_seed
 states:

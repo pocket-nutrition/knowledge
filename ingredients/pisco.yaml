@@ -1,6 +1,9 @@
 id: pisco
-name_en: pisco
-name_fr: pisco
+names:
+  en:
+    name: pisco
+  fr:
+    name: pisco
 serving_mode: volume
 food_group: alcohol
 states:

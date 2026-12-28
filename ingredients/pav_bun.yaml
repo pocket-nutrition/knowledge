@@ -1,9 +1,12 @@
 id: pav_bun
-name_en: pav bun
-name_fr: petit pain pav
+names:
+  en:
+    name: pav bun
+    unit_label: bun
+  fr:
+    name: petit pain pav
+    unit_label: petit pain
 serving_mode: item
-unit_label_en: bun
-unit_label_fr: petit pain
 food_group: baked_good
 states:
   processed:

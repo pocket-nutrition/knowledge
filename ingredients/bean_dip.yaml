@@ -1,6 +1,9 @@
 id: bean_dip
-name_en: bean dip
-name_fr: trempette de haricots
+names:
+  en:
+    name: bean dip
+  fr:
+    name: trempette de haricots
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,6 +1,9 @@
 id: v8_juice
-name_en: v8 juice
-name_fr: v8
+names:
+  en:
+    name: v8 juice
+  fr:
+    name: v8
 serving_mode: volume
 food_group: beverage
 states:

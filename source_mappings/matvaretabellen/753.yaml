@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '753'
+label: Potatoes, early, raw / Potet, tidligpotet, rå
+canonical_ingredient_id: new_potato
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: new_potato
+  verdict: same_food
+  reason: Early potato (new potato), raw; values fit
+  reader: ai

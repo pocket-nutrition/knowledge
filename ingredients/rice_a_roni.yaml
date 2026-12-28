@@ -1,12 +1,15 @@
 id: rice_a_roni
-name_en: rice-a-roni
-name_fr: rice-a-roni
+names:
+  en:
+    name: rice-a-roni
+  fr:
+    name: rice-a-roni
 serving_mode: weight
 food_group: prepared_dish
 states:
   raw:
     portion_g: 70.0
-    density_g_ml: 0.717
+    density_g_ml: 0.7
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed

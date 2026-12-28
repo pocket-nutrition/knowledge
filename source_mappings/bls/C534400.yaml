@@ -1,0 +1,12 @@
+source: bls
+source_id: C534400
+label: Extruded cereals sweetened, unfilled, fruit/honey/caramel/chocolate flavoured,
+  fortified with vitamins and minerals
+meta:
+  group: C
+  name_de: Cerealien extrudiert, gesüßt, ungefüllt, mit Frucht-/Honig-/Karamell-/Schokogeschmack,
+    angereichert mit Vitaminen und Mineralstoffen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

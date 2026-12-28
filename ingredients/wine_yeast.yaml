@@ -1,6 +1,9 @@
 id: wine_yeast
-name_en: wine yeast
-name_fr: wine yeast
+names:
+  en:
+    name: wine yeast
+  fr:
+    name: wine yeast
 serving_mode: measure
 food_group: other
 states:

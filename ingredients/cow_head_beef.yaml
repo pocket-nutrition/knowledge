@@ -1,6 +1,9 @@
 id: cow_head_beef
-name_en: cow head beef
-name_fr: tête de bœuf
+names:
+  en:
+    name: cow head beef
+  fr:
+    name: tête de bœuf
 serving_mode: weight
 food_group: meat
 states:
@@ -8,5 +11,6 @@ states:
     portion_g: 150.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

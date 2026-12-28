@@ -1,4 +1,4 @@
-canonical_ingredient_id: chicken_wing
+canonical_ingredient_id: null
 confidence: 0.9
 label: Chicken "wings", plain, from other sources
 match_method: auto_ai

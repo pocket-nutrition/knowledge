@@ -1,6 +1,9 @@
 id: kamut_flake
-name_en: kamut flake
-name_fr: flocons de kamut
+names:
+  en:
+    name: kamut flake
+  fr:
+    name: flocons de kamut
 serving_mode: weight
 food_group: cereal
 states:

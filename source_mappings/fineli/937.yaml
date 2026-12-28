@@ -1,0 +1,9 @@
+source: fineli
+source_id: '937'
+label: TEA, GREEN TEA
+meta:
+  foodex2: A03LD
+  name_original: TEE, VIHREÄ TEE
+canonical_ingredient_id: green_tea
+confidence: 0.8
+match_method: foodex2

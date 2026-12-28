@@ -1,0 +1,10 @@
+source: bls
+source_id: V486132
+label: Turkey breast, without skin, boiled
+meta:
+  group: V
+  name_de: Pute Brust, ohne Haut, gekocht
+canonical_ingredient_id: turkey_breast
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

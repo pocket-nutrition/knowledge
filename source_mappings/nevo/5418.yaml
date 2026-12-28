@@ -1,0 +1,12 @@
+source: nevo
+source_id: '5418'
+label: Gnocchi unprepared / Gnocchi onbereid
+canonical_ingredient_id: gnocchi
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: gnocchi
+  verdict: same_food
+  reason: Unprepared gnocchi; values match fresh raw gnocchi.
+  reader: ai

@@ -1,0 +1,10 @@
+source: bls
+source_id: F323152
+label: Black currant stewed
+meta:
+  group: F
+  name_de: Johannisbeere schwarz gedünstet
+canonical_ingredient_id: blackcurrant
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed

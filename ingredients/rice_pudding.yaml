@@ -1,6 +1,9 @@
 id: rice_pudding
-name_en: rice pudding
-name_fr: riz au lait
+names:
+  en:
+    name: rice pudding
+  fr:
+    name: riz au lait
 serving_mode: weight
 food_group: dairy
 states:
@@ -12,5 +15,5 @@ states:
     density_g_ml: 1.071
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

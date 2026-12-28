@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1263'
+label: Pike-perch raw
+meta:
+  foodex2: A027Y
+  name_original: Gös rå
+canonical_ingredient_id: zander
+confidence: 0.8
+match_method: foodex2

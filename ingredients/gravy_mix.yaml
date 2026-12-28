@@ -1,6 +1,9 @@
 id: gravy_mix
-name_en: Gravy mix
-name_fr: préparation pour sauce au jus de viande
+names:
+  en:
+    name: Gravy mix
+  fr:
+    name: préparation pour sauce au jus de viande
 serving_mode: measure
 food_group: sauce
 states:

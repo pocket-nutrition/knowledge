@@ -1,0 +1,13 @@
+confidence: 0.8
+cooking_method: fried
+notes: FSANZ NPC 2026 weight change factor -12 % for "Eggs, chicken" (Fried, Boiled,
+  Scrambled)
+nutrient_retention:
+  niacin_mg: 0.89
+  vitamin_b12_ug: 0.9
+  vitamin_b6_mg: 0.83
+  vitamin_c_mg: 0.87
+  vitamin_d_ug: 0.97
+raw_id: egg
+source: fsanz_npc
+yield_factor: 0.88

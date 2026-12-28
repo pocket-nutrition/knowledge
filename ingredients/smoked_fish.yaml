@@ -1,6 +1,9 @@
 id: smoked_fish
-name_en: smoked fish
-name_fr: poisson fumé
+names:
+  en:
+    name: smoked fish
+  fr:
+    name: poisson fumé
 serving_mode: weight
 food_group: fish
 states:

@@ -1,10 +1,14 @@
 id: asian_pear
-name_en: asian pear
-name_fr: nashi
+names:
+  en:
+    name: asian pear
+    unit_label: pear
+  fr:
+    name: nashi
+    unit_label: nashi
 serving_mode: item
-unit_label_en: pear
-unit_label_fr: nashi
 food_group: fruit
+variant_of: pear
 states:
   raw:
     portion_g: 198.0

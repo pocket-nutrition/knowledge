@@ -1,6 +1,12 @@
 id: luo_han_guo
-name_en: monk fruit
-name_fr: fruit de moine
+names:
+  en:
+    name: monk fruit
+    aliases:
+    - monk fruit
+    - luo han guo
+  fr:
+    name: fruit de moine
 serving_mode: measure
 food_group: sweetener
 states:
@@ -10,9 +16,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- monk fruit
-- luo han guo
 serving_unit_types:
 - teaspoon
 display_unit: g

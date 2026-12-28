@@ -1,6 +1,9 @@
 id: tomme_des_pyrenees
-name_en: Tomme des Pyrénées cheese
-name_fr: Tomme des Pyrénées
+names:
+  en:
+    name: Tomme des Pyrénées cheese
+  fr:
+    name: Tomme des Pyrénées
 serving_mode: weight
 food_group: dairy
 states:

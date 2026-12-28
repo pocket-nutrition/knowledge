@@ -1,0 +1,9 @@
+source: frida
+source_id: '167'
+label: Wine, white, average values
+meta:
+  foodex2: A03MV
+  name_original: Hvidvin, uspec.
+canonical_ingredient_id: white_wine
+confidence: 0.8
+match_method: foodex2

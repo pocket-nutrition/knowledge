@@ -1,5 +1,5 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: cheese
+confidence: 0.9
 label: Fromage (aliment moyen)
 match_method: auto_name
 meta:

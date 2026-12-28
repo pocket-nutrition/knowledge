@@ -1,6 +1,9 @@
 id: black_sugar
-name_en: black sugar
-name_fr: sucre noir
+names:
+  en:
+    name: black sugar
+  fr:
+    name: sucre noir
 serving_mode: weight
 food_group: sweetener
 states:

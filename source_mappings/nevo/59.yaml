@@ -1,0 +1,12 @@
+source: nevo
+source_id: '59'
+label: Bean sprouts boiled / Tauge gekookt
+canonical_ingredient_id: bean_sprout
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: bean_sprout
+  verdict: same_food
+  reason: Boiled mung bean sprouts counted as boiled; values fit.
+  reader: ai

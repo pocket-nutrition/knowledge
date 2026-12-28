@@ -1,9 +1,14 @@
 id: roast_beef
-name_en: roast beef
-name_fr: rosbif
+names:
+  en:
+    name: roast beef
+    aliases:
+    - deli roast beef
+    unit_label: slice
+  fr:
+    name: rosbif
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: processed_meat
 states:
   cooked:
@@ -11,9 +16,5 @@ states:
   raw: {}
 can_eat_raw: true
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- deli roast beef
-aliases_fr:
-- rôti de bœuf
+typical_state: processed
 display_unit: g

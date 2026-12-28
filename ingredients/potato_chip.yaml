@@ -1,22 +1,29 @@
 id: potato_chip
-name_en: potato chip
-name_fr: chips de pomme de terre
-name_en_plural: potato chips
-name_fr_plural: chips de pomme de terre
+names:
+  en:
+    name: potato chip
+    plural: potato chips
+    aliases:
+    - crisps
+    - potato crisps
+    - potato chips
+  fr:
+    name: chips de pomme de terre
+    plural: chips de pomme de terre
+    aliases:
+    - chips
 serving_mode: weight
 food_group: vegetable
+foodex2: A0BYS
 states:
   raw:
     portion_g: 30.0
     density_g_ml: 0.15
+  cooked:
+    density_g_ml: 0.11
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
-aliases_en:
-- crisps
-- potato crisps
-aliases_fr:
-- chips
 serving_unit_types:
 - small_handful
 - handful

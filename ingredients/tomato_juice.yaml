@@ -1,8 +1,12 @@
 id: tomato_juice
-name_en: tomato juice
-name_fr: jus de tomate
+names:
+  en:
+    name: tomato juice
+  fr:
+    name: jus de tomate
 serving_mode: volume
 food_group: beverage
+foodex2: A03CJ
 states:
   raw:
     portion_g: 136.0

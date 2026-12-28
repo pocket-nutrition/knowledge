@@ -1,7 +1,11 @@
 id: crouton
-name_en: crouton
-name_fr: crouton
+names:
+  en:
+    name: crouton
+  fr:
+    name: crouton
 food_group: baked_good
+foodex2: A007B
 states:
   raw:
     portion_g: 100.0

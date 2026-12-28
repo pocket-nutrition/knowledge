@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '28001'
-canonical_ingredient_id: pork_butt
+canonical_ingredient_id: pork_shoulder
 label: Porc, épaule crue
 cooking_method: raw
 match_method: auto_ai

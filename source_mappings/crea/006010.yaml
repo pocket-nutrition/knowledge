@@ -1,0 +1,12 @@
+source: crea
+source_id: '006010'
+label: Mushrooms, pleurotes, raw / Funghi coltivati, pleurotes, crudi
+canonical_ingredient_id: oyster_mushroom
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: oyster_mushroom
+  verdict: same_food
+  reason: Pleurotes raw; the oyster mushroom in Italian.
+  reader: ai

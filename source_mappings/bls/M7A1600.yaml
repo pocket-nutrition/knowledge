@@ -1,0 +1,9 @@
+source: bls
+source_id: M7A1600
+label: Cream cheese made from goat's milk, min. 45 % fat in dry matter
+meta:
+  group: M
+  name_de: Frischkäse aus Ziegenmilch, Natur, mind. 45 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

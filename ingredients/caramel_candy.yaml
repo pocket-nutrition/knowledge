@@ -1,9 +1,12 @@
 id: caramel_candy
-name_en: caramel candy
-name_fr: bonbon au caramel
+names:
+  en:
+    name: caramel candy
+    unit_label: piece
+  fr:
+    name: bonbon au caramel
+    unit_label: bonbon
 serving_mode: item
-unit_label_en: piece
-unit_label_fr: bonbon
 food_group: sweetener
 states:
   raw:

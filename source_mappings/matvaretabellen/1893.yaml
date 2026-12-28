@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '1893'
+label: Celeriac, cooked / Sellerirot, kokt
+canonical_ingredient_id: celeriac
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: celeriac
+  verdict: same_food
+  reason: Cooked celeriac root; values consistent with other boiled rows
+  reader: ai

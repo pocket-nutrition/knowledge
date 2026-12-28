@@ -1,6 +1,9 @@
 id: pickled_ginger
-name_en: pickled ginger
-name_fr: gingembre mariné (gari)
+names:
+  en:
+    name: pickled ginger
+  fr:
+    name: gingembre mariné (gari)
 serving_mode: weight
 food_group: vegetable
 states:

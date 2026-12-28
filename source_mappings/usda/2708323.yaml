@@ -1,4 +1,4 @@
-canonical_ingredient_id: waffle
+canonical_ingredient_id: null
 confidence: 0.75
 label: Waffle, whole grain, fast food / restaurant
 match_method: name_en_before_comma

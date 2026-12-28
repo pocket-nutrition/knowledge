@@ -1,0 +1,9 @@
+source: bls
+source_id: M182300
+label: Evaporated milk semi-skimmed, min. 1 % to < 7.5 % fat
+meta:
+  group: M
+  name_de: Kondensmilch teilentrahmt, mind. 1 % bis < 7,5 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,6 +1,9 @@
 id: korean_bbq_sauce
-name_en: korean bbq sauce
-name_fr: sauce barbecue coréenne
+names:
+  en:
+    name: korean bbq sauce
+  fr:
+    name: sauce barbecue coréenne
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: U040132
+label: Pork/beef, mince mixed, boiled
+meta:
+  group: U
+  name_de: Schwein/Rind, Hackfleisch gemischt, gekocht
+canonical_ingredient_id: mixed_ground_meat
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

@@ -1,6 +1,9 @@
 id: greek_vinaigrette
-name_en: Greek vinaigrette
-name_fr: vinaigrette grecque
+names:
+  en:
+    name: Greek vinaigrette
+  fr:
+    name: vinaigrette grecque
 serving_mode: measure
 food_group: sauce
 states:

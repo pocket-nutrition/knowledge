@@ -1,6 +1,9 @@
 id: raspberry_juice_concentrate
-name_en: raspberry juice concentrate
-name_fr: concentré de jus de framboise
+names:
+  en:
+    name: raspberry juice concentrate
+  fr:
+    name: concentré de jus de framboise
 serving_mode: volume
 food_group: beverage
 states:

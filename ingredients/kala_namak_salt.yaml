@@ -1,6 +1,9 @@
 id: kala_namak_salt
-name_en: kala namak salt
-name_fr: sel noir de kala namak
+names:
+  en:
+    name: kala namak salt
+  fr:
+    name: sel noir de kala namak
 serving_mode: measure
 food_group: spice_herb
 states:

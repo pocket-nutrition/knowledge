@@ -1,0 +1,12 @@
+source: crea
+source_id: 005085
+label: Beet, boiled in distilled water, no salt, drained / Bieta, cotta, bollita
+canonical_ingredient_id: chard
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chard
+  verdict: same_food
+  reason: Boiled chard (bieta); values match chard boiled rows.
+  reader: ai

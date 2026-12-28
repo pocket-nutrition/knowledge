@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709877'
-canonical_ingredient_id: beets
+canonical_ingredient_id: null
 label: Beets, canned, reduced sodium, cooked
 cooking_method: cooked
 match_method: auto_ai

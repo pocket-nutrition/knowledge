@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1693'
+label: Ice cream w/ artificial sweeteners app. 6% fat
+meta:
+  foodex2: A02QA
+  name_original: Glass lättglass m. sötningsm. fett ca 6%
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

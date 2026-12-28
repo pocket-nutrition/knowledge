@@ -1,6 +1,9 @@
 id: chimichurri_sauce
-name_en: chimichurri sauce
-name_fr: sauce chimichurri
+names:
+  en:
+    name: chimichurri sauce
+  fr:
+    name: sauce chimichurri
 serving_mode: measure
 food_group: sauce
 states:

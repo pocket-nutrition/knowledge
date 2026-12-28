@@ -1,0 +1,10 @@
+source: bls
+source_id: W185000
+label: Debrecziner sausage raw, small, firm
+meta:
+  group: W
+  name_de: Debrecziner roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

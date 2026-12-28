@@ -1,7 +1,10 @@
 id: canned_bean
-name_en: canned bean
-name_fr: haricots en boîte
-name_en_plural: Canned beans
+names:
+  en:
+    name: canned bean
+    plural: Canned beans
+  fr:
+    name: haricots en boîte
 serving_mode: weight
 food_group: legume
 states:

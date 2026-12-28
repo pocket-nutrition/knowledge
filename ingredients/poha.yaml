@@ -1,6 +1,9 @@
 id: poha
-name_en: poha
-name_fr: riz aplati
+names:
+  en:
+    name: poha
+  fr:
+    name: riz aplati
 serving_mode: weight
 food_group: cereal
 states:

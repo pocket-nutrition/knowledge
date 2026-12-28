@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2508'
+label: Quinoa flour
+meta:
+  foodex2: A04KS
+  name_original: Quinoamel
+canonical_ingredient_id: quinoa_flour
+confidence: 0.8
+match_method: name_en_exact

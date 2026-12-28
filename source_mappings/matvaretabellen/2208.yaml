@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2208'
+label: Brussels sprouts, cooked / Rosenkål, kokt
+canonical_ingredient_id: brussels_sprout
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brussels_sprout
+  verdict: same_food
+  reason: Cooked sprouts; values fit.
+  reader: ai

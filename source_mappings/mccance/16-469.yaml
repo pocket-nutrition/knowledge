@@ -1,6 +1,6 @@
 source: mccance
 source_id: 16-469
-canonical_ingredient_id: coley
+canonical_ingredient_id: pollock
 label: Coley, flesh only, steamed
 cooking_method: steamed
 match_method: auto_before_comma

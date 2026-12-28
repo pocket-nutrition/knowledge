@@ -1,0 +1,10 @@
+source: bls
+source_id: W514032
+label: Pork loin chop raw cured, smoked, boiled
+meta:
+  group: W
+  name_de: Kasseler, Rohpökelware, geräuchert, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

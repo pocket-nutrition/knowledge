@@ -1,0 +1,10 @@
+source: bls
+source_id: S539700
+label: Whole milk chocolate with raisins and hazelnuts
+meta:
+  group: S
+  name_de: Vollmilchschokolade mit Rosinen und Haselnüssen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

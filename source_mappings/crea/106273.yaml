@@ -1,0 +1,12 @@
+source: crea
+source_id: '106273'
+label: Chicken, wing, with skin, baked in oven, no salt, no fat added, dripped / Pollo, ala, con pelle, cotta, al forno
+canonical_ingredient_id: chicken_wing
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_wing
+  verdict: same_food
+  reason: Oven-baked wing with skin, no added fat; values fit.
+  reader: ai

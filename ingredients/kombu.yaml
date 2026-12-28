@@ -1,8 +1,12 @@
 id: kombu
-name_en: kombu
-name_fr: kombu
+names:
+  en:
+    name: kombu
+  fr:
+    name: kombu
 serving_mode: weight
 food_group: seaweed
+foodex2: A00ZQ
 states:
   raw:
     portion_g: 10.0

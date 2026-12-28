@@ -1,9 +1,12 @@
 id: crispbread
-name_en: crispbread
-name_fr: pain croustillant suédois
+names:
+  en:
+    name: crispbread
+    unit_label: slice
+  fr:
+    name: pain croustillant suédois
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: baked_good
 states:
   raw:

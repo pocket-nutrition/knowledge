@@ -1,8 +1,12 @@
 id: lamb_liver
-name_en: lamb liver
-name_fr: foie d'agneau
+names:
+  en:
+    name: lamb liver
+  fr:
+    name: foie d’agneau
 serving_mode: weight
 food_group: meat
+foodex2: A01XK
 states:
   raw:
     portion_g: 150.0

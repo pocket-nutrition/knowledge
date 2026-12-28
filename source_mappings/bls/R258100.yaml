@@ -1,0 +1,9 @@
+source: bls
+source_id: R258100
+label: Pepper black, dried
+meta:
+  group: R
+  name_de: Pfeffer schwarz, getrocknet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

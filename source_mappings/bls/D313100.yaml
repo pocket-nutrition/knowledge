@@ -1,0 +1,10 @@
+source: bls
+source_id: D313100
+label: Mocha-cream marzipan torte (water sponge cake)
+meta:
+  group: D
+  name_de: Mokkacreme-Marzipan-Torte (Wasserbiskuit)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

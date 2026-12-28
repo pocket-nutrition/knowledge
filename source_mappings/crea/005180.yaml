@@ -1,0 +1,9 @@
+source: crea
+source_id: 005180
+label: Broccoli, verde ramoso, raw
+meta:
+  foodex2: A00FN
+  name_original: Cavolo broccolo verde ramoso, crudo
+canonical_ingredient_id: broccoli
+confidence: 0.8
+match_method: foodex2

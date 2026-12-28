@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '2570'
+label: Carambola (star fruit)
+meta:
+  foodex2: A01HM
+  name_original: Carambole stjärnfrukt
+canonical_ingredient_id: carambola
+confidence: 0.8
+match_method: foodex2

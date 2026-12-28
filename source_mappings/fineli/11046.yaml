@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11046'
+label: MANDARIN, AVERAGE, WITHOUT SKIN
+meta:
+  foodex2: A01CD
+  name_original: MANDARIINI, KUORITTU
+canonical_ingredient_id: mandarin
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: farmer_s_cheese
-name_en: farmer's cheese
-name_fr: fromage fermier
+names:
+  en:
+    name: farmer's cheese
+  fr:
+    name: fromage fermier
 serving_mode: weight
 food_group: dairy
 states:

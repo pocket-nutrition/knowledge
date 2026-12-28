@@ -1,0 +1,10 @@
+source: bls
+source_id: G541032
+label: Sweet pepper green, boiled
+meta:
+  group: G
+  name_de: Gemüsepaprika grün, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

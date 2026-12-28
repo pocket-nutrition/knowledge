@@ -1,0 +1,9 @@
+source: nevo
+source_id: '402'
+label: Gin old Dutch
+meta:
+  foodex2: A03PG
+  name_original: Jenever oude
+canonical_ingredient_id: gin
+confidence: 0.8
+match_method: foodex2

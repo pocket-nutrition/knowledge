@@ -1,0 +1,12 @@
+source: fineli
+source_id: '32937'
+label: EGG, FRIED, WITHOUT FAT AND SALT / KANANMUNA, PAISTETTU, EI RASVAA, SUOLATON
+canonical_ingredient_id: egg
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Egg fried without fat or salt; state fried.
+  reader: ai

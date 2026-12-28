@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1808'
+label: Creme fraiche
+meta:
+  foodex2: A02NC
+  name_original: Creme fraiche
+canonical_ingredient_id: creme_fraiche
+confidence: 0.8
+match_method: foodex2

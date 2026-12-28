@@ -1,8 +1,12 @@
 id: strawberry_juice
-name_en: strawberry juice
-name_fr: jus de fraise
+names:
+  en:
+    name: strawberry juice
+  fr:
+    name: jus de fraise
 serving_mode: volume
 food_group: beverage
+foodex2: A0BY4
 states:
   raw:
     portion_g: 238.0

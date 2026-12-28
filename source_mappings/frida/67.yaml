@@ -1,0 +1,9 @@
+source: frida
+source_id: '67'
+label: Buckwheat, whole, raw
+meta:
+  foodex2: A000N
+  name_original: Boghvede, hel, rå
+canonical_ingredient_id: buckwheat
+confidence: 0.8
+match_method: foodex2

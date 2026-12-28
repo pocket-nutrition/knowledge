@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1932'
+label: Barley flour wholegrain
+meta:
+  foodex2: A002L
+  name_original: Kornmjöl fullkorn
+canonical_ingredient_id: barley_flour
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1331'
+label: Wine, red, 12 vol-% alcohol
+meta:
+  foodex2: A03MX
+  name_original: Rødvin, 12 vol-% alkohol
+canonical_ingredient_id: red_wine
+confidence: 0.8
+match_method: foodex2

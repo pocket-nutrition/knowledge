@@ -1,0 +1,10 @@
+source: bls
+source_id: C433000
+label: Millet flour
+meta:
+  group: C
+  name_de: Hirse Mehl
+canonical_ingredient_id: millet_flour
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

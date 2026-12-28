@@ -1,6 +1,9 @@
 id: mint_jelly
-name_en: mint jelly
-name_fr: gelée de menthe
+names:
+  en:
+    name: mint jelly
+  fr:
+    name: gelée de menthe
 serving_mode: measure
 food_group: sweetener
 states:

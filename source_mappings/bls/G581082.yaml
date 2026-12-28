@@ -1,0 +1,10 @@
+source: bls
+source_id: G581082
+label: Hokkaido pumpkin fried without fat (pan)
+meta:
+  group: G
+  name_de: Kürbis Hokkaido (C. maxima) gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

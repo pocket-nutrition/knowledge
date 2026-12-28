@@ -1,9 +1,13 @@
 id: lentil_sprout
-name_en: lentil sprout
-name_fr: Graine germée de lentille
-name_en_plural: lentil sprouts
-name_fr_plural: lentilles germées
+names:
+  en:
+    name: lentil sprout
+    plural: lentil sprouts
+  fr:
+    name: Graine germée de lentille
+    plural: lentilles germées
 food_group: vegetable
+foodex2: A00QE
 states:
   cooked: {}
   raw:

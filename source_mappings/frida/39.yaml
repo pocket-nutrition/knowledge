@@ -1,0 +1,9 @@
+source: frida
+source_id: '39'
+label: Radish, raw
+meta:
+  foodex2: A00QV
+  name_original: Radise, rå
+canonical_ingredient_id: radish
+confidence: 0.8
+match_method: name_en_exact

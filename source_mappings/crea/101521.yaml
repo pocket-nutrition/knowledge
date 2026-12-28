@@ -1,0 +1,13 @@
+source: crea
+source_id: '101521'
+label: Calf, fillet, roasted in pan, no fat added, no salt added / Vitello, filetto, cotto in padella
+canonical_ingredient_id: veal_tenderloin
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: veal_tenderloin
+  verdict: same_food
+  reason: Veal fillet pan-cooked without added fat; values fit.
+  reader: ai
+  rechecked_by: ai

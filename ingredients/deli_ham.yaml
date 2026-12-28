@@ -1,7 +1,11 @@
 id: deli_ham
-name_en: deli ham
-name_fr: jambon cru
+names:
+  en:
+    name: deli ham
+  fr:
+    name: jambon cru
 food_group: processed_meat
+foodex2: A022T
 states:
   raw:
     portion_g: 50.0

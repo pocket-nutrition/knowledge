@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '198'
+label: Liver, chicken, raw
+meta:
+  foodex2: A01XZ
+  name_original: Lever, kylling, rå
+canonical_ingredient_id: chicken_liver
+confidence: 0.8
+match_method: foodex2

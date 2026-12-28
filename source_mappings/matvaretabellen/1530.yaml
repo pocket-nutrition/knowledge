@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1530'
+label: Filo pastry
+meta:
+  foodex2: A16FH
+  name_original: Filodeig
+canonical_ingredient_id: phyllo_dough
+confidence: 0.8
+match_method: foodex2

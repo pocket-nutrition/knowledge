@@ -1,6 +1,9 @@
 id: vegetable_suet
-name_en: vegetable suet
-name_fr: suif végétal
+names:
+  en:
+    name: vegetable suet
+  fr:
+    name: suif végétal
 serving_mode: measure
 food_group: fat
 states:

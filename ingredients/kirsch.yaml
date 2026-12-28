@@ -1,6 +1,9 @@
 id: kirsch
-name_en: kirsch
-name_fr: kirsch
+names:
+  en:
+    name: kirsch
+  fr:
+    name: kirsch
 serving_mode: volume
 food_group: alcohol
 states:

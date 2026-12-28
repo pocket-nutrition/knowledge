@@ -1,6 +1,9 @@
 id: urad_dal
-name_en: urad dal
-name_fr: urad dal
+names:
+  en:
+    name: urad dal
+  fr:
+    name: urad dal
 serving_mode: weight
 food_group: legume
 states:

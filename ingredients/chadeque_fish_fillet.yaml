@@ -1,8 +1,12 @@
 food_group: fish
 id: chadeque_fish_fillet
-name_en: Chadèque fish fillet
-name_fr: Chadèque
+names:
+  en:
+    name: Chadèque fish fillet
+  fr:
+    name: Chadèque
 states:
   raw:
     density_g_ml: 1.052
     portion_g: 130
+typical_state: raw

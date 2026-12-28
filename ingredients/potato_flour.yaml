@@ -1,12 +1,17 @@
 id: potato_flour
-name_en: potato flour
-name_fr: farine de pomme de terre
+names:
+  en:
+    name: potato flour
+  fr:
+    name: farine de pomme de terre
 serving_mode: weight
 food_group: cereal
 states:
   cooked: {}
   processed:
     portion_g: 30.0
+    density_g_ml: 0.68
+  raw:
     density_g_ml: 0.68
 can_eat_raw: false
 can_eat_cooked: true

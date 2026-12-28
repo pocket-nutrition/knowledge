@@ -1,6 +1,9 @@
 id: mimosa
-name_en: mimosa
-name_fr: mimosa
+names:
+  en:
+    name: mimosa
+  fr:
+    name: mimosa
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,6 +1,9 @@
 id: thickened_cream
-name_en: thickened cream
-name_fr: crème épaisse
+names:
+  en:
+    name: thickened cream
+  fr:
+    name: crème épaisse
 serving_mode: volume
 food_group: dairy
 states:

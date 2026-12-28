@@ -1,4 +1,4 @@
-canonical_ingredient_id: simple_syrup
+canonical_ingredient_id: null
 confidence: 0.9
 label: Simple syrup
 match_method: auto_ai

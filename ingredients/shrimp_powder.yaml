@@ -1,6 +1,9 @@
 id: shrimp_powder
-name_en: shrimp powder
-name_fr: crevettes en poudre
+names:
+  en:
+    name: shrimp powder
+  fr:
+    name: crevettes en poudre
 serving_mode: measure
 food_group: shellfish
 states:

@@ -2,8 +2,14 @@ source: ciqual
 source_id: '28505'
 canonical_ingredient_id: corned_beef
 label: Corned-beef, appertisé
-cooking_method: cooked
-match_method: auto_token
-confidence: 0.65
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: corned_beef
+  verdict: same_food
+  reader: ai
+  reason: Canned corned beef is corned beef as sold.
+  rechecked_by: ai

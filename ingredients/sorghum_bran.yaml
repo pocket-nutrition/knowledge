@@ -1,6 +1,9 @@
 id: sorghum_bran
-name_en: sorghum bran
-name_fr: son de sorgho
+names:
+  en:
+    name: sorghum bran
+  fr:
+    name: son de sorgho
 serving_mode: weight
 food_group: cereal
 states:

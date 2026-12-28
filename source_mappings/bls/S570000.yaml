@@ -1,0 +1,10 @@
+source: bls
+source_id: S570000
+label: Dark chocolate
+meta:
+  group: S
+  name_de: Bitterschokolade
+canonical_ingredient_id: dark_chocolate
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,10 +1,15 @@
 id: lime
-name_en: lime
-name_fr: citron vert
+names:
+  en:
+    name: lime
+  fr:
+    name: citron vert
 food_group: fruit
+foodex2: A01CA
 states:
   raw:
     portion_g: 67.0
+    density_g_ml: 0.85
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

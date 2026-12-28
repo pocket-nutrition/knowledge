@@ -1,4 +1,4 @@
-canonical_ingredient_id: chicken_leg
+canonical_ingredient_id: null
 confidence: 0.75
 label: Chicken leg, drumstick and thigh, NS as to cooking method, skin not eaten
 match_method: name_en_before_comma

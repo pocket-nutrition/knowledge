@@ -1,7 +1,18 @@
 id: sea_bas
-name_en: sea bas
-name_fr: bar
+names:
+  en:
+    name: sea bass
+    aliases:
+    - atlantic sea bass
+    - branzino
+    - european sea bass
+  fr:
+    name: bar
+    aliases:
+    - bar commun
+    - loup de mer
 food_group: fish
+foodex2: A029T
 states:
   cooked:
     portion_g: 130.0

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2610'
+label: Wine rose
+meta:
+  foodex2: A03MY
+  name_original: Wijn rose
+canonical_ingredient_id: rose_wine
+confidence: 0.8
+match_method: foodex2

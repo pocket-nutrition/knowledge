@@ -1,8 +1,12 @@
 id: pear_juice
-name_en: pear juice
-name_fr: jus de poire
+names:
+  en:
+    name: pear juice
+  fr:
+    name: jus de poire
 serving_mode: volume
 food_group: beverage
+foodex2: A03AC
 states:
   processed:
     portion_g: 200.0

@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2643'
+label: Lobster, roasted / Hummer, ovnsstekt
+canonical_ingredient_id: lobster
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lobster
+  verdict: same_food
+  reason: Oven-roasted lobster; fat 0.7 g, no added fat
+  reader: ai

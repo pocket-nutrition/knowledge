@@ -1,6 +1,12 @@
 id: palmini
-name_en: palmini
-name_fr: palmini (pâtes de cœur de palmier)
+names:
+  en:
+    name: palmini
+    aliases:
+    - hearts of palm pasta
+    - hearts of palm noodles
+  fr:
+    name: palmini (pâtes de cœur de palmier)
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,7 +15,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- hearts of palm pasta
-- hearts of palm noodles
 display_unit: g

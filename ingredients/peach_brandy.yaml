@@ -1,6 +1,9 @@
 id: peach_brandy
-name_en: peach brandy
-name_fr: brandy de pêche
+names:
+  en:
+    name: peach brandy
+  fr:
+    name: brandy de pêche
 serving_mode: volume
 food_group: alcohol
 states:

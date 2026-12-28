@@ -1,6 +1,9 @@
 id: arbol_chile_pepper
-name_en: arbol chile pepper
-name_fr: piment d'arbol
+names:
+  en:
+    name: arbol chile pepper
+  fr:
+    name: piment d’arbol
 serving_mode: measure
 food_group: spice_herb
 states:

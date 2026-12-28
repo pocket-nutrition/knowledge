@@ -1,0 +1,12 @@
+source: fineli
+source_id: '3710'
+label: SOYA BEANS, BOILED WITHOUT SALT / SOIJAPAPU, KEITETTY, SUOLATON
+canonical_ingredient_id: soybean
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: soybean
+  verdict: same_food
+  reason: Boiled soybeans without salt; values fit.
+  reader: ai

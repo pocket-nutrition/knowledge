@@ -1,6 +1,14 @@
 id: matcha_powder
-name_en: matcha powder
-name_fr: poudre de matcha
+names:
+  en:
+    name: matcha powder
+    aliases:
+    - matcha
+    - matcha green tea
+  fr:
+    name: poudre de matcha
+    aliases:
+    - matcha
 serving_mode: measure
 food_group: spice_herb
 states:
@@ -10,11 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- matcha
-- matcha green tea
-aliases_fr:
-- matcha
 serving_unit_types:
 - teaspoon
 display_unit: g

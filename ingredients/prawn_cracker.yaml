@@ -1,6 +1,9 @@
 id: prawn_cracker
-name_en: prawn cracker
-name_fr: chips de crevette
+names:
+  en:
+    name: prawn cracker
+  fr:
+    name: chips de crevette
 serving_mode: weight
 food_group: baked_good
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: V488100
+label: Turkey giblets, raw
+meta:
+  group: V
+  name_de: Pute Innereien, roh
+canonical_ingredient_id: turkey_giblet
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

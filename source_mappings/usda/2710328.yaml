@@ -1,4 +1,4 @@
-canonical_ingredient_id: chocolate_candy
+canonical_ingredient_id: null
 confidence: 0.9
 label: Chocolate candy
 match_method: name_en_exact

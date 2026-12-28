@@ -1,6 +1,9 @@
 id: canned_sour_cherry
-name_en: canned sour cherry
-name_fr: griotte en conserve
+names:
+  en:
+    name: canned sour cherry
+  fr:
+    name: griotte en conserve
 food_group: fruit
 states:
   raw:

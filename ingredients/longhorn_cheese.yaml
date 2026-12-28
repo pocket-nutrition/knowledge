@@ -1,6 +1,9 @@
 id: longhorn_cheese
-name_en: longhorn cheese
-name_fr: fromage longhorn
+names:
+  en:
+    name: longhorn cheese
+  fr:
+    name: fromage longhorn
 serving_mode: weight
 food_group: dairy
 states:

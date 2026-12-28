@@ -1,6 +1,9 @@
 id: trottole
-name_en: trottole
-name_fr: trottole
+names:
+  en:
+    name: trottole
+  fr:
+    name: trottole
 serving_mode: weight
 food_group: cereal
 states:

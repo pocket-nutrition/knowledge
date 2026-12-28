@@ -1,8 +1,15 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: cod
+confidence: 0.9
 label: Cod, flesh only, steamed
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   group: JA
 source: mccance
 source_id: 16-467
+cooking_method: steamed
+review:
+  ingredient: cod
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

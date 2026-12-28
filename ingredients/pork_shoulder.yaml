@@ -1,8 +1,18 @@
 id: pork_shoulder
-name_en: pork shoulder
-name_fr: épaule de porc
+names:
+  en:
+    name: pork shoulder
+    aliases:
+    - pork butt
+    - Boston butt
+  fr:
+    name: épaule de porc
+    aliases:
+    - échine de porc
+    - crosse de porc
 serving_mode: weight
 food_group: meat
+foodex2: A01RG
 states:
   raw:
     portion_g: 150.0
@@ -10,7 +20,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_en:
-- pork butt
-- Boston butt
 display_unit: g

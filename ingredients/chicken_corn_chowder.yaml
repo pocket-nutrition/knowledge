@@ -1,6 +1,9 @@
 id: chicken_corn_chowder
-name_en: chicken corn chowder
-name_fr: chaudrée de poulet et maïs
+names:
+  en:
+    name: chicken corn chowder
+  fr:
+    name: chaudrée de poulet et maïs
 serving_mode: volume
 food_group: prepared_dish
 states:
@@ -10,7 +13,7 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

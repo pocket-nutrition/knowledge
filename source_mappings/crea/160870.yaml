@@ -1,0 +1,9 @@
+source: crea
+source_id: '160870'
+label: Cheese, semisoft, camembert
+meta:
+  foodex2: A02RX
+  name_original: Camembert
+canonical_ingredient_id: camembert_cheese
+confidence: 0.8
+match_method: foodex2

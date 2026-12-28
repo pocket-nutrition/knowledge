@@ -1,8 +1,12 @@
 id: teriyaki_sauce
-name_en: teriyaki sauce
-name_fr: sauce teriyaki
+names:
+  en:
+    name: teriyaki sauce
+  fr:
+    name: sauce teriyaki
 serving_mode: measure
 food_group: sauce
+foodex2: A044T
 states:
   raw:
     portion_g: 36.0

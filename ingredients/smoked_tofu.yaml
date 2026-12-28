@@ -1,8 +1,12 @@
 id: smoked_tofu
-name_en: smoked tofu
-name_fr: tofu fumé
+names:
+  en:
+    name: smoked tofu
+  fr:
+    name: tofu fumé
 serving_mode: weight
 food_group: legume
+foodex2: A03TT
 states:
   processed:
     portion_g: 100.0

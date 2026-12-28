@@ -1,6 +1,9 @@
 id: refined_flour
-name_en: refined flour
-name_fr: farine raffinée (maida)
+names:
+  en:
+    name: refined flour
+  fr:
+    name: farine raffinée (maida)
 serving_mode: weight
 food_group: cereal
 states:

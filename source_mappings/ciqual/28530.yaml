@@ -3,7 +3,14 @@ source_id: '28530'
 canonical_ingredient_id: pork_ear
 label: Oreille de porc demi-sel
 cooking_method: cooked
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: pork_ear
+  verdict: prepared_form
+  reader: ai
+  reason: Salted raw pork ear, not a cooked one.
+  rechecked_by: ai
+ignored: Salted raw pork ear, not a cooked one.

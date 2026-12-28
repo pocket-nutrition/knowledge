@@ -1,6 +1,9 @@
 id: banana_extract
-name_en: banana extract
-name_fr: extrait de banane
+names:
+  en:
+    name: banana extract
+  fr:
+    name: extrait de banane
 serving_mode: measure
 food_group: fruit
 states:

@@ -1,6 +1,9 @@
 id: gula_melaka
-name_en: gula melaka
-name_fr: Sucre de palme
+names:
+  en:
+    name: gula melaka
+  fr:
+    name: Sucre de palme
 serving_mode: weight
 food_group: sweetener
 states:

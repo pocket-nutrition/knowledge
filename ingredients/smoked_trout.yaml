@@ -1,6 +1,9 @@
 id: smoked_trout
-name_en: smoked trout
-name_fr: truite fumée
+names:
+  en:
+    name: smoked trout
+  fr:
+    name: truite fumée
 serving_mode: weight
 food_group: fish
 states:

@@ -1,0 +1,12 @@
+source: nevo
+source_id: '2315'
+label: Tannia prepared wo fat / Pomtajer bereid z vet
+canonical_ingredient_id: tannia
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: tannia
+  verdict: same_food
+  reason: Cooked tannia, prepared without fat; values fit.
+  reader: ai

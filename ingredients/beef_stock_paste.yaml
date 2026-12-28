@@ -1,6 +1,9 @@
 id: beef_stock_paste
-name_en: beef stock paste
-name_fr: pâte de fond de bœuf
+names:
+  en:
+    name: beef stock paste
+  fr:
+    name: pâte de fond de bœuf
 serving_mode: measure
 food_group: sauce
 states:

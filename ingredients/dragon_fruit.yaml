@@ -1,6 +1,14 @@
 id: dragon_fruit
-name_en: dragon fruit
-name_fr: fruit du dragon
+names:
+  en:
+    name: dragon fruit
+    aliases:
+    - pitaya
+    - pitahaya
+  fr:
+    name: fruit du dragon
+    aliases:
+    - pitaya
 food_group: fruit
 states:
   raw:
@@ -8,9 +16,5 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- pitaya
-- pitahaya
-aliases_fr:
-- pitaya
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

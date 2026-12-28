@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '2051'
+label: White chocolate
+meta:
+  foodex2: A034P
+  name_original: Vit choklad
+canonical_ingredient_id: white_chocolate
+confidence: 0.8
+match_method: foodex2

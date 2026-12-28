@@ -1,0 +1,10 @@
+source: bls
+source_id: U331262
+label: Veal steak (loin) deep-frozen, fried without fat (oven)
+meta:
+  group: U
+  name_de: Kalb Steak (Rücken) tiefgefroren, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: veal_steak
+confidence: 0.92
+match_method: auto_precise
+cooking_method: roasted

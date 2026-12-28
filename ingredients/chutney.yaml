@@ -1,6 +1,9 @@
 id: chutney
-name_en: chutney
-name_fr: chutney
+names:
+  en:
+    name: chutney
+  fr:
+    name: chutney
 serving_mode: measure
 food_group: sauce
 states:

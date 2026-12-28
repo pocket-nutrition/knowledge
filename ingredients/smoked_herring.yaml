@@ -1,13 +1,17 @@
 id: smoked_herring
-name_en: smoked herring
-name_fr: hareng fumé
+names:
+  en:
+    name: smoked herring
+  fr:
+    name: hareng fumé
 serving_mode: weight
 food_group: fish
+foodex2: A02KG
 states:
   cooked:
     portion_g: 130.0
     density_g_ml: 1.079
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

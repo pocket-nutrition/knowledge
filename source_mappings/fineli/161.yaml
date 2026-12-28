@@ -1,0 +1,9 @@
+source: fineli
+source_id: '161'
+label: FLOUR, BUCKWHEAT, WHOLE OR CRUSHED GRAINS
+meta:
+  foodex2: A002G
+  name_original: JAUHO, TATTARISUURIMO TAI -JAUHO
+canonical_ingredient_id: buckwheat_flour
+confidence: 0.8
+match_method: foodex2

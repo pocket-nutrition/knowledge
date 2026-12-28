@@ -1,9 +1,15 @@
 source: mccance
 source_id: 13-586
-canonical_ingredient_id: chicory
+canonical_ingredient_id: belgian_endive
 label: Chicory, pale variety, boiled in unsalted water
 cooking_method: boiled
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: DG
+review:
+  ingredient: belgian_endive
+  verdict: same_food
+  reader: ai
+  reason: 'Witloof, the pale chicory: Belgian endive.'
+  rechecked_by: ai

@@ -1,6 +1,9 @@
 id: keto_trail_mix
-name_en: keto trail mix
-name_fr: mélange de fruits secs keto
+names:
+  en:
+    name: keto trail mix
+  fr:
+    name: mélange de fruits secs keto
 serving_mode: weight
 food_group: nut_seed
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - small_handful
 - handful
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

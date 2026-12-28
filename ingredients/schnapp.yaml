@@ -1,6 +1,9 @@
 id: schnapp
-name_en: schnapps
-name_fr: schnaps
+names:
+  en:
+    name: schnapps
+  fr:
+    name: schnaps
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '454'
+label: Sesame seed, not decorticated
+meta:
+  foodex2: A015K
+  name_original: SESAMFRÆ, með hýði
+canonical_ingredient_id: sesame_seed
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: G420132
+label: Turnip tops/greens, boiled
+meta:
+  group: G
+  name_de: Stielmus/Rübstiel, gekocht
+canonical_ingredient_id: turnip_greens
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

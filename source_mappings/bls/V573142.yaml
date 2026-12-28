@@ -1,0 +1,10 @@
+source: bls
+source_id: V573142
+label: Pork kidney, braised without fat
+meta:
+  group: V
+  name_de: Schwein Niere, geschmort ohne Fett
+canonical_ingredient_id: pork_kidney
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

@@ -1,0 +1,9 @@
+source: bls
+source_id: R9A4200
+label: Vanilla butter cream, egg-free, light, for pastry/tortes
+meta:
+  group: R
+  name_de: Vanillebuttercreme gestreckt, für Gebäck/Torten
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

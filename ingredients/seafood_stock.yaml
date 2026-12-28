@@ -1,6 +1,9 @@
 id: seafood_stock
-name_en: seafood stock
-name_fr: fumet de fruits de mer
+names:
+  en:
+    name: seafood stock
+  fr:
+    name: fumet de fruits de mer
 serving_mode: volume
 food_group: sauce
 states:

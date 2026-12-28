@@ -1,6 +1,9 @@
 id: pork_ham
-name_en: pork ham
-name_fr: jambon de porc
+names:
+  en:
+    name: pork ham
+  fr:
+    name: jambon de porc
 serving_mode: weight
 food_group: meat
 states:

@@ -1,6 +1,9 @@
 id: sanding_sugar
-name_en: sanding sugar
-name_fr: sucre cristallisé
+names:
+  en:
+    name: sanding sugar
+  fr:
+    name: sucre cristallisé
 serving_mode: weight
 food_group: sweetener
 states:

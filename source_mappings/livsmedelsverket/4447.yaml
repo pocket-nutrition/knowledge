@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '4447'
+label: Rice noodles dry / Nudlar risnudlar okokta
+canonical_ingredient_id: rice_noodle
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: rice_noodle
+  verdict: same_food
+  reason: Uncooked dry rice noodles counted as raw; values fit.
+  reader: ai

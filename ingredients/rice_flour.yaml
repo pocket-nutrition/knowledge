@@ -1,8 +1,12 @@
 id: rice_flour
-name_en: rice flour
-name_fr: farine de riz
+names:
+  en:
+    name: rice flour
+  fr:
+    name: farine de riz
 serving_mode: weight
 food_group: cereal
+foodex2: A003F
 states:
   cooked: {}
   processed:

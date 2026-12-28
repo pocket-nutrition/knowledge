@@ -1,6 +1,9 @@
 id: gingerbread_spice
-name_en: gingerbread spice
-name_fr: épice de pain d'épice
+names:
+  en:
+    name: gingerbread spice
+  fr:
+    name: épice de pain d’épice
 serving_mode: measure
 food_group: spice_herb
 states:

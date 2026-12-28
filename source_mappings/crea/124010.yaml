@@ -1,0 +1,12 @@
+source: crea
+source_id: '124010'
+label: Trout, deep frozen / Trota surgelata
+canonical_ingredient_id: trout
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: trout
+  verdict: same_food
+  reason: Frozen raw trout; lower energy but plausible for frozen.
+  reader: ai

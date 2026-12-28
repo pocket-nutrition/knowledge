@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '169267'
-canonical_ingredient_id: french_fries
+canonical_ingredient_id: frozen_french_fries
 label: Potatoes, frozen, french fried, par fried, extruded, unprepared
 match_method: ai_review
 confidence: 0.9

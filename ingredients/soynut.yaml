@@ -1,6 +1,9 @@
 id: soynut
-name_en: soynut
-name_fr: Noix de soja
+names:
+  en:
+    name: soynut
+  fr:
+    name: Noix de soja
 serving_mode: weight
 food_group: legume
 states:

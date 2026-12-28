@@ -1,6 +1,9 @@
 id: toffee_bit
-name_en: toffee bit
-name_fr: éclats de toffee
+names:
+  en:
+    name: toffee bit
+  fr:
+    name: éclats de toffee
 serving_mode: measure
 food_group: sweetener
 states:

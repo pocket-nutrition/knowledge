@@ -1,6 +1,9 @@
 id: curacao
-name_en: curacao
-name_fr: curaçao
+names:
+  en:
+    name: curacao
+  fr:
+    name: curaçao
 serving_mode: volume
 food_group: alcohol
 states:

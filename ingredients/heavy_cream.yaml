@@ -1,6 +1,17 @@
 id: heavy_cream
-name_en: heavy cream
-name_fr: crème liquide entière
+names:
+  en:
+    name: heavy cream
+    aliases:
+    - whipping cream
+    - heavy whipping cream
+    - double cream
+  fr:
+    name: crème liquide entière
+    aliases:
+    - crème liquide
+    - crème entière
+    - crème fleurette
 serving_mode: measure
 food_group: dairy
 states:

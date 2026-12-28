@@ -1,0 +1,10 @@
+source: bls
+source_id: V513100
+label: Pork heart, raw
+meta:
+  group: V
+  name_de: Schwein Herz, roh
+canonical_ingredient_id: pork_heart
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

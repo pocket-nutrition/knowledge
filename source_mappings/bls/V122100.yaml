@@ -1,0 +1,10 @@
+source: bls
+source_id: V122100
+label: Goat meat, raw
+meta:
+  group: V
+  name_de: Ziege Fleisch, roh
+canonical_ingredient_id: goat_meat
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

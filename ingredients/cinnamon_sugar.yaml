@@ -1,6 +1,9 @@
 id: cinnamon_sugar
-name_en: cinnamon sugar
-name_fr: sucre à la cannelle
+names:
+  en:
+    name: cinnamon sugar
+  fr:
+    name: sucre à la cannelle
 serving_mode: measure
 food_group: sweetener
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

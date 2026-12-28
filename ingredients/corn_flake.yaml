@@ -1,10 +1,14 @@
 id: corn_flake
-name_en: corn flakes
-name_fr: pétales de maïs
-name_en_plural: Corn Flakes
-name_fr_plural: corn flakes
+names:
+  en:
+    name: corn flakes
+    plural: Corn Flakes
+  fr:
+    name: pétales de maïs
+    plural: corn flakes
 serving_mode: weight
 food_group: cereal
+foodex2: A00DD
 states:
   raw:
     portion_g: 33.0

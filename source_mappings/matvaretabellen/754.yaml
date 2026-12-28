@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '754'
+label: Potatoes, autumn, raw / Potet, høstpotet, rå
+canonical_ingredient_id: potato
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: potato
+  verdict: variety
+  reason: Autumn potato raw; a harvest type of potato
+  reader: ai

@@ -1,0 +1,9 @@
+source: frida
+source_id: '1592'
+label: Wafer sticks
+meta:
+  foodex2: A0BYR
+  name_original: Vaffelrør
+canonical_ingredient_id: wafer
+confidence: 0.8
+match_method: foodex2

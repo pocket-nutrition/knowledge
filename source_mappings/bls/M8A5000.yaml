@@ -1,0 +1,9 @@
+source: bls
+source_id: M8A5000
+label: Quark preparation min. 20 % fat in dry matter, with herbs
+meta:
+  group: M
+  name_de: Speisequarkzubereitung mind. 20 % Fett i. Tr., mit Kräutern
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

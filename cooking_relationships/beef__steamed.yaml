@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor -40 % for "Beef, unspecified level of doneness"
+  (Stewed)
+raw_id: beef
+source: fsanz_npc
+yield_factor: 0.6

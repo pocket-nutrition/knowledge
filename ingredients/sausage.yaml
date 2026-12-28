@@ -1,6 +1,9 @@
 id: sausage
-name_en: sausage
-name_fr: saucisse
+names:
+  en:
+    name: sausage
+  fr:
+    name: saucisse
 food_group: processed_meat
 states:
   raw:

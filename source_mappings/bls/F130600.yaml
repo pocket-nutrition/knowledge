@@ -1,0 +1,10 @@
+source: bls
+source_id: F130600
+label: Pear juice
+meta:
+  group: F
+  name_de: Birnensaft
+canonical_ingredient_id: pear_juice
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

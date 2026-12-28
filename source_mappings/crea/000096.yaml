@@ -1,0 +1,9 @@
+source: crea
+source_id: 000096
+label: Quinoa, raw
+meta:
+  foodex2: A000R
+  name_original: Quinoa, cruda
+canonical_ingredient_id: quinoa
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: barley_gras
-name_en: barley grass
-name_fr: herbe d'orge
+names:
+  en:
+    name: barley grass
+  fr:
+    name: herbe d’orge
 serving_mode: measure
 food_group: vegetable
 states:

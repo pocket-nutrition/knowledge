@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34229'
+label: PEA, GREEN, FROZEN
+meta:
+  foodex2: A012J
+  name_original: HERNE, VIHREÄ, PAKASTE
+canonical_ingredient_id: green_peas
+confidence: 0.8
+match_method: foodex2

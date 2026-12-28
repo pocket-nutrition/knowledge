@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2649'
+label: Ice cream, dairy, vanilla, 15 % cream
+meta:
+  foodex2: A02QA
+  name_original: Iskrem, fløte, vanilje, 15 % fløte
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

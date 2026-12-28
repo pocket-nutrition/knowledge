@@ -1,8 +1,12 @@
 id: salmon_oil
-name_en: salmon oil
-name_fr: huile de saumon
+names:
+  en:
+    name: salmon oil
+  fr:
+    name: huile de saumon
 serving_mode: volume
 food_group: fat
+foodex2: A038M
 states:
   raw:
     portion_g: 5.0

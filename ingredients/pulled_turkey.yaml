@@ -1,6 +1,9 @@
 id: pulled_turkey
-name_en: pulled turkey
-name_fr: effiloché de dinde
+names:
+  en:
+    name: pulled turkey
+  fr:
+    name: effiloché de dinde
 serving_mode: weight
 food_group: meat
 states:
@@ -9,5 +12,5 @@ states:
     density_g_ml: 1.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

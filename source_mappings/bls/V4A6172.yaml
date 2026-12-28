@@ -1,0 +1,10 @@
+source: bls
+source_id: V4A6172
+label: Chicken breast, without skin, grilled
+meta:
+  group: V
+  name_de: Hähnchen Brust, ohne Haut, gegrillt
+canonical_ingredient_id: chicken_breast
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

@@ -1,9 +1,12 @@
 id: century_egg
-name_en: century egg
-name_fr: œuf de cent ans
+names:
+  en:
+    name: century egg
+    unit_label: egg
+  fr:
+    name: œuf de cent ans
+    unit_label: œuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: œuf
 food_group: egg
 states:
   processed:

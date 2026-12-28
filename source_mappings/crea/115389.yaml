@@ -1,0 +1,12 @@
+source: crea
+source_id: '115389'
+label: Liver, turkey, cooked / Fegato di tacchino, cotto
+canonical_ingredient_id: turkey_liver
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: turkey_liver
+  verdict: same_food
+  reason: Cooked turkey liver; values fit cooked state.
+  reader: ai

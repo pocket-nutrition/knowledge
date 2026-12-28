@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '98'
+label: Cheese Brie w/ rind 30% fat
+meta:
+  foodex2: A02RV
+  name_original: Vitmögelost brie fett 30%
+canonical_ingredient_id: brie
+confidence: 0.8
+match_method: foodex2

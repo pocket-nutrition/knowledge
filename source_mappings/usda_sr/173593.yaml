@@ -1,4 +1,4 @@
-canonical_ingredient_id: buttermilk_ranch_dressing
+canonical_ingredient_id: null
 confidence: 0.65
 label: Salad dressing, ranch dressing, reduced fat
 match_method: auto_token

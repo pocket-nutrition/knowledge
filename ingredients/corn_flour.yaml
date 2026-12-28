@@ -1,8 +1,14 @@
 id: corn_flour
-name_en: corn flour
-name_fr: farine de maïs
+names:
+  en:
+    name: corn flour
+    aliases:
+    - maize flour
+  fr:
+    name: farine de maïs
 serving_mode: weight
 food_group: cereal
+foodex2: A002Q
 states:
   cooked: {}
   processed:
@@ -11,10 +17,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- masa harina
-- maize flour
-- cornmeal
 serving_unit_types:
 - tablespoon
 - cup

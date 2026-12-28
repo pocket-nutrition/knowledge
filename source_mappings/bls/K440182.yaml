@@ -1,0 +1,10 @@
+source: bls
+source_id: K440182
+label: Yam fried without fat (pan)
+meta:
+  group: K
+  name_de: Yamswurzel gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: yam
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

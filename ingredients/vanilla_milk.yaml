@@ -1,6 +1,9 @@
 id: vanilla_milk
-name_en: vanilla milk
-name_fr: lait vanillé
+names:
+  en:
+    name: vanilla milk
+  fr:
+    name: lait vanillé
 serving_mode: volume
 food_group: dairy
 states:

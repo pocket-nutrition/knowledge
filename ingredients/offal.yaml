@@ -1,7 +1,11 @@
 id: offal
-name_en: Offal
-name_fr: Abats
+names:
+  en:
+    name: Offal
+  fr:
+    name: Abats
 food_group: meat
+foodex2: A01QR
 states:
   raw:
     portion_g: 150.0

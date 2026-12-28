@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1465'
+label: Liqueur 15 vol% alcohol
+meta:
+  foodex2: A03NS
+  name_original: Likeur 15 vol% alc
+canonical_ingredient_id: liqueur
+confidence: 0.8
+match_method: foodex2

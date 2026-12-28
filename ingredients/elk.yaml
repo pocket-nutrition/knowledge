@@ -1,6 +1,11 @@
 id: elk
-name_en: Elk
-name_fr: Wapiti
+names:
+  en:
+    name: Elk
+    aliases:
+    - elk meat
+  fr:
+    name: Wapiti
 serving_mode: weight
 food_group: meat
 states:
@@ -9,7 +14,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_fr:
-- élan
-- venaison
 display_unit: g

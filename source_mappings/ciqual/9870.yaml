@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: whole_wheat_pasta
+  verdict: same_food
+  reason: Dry wholewheat pasta, uncooked, values fit.
+  reader: ai

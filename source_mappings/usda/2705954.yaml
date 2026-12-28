@@ -1,4 +1,4 @@
-canonical_ingredient_id: chicken_breast
+canonical_ingredient_id: null
 confidence: 0.75
 label: Chicken breast, NS as to cooking method, skin not eaten
 match_method: name_en_before_comma

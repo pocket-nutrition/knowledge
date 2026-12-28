@@ -1,11 +1,21 @@
 id: beetroot
-name_en: beetroot
-name_fr: betterave
+names:
+  en:
+    name: beetroot
+    aliases:
+    - beets
+    - beet
+  fr:
+    name: betterave
+    plural: betteraves
 food_group: vegetable
+foodex2: A00QG
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.037
+    density_g_ml: 0.57
+  cooked:
+    density_g_ml: 0.72
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

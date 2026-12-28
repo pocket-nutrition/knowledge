@@ -1,6 +1,11 @@
 id: pond_lily_seed
-name_en: pond lily seed
-name_fr: graines de nénuphar
+names:
+  en:
+    name: pond lily seed
+    aliases:
+    - wocas
+  fr:
+    name: graines de nénuphar
 serving_mode: weight
 food_group: nut_seed
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- wocas
 serving_unit_types:
 - small_handful
 - handful

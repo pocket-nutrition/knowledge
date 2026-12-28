@@ -1,0 +1,9 @@
+source: crea
+source_id: '005410'
+label: Lettuce, fresh
+meta:
+  foodex2: A00KX
+  name_original: Lattuga, fresca
+canonical_ingredient_id: lettuce
+confidence: 0.8
+match_method: name_en_exact

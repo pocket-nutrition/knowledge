@@ -1,6 +1,14 @@
 id: marrow
-name_en: marrow
-name_fr: courge moelle
+names:
+  en:
+    name: marrow
+    aliases:
+    - vegetable marrow
+  fr:
+    name: courge moelle
+    aliases:
+    - moelle végétale
+    - grosse courgette
 serving_mode: weight
 food_group: vegetable
 states:
@@ -8,9 +16,5 @@ states:
     portion_g: 80.0
 can_eat_raw: true
 can_eat_cooked: true
-aliases_en:
-- vegetable marrow
-aliases_fr:
-- moelle végétale
-- grosse courgette
+typical_state: boiled
 display_unit: g

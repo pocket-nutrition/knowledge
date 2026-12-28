@@ -1,6 +1,9 @@
 id: kipper_smoked_fish_fillet
-name_en: kipper smoked fish fillet
-name_fr: filet de kipper fumé
+names:
+  en:
+    name: kipper smoked fish fillet
+  fr:
+    name: filet de kipper fumé
 serving_mode: weight
 food_group: fish
 states:

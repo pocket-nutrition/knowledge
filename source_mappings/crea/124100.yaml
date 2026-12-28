@@ -1,0 +1,9 @@
+source: crea
+source_id: '124100'
+label: Scad
+meta:
+  foodex2: A02CP
+  name_original: Suro o sugarello
+canonical_ingredient_id: chinchard
+confidence: 0.8
+match_method: name_en_exact

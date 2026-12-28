@@ -1,0 +1,10 @@
+source: bls
+source_id: G090162
+label: Mixed vegetables (carrots, cauliflower and broccoli florets) baked
+meta:
+  group: G
+  name_de: Gemüsemischung Kaisergemüse, gebacken
+canonical_ingredient_id: mixed_vegetables
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

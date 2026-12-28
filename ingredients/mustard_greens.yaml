@@ -1,12 +1,22 @@
 id: mustard_greens
-name_en: mustard green
-name_fr: feuilles de moutarde
+names:
+  en:
+    name: mustard green
+    aliases:
+    - mustard leaf
+  fr:
+    name: feuilles de moutarde
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.24
+  cooked:
+    density_g_ml: 0.63
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
+serving_unit_types:
+- leaf_handful
 display_unit: g

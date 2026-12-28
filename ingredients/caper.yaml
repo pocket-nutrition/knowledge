@@ -1,6 +1,9 @@
 id: caper
-name_en: caper
-name_fr: câpre
+names:
+  en:
+    name: caper
+  fr:
+    name: câpre
 serving_mode: measure
 food_group: spice_herb
 states:

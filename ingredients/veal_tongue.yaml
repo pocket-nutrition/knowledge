@@ -1,13 +1,17 @@
 id: veal_tongue
-name_en: veal tongue
-name_fr: langue de veau
+names:
+  en:
+    name: veal tongue
+  fr:
+    name: langue de veau
 serving_mode: weight
 food_group: meat
+foodex2: A020S
 states:
   raw:
     portion_g: 150.0
     density_g_ml: 1.041
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

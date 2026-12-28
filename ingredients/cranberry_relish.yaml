@@ -1,6 +1,9 @@
 id: cranberry_relish
-name_en: cranberry relish
-name_fr: condiment de canneberge
+names:
+  en:
+    name: cranberry relish
+  fr:
+    name: condiment de canneberge
 serving_mode: measure
 food_group: sauce
 states:

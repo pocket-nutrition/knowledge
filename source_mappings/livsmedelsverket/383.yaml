@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '383'
+label: Button mushroom sliced frozen product
+meta:
+  foodex2: A00TQ
+  name_original: Champinjon skivad frysvara
+canonical_ingredient_id: button_mushroom
+confidence: 0.8
+match_method: foodex2

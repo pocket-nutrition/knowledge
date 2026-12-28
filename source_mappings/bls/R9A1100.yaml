@@ -1,0 +1,9 @@
+source: bls
+source_id: R9A1100
+label: Raspberry cream for pastry/tortes
+meta:
+  group: R
+  name_de: Himbeersahnecreme für Gebäck/Torten
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

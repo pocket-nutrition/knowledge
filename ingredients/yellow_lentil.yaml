@@ -1,11 +1,15 @@
 id: yellow_lentil
-name_en: yellow lentil
-name_fr: lentille jaune
+names:
+  en:
+    name: yellow lentil
+  fr:
+    name: lentille jaune
 serving_mode: weight
 food_group: legume
+variant_of: lentil
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 200.0
   raw:
     portion_g: 70.0
     density_g_ml: 0.85

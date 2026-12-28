@@ -1,10 +1,14 @@
 id: clove
-name_en: clove
-name_fr: clou de girofle
-name_en_plural: cloves
-name_fr_plural: clous de girofle
+names:
+  en:
+    name: clove
+    plural: cloves
+  fr:
+    name: clou de girofle
+    plural: clous de girofle
 serving_mode: measure
 food_group: spice_herb
+foodex2: A01AL
 states:
   raw:
     portion_g: 1.0

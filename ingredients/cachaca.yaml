@@ -1,6 +1,9 @@
 id: cachaca
-name_en: cachaça
-name_fr: cachaça
+names:
+  en:
+    name: cachaça
+  fr:
+    name: cachaça
 serving_mode: volume
 food_group: alcohol
 states:

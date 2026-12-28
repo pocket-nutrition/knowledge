@@ -1,4 +1,4 @@
-canonical_ingredient_id: pork
+canonical_ingredient_id: null
 confidence: 0.8
 label: Pork, chop, lean and fat eaten
 match_method: auto_before_comma

@@ -1,6 +1,11 @@
 id: fermented_milk_drink
-name_en: fermented milk
-name_fr: lait fermenté
+names:
+  en:
+    name: fermented milk
+    aliases:
+    - sour milk
+  fr:
+    name: lait fermenté
 serving_mode: volume
 food_group: dairy
 states:

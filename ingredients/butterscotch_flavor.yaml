@@ -1,6 +1,9 @@
 id: butterscotch_flavor
-name_en: butterscotch flavor
-name_fr: arôme caramel
+names:
+  en:
+    name: butterscotch flavor
+  fr:
+    name: arôme caramel
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,0 +1,9 @@
+source: frida
+source_id: '1294'
+label: Barley flour, raw
+meta:
+  foodex2: A002L
+  name_original: Bygmel
+canonical_ingredient_id: barley_flour
+confidence: 0.8
+match_method: foodex2

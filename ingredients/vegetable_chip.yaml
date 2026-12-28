@@ -1,6 +1,9 @@
 id: vegetable_chip
-name_en: vegetable chip
-name_fr: chips de légumes
+names:
+  en:
+    name: vegetable chip
+  fr:
+    name: chips de légumes
 serving_mode: weight
 food_group: other
 states:

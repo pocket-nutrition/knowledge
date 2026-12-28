@@ -1,11 +1,17 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: vegetable
+foodex2: A00FR
 id: cauliflower
-name_en: cauliflower
-name_fr: chou-fleur
+names:
+  en:
+    name: cauliflower
+  fr:
+    name: chou-fleur
 states:
   raw:
-    density_g_ml: 1.015
+    density_g_ml: 0.46
     portion_g: 180
+  cooked:
+    density_g_ml: 0.68
 typical_state: raw

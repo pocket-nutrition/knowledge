@@ -1,8 +1,12 @@
 id: energy_drink
-name_en: energy drink
-name_fr: boisson énergétique
+names:
+  en:
+    name: energy drink
+  fr:
+    name: boisson énergétique
 serving_mode: volume
 food_group: beverage
+foodex2: A03GA
 states:
   raw:
     portion_g: 480.0

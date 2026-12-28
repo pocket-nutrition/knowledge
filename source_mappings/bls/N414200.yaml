@@ -1,0 +1,9 @@
+source: bls
+source_id: N414200
+label: Coffee (infusion) decaffeinated, with evaporated milk 7.5 % fat
+meta:
+  group: N
+  name_de: Kaffee (Getränk) entkoffeiniert, mit Kondensmilch 7,5 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

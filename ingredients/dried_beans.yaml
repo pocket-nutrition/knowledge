@@ -1,10 +1,17 @@
 id: dried_beans
-name_en: dried beans
-name_fr: haricots secs
+names:
+  en:
+    name: dried beans
+  fr:
+    name: haricots secs
 food_group: legume
+variant_of: kidney_bean
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.78
+  cooked:
+    density_g_ml: 0.78
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: raw

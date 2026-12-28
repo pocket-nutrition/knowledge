@@ -1,0 +1,9 @@
+source: isgem
+source_id: '109'
+label: Arctic char, from lakes, raw
+meta:
+  foodex2: A029G
+  name_original: BLEIKJA, vatnableikja, hrá
+canonical_ingredient_id: arctic_char
+confidence: 0.8
+match_method: foodex2

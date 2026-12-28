@@ -1,6 +1,9 @@
 id: manouri_cheese
-name_en: manouri cheese
-name_fr: fromage manouri
+names:
+  en:
+    name: manouri cheese
+  fr:
+    name: fromage manouri
 serving_mode: weight
 food_group: dairy
 states:

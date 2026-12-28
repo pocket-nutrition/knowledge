@@ -1,0 +1,9 @@
+source: frida
+source_id: '283'
+label: Bulgur, parboiled, raw
+meta:
+  foodex2: A004G
+  name_original: Bulgur, parboiled, rå
+canonical_ingredient_id: bulgur
+confidence: 0.8
+match_method: foodex2

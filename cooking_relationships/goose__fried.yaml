@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: fried
+notes: Livsmedelsverket weight yield factor, recipe "Goose fried w/ skin" (1184)
+raw_id: goose
+source: livsmedelsverket_yield
+yield_factor: 0.6118

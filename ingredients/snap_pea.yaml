@@ -1,8 +1,14 @@
 id: snap_pea
-name_en: snap pea
-name_fr: pois gourmand
+names:
+  en:
+    name: snap pea
+    aliases:
+    - sugar snap pea
+  fr:
+    name: pois croquant
 serving_mode: weight
 food_group: vegetable
+foodex2: A00QA
 states:
   cooked:
     portion_g: 60.0
@@ -10,8 +16,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- sugar snap pea
-aliases_fr:
-- pois mange-tout
 display_unit: g

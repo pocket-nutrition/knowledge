@@ -1,13 +1,17 @@
 id: plum
-name_en: plum
-name_fr: prune
-name_en_plural: Plums
-name_fr_plural: Prunes
+names:
+  en:
+    name: plum
+    plural: Plums
+  fr:
+    name: prune
+    plural: Prunes
 food_group: fruit
+foodex2: A01GQ
 states:
   raw:
     portion_g: 280.0
-    density_g_ml: 1.045
+    density_g_ml: 0.66
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

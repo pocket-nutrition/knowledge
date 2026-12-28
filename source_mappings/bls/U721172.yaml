@@ -1,0 +1,10 @@
+source: bls
+source_id: U721172
+label: Sheep chop (loin) grilled
+meta:
+  group: U
+  name_de: Schaf Kotelett, gegrillt
+canonical_ingredient_id: lamb_chop
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

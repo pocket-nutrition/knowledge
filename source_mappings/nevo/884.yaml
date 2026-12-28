@@ -1,0 +1,9 @@
+source: nevo
+source_id: '884'
+label: Sweet pepper red raw
+meta:
+  foodex2: A00JA
+  name_original: Paprika rode rauw
+canonical_ingredient_id: red_bell_pepper
+confidence: 0.8
+match_method: foodex2

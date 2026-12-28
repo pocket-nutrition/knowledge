@@ -1,0 +1,10 @@
+source: bls
+source_id: T615100
+label: Ocean perch/redfish, raw
+meta:
+  group: T
+  name_de: Rotbarsch/Goldbarsch, roh
+canonical_ingredient_id: redfish
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

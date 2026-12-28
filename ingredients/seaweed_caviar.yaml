@@ -1,6 +1,9 @@
 id: seaweed_caviar
-name_en: seaweed caviar
-name_fr: caviar d'algues
+names:
+  en:
+    name: seaweed caviar
+  fr:
+    name: caviar d’algues
 serving_mode: measure
 food_group: seaweed
 states:

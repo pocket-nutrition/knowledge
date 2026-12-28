@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1019'
+label: Buckwheat groats
+meta:
+  foodex2: A002H
+  name_original: Grutten boekweit-
+canonical_ingredient_id: buckwheat_groats
+confidence: 0.8
+match_method: foodex2

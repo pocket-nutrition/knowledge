@@ -1,6 +1,9 @@
 id: apple_pie_spice
-name_en: apple pie spice
-name_fr: épice pour tarte aux pommes
+names:
+  en:
+    name: apple pie spice
+  fr:
+    name: épice pour tarte aux pommes
 serving_mode: measure
 food_group: spice_herb
 states:

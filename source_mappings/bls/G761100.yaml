@@ -1,0 +1,10 @@
+source: bls
+source_id: G761100
+label: Sugar pea raw
+meta:
+  group: G
+  name_de: Zuckererbse roh
+canonical_ingredient_id: snow_pea
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

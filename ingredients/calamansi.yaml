@@ -1,9 +1,12 @@
 id: calamansi
-name_en: calamansi
-name_fr: citron des Philippines
+names:
+  en:
+    name: calamansi
+    unit_label: calamansi
+  fr:
+    name: citron des Philippines
+    unit_label: calamansi
 serving_mode: item
-unit_label_en: calamansi
-unit_label_fr: calamansi
 food_group: fruit
 states:
   raw:

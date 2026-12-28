@@ -1,12 +1,18 @@
 id: khorasan_wheat
-name_en: khorasan wheat
-name_fr: blé khorasan
+names:
+  en:
+    name: khorasan wheat
+  fr:
+    name: blé khorasan
 serving_mode: weight
 food_group: cereal
+foodex2: A001T
 states:
   raw:
     portion_g: 70.0
-    density_g_ml: 0.85
+    density_g_ml: 0.79
+  cooked:
+    density_g_ml: 0.73
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

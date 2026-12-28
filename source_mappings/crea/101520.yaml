@@ -1,0 +1,12 @@
+source: crea
+source_id: '101520'
+label: Calf, fillet, raw / Vitello, filetto, crudo
+canonical_ingredient_id: veal_tenderloin
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: veal_tenderloin
+  verdict: same_food
+  reason: Raw calf fillet, same cut as veal tenderloin.
+  reader: ai

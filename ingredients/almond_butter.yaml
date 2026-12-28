@@ -1,6 +1,9 @@
 id: almond_butter
-name_en: almond butter
-name_fr: beurre d'amande
+names:
+  en:
+    name: almond butter
+  fr:
+    name: beurre d’amande
 serving_mode: measure
 food_group: nut_seed
 states:

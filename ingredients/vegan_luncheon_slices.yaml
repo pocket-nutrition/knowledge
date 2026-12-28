@@ -1,9 +1,12 @@
 id: vegan_luncheon_slices
-name_en: meatless luncheon slices
-name_fr: Tranches végétales de charcuterie
+names:
+  en:
+    name: meatless luncheon slices
+    unit_label: slice
+  fr:
+    name: Tranches végétales de charcuterie
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: other
 states:
   processed:

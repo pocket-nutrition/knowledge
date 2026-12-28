@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705892'
-canonical_ingredient_id: pork_fat
+canonical_ingredient_id: null
 label: Fat back, cooked
 cooking_method: cooked
 match_method: auto_ai

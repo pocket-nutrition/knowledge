@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '603'
+label: Rice cake, without salt
+meta:
+  foodex2: A006K
+  name_original: Riskaker, usaltet
+canonical_ingredient_id: rice_cake
+confidence: 0.8
+match_method: foodex2

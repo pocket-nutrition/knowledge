@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1446'
+label: Lamb saddle raw / Lamszadel rauw
+canonical_ingredient_id: lamb_saddle
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lamb_saddle
+  verdict: same_food
+  reason: Raw lamb saddle; fat level fits the name.
+  reader: ai

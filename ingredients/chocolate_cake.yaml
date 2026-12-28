@@ -1,7 +1,11 @@
 id: chocolate_cake
-name_en: chocolate cake
-name_fr: gâteau au chocolat
+names:
+  en:
+    name: chocolate cake
+  fr:
+    name: gâteau au chocolat
 food_group: baked_good
+foodex2: A00BG
 states:
   raw:
     portion_g: 100.0

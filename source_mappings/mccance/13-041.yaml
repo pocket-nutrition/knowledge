@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 6 samples, whole beans
   food_group: DB
+review:
+  ingredient: adzuki_bean
+  verdict: same_food
+  reason: Dried raw aduki beans; values within normal variation.
+  reader: ai

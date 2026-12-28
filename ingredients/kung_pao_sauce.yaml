@@ -1,6 +1,9 @@
 id: kung_pao_sauce
-name_en: kung pao sauce
-name_fr: sauce kung pao
+names:
+  en:
+    name: kung pao sauce
+  fr:
+    name: sauce kung pao
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,0 +1,9 @@
+source: frida
+source_id: '673'
+label: Liver, goose, raw
+meta:
+  foodex2: A01YC
+  name_original: Lever, gåse, rå
+canonical_ingredient_id: goose_liver
+confidence: 0.8
+match_method: foodex2

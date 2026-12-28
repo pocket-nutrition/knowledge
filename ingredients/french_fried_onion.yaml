@@ -1,6 +1,11 @@
 id: french_fried_onion
-name_en: french-fried onion
-name_fr: oignons frits
+names:
+  en:
+    name: french-fried onion
+    aliases:
+    - crispy onion
+  fr:
+    name: oignons frits
 food_group: vegetable
 states:
   raw:

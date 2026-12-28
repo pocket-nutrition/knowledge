@@ -1,0 +1,9 @@
+source: fineli
+source_id: '29009'
+label: CHICKEN BOUILLON CUBE, CONTAINS WHEAT
+meta:
+  foodex2: A043F
+  name_original: KANALIEMIKUUTIO, SISÄLTÄÄ VEHNÄÄ
+canonical_ingredient_id: bouillon_cube
+confidence: 0.8
+match_method: manual

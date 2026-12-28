@@ -1,6 +1,9 @@
 id: ranch_style_bean
-name_en: ranch-style bean
-name_fr: haricots ranch
+names:
+  en:
+    name: ranch-style bean
+  fr:
+    name: haricots ranch
 food_group: legume
 states:
   cooked:
@@ -8,4 +11,4 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed

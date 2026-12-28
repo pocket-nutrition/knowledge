@@ -1,4 +1,4 @@
-canonical_ingredient_id: tilapia
+canonical_ingredient_id: null
 confidence: 0.9
 label: Fish, tilapia, NFS
 match_method: auto_ai

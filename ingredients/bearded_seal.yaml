@@ -1,6 +1,9 @@
 id: bearded_seal
-name_en: bearded seal meat
-name_fr: phoque barbu
+names:
+  en:
+    name: bearded seal meat
+  fr:
+    name: phoque barbu
 food_group: meat
 states:
   raw:

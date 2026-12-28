@@ -1,11 +1,16 @@
 id: elderberry
-name_en: elderberry
-name_fr: baie de sureau
+names:
+  en:
+    name: elderberry
+  fr:
+    name: baie de sureau
 serving_mode: weight
 food_group: fruit
+foodex2: A01FX
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.61
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

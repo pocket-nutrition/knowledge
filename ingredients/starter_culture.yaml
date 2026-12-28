@@ -1,6 +1,9 @@
 id: starter_culture
-name_en: starter culture
-name_fr: levain naturel
+names:
+  en:
+    name: starter culture
+  fr:
+    name: levain naturel
 serving_mode: measure
 food_group: other
 states:

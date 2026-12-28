@@ -1,0 +1,10 @@
+source: bls
+source_id: F408000
+label: Cloudberry raw
+meta:
+  group: F
+  name_de: Moltebeere roh
+canonical_ingredient_id: cloudberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

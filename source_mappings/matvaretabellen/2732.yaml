@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2732'
+label: Celery stalk or stem, imported, raw
+meta:
+  foodex2: A00RY
+  name_original: Stangselleri, importert, rå
+canonical_ingredient_id: celery
+confidence: 0.8
+match_method: foodex2

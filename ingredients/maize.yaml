@@ -1,8 +1,12 @@
 id: maize
-name_en: maize
-name_fr: maïs
+names:
+  en:
+    name: maize
+  fr:
+    name: maïs grain
 serving_mode: weight
 food_group: cereal
+foodex2: A000T
 states:
   raw:
     portion_g: 80.0

@@ -1,6 +1,9 @@
 id: brown_rice_vinegar
-name_en: brown rice vinegar
-name_fr: vinaigre de riz brun
+names:
+  en:
+    name: brown rice vinegar
+  fr:
+    name: vinaigre de riz brun
 serving_mode: measure
 food_group: sauce
 states:

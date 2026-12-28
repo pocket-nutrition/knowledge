@@ -1,0 +1,10 @@
+source: bls
+source_id: C113000
+label: Wheat flakes
+meta:
+  group: C
+  name_de: Weizen Flocken
+canonical_ingredient_id: wheat_flakes
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

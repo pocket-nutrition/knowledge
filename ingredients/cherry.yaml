@@ -1,12 +1,16 @@
 id: cherry
-name_en: cherry
-name_fr: cerise
-name_en_plural: cherries
+names:
+  en:
+    name: cherry
+    plural: cherries
+  fr:
+    name: cerise
 food_group: fruit
+foodex2: A01GK
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.055
+    density_g_ml: 0.63
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

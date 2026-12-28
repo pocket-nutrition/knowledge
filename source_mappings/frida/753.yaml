@@ -1,0 +1,9 @@
+source: frida
+source_id: '753'
+label: Asparagus, all types, raw
+meta:
+  foodex2: A01AZ
+  name_original: Asparges, uspec., rå
+canonical_ingredient_id: asparagus
+confidence: 0.8
+match_method: name_en_exact

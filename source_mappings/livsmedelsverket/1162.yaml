@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1162'
+label: Turkey fillet raw
+meta:
+  foodex2: A01SQ
+  name_original: Kalkon filé rå
+canonical_ingredient_id: turkey_breast
+confidence: 0.8
+match_method: name_en_exact

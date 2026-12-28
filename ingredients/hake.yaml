@@ -1,8 +1,12 @@
 id: hake
-name_en: hake
-name_fr: merlu
+names:
+  en:
+    name: hake
+  fr:
+    name: merlu
 serving_mode: weight
 food_group: fish
+foodex2: A02CB
 states:
   cooked:
     portion_g: 130.0

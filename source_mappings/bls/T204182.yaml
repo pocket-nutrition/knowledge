@@ -1,0 +1,15 @@
+source: bls
+source_id: T204182
+label: Cod fried without fat (pan)
+meta:
+  group: T
+  name_de: Dorsch/Kabeljau, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: cod
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Pan-fried cod without added fat; values fit.
+  reader: ai

@@ -1,0 +1,10 @@
+source: bls
+source_id: S466000
+label: Hazelnut roasted, sugar-coated
+meta:
+  group: S
+  name_de: Haselnusskerne gebrannt, dragiert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

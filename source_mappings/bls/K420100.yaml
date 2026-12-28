@@ -1,0 +1,10 @@
+source: bls
+source_id: K420100
+label: Batata/sweet potato, raw
+meta:
+  group: K
+  name_de: Batate/Süßkartoffel, roh
+canonical_ingredient_id: sweet_potato
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

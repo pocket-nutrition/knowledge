@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709201'
-canonical_ingredient_id: dried_currant
+canonical_ingredient_id: null
 label: Currants, dried
 cooking_method: dry
 match_method: ai_review

@@ -1,0 +1,6 @@
+confidence: 0.72
+cooking_method: boiled
+notes: 'Inherited from bacon (fsanz_npc): variant_of in ingredients/canadian_bacon.yaml'
+raw_id: canadian_bacon
+source: variant
+yield_factor: 0.8

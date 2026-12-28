@@ -1,0 +1,10 @@
+confidence: 0.765
+cooking_method: roasted
+notes: 'Inherited from broccoli (bls_pair): variant_of in ingredients/tenderstem_broccoli.yaml'
+nutrient_retention:
+  niacin_mg: 0.82
+  potassium_mg: 0.82
+  vitamin_b6_mg: 0.72
+  vitamin_c_mg: 0.65
+raw_id: tenderstem_broccoli
+source: variant

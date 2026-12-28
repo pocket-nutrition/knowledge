@@ -1,10 +1,17 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: egg
 confidence: 0.9
 label: Eggs, chicken, whole, raw
-match_method: auto_ai
+match_method: ai_review
 meta:
   description: 12 samples from 3 egg distribution centres, including enriched cage,
     barn, free-range and organic
   food_group: CA
 source: mccance
 source_id: 12-937
+cooking_method: raw
+review:
+  ingredient: egg
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

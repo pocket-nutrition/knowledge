@@ -1,6 +1,9 @@
 id: brownie_mix
-name_en: brownie mix
-name_fr: mélange à brownie
+names:
+  en:
+    name: brownie mix
+  fr:
+    name: mélange à brownie
 serving_mode: weight
 food_group: baked_good
 states:

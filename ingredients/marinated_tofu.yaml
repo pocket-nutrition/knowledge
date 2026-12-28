@@ -1,6 +1,9 @@
 id: marinated_tofu
-name_en: marinated tofu
-name_fr: tofu mariné
+names:
+  en:
+    name: marinated tofu
+  fr:
+    name: tofu mariné
 serving_mode: weight
 food_group: legume
 states:

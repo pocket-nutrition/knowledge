@@ -1,4 +1,4 @@
-canonical_ingredient_id: sangria
+canonical_ingredient_id: null
 confidence: 0.75
 label: Sangria, red
 match_method: name_en_before_comma

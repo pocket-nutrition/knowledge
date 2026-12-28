@@ -1,8 +1,12 @@
 id: pork_roast
-name_en: pork roast
-name_fr: rôti de porc
+names:
+  en:
+    name: pork roast
+  fr:
+    name: rôti de porc
 serving_mode: weight
 food_group: meat
+foodex2: A024C
 states:
   raw:
     portion_g: 150.0

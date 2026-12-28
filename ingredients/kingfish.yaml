@@ -1,6 +1,9 @@
 id: kingfish
-name_en: kingfish
-name_fr: maquereau roi
+names:
+  en:
+    name: kingfish
+  fr:
+    name: maquereau roi
 serving_mode: weight
 food_group: fish
 states:

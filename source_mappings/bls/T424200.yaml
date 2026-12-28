@@ -1,0 +1,10 @@
+source: bls
+source_id: T424200
+label: Sea trout deep-frozen
+meta:
+  group: T
+  name_de: Meerforelle tiefgefroren
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

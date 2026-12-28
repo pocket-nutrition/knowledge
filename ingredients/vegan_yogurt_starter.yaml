@@ -1,6 +1,9 @@
 id: vegan_yogurt_starter
-name_en: vegan yogurt starter
-name_fr: ferment lactique végan
+names:
+  en:
+    name: vegan yogurt starter
+  fr:
+    name: ferment lactique végan
 serving_mode: measure
 food_group: other
 states:

@@ -1,0 +1,9 @@
+source: frida
+source_id: '1255'
+label: Rice flour
+meta:
+  foodex2: A003F
+  name_original: Rismel
+canonical_ingredient_id: rice_flour
+confidence: 0.8
+match_method: foodex2

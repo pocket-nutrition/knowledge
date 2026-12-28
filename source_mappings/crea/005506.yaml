@@ -1,0 +1,12 @@
+source: crea
+source_id: '005506'
+label: Eggplants, pan-fried without fat and salt / Melanzane, cotte, in padella
+canonical_ingredient_id: eggplant
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: eggplant
+  verdict: same_food
+  reason: Pan-fried without fat or salt; fat 0.7 g; fits fried aubergine.
+  reader: ai

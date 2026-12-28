@@ -1,6 +1,9 @@
 id: vinegar_powder
-name_en: vinegar powder
-name_fr: vinaigre en poudre
+names:
+  en:
+    name: vinegar powder
+  fr:
+    name: vinaigre en poudre
 serving_mode: measure
 food_group: sauce
 states:

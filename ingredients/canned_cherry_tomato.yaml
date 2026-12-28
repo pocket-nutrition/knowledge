@@ -1,6 +1,9 @@
 id: canned_cherry_tomato
-name_en: canned cherry tomato
-name_fr: tomate cerise en conserve
+names:
+  en:
+    name: canned cherry tomato
+  fr:
+    name: tomate cerise en conserve
 serving_mode: weight
 food_group: fruit
 states:

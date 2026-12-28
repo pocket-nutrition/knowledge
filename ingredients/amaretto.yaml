@@ -1,6 +1,9 @@
 id: amaretto
-name_en: amaretto
-name_fr: amaretto
+names:
+  en:
+    name: amaretto
+  fr:
+    name: amaretto
 serving_mode: volume
 food_group: alcohol
 states:

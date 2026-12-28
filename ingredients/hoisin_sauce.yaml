@@ -1,6 +1,9 @@
 id: hoisin_sauce
-name_en: hoisin sauce
-name_fr: sauce hoisin
+names:
+  en:
+    name: hoisin sauce
+  fr:
+    name: sauce hoisin
 serving_mode: measure
 food_group: sauce
 states:

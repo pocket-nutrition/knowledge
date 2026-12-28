@@ -1,0 +1,9 @@
+source: fineli
+source_id: '33447'
+label: MARSHMALLOW
+meta:
+  foodex2: A035H
+  name_original: MAKEINEN, VAAHTOKARKKI, VAAHTOKARAMELLI
+canonical_ingredient_id: marshmallow
+confidence: 0.8
+match_method: foodex2

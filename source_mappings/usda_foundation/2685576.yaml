@@ -1,6 +1,6 @@
 source: usda_foundation
 source_id: '2685576'
-canonical_ingredient_id: beets
+canonical_ingredient_id: beetroot
 label: Beets, raw
 cooking_method: raw
 match_method: auto_ai

@@ -1,8 +1,12 @@
 id: gnocchi
-name_en: gnocchi
-name_fr: gnocchi
+names:
+  en:
+    name: gnocchi
+  fr:
+    name: gnocchi
 serving_mode: weight
 food_group: cereal
+foodex2: A008D
 states:
   raw:
     portion_g: 100.0

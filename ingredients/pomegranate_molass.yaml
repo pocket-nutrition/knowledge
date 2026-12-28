@@ -1,6 +1,9 @@
 id: pomegranate_molass
-name_en: pomegranate molasses
-name_fr: mélasse de grenade
+names:
+  en:
+    name: pomegranate molasses
+  fr:
+    name: mélasse de grenade
 serving_mode: measure
 food_group: sweetener
 states:

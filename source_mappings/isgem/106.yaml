@@ -1,0 +1,9 @@
+source: isgem
+source_id: '106'
+label: Lamb kidney, raw
+meta:
+  foodex2: A01YN
+  name_original: LAMBANÝRU, hrá
+canonical_ingredient_id: lamb_kidney
+confidence: 0.8
+match_method: foodex2

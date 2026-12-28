@@ -1,12 +1,22 @@
 id: couscous
-name_en: couscous
-name_fr: graine de couscous
+names:
+  en:
+    name: couscous
+    aliases:
+    - semolina couscous
+  fr:
+    name: graine de couscous
+    aliases:
+    - semoule de couscous
 serving_mode: weight
 food_group: cereal
+foodex2: A008C
 states:
   raw:
     portion_g: 75.0
     density_g_ml: 0.7
+  cooked:
+    density_g_ml: 0.67
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

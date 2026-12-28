@@ -1,0 +1,10 @@
+source: bls
+source_id: K420162
+label: Batata/sweet potato, baked
+meta:
+  group: K
+  name_de: Batate/Süßkartoffel, gebacken
+canonical_ingredient_id: sweet_potato
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted

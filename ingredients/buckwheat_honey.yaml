@@ -1,6 +1,9 @@
 id: buckwheat_honey
-name_en: buckwheat honey
-name_fr: miel de sarrasin
+names:
+  en:
+    name: buckwheat honey
+  fr:
+    name: miel de sarrasin
 serving_mode: measure
 food_group: sweetener
 states:

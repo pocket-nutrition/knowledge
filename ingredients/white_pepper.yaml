@@ -1,8 +1,12 @@
 id: white_pepper
-name_en: white pepper
-name_fr: poivre blanc
+names:
+  en:
+    name: white pepper
+  fr:
+    name: poivre blanc
 serving_mode: measure
 food_group: spice_herb
+foodex2: A019B
 states:
   raw:
     portion_g: 1.0

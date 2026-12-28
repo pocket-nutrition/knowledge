@@ -1,6 +1,11 @@
 id: salted_fish
-name_en: salted fish
-name_fr: poisson salé
+names:
+  en:
+    name: salted fish
+    aliases:
+    - salt fish
+  fr:
+    name: poisson salé
 serving_mode: weight
 food_group: fish
 states:

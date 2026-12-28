@@ -1,0 +1,12 @@
+source: crea
+source_id: '115210'
+label: Heart, bovine, raw / Cuore di bovini
+canonical_ingredient_id: beef_heart
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: beef_heart
+  verdict: same_food
+  reason: Raw bovine heart; values fit.
+  reader: ai

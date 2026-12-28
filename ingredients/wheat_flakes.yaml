@@ -1,8 +1,12 @@
 id: wheat_flakes
-name_en: wheat flakes
-name_fr: flocons de blé
+names:
+  en:
+    name: wheat flakes
+  fr:
+    name: flocons de blé
 serving_mode: weight
 food_group: cereal
+foodex2: A00EB
 states:
   processed:
     portion_g: 40.0

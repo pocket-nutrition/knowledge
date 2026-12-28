@@ -1,8 +1,12 @@
 id: mimolette_cheese
-name_en: mimolette cheese
-name_fr: fromage mimolette
+names:
+  en:
+    name: mimolette cheese
+  fr:
+    name: fromage mimolette
 serving_mode: weight
 food_group: dairy
+foodex2: A02VQ
 states:
   raw:
     portion_g: 30.0

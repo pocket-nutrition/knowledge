@@ -1,0 +1,10 @@
+source: bls
+source_id: U563100
+label: Pork meat for olives (topside) raw
+meta:
+  group: U
+  name_de: Schwein Roulade (Oberschale) roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

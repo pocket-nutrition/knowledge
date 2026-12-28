@@ -1,9 +1,12 @@
 id: gluten_free_pizza_crust
-name_en: gluten-free pizza crust
-name_fr: croûte à pizza sans gluten
+names:
+  en:
+    name: gluten-free pizza crust
+    unit_label: crust
+  fr:
+    name: croûte à pizza sans gluten
+    unit_label: croûte
 serving_mode: item
-unit_label_en: crust
-unit_label_fr: croûte
 food_group: baked_good
 states:
   raw:

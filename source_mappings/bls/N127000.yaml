@@ -1,0 +1,9 @@
+source: bls
+source_id: N127000
+label: Natural mineral water carbonated
+meta:
+  group: N
+  name_de: Natürliches Mineralwasser mit Kohlensäure
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

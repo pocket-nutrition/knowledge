@@ -1,6 +1,14 @@
 id: gochugaru
-name_en: gochugaru
-name_fr: gochugaru
+names:
+  en:
+    name: gochugaru
+    aliases:
+    - korean chili flakes
+    - korean red pepper powder
+  fr:
+    name: gochugaru
+    aliases:
+    - piment coréen en flocons
 serving_mode: measure
 food_group: spice_herb
 states:
@@ -10,11 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- korean chili flakes
-- korean red pepper powder
-aliases_fr:
-- piment coréen en flocons
 serving_unit_types:
 - pinch
 - teaspoon

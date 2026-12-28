@@ -1,6 +1,9 @@
 id: celery_powder
-name_en: celery powder
-name_fr: poudre de céleri
+names:
+  en:
+    name: celery powder
+  fr:
+    name: poudre de céleri
 serving_mode: measure
 food_group: spice_herb
 states:

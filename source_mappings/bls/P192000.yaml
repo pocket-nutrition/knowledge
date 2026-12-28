@@ -1,0 +1,9 @@
+source: bls
+source_id: P192000
+label: Pilsner beer mixed with carbonated lemonade
+meta:
+  group: P
+  name_de: Radler (Pilsner Bier mit Zitronenlimonade)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

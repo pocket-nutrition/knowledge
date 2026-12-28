@@ -1,8 +1,12 @@
 id: beer
-name_en: beer
-name_fr: bière
+names:
+  en:
+    name: beer
+  fr:
+    name: bière
 serving_mode: volume
 food_group: alcohol
+foodex2: A03MB
 states:
   raw:
     portion_g: 100.0

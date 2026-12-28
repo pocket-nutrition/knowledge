@@ -1,0 +1,10 @@
+source: bls
+source_id: T930892
+label: Fishcake (Alaska pollock) breaded, deep-frozen, deep-fried
+meta:
+  group: T
+  name_de: Fischfrikadelle (Alaska-Seelachs) paniert, tiefgefroren, frittiert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

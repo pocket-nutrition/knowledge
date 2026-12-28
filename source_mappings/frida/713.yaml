@@ -1,0 +1,9 @@
+source: frida
+source_id: '713'
+label: Trout, raw
+meta:
+  foodex2: A029J
+  name_original: Ørred, hav-, rå
+canonical_ingredient_id: trout
+confidence: 0.8
+match_method: name_en_exact

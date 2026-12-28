@@ -1,6 +1,9 @@
 id: smoked_mussel
-name_en: smoked mussel
-name_fr: moule fumée
+names:
+  en:
+    name: smoked mussel
+  fr:
+    name: moule fumée
 serving_mode: weight
 food_group: shellfish
 states:

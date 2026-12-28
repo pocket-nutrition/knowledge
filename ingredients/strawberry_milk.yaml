@@ -1,6 +1,9 @@
 id: strawberry_milk
-name_en: strawberry milk
-name_fr: lait à la fraise
+names:
+  en:
+    name: strawberry milk
+  fr:
+    name: lait à la fraise
 serving_mode: volume
 food_group: dairy
 states:

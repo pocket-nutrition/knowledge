@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '38414'
-canonical_ingredient_id: grissini
+canonical_ingredient_id: breadstick
 label: Gressin, au sésame
 cooking_method: roasted
 match_method: auto_before_comma

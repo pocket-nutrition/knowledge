@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2811'
+label: Wheat bread wholemeal fine
+meta:
+  foodex2: A005E
+  name_original: Tarwebrood volkoren fijn
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

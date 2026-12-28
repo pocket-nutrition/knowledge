@@ -1,0 +1,10 @@
+source: bls
+source_id: V541132
+label: Beef lungs, boiled
+meta:
+  group: V
+  name_de: Rind Lunge, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

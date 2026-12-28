@@ -1,6 +1,9 @@
 id: thc
-name_en: thc
-name_fr: thc
+names:
+  en:
+    name: thc
+  fr:
+    name: thc
 serving_mode: measure
 food_group: other
 states:

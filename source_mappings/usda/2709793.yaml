@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709793'
-canonical_ingredient_id: mushroom
+canonical_ingredient_id: null
 label: Mushrooms, raw
 cooking_method: raw
 match_method: auto_ai

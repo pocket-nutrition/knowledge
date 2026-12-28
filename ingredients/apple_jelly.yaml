@@ -1,6 +1,9 @@
 id: apple_jelly
-name_en: apple jelly
-name_fr: gelée de pommes
+names:
+  en:
+    name: apple jelly
+  fr:
+    name: gelée de pommes
 serving_mode: measure
 food_group: fruit
 states:

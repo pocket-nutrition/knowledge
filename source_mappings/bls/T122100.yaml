@@ -1,0 +1,10 @@
+source: bls
+source_id: T122100
+label: Albacore raw
+meta:
+  group: T
+  name_de: Weißer Thun roh
+canonical_ingredient_id: albacore_tuna
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

@@ -1,0 +1,9 @@
+source: frida
+source_id: '25'
+label: Garfish, raw
+meta:
+  foodex2: A02BS
+  name_original: Hornfisk, rå
+canonical_ingredient_id: orphe_commune
+confidence: 0.8
+match_method: foodex2

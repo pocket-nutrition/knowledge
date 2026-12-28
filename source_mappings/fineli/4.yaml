@@ -1,0 +1,9 @@
+source: fineli
+source_id: '4'
+label: HONEY
+meta:
+  foodex2: A033M
+  name_original: HUNAJA
+canonical_ingredient_id: honey
+confidence: 0.8
+match_method: name_en_exact

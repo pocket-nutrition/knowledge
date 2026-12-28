@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1620'
+label: Nectarine, raw
+meta:
+  foodex2: A01GN
+  name_original: Nektarin, rå
+canonical_ingredient_id: nectarine
+confidence: 0.8
+match_method: foodex2

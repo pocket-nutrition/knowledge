@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1447'
+label: Cream, household, 18 % fat
+meta:
+  foodex2: A02ML
+  name_original: Matfløte, 18 % fett
+canonical_ingredient_id: light_cream
+confidence: 0.8
+match_method: manual

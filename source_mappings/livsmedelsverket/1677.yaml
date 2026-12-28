@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1677'
+label: American muffin
+meta:
+  foodex2: A00BC
+  name_original: Muffins amerikansk
+canonical_ingredient_id: muffin
+confidence: 0.8
+match_method: foodex2

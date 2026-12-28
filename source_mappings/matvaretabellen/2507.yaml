@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2507'
+label: Gram flour, organic
+meta:
+  foodex2: A01BH
+  name_original: Kikertmel, økologisk
+canonical_ingredient_id: chickpea_flour
+confidence: 0.8
+match_method: foodex2

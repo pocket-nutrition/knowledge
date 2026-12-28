@@ -1,0 +1,9 @@
+source: fineli
+source_id: '633'
+label: CREAM, LOW-FAT, 1O% FAT, LOW-LACTOSE
+meta:
+  foodex2: A02ML
+  name_original: KERMA, KAHVIKERMA, KEVYT, RASVAA 10 %, VL
+canonical_ingredient_id: light_cream
+confidence: 0.8
+match_method: manual

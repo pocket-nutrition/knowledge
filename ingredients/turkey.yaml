@@ -1,12 +1,18 @@
 id: turkey
-name_en: turkey
-name_fr: dinde
+names:
+  en:
+    name: turkey
+  fr:
+    name: dinde
 serving_mode: weight
 food_group: meat
+foodex2: A01SQ
 states:
   raw:
     portion_g: 114.0
     density_g_ml: 1.05
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted

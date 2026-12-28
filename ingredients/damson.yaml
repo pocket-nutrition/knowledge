@@ -1,6 +1,9 @@
 id: damson
-name_en: Damson
-name_fr: prune de Damas
+names:
+  en:
+    name: Damson
+  fr:
+    name: prune de Damas
 food_group: fruit
 states:
   raw:

@@ -1,21 +1,25 @@
 id: anise_seed
-name_en: anise seed
-name_fr: graine d'anis
-name_en_plural: anise seeds
-name_fr_plural: graines d'anis
+names:
+  en:
+    name: anise seed
+    plural: anise seeds
+    aliases:
+    - aniseed
+  fr:
+    name: graine d’anis
+    plural: graines d’anis
+    aliases:
+    - anis vert
 serving_mode: measure
 food_group: spice_herb
+foodex2: A017Y
 states:
   raw:
     portion_g: 2.0
-    density_g_ml: 0.5
+    density_g_ml: 0.44
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- aniseed
-aliases_fr:
-- anis vert
 serving_unit_types:
 - pinch
 - teaspoon

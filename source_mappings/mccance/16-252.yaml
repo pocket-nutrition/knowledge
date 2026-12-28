@@ -3,7 +3,14 @@ source_id: 16-252
 canonical_ingredient_id: cockle
 label: Cockles, boiled
 cooking_method: boiled
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: JM
+review:
+  ingredient: cockle
+  verdict: same_food
+  reader: ai
+  reason: 'Cockles without a raw row: against Alaskan ones they would gain weight.'
+  rechecked_by: ai
+ignored: 'Cockles without a raw row: against Alaskan ones they would gain weight.'

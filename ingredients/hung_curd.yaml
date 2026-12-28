@@ -1,6 +1,9 @@
 id: hung_curd
-name_en: hung curd
-name_fr: caillé égoutté
+names:
+  en:
+    name: hung curd
+  fr:
+    name: caillé égoutté
 serving_mode: weight
 food_group: dairy
 states:

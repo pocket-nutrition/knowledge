@@ -1,0 +1,9 @@
+source: nevo
+source_id: '482'
+label: Sweets marshmallow type Spekkie
+meta:
+  foodex2: A035H
+  name_original: Spekkie
+canonical_ingredient_id: marshmallow
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1069'
+label: Apple, unspecified, raw
+meta:
+  foodex2: A01DJ
+  name_original: Eple, uspesifisert, rå
+canonical_ingredient_id: apple
+confidence: 0.8
+match_method: foodex2

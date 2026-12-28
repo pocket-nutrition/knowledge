@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1466'
+label: Cheese, blue mold, Gorgonzola
+meta:
+  foodex2: A030H
+  name_original: Gorgonzola, blåmuggost
+canonical_ingredient_id: gorgonzola
+confidence: 0.8
+match_method: foodex2

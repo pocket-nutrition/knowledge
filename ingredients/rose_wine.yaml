@@ -1,8 +1,16 @@
 id: rose_wine
-name_en: rosé wine
-name_fr: vin rosé
+names:
+  en:
+    name: rosé wine
+    aliases:
+    - rosé
+  fr:
+    name: vin rosé
+    aliases:
+    - rosé
 serving_mode: volume
 food_group: alcohol
+foodex2: A03MY
 states:
   processed:
     portion_g: 120.0
@@ -11,10 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- rosé
-aliases_fr:
-- rosé
 serving_unit_types:
 - glass
 display_unit: ml

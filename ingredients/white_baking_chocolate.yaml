@@ -1,6 +1,9 @@
 id: white_baking_chocolate
-name_en: white baking chocolate
-name_fr: chocolat blanc à pâtisserie
+names:
+  en:
+    name: white baking chocolate
+  fr:
+    name: chocolat blanc à pâtisserie
 serving_mode: weight
 food_group: sweetener
 states:

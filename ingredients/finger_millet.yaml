@@ -1,17 +1,21 @@
 id: finger_millet
-name_en: finger millet
-name_fr: éleusine
+names:
+  en:
+    name: finger millet
+    aliases:
+    - ragi
+  fr:
+    name: éleusine
+    aliases:
+    - ragi
+    - millet africain
 serving_mode: weight
 food_group: cereal
+variant_of: millet
 states:
   raw:
     portion_g: 75.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- ragi
-aliases_fr:
-- ragi
-- millet africain
 display_unit: g

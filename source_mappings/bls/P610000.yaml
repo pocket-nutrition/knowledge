@@ -1,0 +1,9 @@
+source: bls
+source_id: P610000
+label: Cognac
+meta:
+  group: P
+  name_de: Cognac
+canonical_ingredient_id: cognac
+confidence: 0.95
+match_method: auto_precise

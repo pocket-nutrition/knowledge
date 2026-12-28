@@ -1,6 +1,9 @@
 id: sea_snail
-name_en: sea snail
-name_fr: escargot de mer
+names:
+  en:
+    name: sea snail
+  fr:
+    name: escargot de mer
 food_group: shellfish
 states:
   raw:

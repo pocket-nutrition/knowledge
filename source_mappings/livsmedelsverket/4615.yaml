@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4615'
+label: Alaska pollock raw
+meta:
+  foodex2: A0FAP
+  name_original: Alaska pollock rå
+canonical_ingredient_id: alaska_fish_fillet
+confidence: 0.8
+match_method: manual

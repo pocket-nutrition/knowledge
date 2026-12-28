@@ -1,0 +1,9 @@
+source: crea
+source_id: '122100'
+label: Catfish, fresh
+meta:
+  foodex2: A0FBD
+  name_original: Pesce gatto
+canonical_ingredient_id: catfish
+confidence: 0.8
+match_method: name_en_exact

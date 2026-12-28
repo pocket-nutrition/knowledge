@@ -1,0 +1,9 @@
+source: crea
+source_id: '000210'
+label: Flour, barley
+meta:
+  foodex2: A002L
+  name_original: Farina dorzo
+canonical_ingredient_id: barley_flour
+confidence: 0.8
+match_method: foodex2

@@ -1,8 +1,12 @@
 id: hazelnut_oil
-name_en: hazelnut oil
-name_fr: huile de noisette
+names:
+  en:
+    name: hazelnut oil
+  fr:
+    name: huile de noisette
 serving_mode: volume
 food_group: fat
+foodex2: A036T
 states:
   raw:
     portion_g: 15.0

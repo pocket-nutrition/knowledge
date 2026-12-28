@@ -1,6 +1,9 @@
 id: vin_doux
-name_en: sweet wine
-name_fr: vin doux
+names:
+  en:
+    name: sweet wine
+  fr:
+    name: vin doux
 serving_mode: volume
 food_group: alcohol
 states:

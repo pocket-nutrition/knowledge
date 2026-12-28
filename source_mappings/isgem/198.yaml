@@ -1,0 +1,9 @@
+source: isgem
+source_id: '198'
+label: Lettuce
+meta:
+  foodex2: A00KX
+  name_original: SALAT, BLAÐSALAT
+canonical_ingredient_id: lettuce
+confidence: 0.8
+match_method: name_en_exact

@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: artificial_sweetener
 confidence: 0.9
 label: Sweeteners, tabletop, saccharin (sodium saccharin)
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Sweets
 source: usda_sr
 source_id: '169072'
+review:
+  ingredient: artificial_sweetener
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

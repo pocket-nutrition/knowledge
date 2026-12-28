@@ -1,9 +1,12 @@
 id: peanut_butter_cup
-name_en: peanut butter cup
-name_fr: bouchée au beurre de cacahuète
+names:
+  en:
+    name: peanut butter cup
+    unit_label: cup
+  fr:
+    name: bouchée au beurre de cacahuète
+    unit_label: bouchée
 serving_mode: item
-unit_label_en: cup
-unit_label_fr: bouchée
 food_group: sweetener
 states:
   processed:

@@ -1,15 +1,19 @@
 id: paella_rice
-name_en: paella rice
-name_fr: riz pour paella
+names:
+  en:
+    name: paella rice
+    aliases:
+    - bomba rice
+    - Spanish rice
+  fr:
+    name: riz pour paella
 serving_mode: weight
 food_group: cereal
+variant_of: rice_white
 states:
   raw:
     portion_g: 75.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- bomba rice
-- Spanish rice
 display_unit: g

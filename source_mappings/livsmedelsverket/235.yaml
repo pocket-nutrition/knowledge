@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '235'
+label: Potato diced frozen product
+meta:
+  foodex2: A00ZT
+  name_original: Potatis tärnad frysvara
+canonical_ingredient_id: potato
+confidence: 0.8
+match_method: foodex2

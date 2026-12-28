@@ -1,13 +1,17 @@
 id: veal_sweetbread
-name_en: veal sweetbread
-name_fr: ris de veau
+names:
+  en:
+    name: veal sweetbread
+  fr:
+    name: ris de veau
 serving_mode: weight
 food_group: meat
+foodex2: A01ZM
 states:
   raw:
     portion_g: 150.0
     density_g_ml: 1.055
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

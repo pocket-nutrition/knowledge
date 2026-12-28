@@ -1,6 +1,13 @@
 id: shortening
-name_en: shortening
-name_fr: graisse alimentaire
+names:
+  en:
+    name: shortening
+    aliases:
+    - vegetable shortening
+  fr:
+    name: graisse alimentaire
+    aliases:
+    - graisse végétale solide
 serving_mode: measure
 food_group: fat
 states:
@@ -11,10 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- vegetable shortening
-aliases_fr:
-- graisse végétale solide
 serving_unit_types:
 - teaspoon
 - tablespoon

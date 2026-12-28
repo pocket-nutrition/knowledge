@@ -1,6 +1,11 @@
 id: antelope
-name_en: antelope meat
-name_fr: antilope
+names:
+  en:
+    name: antelope meat
+  fr:
+    name: antilope
+    aliases:
+    - viande d’antilope
 serving_mode: weight
 food_group: meat
 states:

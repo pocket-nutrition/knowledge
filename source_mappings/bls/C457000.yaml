@@ -1,0 +1,10 @@
+source: bls
+source_id: C457000
+label: Rice bran
+meta:
+  group: C
+  name_de: Reis Kleie
+canonical_ingredient_id: rice_bran
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

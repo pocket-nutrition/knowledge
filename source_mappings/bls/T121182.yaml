@@ -1,0 +1,10 @@
+source: bls
+source_id: T121182
+label: Tuna fried without fat (pan)
+meta:
+  group: T
+  name_de: Thunfisch gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: tuna
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

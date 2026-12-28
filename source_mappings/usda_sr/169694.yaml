@@ -1,8 +1,14 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: masa_harina
+confidence: 0.9
 label: Corn flour, masa, enriched, white
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '169694'
+cooking_method: dry
+review:
+  ingredient: masa_harina
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

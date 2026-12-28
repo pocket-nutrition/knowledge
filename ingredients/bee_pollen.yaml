@@ -1,8 +1,14 @@
 id: bee_pollen
-name_en: bee pollen
-name_fr: pollen d'abeille
+names:
+  en:
+    name: bee pollen
+  fr:
+    name: pollen d’abeille
+    aliases:
+    - pollen
 serving_mode: measure
 food_group: other
+foodex2: A0CVH
 states:
   raw:
     portion_g: 5.0
@@ -10,8 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- pollen
 serving_unit_types:
 - teaspoon
 - tablespoon

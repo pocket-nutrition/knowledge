@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1222'
+label: Ice cream substitute, vegetable fat, Mjúkís
+meta:
+  foodex2: A02QA
+  name_original: ÍS, jurtaís, Mjúkís
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

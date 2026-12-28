@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707424'
-canonical_ingredient_id: lentil
+canonical_ingredient_id: null
 label: Lentils, from dried, fat added
 cooking_method: cooked
 match_method: auto_ai

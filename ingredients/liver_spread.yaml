@@ -1,6 +1,9 @@
 id: liver_spread
-name_en: liver spread
-name_fr: pâté de foie à tartiner
+names:
+  en:
+    name: liver spread
+  fr:
+    name: pâté de foie à tartiner
 serving_mode: measure
 food_group: processed_meat
 states:

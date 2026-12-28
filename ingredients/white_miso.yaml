@@ -1,6 +1,9 @@
 id: white_miso
-name_en: white miso
-name_fr: miso blanc
+names:
+  en:
+    name: white miso
+  fr:
+    name: miso blanc
 serving_mode: measure
 food_group: other
 states:

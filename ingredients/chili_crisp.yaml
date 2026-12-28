@@ -1,6 +1,9 @@
 id: chili_crisp
-name_en: chili crisp
-name_fr: chili crisp
+names:
+  en:
+    name: chili crisp
+  fr:
+    name: chili crisp
 serving_mode: measure
 food_group: sauce
 states:

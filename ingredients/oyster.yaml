@@ -1,12 +1,18 @@
 id: oyster
-name_en: oyster
-name_fr: huître
-name_en_plural: oysters
+names:
+  en:
+    name: oyster
+    plural: oysters
+  fr:
+    name: huître
 food_group: shellfish
+foodex2: A02HJ
 states:
   raw:
     portion_g: 100.0
-    density_g_ml: 1.049
+    density_g_ml: 0.95
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

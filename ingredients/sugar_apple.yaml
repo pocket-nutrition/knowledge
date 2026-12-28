@@ -1,18 +1,23 @@
 id: sugar_apple
-name_en: sugar apple
-name_fr: pomme cannelle
+names:
+  en:
+    name: sugar apple
+    aliases:
+    - sweetsop
+    unit_label: fruit
+  fr:
+    name: pomme cannelle
+    aliases:
+    - attier
+    unit_label: fruit
 serving_mode: item
-unit_label_en: fruit
-unit_label_fr: fruit
 food_group: fruit
+foodex2: A01LL
 states:
   raw:
     portion_g: 150.0
+    density_g_ml: 1.06
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- sweetsop
-aliases_fr:
-- attier
 display_unit: g

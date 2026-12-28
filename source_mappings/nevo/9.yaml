@@ -1,0 +1,9 @@
+source: nevo
+source_id: '9'
+label: Asparagus white raw
+meta:
+  foodex2: A00RT
+  name_original: Asperge witte rauw
+canonical_ingredient_id: white_asparagus
+confidence: 0.8
+match_method: manual

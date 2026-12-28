@@ -1,12 +1,16 @@
 id: cardoon
-name_en: cardoon
-name_fr: cardon
+names:
+  en:
+    name: cardoon
+  fr:
+    name: cardon
 serving_mode: weight
 food_group: vegetable
+foodex2: A00RX
 states:
   raw:
     portion_g: 178.0
-    density_g_ml: 1.02
+    density_g_ml: 0.75
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

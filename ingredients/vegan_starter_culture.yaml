@@ -1,6 +1,9 @@
 id: vegan_starter_culture
-name_en: vegan starter culture
-name_fr: levain végan
+names:
+  en:
+    name: vegan starter culture
+  fr:
+    name: levain végan
 serving_mode: measure
 food_group: other
 states:

@@ -1,4 +1,4 @@
-canonical_ingredient_id: cheese
+canonical_ingredient_id: goat_cheese
 confidence: 0.7
 label: Fromage de chèvre frais, type palet, crottin ou bûchette
 match_method: name_fr_partial

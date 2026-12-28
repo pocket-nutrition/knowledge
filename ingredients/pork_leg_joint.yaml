@@ -1,6 +1,9 @@
 id: pork_leg_joint
-name_en: Pork leg joint
-name_fr: Rôti de cuisse de porc
+names:
+  en:
+    name: Pork leg joint
+  fr:
+    name: Rôti de cuisse de porc
 serving_mode: weight
 food_group: meat
 states:

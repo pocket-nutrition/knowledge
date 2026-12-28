@@ -1,4 +1,4 @@
-canonical_ingredient_id: nectar
+canonical_ingredient_id: null
 confidence: 0.9
 label: Nectar, avec édulcorants, allégé en sucres
 match_method: auto_ai

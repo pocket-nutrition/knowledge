@@ -1,6 +1,9 @@
 id: sheep_cheese
-name_en: sheep cheese
-name_fr: fromage de brebis
+names:
+  en:
+    name: sheep cheese
+  fr:
+    name: fromage de brebis
 serving_mode: weight
 food_group: dairy
 states:

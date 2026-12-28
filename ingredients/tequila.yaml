@@ -1,6 +1,9 @@
 id: tequila
-name_en: tequila
-name_fr: tequila
+names:
+  en:
+    name: tequila
+  fr:
+    name: tequila
 serving_mode: volume
 food_group: alcohol
 states:

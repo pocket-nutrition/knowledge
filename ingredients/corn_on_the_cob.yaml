@@ -1,14 +1,19 @@
 id: corn_on_the_cob
-name_en: corn on the cob
-name_fr: épi de maïs
+names:
+  en:
+    name: corn on the cob
+    unit_label: cob
+  fr:
+    name: épi de maïs
+    unit_label: épi
 serving_mode: item
-unit_label_en: cob
-unit_label_fr: épi
 food_group: vegetable
 states:
   raw:
     portion_g: 114.0
-    density_g_ml: 0.697
+    density_g_ml: 0.7
+  cooked:
+    density_g_ml: 0.7
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

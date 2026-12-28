@@ -1,4 +1,4 @@
-canonical_ingredient_id: kefir
+canonical_ingredient_id: null
 confidence: 0.9
 label: Kefir
 match_method: name_en_exact

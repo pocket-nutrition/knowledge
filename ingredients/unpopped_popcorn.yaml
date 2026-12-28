@@ -1,6 +1,9 @@
 id: unpopped_popcorn
-name_en: unpopped popcorn
-name_fr: grains de maïs à éclater
+names:
+  en:
+    name: unpopped popcorn
+  fr:
+    name: grains de maïs à éclater
 serving_mode: weight
 food_group: cereal
 states:

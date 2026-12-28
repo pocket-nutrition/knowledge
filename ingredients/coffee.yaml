@@ -1,8 +1,12 @@
 id: coffee
-name_en: coffee
-name_fr: café
+names:
+  en:
+    name: coffee
+  fr:
+    name: café
 serving_mode: volume
 food_group: beverage
+foodex2: A03KC
 states:
   raw:
     portion_g: 200.0

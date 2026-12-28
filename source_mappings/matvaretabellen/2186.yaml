@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2186'
+label: Cheese, gouda
+meta:
+  foodex2: A02VA
+  name_original: Goudaost
+canonical_ingredient_id: gouda_cheese
+confidence: 0.8
+match_method: foodex2

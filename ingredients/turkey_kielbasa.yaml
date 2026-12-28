@@ -1,6 +1,9 @@
 id: turkey_kielbasa
-name_en: turkey kielbasa
-name_fr: kielbasa de dinde
+names:
+  en:
+    name: turkey kielbasa
+  fr:
+    name: kielbasa de dinde
 serving_mode: weight
 food_group: processed_meat
 states:

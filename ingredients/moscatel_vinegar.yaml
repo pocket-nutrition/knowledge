@@ -1,6 +1,9 @@
 id: moscatel_vinegar
-name_en: moscatel vinegar
-name_fr: vinaigre de muscatel
+names:
+  en:
+    name: moscatel vinegar
+  fr:
+    name: vinaigre de muscatel
 serving_mode: measure
 food_group: sauce
 states:

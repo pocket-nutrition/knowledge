@@ -1,8 +1,12 @@
 id: ice_cream
-name_en: ice cream
-name_fr: glace
+names:
+  en:
+    name: ice cream
+  fr:
+    name: glace
 serving_mode: volume
 food_group: dairy
+foodex2: A02QA
 states:
   raw:
     portion_g: 86.0

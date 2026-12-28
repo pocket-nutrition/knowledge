@@ -1,9 +1,14 @@
 source: usda_sr
 source_id: '174259'
-canonical_ingredient_id: mungo_beans
+canonical_ingredient_id: black_gram
 label: Mungo beans, mature seeds, raw
 cooking_method: dry
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: black_gram
+  verdict: same_food
+  reason: Raw mungo beans, dry seeds; values fit.
+  reader: ai

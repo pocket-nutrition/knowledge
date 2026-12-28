@@ -1,6 +1,9 @@
 id: banana_ketchup
-name_en: banana ketchup
-name_fr: ketchup de banane
+names:
+  en:
+    name: banana ketchup
+  fr:
+    name: ketchup de banane
 serving_mode: measure
 food_group: sauce
 states:

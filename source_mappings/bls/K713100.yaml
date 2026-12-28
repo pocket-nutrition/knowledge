@@ -1,0 +1,10 @@
+source: bls
+source_id: K713100
+label: Chanterelle raw
+meta:
+  group: K
+  name_de: Pfifferling roh
+canonical_ingredient_id: chanterelle
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

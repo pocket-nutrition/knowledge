@@ -1,8 +1,16 @@
 id: grapeseed_oil
-name_en: grapeseed oil
-name_fr: huile de pépins de raisin
+names:
+  en:
+    name: grapeseed oil
+    aliases:
+    - grape seed oil
+  fr:
+    name: huile de pépins de raisin
+    aliases:
+    - huile de pepins de raisin
 serving_mode: measure
 food_group: fat
+foodex2: A037F
 states:
   raw:
     portion_g: 15.0
@@ -10,10 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- grape seed oil
-aliases_fr:
-- huile de pepins de raisin
 serving_unit_types:
 - teaspoon
 - tablespoon

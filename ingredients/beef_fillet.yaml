@@ -1,8 +1,12 @@
 id: beef_fillet
-name_en: beef fillet
-name_fr: filet de bœuf
+names:
+  en:
+    name: beef fillet
+  fr:
+    name: filet de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A01QX
 states:
   raw:
     portion_g: 150.0

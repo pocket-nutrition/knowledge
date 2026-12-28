@@ -1,6 +1,9 @@
 id: vanilla_liqueur
-name_en: vanilla liqueur
-name_fr: liqueur de vanille
+names:
+  en:
+    name: vanilla liqueur
+  fr:
+    name: liqueur de vanille
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,6 +1,12 @@
 id: bottle_gourd
-name_en: bottle gourd
-name_fr: calebasse
+names:
+  en:
+    name: bottle gourd
+    aliases:
+    - calabash
+    - lauki
+  fr:
+    name: calebasse
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,7 +15,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- calabash
-- lauki
 display_unit: g

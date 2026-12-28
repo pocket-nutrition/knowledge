@@ -1,0 +1,9 @@
+source: frida
+source_id: '775'
+label: Coriander seed
+meta:
+  foodex2: A018D
+  name_original: Koriander, frø
+canonical_ingredient_id: coriander_seeds
+confidence: 0.8
+match_method: foodex2

@@ -1,11 +1,17 @@
 id: sweet_potato
-name_en: sweet potato
-name_fr: patate douce
+names:
+  en:
+    name: sweet potato
+  fr:
+    name: patate douce
 food_group: vegetable
+foodex2: A010C
 states:
   raw:
     portion_g: 151.0
-    density_g_ml: 1.083
+    density_g_ml: 0.56
+  cooked:
+    density_g_ml: 1.06
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

@@ -1,0 +1,12 @@
+source: nevo
+source_id: '3128'
+label: Parsnip boiled / Pastinaak gekookt
+canonical_ingredient_id: parsnip
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: parsnip
+  verdict: same_food
+  reason: Boiled parsnip; values consistent
+  reader: ai

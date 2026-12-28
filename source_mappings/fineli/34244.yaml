@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34244'
+label: SUGAR SNAP PEAS, FRESH
+meta:
+  foodex2: A00PY
+  name_original: HERNE, SOKERIHERNE, TUORE
+canonical_ingredient_id: snap_pea
+confidence: 0.8
+match_method: manual

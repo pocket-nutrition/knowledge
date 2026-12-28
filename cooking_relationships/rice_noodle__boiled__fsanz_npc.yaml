@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor +156 % for "Noodles, including Asian style,
+  egg noodles etc." (Boiled)
+raw_id: rice_noodle
+source: fsanz_npc
+yield_factor: 2.56

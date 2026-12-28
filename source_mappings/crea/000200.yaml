@@ -1,0 +1,9 @@
+source: crea
+source_id: '000200'
+label: Flour, oat
+meta:
+  foodex2: A002Y
+  name_original: Farina davena
+canonical_ingredient_id: oat_flour
+confidence: 0.8
+match_method: foodex2

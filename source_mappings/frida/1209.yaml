@@ -1,0 +1,9 @@
+source: frida
+source_id: '1209'
+label: French fries, deepfried, fast food
+meta:
+  foodex2: A0BYV
+  name_original: Pommes frites, friturestegt, fastfood
+canonical_ingredient_id: french_fries
+confidence: 0.8
+match_method: manual

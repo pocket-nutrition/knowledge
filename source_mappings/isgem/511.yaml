@@ -1,0 +1,12 @@
+source: isgem
+source_id: '511'
+label: Egg, chicken, whole, boiled / EGG, hænuegg, soðin
+canonical_ingredient_id: egg
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Boiled whole chicken egg; values plausible.
+  reader: ai

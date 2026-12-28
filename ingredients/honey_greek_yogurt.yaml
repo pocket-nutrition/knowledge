@@ -1,6 +1,9 @@
 id: honey_greek_yogurt
-name_en: honey greek yogurt
-name_fr: yaourt grec au miel
+names:
+  en:
+    name: honey greek yogurt
+  fr:
+    name: yaourt grec au miel
 serving_mode: weight
 food_group: dairy
 states:

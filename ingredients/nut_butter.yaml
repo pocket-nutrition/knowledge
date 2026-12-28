@@ -1,6 +1,9 @@
 id: nut_butter
-name_en: nut butter
-name_fr: beurre de noix
+names:
+  en:
+    name: nut butter
+  fr:
+    name: beurre de noix
 serving_mode: measure
 food_group: nut_seed
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: g
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

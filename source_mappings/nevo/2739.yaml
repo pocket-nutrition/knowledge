@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2739'
+label: Cucumber w skin raw
+meta:
+  foodex2: A00JM
+  name_original: Komkommer m schil rauw
+canonical_ingredient_id: cucumber
+confidence: 0.8
+match_method: foodex2

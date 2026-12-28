@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2462'
+label: Pomegranate, frozen
+meta:
+  foodex2: A01LH
+  name_original: Granateplekjerner, fryst
+canonical_ingredient_id: pomegranate
+confidence: 0.8
+match_method: foodex2

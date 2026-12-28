@@ -1,0 +1,14 @@
+confidence: 0.72
+cooking_method: fried
+notes: 'Inherited from lamb (fsanz_npc): variant_of in ingredients/rack_of_lamb.yaml'
+nutrient_retention:
+  iron_mg: 0.92
+  niacin_mg: 0.78
+  phosphorus_mg: 0.83
+  potassium_mg: 0.78
+  vitamin_b12_ug: 0.8
+  vitamin_b6_mg: 0.7
+  zinc_mg: 0.92
+raw_id: rack_of_lamb
+source: variant
+yield_factor: 0.67

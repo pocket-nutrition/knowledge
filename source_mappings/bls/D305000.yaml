@@ -1,0 +1,10 @@
+source: bls
+source_id: D305000
+label: Dutch cherry cream torte/squares (puff pastry)
+meta:
+  group: D
+  name_de: Holländische Kirsch-Sahneschnitten/Kirsch-Sahnetorte (Blätterteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

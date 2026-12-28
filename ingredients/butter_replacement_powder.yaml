@@ -1,13 +1,17 @@
 id: butter_replacement_powder
-name_en: butter replacement powder
-name_fr: substitut de beurre en poudre
+names:
+  en:
+    name: butter replacement powder
+  fr:
+    name: substitut de beurre en poudre
 serving_mode: measure
 food_group: other
 states:
   processed:
     portion_g: 13.0
     density_g_ml: 0.45
-  raw: {}
+  raw:
+    density_g_ml: 0.34
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

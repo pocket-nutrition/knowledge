@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2748'
+label: Pear w skin
+meta:
+  foodex2: A01DP
+  name_original: Peer m schil
+canonical_ingredient_id: pear
+confidence: 0.8
+match_method: foodex2

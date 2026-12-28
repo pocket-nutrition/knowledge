@@ -1,8 +1,12 @@
 id: citric_acid
-name_en: citric acid
-name_fr: acide citrique
+names:
+  en:
+    name: citric acid
+  fr:
+    name: acide citrique
 serving_mode: measure
 food_group: other
+foodex2: A048B
 states:
   cooked: {}
   raw:

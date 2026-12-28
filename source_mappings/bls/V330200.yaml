@@ -1,0 +1,10 @@
+source: bls
+source_id: V330200
+label: Wild duck meat, with skin, deep-frozen
+meta:
+  group: V
+  name_de: Wildente Fleisch, mit Haut, tiefgefroren
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

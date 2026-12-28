@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1579'
+label: Lamb shoulder prepared / Lamsschouder bereid
+canonical_ingredient_id: lamb_shoulder
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lamb_shoulder
+  verdict: same_food
+  reason: Cooked lamb shoulder, concentrated values fit cooking without added fat.
+  reader: ai

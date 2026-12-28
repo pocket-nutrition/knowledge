@@ -1,0 +1,17 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor +183 % for "Chickpea, common beans, split
+  peas, whole lentils etc. dried" (Boiled, Microwave stewed, Stewed)
+nutrient_retention:
+  calcium_mg: 0.95
+  iron_mg: 0.95
+  magnesium_mg: 0.88
+  niacin_mg: 0.85
+  phosphorus_mg: 0.88
+  potassium_mg: 0.87
+  vitamin_b6_mg: 0.75
+  vitamin_c_mg: 0.72
+  zinc_mg: 0.95
+raw_id: kidney_bean
+source: fsanz_npc
+yield_factor: 2.83

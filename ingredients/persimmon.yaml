@@ -1,8 +1,12 @@
 id: persimmon
-name_en: persimmon
-name_fr: kaki
+names:
+  en:
+    name: persimmon
+  fr:
+    name: kaki
 serving_mode: weight
 food_group: fruit
+foodex2: A01HQ
 states:
   raw:
     portion_g: 120.0

@@ -1,0 +1,10 @@
+source: bls
+source_id: C111000
+label: Wheat whole grain, raw
+meta:
+  group: C
+  name_de: Weizen ganzes Korn, roh
+canonical_ingredient_id: wheat_berry
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

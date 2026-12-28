@@ -1,6 +1,9 @@
 id: banana_liqueur
-name_en: banana liqueur
-name_fr: liqueur de banane
+names:
+  en:
+    name: banana liqueur
+  fr:
+    name: liqueur de banane
 serving_mode: volume
 food_group: alcohol
 states:

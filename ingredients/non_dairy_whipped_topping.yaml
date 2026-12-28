@@ -1,6 +1,9 @@
 id: non_dairy_whipped_topping
-name_en: non-dairy whipped topping
-name_fr: crème fouettée végétale
+names:
+  en:
+    name: non-dairy whipped topping
+  fr:
+    name: crème fouettée végétale
 serving_mode: measure
 food_group: other
 states:

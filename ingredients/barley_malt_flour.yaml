@@ -1,6 +1,9 @@
 id: barley_malt_flour
-name_en: barley malt flour
-name_fr: farine de malt d'orge
+names:
+  en:
+    name: barley malt flour
+  fr:
+    name: farine de malt d’orge
 serving_mode: weight
 food_group: cereal
 states:

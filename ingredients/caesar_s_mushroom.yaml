@@ -1,8 +1,12 @@
 id: caesar_s_mushroom
-name_en: caesar's mushroom
-name_fr: oronge
+names:
+  en:
+    name: caesar's mushroom
+  fr:
+    name: oronge
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked: {}
   raw:

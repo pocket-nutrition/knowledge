@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11551'
+label: TURKEY BREAST
+meta:
+  foodex2: A01SQ
+  name_original: KALKKUNAN RINTAFILEE
+canonical_ingredient_id: turkey_breast
+confidence: 0.8
+match_method: name_en_exact

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708491'
-canonical_ingredient_id: barley
+canonical_ingredient_id: null
 label: Baby Toddler cereal, barley, dry
 cooking_method: dry
 match_method: auto_ai

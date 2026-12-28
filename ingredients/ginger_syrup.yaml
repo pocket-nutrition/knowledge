@@ -1,6 +1,9 @@
 id: ginger_syrup
-name_en: ginger syrup
-name_fr: sirop de gingembre
+names:
+  en:
+    name: ginger syrup
+  fr:
+    name: sirop de gingembre
 serving_mode: measure
 food_group: sweetener
 states:

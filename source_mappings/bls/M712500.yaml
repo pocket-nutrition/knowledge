@@ -1,0 +1,9 @@
+source: bls
+source_id: M712500
+label: Layered cheese min. 40 % fat in dry matter
+meta:
+  group: M
+  name_de: Schichtkäse mind. 40 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

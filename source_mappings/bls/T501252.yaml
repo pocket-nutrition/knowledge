@@ -1,0 +1,11 @@
+source: bls
+source_id: T501252
+label: Carp deep-frozen, stewed
+meta:
+  group: T
+  name_de: Karpfen tiefgefroren, gedünstet
+canonical_ingredient_id: carp
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed
+ignored: "BLS gives fish and seafood cooked in water a weight gain (11 % at the median against its own raw row); measured yields and the other tables show a loss"

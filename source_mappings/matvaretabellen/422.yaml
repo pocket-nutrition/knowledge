@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '422'
+label: Squid, boiled / Akkar, tiarmet blekksprut, kokt
+canonical_ingredient_id: squid
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: squid
+  verdict: same_food
+  reason: Boiled squid counted as boiled; values fit.
+  reader: ai

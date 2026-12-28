@@ -1,6 +1,9 @@
 id: chili_garlic_paste
-name_en: chili-garlic paste
-name_fr: pâte de piment à l'ail
+names:
+  en:
+    name: chili-garlic paste
+  fr:
+    name: pâte de piment à l’ail
 serving_mode: measure
 food_group: sauce
 states:

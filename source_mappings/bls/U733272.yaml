@@ -1,0 +1,10 @@
+source: bls
+source_id: U733272
+label: Sheep fillet steak, deep-frozen, grilled
+meta:
+  group: U
+  name_de: Schaf Filetsteak, tiefgefroren, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

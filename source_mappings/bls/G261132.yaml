@@ -1,0 +1,10 @@
+source: bls
+source_id: G261132
+label: Stinging nettle boiled
+meta:
+  group: G
+  name_de: Brennnessel gekocht
+canonical_ingredient_id: stinging_nettle
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

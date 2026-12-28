@@ -1,6 +1,9 @@
 id: greek_seasoning
-name_en: Greek seasoning
-name_fr: assaisonnement grec
+names:
+  en:
+    name: Greek seasoning
+  fr:
+    name: assaisonnement grec
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,0 +1,16 @@
+source: bls
+source_id: G710142
+label: Bean green, braised without fat
+meta:
+  group: G
+  name_de: Bohne grün, geschmort ohne Fett
+canonical_ingredient_id: green_bean
+confidence: 0.85
+match_method: ai_review
+cooking_method: cooked
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Green beans braised without fat; values fit plain cooked beans.
+  reader: ai
+  rechecked_by: ai

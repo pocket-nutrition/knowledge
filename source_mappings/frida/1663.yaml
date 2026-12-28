@@ -1,0 +1,14 @@
+source: frida
+source_id: '1663'
+label: Eggs, chicken, free-range (outdoor) hens, raw
+meta:
+  foodex2: A031G
+  name_original: Æg, høne, frilands høns, rå
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: variety
+  reason: Free-range egg, a rearing variety.
+  reader: ai

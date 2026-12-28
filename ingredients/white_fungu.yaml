@@ -1,6 +1,9 @@
 id: white_fungu
-name_en: white fungus
-name_fr: trémelle blanche
+names:
+  en:
+    name: white fungus
+  fr:
+    name: trémelle blanche
 serving_mode: weight
 food_group: vegetable
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 80.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

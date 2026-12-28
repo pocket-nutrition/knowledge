@@ -1,4 +1,4 @@
-canonical_ingredient_id: blue_cheese_dressing
+canonical_ingredient_id: null
 confidence: 0.65
 label: Blue or roquefort cheese dressing, fat free
 match_method: auto_token

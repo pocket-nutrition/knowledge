@@ -1,8 +1,14 @@
 id: zander
-name_en: zander
-name_fr: sandre
+names:
+  en:
+    name: zander
+    aliases:
+    - pike-perch
+  fr:
+    name: sandre
 serving_mode: weight
 food_group: fish
+foodex2: A027Y
 states:
   cooked: {}
   raw:
@@ -11,6 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_en:
-- pike-perch
 display_unit: g

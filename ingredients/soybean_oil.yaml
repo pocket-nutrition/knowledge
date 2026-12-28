@@ -1,8 +1,14 @@
 id: soybean_oil
-name_en: soybean oil
-name_fr: huile de soja
+names:
+  en:
+    name: soybean oil
+    aliases:
+    - soy oil
+  fr:
+    name: huile de soja
 serving_mode: measure
 food_group: fat
+foodex2: A036X
 states:
   raw:
     portion_g: 14.0

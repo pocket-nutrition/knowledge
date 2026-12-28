@@ -1,4 +1,4 @@
-canonical_ingredient_id: cashew_apple
+canonical_ingredient_id: null
 confidence: 0.7
 label: Pomme cajou, chair et peau, crue, prélevée à la Martinique
 match_method: name_fr_partial

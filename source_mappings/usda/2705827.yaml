@@ -1,4 +1,4 @@
-canonical_ingredient_id: beef
+canonical_ingredient_id: null
 confidence: 1.0
 label: Beef, steak, flank
 match_method: auto_ai

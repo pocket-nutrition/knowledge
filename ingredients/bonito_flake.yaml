@@ -1,6 +1,9 @@
 id: bonito_flake
-name_en: bonito flake
-name_fr: copeaux de bonite (katsuobushi)
+names:
+  en:
+    name: bonito flake
+  fr:
+    name: copeaux de bonite (katsuobushi)
 serving_mode: weight
 food_group: fish
 states:

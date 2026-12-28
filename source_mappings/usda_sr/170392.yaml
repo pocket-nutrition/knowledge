@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: kimchi
+confidence: 0.9
 label: Cabbage, kimchi
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170392'
+review:
+  ingredient: kimchi
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

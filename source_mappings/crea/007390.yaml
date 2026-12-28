@@ -1,0 +1,9 @@
+source: crea
+source_id: 007390
+label: Grapes, white, fresh
+meta:
+  foodex2: A01DX
+  name_original: Uva, bianca, fresca
+canonical_ingredient_id: grape
+confidence: 0.8
+match_method: foodex2

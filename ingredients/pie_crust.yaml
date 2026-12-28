@@ -1,6 +1,9 @@
 id: pie_crust
-name_en: pie crust
-name_fr: pâte à tarte
+names:
+  en:
+    name: pie crust
+  fr:
+    name: pâte à tarte
 serving_mode: weight
 food_group: baked_good
 states:

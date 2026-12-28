@@ -1,6 +1,9 @@
 id: beef_stock
-name_en: beef stock
-name_fr: fond de bœuf
+names:
+  en:
+    name: beef stock
+  fr:
+    name: fond de bœuf
 serving_mode: volume
 food_group: sauce
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 1.014
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - tablespoon

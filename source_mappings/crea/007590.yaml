@@ -1,0 +1,9 @@
+source: crea
+source_id: 007590
+label: Mango, fresh
+meta:
+  foodex2: A01LF
+  name_original: Mango, fresco
+canonical_ingredient_id: mango
+confidence: 0.8
+match_method: foodex2

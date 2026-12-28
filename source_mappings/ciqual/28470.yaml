@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '28470'
-canonical_ingredient_id: pork_belly
+canonical_ingredient_id: pork_fat
 label: Porc, bardière découennée crue
 cooking_method: raw
 match_method: auto_ai

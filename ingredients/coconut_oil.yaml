@@ -1,8 +1,12 @@
 id: coconut_oil
-name_en: coconut oil
-name_fr: huile de coco
+names:
+  en:
+    name: coconut oil
+  fr:
+    name: huile de coco
 serving_mode: volume
 food_group: fat
+foodex2: A037M
 states:
   raw:
     portion_g: 14.0

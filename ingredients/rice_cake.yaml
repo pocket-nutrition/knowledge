@@ -1,12 +1,21 @@
 id: rice_cake
-name_en: rice cake
-name_fr: galette de riz
-name_en_plural: rice cakes
-name_fr_plural: galettes de riz
+names:
+  en:
+    name: rice cake
+    plural: rice cakes
+    aliases:
+    - puffed whole rice cake
+    unit_label: cake
+  fr:
+    name: galette de riz
+    plural: galettes de riz
+    aliases:
+    - galette de riz complet soufflé
+    - galette de riz soufflé
+    unit_label: galette
 serving_mode: item
-unit_label_en: cake
-unit_label_fr: galette
 food_group: baked_good
+foodex2: A006K
 states:
   raw:
     portion_g: 9.0

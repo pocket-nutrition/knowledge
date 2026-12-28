@@ -1,0 +1,10 @@
+source: matvaretabellen
+source_id: '6'
+label: Oregano, dried
+meta:
+  foodex2: A016T
+  name_original: Oregano, tørket
+canonical_ingredient_id: oregano
+confidence: 0.8
+match_method: manual
+cooking_method: dry

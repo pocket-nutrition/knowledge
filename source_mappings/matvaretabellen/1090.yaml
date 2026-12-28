@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1090'
+label: Fat, coconut
+meta:
+  foodex2: A037M
+  name_original: Kokosfett
+canonical_ingredient_id: coconut_fat
+confidence: 0.8
+match_method: name_en_exact

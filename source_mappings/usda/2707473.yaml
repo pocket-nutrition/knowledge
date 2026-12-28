@@ -1,4 +1,4 @@
-canonical_ingredient_id: vegan_burger_patty
+canonical_ingredient_id: null
 confidence: 0.65
 label: Veggie burger patty, no bun
 match_method: manual

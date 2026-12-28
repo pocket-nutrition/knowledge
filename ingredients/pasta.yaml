@@ -1,19 +1,23 @@
 id: pasta
-name_en: pasta
-name_fr: pâtes
+names:
+  en:
+    name: pasta
+    aliases:
+    - noodles
+  fr:
+    name: pâtes
+    aliases:
+    - nouilles
 serving_mode: weight
 food_group: cereal
+foodex2: A007P
 states:
   cooked:
     portion_g: 116.0
-    density_g_ml: 1.094
+    density_g_ml: 0.59
   raw:
     portion_g: 75.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- noodles
-aliases_fr:
-- nouilles
 display_unit: g

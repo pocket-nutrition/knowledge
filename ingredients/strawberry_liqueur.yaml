@@ -1,6 +1,9 @@
 id: strawberry_liqueur
-name_en: strawberry liqueur
-name_fr: liqueur de fraises
+names:
+  en:
+    name: strawberry liqueur
+  fr:
+    name: liqueur de fraises
 serving_mode: volume
 food_group: alcohol
 states:

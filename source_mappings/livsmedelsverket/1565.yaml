@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1565'
+label: Coconut
+meta:
+  foodex2: A014K
+  name_original: Kokosnöt
+canonical_ingredient_id: coconut
+confidence: 0.8
+match_method: foodex2

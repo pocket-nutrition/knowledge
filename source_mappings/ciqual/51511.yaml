@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '51511'
-canonical_ingredient_id: coarse_cracked_wheat
+canonical_ingredient_id: cracked_wheat
 label: Frik (blé dur immature concassé), cuit, sans sel ajouté
 cooking_method: boiled
 match_method: auto_ai

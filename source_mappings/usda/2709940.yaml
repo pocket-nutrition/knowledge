@@ -1,8 +1,7 @@
 source: usda
 source_id: '2709940'
-canonical_ingredient_id: canned_mushroom
+canonical_ingredient_id: null
 label: Mushrooms, canned, cooked
-cooking_method: cooked
 match_method: auto_ai
 confidence: 0.9
 meta:

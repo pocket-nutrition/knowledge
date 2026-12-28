@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31625'
+label: DOUGHNUT, GLUTEN-FREE, CONTAINS WHEAT STARCH
+meta:
+  foodex2: A00BR
+  name_original: MUNKKI/DONITSI, GLUTEENITON, VEHNÄTÄRKKELYSTÄ
+canonical_ingredient_id: doughnut
+confidence: 0.8
+match_method: foodex2

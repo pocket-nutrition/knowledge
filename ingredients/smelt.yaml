@@ -1,6 +1,9 @@
 id: smelt
-name_en: dried smelt
-name_fr: éperlan séché
+names:
+  en:
+    name: dried smelt
+  fr:
+    name: éperlan séché
 serving_mode: weight
 food_group: fish
 states:

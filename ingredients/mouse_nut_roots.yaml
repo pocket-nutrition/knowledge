@@ -1,6 +1,9 @@
 id: mouse_nut_roots
-name_en: mouse nut roots
-name_fr: noix de souris racines
+names:
+  en:
+    name: mouse nut roots
+  fr:
+    name: noix de souris racines
 food_group: vegetable
 states:
   raw:

@@ -1,0 +1,16 @@
+confidence: 0.8
+cooking_method: boiled
+notes: 'USDA Agriculture Handbook 102 (1975), item 1792: Perch, ocean, Fillet without
+  skin, raw, poached over hot water, yield 75 %'
+nutrient_retention:
+  iron_mg: 0.9
+  niacin_mg: 0.72
+  phosphorus_mg: 0.72
+  potassium_mg: 0.68
+  vitamin_b12_ug: 0.73
+  vitamin_b6_mg: 0.62
+  vitamin_d_ug: 0.8
+  zinc_mg: 0.88
+raw_id: perch
+source: usda_ah102
+yield_factor: 0.75

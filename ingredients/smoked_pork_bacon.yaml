@@ -1,11 +1,16 @@
 id: smoked_pork_bacon
-name_en: Smoked Pork Bacon
-name_fr: Lardon fumé
+names:
+  en:
+    name: Smoked Pork Bacon
+  fr:
+    name: Lardon fumé
 serving_mode: weight
 food_group: processed_meat
+foodex2: A022X
 states:
   cooked:
     portion_g: 150.0
+    density_g_ml: 0.34
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted

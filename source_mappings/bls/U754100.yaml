@@ -1,0 +1,10 @@
+source: bls
+source_id: U754100
+label: Sheep goulash (scrag) raw
+meta:
+  group: U
+  name_de: Schaf Gulasch (Hals/Kamm/Nacken) roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

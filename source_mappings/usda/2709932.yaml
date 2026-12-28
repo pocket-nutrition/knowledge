@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709932'
-canonical_ingredient_id: garlic
+canonical_ingredient_id: null
 label: Garlic, cooked
 cooking_method: cooked
 match_method: auto_before_comma

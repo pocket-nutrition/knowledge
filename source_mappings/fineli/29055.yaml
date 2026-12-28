@@ -1,0 +1,9 @@
+source: fineli
+source_id: '29055'
+label: NOODLE, RICE NOODLE
+meta:
+  foodex2: A008F
+  name_original: NUUDELI, RIISINUUDELI
+canonical_ingredient_id: rice_noodle
+confidence: 0.8
+match_method: name_en_exact

@@ -1,6 +1,9 @@
 id: vegan_sour_cream
-name_en: vegan sour cream
-name_fr: crème aigre végane
+names:
+  en:
+    name: vegan sour cream
+  fr:
+    name: crème aigre végane
 serving_mode: measure
 food_group: sauce
 states:

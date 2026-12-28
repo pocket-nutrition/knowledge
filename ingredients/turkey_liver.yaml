@@ -1,8 +1,12 @@
 id: turkey_liver
-name_en: turkey liver
-name_fr: foie de dinde
+names:
+  en:
+    name: turkey liver
+  fr:
+    name: foie de dinde
 serving_mode: weight
 food_group: meat
+foodex2: A01YA
 states:
   cooked:
     portion_g: 150.0

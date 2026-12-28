@@ -1,6 +1,9 @@
 id: beluga_whale_oil
-name_en: beluga whale oil
-name_fr: huile de béluga
+names:
+  en:
+    name: beluga whale oil
+  fr:
+    name: huile de béluga
 serving_mode: volume
 food_group: fat
 states:

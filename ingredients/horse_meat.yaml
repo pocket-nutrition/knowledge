@@ -1,7 +1,11 @@
 id: horse_meat
-name_en: horse meat
-name_fr: cheval
+names:
+  en:
+    name: horse meat
+  fr:
+    name: cheval
 food_group: meat
+foodex2: A01RN
 states:
   cooked:
     portion_g: 241.0

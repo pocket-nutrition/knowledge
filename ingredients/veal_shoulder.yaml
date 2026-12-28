@@ -1,8 +1,12 @@
 id: veal_shoulder
-name_en: veal shoulder
-name_fr: épaule de veau
+names:
+  en:
+    name: veal shoulder
+  fr:
+    name: épaule de veau
 serving_mode: weight
 food_group: meat
+foodex2: A01QY
 states:
   raw:
     portion_g: 150.0

@@ -1,8 +1,14 @@
 id: mandarin_juice
-name_en: mandarin orange juice
-name_fr: jus de mandarine
+names:
+  en:
+    name: mandarin orange juice
+    aliases:
+    - tangerine juice
+  fr:
+    name: jus de mandarine
 serving_mode: volume
 food_group: beverage
+foodex2: A0BY4
 states:
   raw:
     portion_g: 200.0

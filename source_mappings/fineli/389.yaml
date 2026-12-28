@@ -1,0 +1,9 @@
+source: fineli
+source_id: '389'
+label: ZUCCHINI, SUMMER SQUASH
+meta:
+  foodex2: A00JR
+  name_original: KESÄKURPITSA, ZUCCHINI
+canonical_ingredient_id: zucchini
+confidence: 0.8
+match_method: foodex2

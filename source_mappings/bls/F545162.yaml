@@ -1,0 +1,15 @@
+source: bls
+source_id: F545162
+label: Plantain baked
+meta:
+  group: F
+  name_de: Kochbanane gebacken
+canonical_ingredient_id: plantain
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted
+review:
+  ingredient: plantain
+  verdict: same_food
+  reason: Baked plantain, no added fat, counted roasted.
+  reader: ai

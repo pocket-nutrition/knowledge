@@ -1,16 +1,22 @@
 id: pinto_bean
-name_en: pinto bean
-name_fr: haricot pinto
-name_en_plural: pinto beans
-name_fr_plural: haricots pinto
+names:
+  en:
+    name: pinto bean
+    plural: pinto beans
+  fr:
+    name: haricot pinto
+    plural: haricots pinto
 serving_mode: weight
 food_group: legume
+variant_of: kidney_bean
 states:
   cooked:
     portion_g: 227.0
+    density_g_ml: 0.78
   raw:
-    portion_g: 284.0
+    portion_g: 80.0
+    density_g_ml: 0.81
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

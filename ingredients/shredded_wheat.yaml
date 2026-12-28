@@ -1,6 +1,9 @@
 id: shredded_wheat
-name_en: shredded wheat
-name_fr: flocons de blé type shredded wheat
+names:
+  en:
+    name: shredded wheat
+  fr:
+    name: flocons de blé type shredded wheat
 serving_mode: weight
 food_group: cereal
 states:

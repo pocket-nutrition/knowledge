@@ -1,6 +1,9 @@
 id: monterey_jack_cheese
-name_en: monterey jack cheese
-name_fr: monterey jack
+names:
+  en:
+    name: monterey jack cheese
+  fr:
+    name: monterey jack
 serving_mode: weight
 food_group: dairy
 states:

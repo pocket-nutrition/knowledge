@@ -1,6 +1,9 @@
 id: rhum_agricole
-name_en: rhum agricole
-name_fr: rhum agricole
+names:
+  en:
+    name: rhum agricole
+  fr:
+    name: rhum agricole
 serving_mode: volume
 food_group: alcohol
 states:

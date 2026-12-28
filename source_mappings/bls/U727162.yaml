@@ -1,0 +1,10 @@
+source: bls
+source_id: U727162
+label: Lamb chop (loin) fried without fat (oven)
+meta:
+  group: U
+  name_de: Lamm Kotelett, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: lamb_chop
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

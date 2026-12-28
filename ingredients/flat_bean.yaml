@@ -1,7 +1,16 @@
 id: flat_bean
-name_en: flat bean
-name_fr: haricot plat
+names:
+  en:
+    name: flat bean
+    aliases:
+    - flat green bean
+    - haricot plat
+  fr:
+    name: haricot plat
+    aliases:
+    - haricots plats
 food_group: vegetable
+foodex2: A00PD
 states:
   raw:
     portion_g: 80.0

@@ -1,6 +1,9 @@
 id: frosting
-name_en: frosting
-name_fr: glaçage
+names:
+  en:
+    name: frosting
+  fr:
+    name: glaçage
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,8 +1,16 @@
 id: neufchatel
-name_en: Neufchâtel cheese
-name_fr: Neufchâtel
+names:
+  en:
+    name: Neufchâtel cheese
+    aliases:
+    - neufchatel cheese
+  fr:
+    name: Neufchâtel
+    aliases:
+    - fromage neufchâtel
 serving_mode: weight
 food_group: dairy
+foodex2: A18BB
 states:
   raw:
     portion_g: 30.0

@@ -1,0 +1,9 @@
+source: frida
+source_id: '350'
+label: Cranberry, raw
+meta:
+  foodex2: A01FH
+  name_original: Tranebær, rå
+canonical_ingredient_id: cranberry
+confidence: 0.8
+match_method: foodex2

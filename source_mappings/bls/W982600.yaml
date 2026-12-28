@@ -1,0 +1,10 @@
+source: bls
+source_id: W982600
+label: Truffled tongue pate with button mushrooms and shortcrust pastry, baked
+meta:
+  group: W
+  name_de: Getrüffelte Zungenpastete mit Champignons und Mürbeteig, gebacken
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,15 +1,19 @@
 id: watermelon
-name_en: watermelon
-name_fr: pastèque
+names:
+  en:
+    name: watermelon
+  fr:
+    name: pastèque
+    aliases:
+    - melon d’eau
 serving_mode: weight
 food_group: fruit
+foodex2: A00KJ
 states:
   raw:
     portion_g: 280.0
-    density_g_ml: 1.046
+    density_g_ml: 0.66
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw
-aliases_fr:
-- melon d'eau
 display_unit: g

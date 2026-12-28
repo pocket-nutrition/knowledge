@@ -1,0 +1,9 @@
+source: crea
+source_id: 008620
+label: Macadamia Nuts
+meta:
+  foodex2: A014M
+  name_original: Macadamia
+canonical_ingredient_id: macadamia_nut
+confidence: 0.8
+match_method: foodex2

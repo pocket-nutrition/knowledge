@@ -1,6 +1,15 @@
 id: rice_malt_syrup
-name_en: rice malt syrup
-name_fr: sirop de malt de riz
+names:
+  en:
+    name: rice malt syrup
+    aliases:
+    - brown rice syrup
+    - rice syrup
+  fr:
+    name: sirop de malt de riz
+    aliases:
+    - sirop de riz
+    - sirop de riz brun
 serving_mode: measure
 food_group: sweetener
 states:
@@ -11,12 +20,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- brown rice syrup
-- rice syrup
-aliases_fr:
-- sirop de riz
-- sirop de riz brun
 serving_unit_types:
 - teaspoon
 - tablespoon

@@ -1,0 +1,12 @@
+source: crea
+source_id: '000020'
+label: Emmer, grain / Farro perlato, crudo
+canonical_ingredient_id: farro
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: farro
+  verdict: same_food
+  reason: Pearled emmer grain, uncooked dry state.
+  reader: ai

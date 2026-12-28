@@ -1,6 +1,9 @@
 id: mesquite_seasoning
-name_en: mesquite seasoning
-name_fr: assaisonnement mesquite
+names:
+  en:
+    name: mesquite seasoning
+  fr:
+    name: assaisonnement mesquite
 serving_mode: measure
 food_group: spice_herb
 states:

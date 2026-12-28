@@ -1,4 +1,4 @@
-canonical_ingredient_id: flour
+canonical_ingredient_id: oat_flour
 confidence: 0.8
 label: Flour, oat, whole grain
 match_method: auto_before_comma

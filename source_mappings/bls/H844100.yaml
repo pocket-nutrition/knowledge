@@ -1,0 +1,11 @@
+source: bls
+source_id: H844100
+label: Plant-based yogurt alternative, made from soya, unsweetened, fortified with
+  vitamins and calcium
+meta:
+  group: H
+  name_de: Soja-Joghurtalternative ungesüßt, angereichert mit Vitaminen und Calcium
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

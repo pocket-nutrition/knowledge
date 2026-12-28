@@ -1,12 +1,19 @@
 id: oxtail
-name_en: oxtail
-name_fr: queue de bœuf
+names:
+  en:
+    name: oxtail
+    aliases:
+    - beef tail
+  fr:
+    name: queue de bœuf
 serving_mode: weight
 food_group: meat
+foodex2: A020Y
 states:
   raw:
     portion_g: 100.0
+    density_g_ml: 1.047
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

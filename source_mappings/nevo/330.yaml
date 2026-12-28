@@ -1,0 +1,9 @@
+source: nevo
+source_id: '330'
+label: Turkey raw
+meta:
+  foodex2: A01SQ
+  name_original: Kalkoen rauw
+canonical_ingredient_id: turkey
+confidence: 0.8
+match_method: name_en_exact

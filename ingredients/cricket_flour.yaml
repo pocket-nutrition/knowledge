@@ -1,6 +1,9 @@
 id: cricket_flour
-name_en: cricket flour
-name_fr: farine de grillon
+names:
+  en:
+    name: cricket flour
+  fr:
+    name: farine de grillon
 serving_mode: weight
 food_group: other
 states:

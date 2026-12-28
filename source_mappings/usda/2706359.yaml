@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706359'
-canonical_ingredient_id: scallop
+canonical_ingredient_id: null
 label: Scallops, fried
 cooking_method: fried
 match_method: auto_ai

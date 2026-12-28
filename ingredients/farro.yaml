@@ -1,6 +1,13 @@
 id: farro
-name_en: farro
-name_fr: farro
+names:
+  en:
+    name: farro
+    aliases:
+    - pearled farro
+  fr:
+    name: farro
+    aliases:
+    - farro perlé
 serving_mode: weight
 food_group: cereal
 states:

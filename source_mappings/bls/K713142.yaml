@@ -1,0 +1,10 @@
+source: bls
+source_id: K713142
+label: Chanterelle braised without fat
+meta:
+  group: K
+  name_de: Pfifferling geschmort ohne Fett
+canonical_ingredient_id: chanterelle
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

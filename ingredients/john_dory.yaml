@@ -1,7 +1,11 @@
 id: john_dory
-name_en: john dory
-name_fr: saint-pierre
+names:
+  en:
+    name: john dory
+  fr:
+    name: saint-pierre
 food_group: fish
+foodex2: A02BK
 states:
   cooked: {}
   raw:

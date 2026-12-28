@@ -1,12 +1,16 @@
 id: ground_poultry
-name_en: ground poultry
-name_fr: haché de volaille
+names:
+  en:
+    name: ground poultry
+  fr:
+    name: haché de volaille
 food_group: meat
+foodex2: A03XF
 states:
   raw:
     portion_g: 150.0
     density_g_ml: 1.05
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: fried
 display_unit: g

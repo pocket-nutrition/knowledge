@@ -1,9 +1,12 @@
 id: meyer_lemon
-name_en: meyer lemon
-name_fr: citron de Meyer
+names:
+  en:
+    name: meyer lemon
+    unit_label: lemon
+  fr:
+    name: citron de Meyer
+    unit_label: citron
 serving_mode: item
-unit_label_en: lemon
-unit_label_fr: citron
 food_group: fruit
 states:
   raw:

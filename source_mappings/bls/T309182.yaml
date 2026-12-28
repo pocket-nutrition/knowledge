@@ -1,0 +1,10 @@
+source: bls
+source_id: T309182
+label: Sole fried without fat (pan)
+meta:
+  group: T
+  name_de: Seezunge gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: sole
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

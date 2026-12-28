@@ -1,6 +1,9 @@
 id: chicken_raman
-name_en: chicken ramen
-name_fr: ramen au poulet
+names:
+  en:
+    name: chicken ramen
+  fr:
+    name: ramen au poulet
 serving_mode: weight
 food_group: prepared_dish
 states:
@@ -9,5 +12,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

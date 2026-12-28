@@ -1,0 +1,9 @@
+source: nevo
+source_id: '5195'
+label: Fat chicken
+meta:
+  foodex2: A038F
+  name_original: Vet kippen-
+canonical_ingredient_id: chicken_fat
+confidence: 0.8
+match_method: foodex2

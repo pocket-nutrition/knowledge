@@ -1,0 +1,9 @@
+source: isgem
+source_id: '350'
+label: Cake, chocolate
+meta:
+  foodex2: A00BG
+  name_original: SÚKKULAÐIKAKA
+canonical_ingredient_id: chocolate_cake
+confidence: 0.8
+match_method: foodex2

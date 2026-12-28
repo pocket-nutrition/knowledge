@@ -1,8 +1,12 @@
 id: curry_sauce
-name_en: curry sauce
-name_fr: sauce au curry
+names:
+  en:
+    name: curry sauce
+  fr:
+    name: sauce au curry
 serving_mode: volume
 food_group: sauce
+foodex2: A045D
 states:
   raw:
     portion_g: 100.0

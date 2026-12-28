@@ -1,6 +1,9 @@
 id: vegan_worcestershire
-name_en: vegan worcestershire
-name_fr: sauce Worcestershire végan
+names:
+  en:
+    name: vegan worcestershire
+  fr:
+    name: sauce Worcestershire végan
 serving_mode: measure
 food_group: sauce
 states:

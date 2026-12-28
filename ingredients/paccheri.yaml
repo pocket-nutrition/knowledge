@@ -1,6 +1,9 @@
 id: paccheri
-name_en: paccheri
-name_fr: paccheri
+names:
+  en:
+    name: paccheri
+  fr:
+    name: paccheri
 serving_mode: weight
 food_group: cereal
 states:
@@ -10,3 +13,4 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
 display_unit: g
+extends: pasta

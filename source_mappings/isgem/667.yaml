@@ -1,0 +1,9 @@
+source: isgem
+source_id: '667'
+label: Whiting, raw
+meta:
+  foodex2: A02CG
+  name_original: LÝSA, hrá
+canonical_ingredient_id: whiting
+confidence: 0.8
+match_method: foodex2

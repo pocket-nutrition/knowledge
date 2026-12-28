@@ -1,0 +1,12 @@
+source: crea
+source_id: '106270'
+label: Chicken, wing, with skin, raw / Pollo, ala, con pelle, crudo
+canonical_ingredient_id: chicken_wing
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_wing
+  verdict: same_food
+  reason: Raw wing with skin; values fit.
+  reader: ai

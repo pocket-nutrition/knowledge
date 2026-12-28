@@ -1,6 +1,14 @@
 id: beluga_whale_meat
-name_en: Beluga whale meat
-name_fr: Viande de béluga
+names:
+  en:
+    name: Beluga whale meat
+    aliases:
+    - white whale meat
+  fr:
+    name: Viande de béluga
+    aliases:
+    - béluga
+    - viande de baleine blanche
 serving_mode: weight
 food_group: meat
 states:
@@ -9,10 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- white whale meat
-- muktuk
-aliases_fr:
-- béluga
-- viande de baleine blanche
 display_unit: g

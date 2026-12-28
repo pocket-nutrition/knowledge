@@ -1,8 +1,12 @@
 id: gin
-name_en: gin
-name_fr: gin
+names:
+  en:
+    name: gin
+  fr:
+    name: gin
 serving_mode: volume
 food_group: alcohol
+foodex2: A03PG
 states:
   raw:
     portion_g: 100.0

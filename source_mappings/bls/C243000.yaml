@@ -1,0 +1,10 @@
+source: bls
+source_id: C243000
+label: Barley flour
+meta:
+  group: C
+  name_de: Gerste Mehl
+canonical_ingredient_id: barley_flour
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

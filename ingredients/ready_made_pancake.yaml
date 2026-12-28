@@ -1,6 +1,9 @@
 id: ready_made_pancake
-name_en: ready-made pancake
-name_fr: pancake tout prêt
+names:
+  en:
+    name: ready-made pancake
+  fr:
+    name: pancake tout prêt
 food_group: baked_good
 states:
   raw:

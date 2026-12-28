@@ -1,0 +1,9 @@
+source: frida
+source_id: '738'
+label: Duck, breast, flesh only, raw
+meta:
+  foodex2: A01SR
+  name_original: And, brystkød, rå
+canonical_ingredient_id: duck_breast
+confidence: 0.8
+match_method: manual

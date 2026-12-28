@@ -1,0 +1,9 @@
+source: crea
+source_id: '007520'
+label: Coconut, fresh
+meta:
+  foodex2: A014K
+  name_original: Cocco, fresco
+canonical_ingredient_id: coconut
+confidence: 0.8
+match_method: foodex2

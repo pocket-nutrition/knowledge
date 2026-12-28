@@ -1,17 +1,23 @@
 id: pink_bean
-name_en: pink bean
-name_fr: haricot rose
-name_en_plural: pink beans
+names:
+  en:
+    name: pink bean
+    plural: pink beans
+    aliases:
+    - habichuela rosada
+  fr:
+    name: haricot rose
 serving_mode: weight
 food_group: legume
+variant_of: kidney_bean
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 225.0
+    density_g_ml: 0.71
   raw:
     portion_g: 80.0
+    density_g_ml: 0.89
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- habichuela rosada
 display_unit: g

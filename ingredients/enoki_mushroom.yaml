@@ -1,20 +1,25 @@
 id: enoki_mushroom
-name_en: enoki mushroom
-name_fr: champignon enoki
+names:
+  en:
+    name: enoki mushroom
+    aliases:
+    - enokitake
+    - golden needle mushroom
+  fr:
+    name: champignon enoki
+    aliases:
+    - enokitake
+    - champignon des neiges
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked:
     portion_g: 80.0
   raw:
     portion_g: 80.0
+    density_g_ml: 0.27
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- enokitake
-- golden needle mushroom
-aliases_fr:
-- enokitake
-- champignon des neiges
 display_unit: g

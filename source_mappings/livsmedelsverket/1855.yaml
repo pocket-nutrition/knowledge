@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1855'
+label: Chocolate praline chocolate truffle
+meta:
+  foodex2: A0EQD
+  name_original: Choklad chokladpraliner
+canonical_ingredient_id: chocolate
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: U411100
+label: Veal fillet (tenderloin) raw
+meta:
+  group: U
+  name_de: Kalb Filet/Lende, roh
+canonical_ingredient_id: veal_tenderloin
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

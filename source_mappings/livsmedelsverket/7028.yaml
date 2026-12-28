@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '7028'
+label: Arrowroot flour
+meta:
+  foodex2: A010G
+  name_original: Arrowrotmjöl
+canonical_ingredient_id: arrowroot_flour
+confidence: 0.8
+match_method: name_en_exact

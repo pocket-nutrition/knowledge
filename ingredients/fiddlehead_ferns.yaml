@@ -1,14 +1,19 @@
 id: fiddlehead_ferns
-name_en: fiddlehead ferns
-name_fr: crosses de fougère
+names:
+  en:
+    name: fiddlehead ferns
+  fr:
+    name: crosses de fougère
+    aliases:
+    - têtes de violon
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+  cooked:
+    density_g_ml: 0.6
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_fr:
-- têtes de violon
 display_unit: g

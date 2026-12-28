@@ -1,9 +1,12 @@
 id: bouillon_cube
-name_en: bouillon cube
-name_fr: cube de bouillon
+names:
+  en:
+    name: bouillon cube
+    unit_label: cube
+  fr:
+    name: cube de bouillon
+    unit_label: cube
 serving_mode: item
-unit_label_en: cube
-unit_label_fr: cube
 food_group: sauce
 states:
   raw:

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '933'
+label: Orange, raw
+meta:
+  foodex2: A0DZB
+  name_original: Appelsin, rå
+canonical_ingredient_id: orange
+confidence: 0.8
+match_method: foodex2

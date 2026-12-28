@@ -1,8 +1,14 @@
 id: wakame_seaweed
-name_en: wakame
-name_fr: wakamé
+names:
+  en:
+    name: wakame
+  fr:
+    name: wakamé
+    aliases:
+    - wakame
 serving_mode: weight
 food_group: seaweed
+foodex2: A00ZQ
 states:
   raw:
     portion_g: 5.0

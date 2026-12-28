@@ -1,16 +1,20 @@
 id: dogfish
-name_en: dogfish
-name_fr: aiguillat
+names:
+  en:
+    name: dogfish
+    aliases:
+    - rock salmon
+  fr:
+    name: aiguillat
+    aliases:
+    - roussette
+    - saumonette
 serving_mode: weight
 food_group: fish
+foodex2: A02DP
 states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_en:
-- rock salmon
-aliases_fr:
-- roussette
-- saumonette
 display_unit: g

@@ -1,8 +1,12 @@
 id: avocado_oil
-name_en: avocado oil
-name_fr: huile d'avocat
+names:
+  en:
+    name: avocado oil
+  fr:
+    name: huile d’avocat
 serving_mode: volume
 food_group: fat
+foodex2: A037L
 states:
   raw:
     portion_g: 15.0

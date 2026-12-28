@@ -1,7 +1,11 @@
 food_group: vegetable
 id: dachine
-name_en: dachine
-name_fr: Dachine
+names:
+  en:
+    name: dachine
+  fr:
+    name: Dachine
 states:
   raw:
     portion_g: 80
+typical_state: boiled

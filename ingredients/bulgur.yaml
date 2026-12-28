@@ -1,12 +1,18 @@
 id: bulgur
-name_en: bulgur
-name_fr: boulghour
+names:
+  en:
+    name: bulgur
+  fr:
+    name: boulghour
 serving_mode: weight
 food_group: cereal
+foodex2: A004G
 states:
   raw:
     portion_g: 95.0
     density_g_ml: 0.8
+  cooked:
+    density_g_ml: 0.59
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

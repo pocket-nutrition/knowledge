@@ -1,6 +1,9 @@
 id: chicken_feet
-name_en: chicken feet
-name_fr: pieds de poulet
+names:
+  en:
+    name: chicken feet
+  fr:
+    name: pieds de poulet
 serving_mode: weight
 food_group: meat
 states:
@@ -9,5 +12,5 @@ states:
     density_g_ml: 1.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

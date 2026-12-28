@@ -1,4 +1,4 @@
-canonical_ingredient_id: bell_pepper
+canonical_ingredient_id: null
 confidence: 0.9
 label: Peppers, sweet, green, raw
 match_method: auto_ai

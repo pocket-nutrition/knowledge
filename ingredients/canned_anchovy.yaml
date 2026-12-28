@@ -1,6 +1,9 @@
 id: canned_anchovy
-name_en: canned anchovy
-name_fr: anchois en conserve
+names:
+  en:
+    name: canned anchovy
+  fr:
+    name: anchois en conserve
 serving_mode: weight
 food_group: fish
 states:

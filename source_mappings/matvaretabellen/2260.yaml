@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2260'
+label: Sweet potato, roasted / Søtpotet, ovnsstekt
+canonical_ingredient_id: sweet_potato
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: sweet_potato
+  verdict: same_food
+  reason: Roasted sweet potato; values fit baked range.
+  reader: ai

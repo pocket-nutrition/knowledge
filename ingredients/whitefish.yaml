@@ -1,8 +1,14 @@
 id: whitefish
-name_en: whitefish
-name_fr: corégone
+names:
+  en:
+    name: whitefish
+  fr:
+    name: corégone
+    aliases:
+    - lavaret
 serving_mode: weight
 food_group: fish
+foodex2: A029Q
 states:
   cooked: {}
   raw:
@@ -11,6 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_fr:
-- lavaret
 display_unit: g

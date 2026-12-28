@@ -1,0 +1,12 @@
+source: crea
+source_id: '104043'
+label: Lamb, cutlet, lean only, baked in oven, no salt, no fat added / Agnello, costoletta, cotto, al forno
+canonical_ingredient_id: lamb_chop
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lamb_chop
+  verdict: variety
+  reason: Lean-only cutlet baked without added fat; trimmed cut.
+  reader: ai

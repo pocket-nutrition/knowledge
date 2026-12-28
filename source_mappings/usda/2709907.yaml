@@ -1,4 +1,4 @@
-canonical_ingredient_id: fennel_bulb
+canonical_ingredient_id: null
 confidence: 0.9
 label: Fennel bulb, cooked
 match_method: auto_ai

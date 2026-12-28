@@ -1,6 +1,9 @@
 id: raspberry_extract
-name_en: raspberry extract
-name_fr: extrait de framboise
+names:
+  en:
+    name: raspberry extract
+  fr:
+    name: extrait de framboise
 serving_mode: measure
 food_group: spice_herb
 states:

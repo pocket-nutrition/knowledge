@@ -1,4 +1,4 @@
-canonical_ingredient_id: ice_cream
+canonical_ingredient_id: null
 confidence: 0.75
 label: Ice cream, NFS
 match_method: name_en_before_comma

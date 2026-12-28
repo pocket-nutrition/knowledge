@@ -1,6 +1,9 @@
 id: doenjang
-name_en: doenjang
-name_fr: doenjang
+names:
+  en:
+    name: doenjang
+  fr:
+    name: doenjang
 serving_mode: measure
 food_group: other
 states:

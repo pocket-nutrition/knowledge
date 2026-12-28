@@ -1,6 +1,9 @@
 id: fajita_seasoning
-name_en: fajita seasoning
-name_fr: assaisonnement pour fajitas
+names:
+  en:
+    name: fajita seasoning
+  fr:
+    name: assaisonnement pour fajitas
 serving_mode: measure
 food_group: spice_herb
 states:

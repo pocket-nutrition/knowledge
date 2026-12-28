@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '14'
+label: Cheese, semi-hard, low-fat, Mozzarella, Norwegian
+meta:
+  foodex2: A02QJ
+  name_original: Mozzarella, lett, norsk
+canonical_ingredient_id: fresh_mozzarella_cheese
+confidence: 0.8
+match_method: foodex2

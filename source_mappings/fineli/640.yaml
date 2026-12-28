@@ -1,0 +1,9 @@
+source: fineli
+source_id: '640'
+label: CHEESE, WHITE MOULD CHEESE, CAMEMBERT/BRIE, 26-30% FAT
+meta:
+  foodex2: A02RX
+  name_original: JUUSTO, VALKOHOMEJUUSTO, RASVAA 26-30 %, CAMEMBERT/BRIE
+canonical_ingredient_id: camembert_cheese
+confidence: 0.8
+match_method: foodex2

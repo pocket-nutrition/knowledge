@@ -1,6 +1,9 @@
 id: pecan_oil
-name_en: pecan oil
-name_fr: huile de pécan
+names:
+  en:
+    name: pecan oil
+  fr:
+    name: huile de pécan
 serving_mode: volume
 food_group: fat
 states:

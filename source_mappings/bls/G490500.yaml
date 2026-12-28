@@ -1,0 +1,10 @@
+source: bls
+source_id: G490500
+label: Garlic powder
+meta:
+  group: G
+  name_de: Knoblauch Pulver
+canonical_ingredient_id: garlic_powder
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

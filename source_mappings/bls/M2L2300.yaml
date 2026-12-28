@@ -1,0 +1,9 @@
+source: bls
+source_id: M2L2300
+label: Yogurt drink min. 3.5 % fat, with fruit preparation, sweetened
+meta:
+  group: M
+  name_de: Trinkjoghurt mind. 3,5 % Fett, mit Fruchtzubereitung, gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

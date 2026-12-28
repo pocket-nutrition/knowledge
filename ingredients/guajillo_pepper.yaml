@@ -1,6 +1,9 @@
 id: guajillo_pepper
-name_en: guajillo pepper
-name_fr: Piment guajillo
+names:
+  en:
+    name: guajillo pepper
+  fr:
+    name: Piment guajillo
 serving_mode: weight
 food_group: spice_herb
 states:

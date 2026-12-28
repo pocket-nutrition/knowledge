@@ -1,0 +1,9 @@
+source: isgem
+source_id: '877'
+label: Vegetable oil, average values
+meta:
+  foodex2: A036N
+  name_original: JURTAOLÍA, meðalsamsetning
+canonical_ingredient_id: vegetable_oil
+confidence: 0.8
+match_method: foodex2

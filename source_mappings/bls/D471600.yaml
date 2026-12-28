@@ -1,0 +1,10 @@
+source: bls
+source_id: D471600
+label: Swiss roll, filled with marzipan and nuts (quark oil dough)
+meta:
+  group: D
+  name_de: Gerollte Marzipan-Nuss-Schnitten (Quark-Öl-Teig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

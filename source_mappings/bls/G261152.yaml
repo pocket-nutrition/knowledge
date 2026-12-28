@@ -1,0 +1,10 @@
+source: bls
+source_id: G261152
+label: Stinging nettle stewed
+meta:
+  group: G
+  name_de: Brennnessel gedünstet
+canonical_ingredient_id: stinging_nettle
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

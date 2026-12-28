@@ -1,6 +1,9 @@
 id: green_goddess_dressing
-name_en: green goddess dressing
-name_fr: vinaigrette green goddess
+names:
+  en:
+    name: green goddess dressing
+  fr:
+    name: vinaigrette green goddess
 serving_mode: measure
 food_group: sauce
 states:

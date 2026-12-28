@@ -1,9 +1,15 @@
-canonical_ingredient_id: egg
+canonical_ingredient_id: duck_egg
 confidence: 0.9
 label: Oeuf de cane, cru
-match_method: auto_ai
+match_method: ai_review
 meta:
   group: viandes, oeufs, poissons
   subgroup: oeufs
 source: ciqual
 source_id: '22060'
+review:
+  ingredient: duck_egg
+  verdict: same_food
+  reason: Duck egg, another species, fattier than hen egg.
+  reader: ai
+  rechecked_by: ai

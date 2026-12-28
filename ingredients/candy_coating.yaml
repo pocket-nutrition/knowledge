@@ -1,6 +1,9 @@
 id: candy_coating
-name_en: candy coating
-name_fr: enrobage à confiserie
+names:
+  en:
+    name: candy coating
+  fr:
+    name: enrobage à confiserie
 serving_mode: weight
 food_group: sweetener
 states:

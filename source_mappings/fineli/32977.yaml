@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32977'
+label: MULTIGRAIN BREAD, GRAHAM FLOUR, CRUSHED WHEAT GRAINS, TÄYSJYVÄVIIPALEET, LIDL
+meta:
+  foodex2: A005E
+  name_original: SEKALEIPÄ, TÄYSJYVÄVIIPALEET, LEIPÄAITTA, LIDL, GRAHAMJAUHO, VEHNÄROUHE
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

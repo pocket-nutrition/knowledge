@@ -1,6 +1,11 @@
 id: winged_bean_tuber
-name_en: winged bean tuber
-name_fr: tubercule de pois carré
+names:
+  en:
+    name: winged bean tuber
+  fr:
+    name: tubercule de pois carré
+    aliases:
+    - tubercule de haricot ailé
 serving_mode: weight
 food_group: vegetable
 states:
@@ -12,6 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_fr:
-- tubercule de haricot ailé
 display_unit: g

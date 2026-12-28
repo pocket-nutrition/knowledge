@@ -1,6 +1,9 @@
 id: mashu_root
-name_en: mashu root
-name_fr: racine de mashu
+names:
+  en:
+    name: mashu root
+  fr:
+    name: racine de mashu
 food_group: vegetable
 states:
   raw:

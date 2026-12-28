@@ -1,6 +1,9 @@
 id: cranberry_powder
-name_en: cranberry powder
-name_fr: poudre de canneberge
+names:
+  en:
+    name: cranberry powder
+  fr:
+    name: poudre de canneberge
 serving_mode: measure
 food_group: fruit
 states:

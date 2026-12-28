@@ -1,0 +1,9 @@
+source: fineli
+source_id: '35586'
+label: DANDELION, LEAF
+meta:
+  foodex2: A00MD
+  name_original: VOIKUKKA, LEHTI, VOIKUKAN LEHTI
+canonical_ingredient_id: dandelion
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: G582182
+label: Courgette fried without fat (pan)
+meta:
+  group: G
+  name_de: Zucchini gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: zucchini
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

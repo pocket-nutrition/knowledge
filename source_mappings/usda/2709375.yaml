@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709375'
-canonical_ingredient_id: grape_juice
+canonical_ingredient_id: null
 label: Baby Toddler juice, grape
 cooking_method: raw
 match_method: auto_token

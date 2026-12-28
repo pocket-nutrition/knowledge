@@ -1,6 +1,9 @@
 id: italian_seasoning
-name_en: italian seasoning
-name_fr: assaisonnement italien
+names:
+  en:
+    name: italian seasoning
+  fr:
+    name: assaisonnement italien
 serving_mode: measure
 food_group: spice_herb
 states:

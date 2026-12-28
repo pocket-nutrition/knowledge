@@ -1,0 +1,10 @@
+source: bls
+source_id: T930782
+label: Alaska pollock in frying batter, deep-frozen, fried without fat (pan)
+meta:
+  group: T
+  name_de: Alaska-Seelachs im Backteig, tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

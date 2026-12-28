@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Soaked and boiled
   food_group: DB
+review:
+  ingredient: black_eyed_pea
+  verdict: same_food
+  reason: Dried blackeye beans boiled unsalted, values fit.
+  reader: ai

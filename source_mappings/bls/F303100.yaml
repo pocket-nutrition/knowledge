@@ -1,0 +1,10 @@
+source: bls
+source_id: F303100
+label: Blackberry raw
+meta:
+  group: F
+  name_de: Brombeere roh
+canonical_ingredient_id: blackberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

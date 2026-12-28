@@ -1,9 +1,12 @@
 id: sausage_roll
-name_en: sausage roll
-name_fr: friand à la saucisse
+names:
+  en:
+    name: sausage roll
+    unit_label: roll
+  fr:
+    name: friand à la saucisse
+    unit_label: friand
 serving_mode: item
-unit_label_en: roll
-unit_label_fr: friand
 food_group: baked_good
 states:
   cooked:
@@ -11,5 +14,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

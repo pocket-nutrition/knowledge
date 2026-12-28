@@ -1,0 +1,9 @@
+source: crea
+source_id: '000220'
+label: Flour, wheat, type 00
+meta:
+  foodex2: A003Y
+  name_original: Farina di frumento, tipo 00
+canonical_ingredient_id: wheat_flour
+confidence: 0.8
+match_method: name_en_exact

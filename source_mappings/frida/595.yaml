@@ -1,0 +1,9 @@
+source: frida
+source_id: '595'
+label: Sole, raw
+meta:
+  foodex2: A02BF
+  name_original: Søtunge, rå
+canonical_ingredient_id: sole
+confidence: 0.8
+match_method: foodex2

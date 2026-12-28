@@ -1,6 +1,12 @@
 id: cookie_butter
-name_en: cookie butter
-name_fr: pâte de spéculoos
+names:
+  en:
+    name: cookie butter
+    aliases:
+    - speculoos spread
+    - biscoff spread
+  fr:
+    name: pâte de spéculoos
 serving_mode: measure
 food_group: other
 states:
@@ -10,9 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- speculoos spread
-- biscoff spread
 serving_unit_types:
 - tablespoon
 display_unit: g

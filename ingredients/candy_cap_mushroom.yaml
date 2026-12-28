@@ -1,8 +1,12 @@
 id: candy_cap_mushroom
-name_en: candy cap mushroom
-name_fr: champignon Candy Cap
+names:
+  en:
+    name: candy cap mushroom
+  fr:
+    name: champignon Candy Cap
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked: {}
   raw:

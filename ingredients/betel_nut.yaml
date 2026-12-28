@@ -1,6 +1,11 @@
 id: betel_nut
-name_en: betel nut
-name_fr: noix de bétel
+names:
+  en:
+    name: betel nut
+    aliases:
+    - betelnuts
+  fr:
+    name: noix de bétel
 serving_mode: weight
 food_group: nut_seed
 states:

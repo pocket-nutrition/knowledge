@@ -1,8 +1,12 @@
 id: nutmeg
-name_en: nutmeg
-name_fr: noix de muscade
+names:
+  en:
+    name: nutmeg
+  fr:
+    name: noix de muscade
 serving_mode: measure
 food_group: spice_herb
+foodex2: A018J
 states:
   raw:
     portion_g: 1.0

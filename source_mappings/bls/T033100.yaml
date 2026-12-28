@@ -1,0 +1,10 @@
+source: bls
+source_id: T033100
+label: Piked dogfish raw
+meta:
+  group: T
+  name_de: Dornhai roh
+canonical_ingredient_id: dogfish
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

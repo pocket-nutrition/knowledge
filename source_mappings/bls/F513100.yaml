@@ -1,0 +1,10 @@
+source: bls
+source_id: F513100
+label: Guava raw
+meta:
+  group: F
+  name_de: Guave roh
+canonical_ingredient_id: guava
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

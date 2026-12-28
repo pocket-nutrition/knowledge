@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1921'
+label: Cognac or brandy vol. % 40
+meta:
+  foodex2: A03PE
+  name_original: Konjak el. brandy vol. % 40
+canonical_ingredient_id: cognac
+confidence: 0.8
+match_method: foodex2

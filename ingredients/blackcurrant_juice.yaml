@@ -1,6 +1,11 @@
 id: blackcurrant_juice
-name_en: blackcurrant juice
-name_fr: jus de cassis
+names:
+  en:
+    name: blackcurrant juice
+    aliases:
+    - cassis juice
+  fr:
+    name: jus de cassis
 serving_mode: volume
 food_group: beverage
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw
-aliases_en:
-- cassis juice
 serving_unit_types:
 - glass
 - cup

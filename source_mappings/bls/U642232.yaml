@@ -1,0 +1,10 @@
+source: bls
+source_id: U642232
+label: Pork belly (untrimmed) deep-frozen, boiled
+meta:
+  group: U
+  name_de: Schwein Bauch (wie gewachsen) tiefgefroren, gekocht
+canonical_ingredient_id: pork_belly
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

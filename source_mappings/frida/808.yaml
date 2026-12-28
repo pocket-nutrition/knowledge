@@ -1,0 +1,9 @@
+source: frida
+source_id: '808'
+label: Pepper, hot chili, raw
+meta:
+  foodex2: A00JB
+  name_original: Peber, chili, rå
+canonical_ingredient_id: chili_pepper
+confidence: 0.8
+match_method: foodex2

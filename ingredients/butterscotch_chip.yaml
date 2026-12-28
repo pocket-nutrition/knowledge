@@ -1,6 +1,9 @@
 id: butterscotch_chip
-name_en: butterscotch chip
-name_fr: pépites de caramel
+names:
+  en:
+    name: butterscotch chip
+  fr:
+    name: pépites de caramel
 serving_mode: weight
 food_group: sweetener
 states:

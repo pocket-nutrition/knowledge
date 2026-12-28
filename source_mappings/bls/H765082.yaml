@@ -1,0 +1,12 @@
+source: bls
+source_id: H765082
+label: Plant-based mince, made from texturised soya protein, plain, soaked, fried
+  without fat (pan)
+meta:
+  group: H
+  name_de: Sojaschnetzel/Sojagranulat, texturiert, eingeweicht, gebraten ohne Fett
+    (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

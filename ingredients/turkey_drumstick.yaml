@@ -1,13 +1,18 @@
 id: turkey_drumstick
-name_en: turkey drumstick
-name_fr: pilon de dinde
+names:
+  en:
+    name: turkey drumstick
+  fr:
+    name: pilon de dinde
 serving_mode: weight
 food_group: meat
 states:
   raw:
     portion_g: 114.0
     density_g_ml: 1.05
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

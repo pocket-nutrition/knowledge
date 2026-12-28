@@ -1,9 +1,12 @@
 id: matzo
-name_en: matzo
-name_fr: pain azyme
+names:
+  en:
+    name: matzo
+    unit_label: sheet
+  fr:
+    name: pain azyme
+    unit_label: feuille
 serving_mode: item
-unit_label_en: sheet
-unit_label_fr: feuille
 food_group: baked_good
 states:
   processed:

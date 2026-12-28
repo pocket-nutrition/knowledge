@@ -1,6 +1,9 @@
 id: pomegranate_sauce
-name_en: pomegranate sauce
-name_fr: sauce à la grenade
+names:
+  en:
+    name: pomegranate sauce
+  fr:
+    name: sauce à la grenade
 serving_mode: measure
 food_group: sauce
 states:

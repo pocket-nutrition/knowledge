@@ -1,8 +1,12 @@
 id: focaccia
-name_en: focaccia
-name_fr: focaccia
+names:
+  en:
+    name: focaccia
+  fr:
+    name: focaccia
 serving_mode: weight
 food_group: baked_good
+foodex2: A005K
 states:
   raw:
     portion_g: 57.0

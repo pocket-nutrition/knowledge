@@ -1,6 +1,9 @@
 id: quinoa_flake
-name_en: quinoa flake
-name_fr: flocon de quinoa
+names:
+  en:
+    name: quinoa flake
+  fr:
+    name: flocon de quinoa
 food_group: cereal
 states:
   raw:

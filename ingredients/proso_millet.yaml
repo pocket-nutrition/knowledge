@@ -1,8 +1,12 @@
 id: proso_millet
-name_en: proso millet
-name_fr: millet commun
+names:
+  en:
+    name: proso millet
+  fr:
+    name: millet commun
 serving_mode: weight
 food_group: cereal
+variant_of: millet
 states:
   raw:
     portion_g: 70.0

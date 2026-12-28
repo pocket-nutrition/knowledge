@@ -1,0 +1,10 @@
+source: bls
+source_id: T601100
+label: European perch raw
+meta:
+  group: T
+  name_de: Barsch/Flussbarsch, roh
+canonical_ingredient_id: perch
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

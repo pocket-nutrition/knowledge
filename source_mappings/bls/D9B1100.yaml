@@ -1,0 +1,10 @@
+source: bls
+source_id: D9B1100
+label: Wholemeal shortbread biscuits, containing cocoa, with nougat filling
+meta:
+  group: D
+  name_de: Butterkekse/Butterplätzchen, kakaohaltig (Vollkornmürbeteig) mit Nougatfüllung
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

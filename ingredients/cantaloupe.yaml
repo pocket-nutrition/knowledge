@@ -1,11 +1,17 @@
 id: cantaloupe
-name_en: cantaloupe
-name_fr: melon
+names:
+  en:
+    name: cantaloupe
+    aliases:
+    - melon
+  fr:
+    name: melon
 food_group: fruit
+foodex2: A00KF
 states:
   raw:
     portion_g: 120.0
-    density_g_ml: 1.046
+    density_g_ml: 0.66
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw

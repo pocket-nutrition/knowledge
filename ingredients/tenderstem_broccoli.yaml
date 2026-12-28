@@ -1,8 +1,12 @@
 id: tenderstem_broccoli
-name_en: tenderstem broccoli
-name_fr: broccolini
+names:
+  en:
+    name: tenderstem broccoli
+  fr:
+    name: broccolini
 serving_mode: weight
 food_group: vegetable
+variant_of: broccoli
 states:
   raw:
     portion_g: 80.0

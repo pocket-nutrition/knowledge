@@ -1,0 +1,10 @@
+source: bls
+source_id: G210902
+label: Spinach canned, drained
+meta:
+  group: G
+  name_de: Spinat Konserve, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

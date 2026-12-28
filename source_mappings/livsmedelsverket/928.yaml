@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '928'
+label: Hare meat raw
+meta:
+  foodex2: A01SJ
+  name_original: Hare kött rå
+canonical_ingredient_id: hare
+confidence: 0.8
+match_method: foodex2

@@ -1,7 +1,11 @@
 food_group: vegetable
 id: blackeye_beans
-name_en: blackeye beans
-name_fr: fèves noires
+names:
+  en:
+    name: blackeye beans
+  fr:
+    name: fèves noires
 states:
   raw:
     portion_g: 80
+typical_state: boiled

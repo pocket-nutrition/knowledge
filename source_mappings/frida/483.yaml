@@ -1,0 +1,9 @@
+source: frida
+source_id: '483'
+label: Cream, 13 % fat
+meta:
+  foodex2: A02ML
+  name_original: Fløde 13 %
+canonical_ingredient_id: light_cream
+confidence: 0.8
+match_method: manual

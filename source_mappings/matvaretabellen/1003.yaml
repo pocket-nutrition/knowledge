@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1003'
+label: Oil, corn
+meta:
+  foodex2: A036Y
+  name_original: Maisolje
+canonical_ingredient_id: corn_oil
+confidence: 0.8
+match_method: foodex2

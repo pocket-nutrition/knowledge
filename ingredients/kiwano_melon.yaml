@@ -1,6 +1,9 @@
 id: kiwano_melon
-name_en: Kiwano melon
-name_fr: Kiwano
+names:
+  en:
+    name: Kiwano melon
+  fr:
+    name: Kiwano
 food_group: fruit
 states:
   raw:

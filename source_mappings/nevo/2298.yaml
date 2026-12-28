@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2298'
+label: Sole raw
+meta:
+  foodex2: A02BF
+  name_original: Tong rauw (vis)
+canonical_ingredient_id: sole
+confidence: 0.8
+match_method: foodex2

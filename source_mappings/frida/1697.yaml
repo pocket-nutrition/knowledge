@@ -1,0 +1,9 @@
+source: frida
+source_id: '1697'
+label: Caraway seed, raw
+meta:
+  foodex2: A018T
+  name_original: Kommen, rå
+canonical_ingredient_id: caraway_seeds
+confidence: 0.8
+match_method: foodex2

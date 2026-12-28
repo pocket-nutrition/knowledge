@@ -1,6 +1,9 @@
 id: tallow
-name_en: tallow
-name_fr: suif
+names:
+  en:
+    name: tallow
+  fr:
+    name: suif
 serving_mode: measure
 food_group: fat
 states:

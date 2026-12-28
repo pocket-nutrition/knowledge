@@ -1,6 +1,11 @@
 id: snake_gourd
-name_en: snake gourd
-name_fr: courge serpent
+names:
+  en:
+    name: snake gourd
+    aliases:
+    - serpent gourd
+  fr:
+    name: courge serpent
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- serpent gourd
 display_unit: g

@@ -1,6 +1,9 @@
 id: dark_chocolate_chip
-name_en: dark chocolate chip
-name_fr: pépite de chocolat noir
+names:
+  en:
+    name: dark chocolate chip
+  fr:
+    name: pépite de chocolat noir
 serving_mode: weight
 food_group: sweetener
 states:

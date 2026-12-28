@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1063'
+label: Tomato, small, cherry, imported, raw
+meta:
+  foodex2: A00HY
+  name_original: Cherrytomat, importert, rå
+canonical_ingredient_id: cherry_tomato
+confidence: 0.8
+match_method: foodex2

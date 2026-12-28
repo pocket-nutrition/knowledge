@@ -1,0 +1,10 @@
+source: bls
+source_id: U404000
+label: Veal meat, tendon free, visible fat content > 20 % (KA IV) raw
+meta:
+  group: U
+  name_de: Kalb Fleisch, sehnenfrei, sichtbarer Fettanteil > 20 % (KA IV) roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

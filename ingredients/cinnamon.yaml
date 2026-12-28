@@ -1,8 +1,12 @@
 id: cinnamon
-name_en: cinnamon
-name_fr: cannelle
+names:
+  en:
+    name: cinnamon
+  fr:
+    name: cannelle
 serving_mode: measure
 food_group: spice_herb
+foodex2: A019V
 states:
   raw:
     portion_g: 2.0

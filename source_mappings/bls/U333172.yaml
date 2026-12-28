@@ -1,0 +1,10 @@
+source: bls
+source_id: U333172
+label: Veal tenderloin steak, grilled
+meta:
+  group: U
+  name_de: Kalb Filetsteak, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

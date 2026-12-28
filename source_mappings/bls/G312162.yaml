@@ -1,0 +1,10 @@
+source: bls
+source_id: G312162
+label: Broccoli baked
+meta:
+  group: G
+  name_de: Broccoli gebacken
+canonical_ingredient_id: broccoli
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

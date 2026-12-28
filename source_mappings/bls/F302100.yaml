@@ -1,0 +1,10 @@
+source: bls
+source_id: F302100
+label: Raspberry raw
+meta:
+  group: F
+  name_de: Himbeere roh
+canonical_ingredient_id: raspberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: jackfish
-name_en: jackfish
-name_fr: jackfish
+names:
+  en:
+    name: jackfish
+  fr:
+    name: jackfish
 food_group: fish
 states:
   raw:

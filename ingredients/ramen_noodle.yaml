@@ -1,7 +1,11 @@
 id: ramen_noodle
-name_en: ramen noodle
-name_fr: nouilles ramen
+names:
+  en:
+    name: ramen noodle
+  fr:
+    name: nouilles ramen
 food_group: cereal
+variant_of: noodle
 states:
   raw:
     portion_g: 80.0

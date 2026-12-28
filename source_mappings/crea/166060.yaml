@@ -1,0 +1,9 @@
+source: crea
+source_id: '166060'
+label: Cheese, hard cheese, roman pecorino, sheep milk
+meta:
+  foodex2: A02ZT
+  name_original: Pecorino romano
+canonical_ingredient_id: pecorino_cheese
+confidence: 0.8
+match_method: foodex2

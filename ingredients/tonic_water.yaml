@@ -1,6 +1,9 @@
 id: tonic_water
-name_en: tonic water
-name_fr: eau tonique
+names:
+  en:
+    name: tonic water
+  fr:
+    name: eau tonique
 serving_mode: volume
 food_group: beverage
 states:

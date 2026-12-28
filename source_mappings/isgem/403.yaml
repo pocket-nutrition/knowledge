@@ -1,0 +1,9 @@
+source: isgem
+source_id: '403'
+label: Peas, green, frozen
+meta:
+  foodex2: A012J
+  name_original: BAUNIR, grænar, hráar, frystar
+canonical_ingredient_id: green_peas
+confidence: 0.8
+match_method: foodex2

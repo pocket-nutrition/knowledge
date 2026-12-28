@@ -1,0 +1,9 @@
+source: frida
+source_id: '578'
+label: Figs, raw
+meta:
+  foodex2: A01HG
+  name_original: Figen, rå
+canonical_ingredient_id: fig
+confidence: 0.8
+match_method: foodex2

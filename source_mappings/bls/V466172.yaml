@@ -1,0 +1,10 @@
+source: bls
+source_id: V466172
+label: Duck breast, with skin, grilled
+meta:
+  group: V
+  name_de: Ente Brust, mit Haut, gegrillt
+canonical_ingredient_id: duck_breast
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

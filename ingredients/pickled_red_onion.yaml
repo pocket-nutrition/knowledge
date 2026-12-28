@@ -1,6 +1,9 @@
 id: pickled_red_onion
-name_en: pickled red onion
-name_fr: oignon rouge mariné
+names:
+  en:
+    name: pickled red onion
+  fr:
+    name: oignon rouge mariné
 serving_mode: weight
 food_group: vegetable
 states:

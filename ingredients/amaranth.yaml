@@ -1,8 +1,16 @@
 id: amaranth
-name_en: amaranth
-name_fr: amarante
+names:
+  en:
+    name: amaranth
+    aliases:
+    - amaranth grain
+  fr:
+    name: amarante
+    aliases:
+    - graine d’amarante
 serving_mode: weight
 food_group: cereal
+foodex2: A000M
 states:
   raw:
     portion_g: 75.0

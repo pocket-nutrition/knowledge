@@ -1,8 +1,12 @@
 id: mackerel
-name_en: mackerel
-name_fr: maquereau
+names:
+  en:
+    name: mackerel
+  fr:
+    name: maquereau
 serving_mode: weight
 food_group: fish
+foodex2: A02CT
 states:
   cooked:
     portion_g: 130.0

@@ -1,8 +1,12 @@
 id: olives
-name_en: olives
-name_fr: Olive
+names:
+  en:
+    name: olives
+  fr:
+    name: Olive
 serving_mode: weight
 food_group: fruit
+foodex2: A01BP
 states:
   raw:
     portion_g: 100.0

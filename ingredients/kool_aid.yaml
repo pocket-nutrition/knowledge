@@ -1,6 +1,9 @@
 id: kool_aid
-name_en: kool aid
-name_fr: kool aid
+names:
+  en:
+    name: kool aid
+  fr:
+    name: kool aid
 serving_mode: volume
 food_group: beverage
 states:

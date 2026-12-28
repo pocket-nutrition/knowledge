@@ -1,6 +1,9 @@
 id: rice_protein_powder
-name_en: rice protein powder
-name_fr: protéine de riz en poudre
+names:
+  en:
+    name: rice protein powder
+  fr:
+    name: protéine de riz en poudre
 serving_mode: measure
 food_group: other
 states:

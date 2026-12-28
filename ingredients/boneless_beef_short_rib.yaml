@@ -1,6 +1,9 @@
 id: boneless_beef_short_rib
-name_en: boneless beef short rib
-name_fr: plat de côtes de boeuf désossé
+names:
+  en:
+    name: boneless beef short rib
+  fr:
+    name: plat de côtes de boeuf désossé
 serving_mode: weight
 food_group: meat
 states:

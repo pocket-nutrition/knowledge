@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '798'
+label: Parsley, herb, Norwegian, raw
+meta:
+  foodex2: A00YE
+  name_original: Persille, norsk, rå
+canonical_ingredient_id: parsley
+confidence: 0.8
+match_method: foodex2

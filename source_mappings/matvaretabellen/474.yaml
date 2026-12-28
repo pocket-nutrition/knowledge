@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '474'
+label: Rolled oats
+meta:
+  foodex2: A00DL
+  name_original: Havregryn
+canonical_ingredient_id: rolled_oat
+confidence: 0.8
+match_method: name_en_exact

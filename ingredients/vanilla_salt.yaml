@@ -1,6 +1,9 @@
 id: vanilla_salt
-name_en: vanilla salt
-name_fr: sel à la vanille
+names:
+  en:
+    name: vanilla salt
+  fr:
+    name: sel à la vanille
 serving_mode: measure
 food_group: spice_herb
 states:

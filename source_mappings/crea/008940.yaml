@@ -1,0 +1,14 @@
+source: crea
+source_id: 008940
+label: Fruit In Syrup, mix
+meta:
+  foodex2: A01PC
+  name_original: Cocktail di frutta sciroppata
+canonical_ingredient_id: fruit_cocktail
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: fruit_cocktail
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

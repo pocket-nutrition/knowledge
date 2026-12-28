@@ -1,0 +1,6 @@
+confidence: 0.72
+cooking_method: grilled
+notes: 'Inherited from sausage (fsanz_npc): variant_of in ingredients/beef_sausage.yaml'
+raw_id: beef_sausage
+source: variant
+yield_factor: 0.77

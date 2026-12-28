@@ -1,0 +1,9 @@
+source: bls
+source_id: M821300
+label: Dessert with yogurt mild, cream cheese and fruit preparation, sweetened
+meta:
+  group: M
+  name_de: Dessert aus Joghurt mild, Frischkäse und Fruchtzubereitung, gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

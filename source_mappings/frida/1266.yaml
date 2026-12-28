@@ -1,0 +1,9 @@
+source: frida
+source_id: '1266'
+label: Milk, whole, organic, 3.5 % fat
+meta:
+  foodex2: A02LY
+  name_original: Sødmælk, økologisk
+canonical_ingredient_id: whole_milk
+confidence: 0.8
+match_method: foodex2

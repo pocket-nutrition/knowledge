@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706150'
-canonical_ingredient_id: pheasant
+canonical_ingredient_id: null
 label: Pheasant, cooked
 cooking_method: cooked
 match_method: auto_before_comma

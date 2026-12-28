@@ -1,0 +1,9 @@
+source: bls
+source_id: M121100
+label: Soured milk (thick) skimmed, max. 0.5 % fat
+meta:
+  group: M
+  name_de: Dickmilch/Sauermilch, entrahmt, max. 0,5 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

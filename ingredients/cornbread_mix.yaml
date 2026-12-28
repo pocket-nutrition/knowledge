@@ -1,6 +1,9 @@
 id: cornbread_mix
-name_en: cornbread mix
-name_fr: préparation pour pain de maïs
+names:
+  en:
+    name: cornbread mix
+  fr:
+    name: préparation pour pain de maïs
 serving_mode: weight
 food_group: cereal
 states:

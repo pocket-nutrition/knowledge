@@ -1,0 +1,9 @@
+source: bls
+source_id: R134000
+label: Mustard extra hot
+meta:
+  group: R
+  name_de: Senf extra scharf
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

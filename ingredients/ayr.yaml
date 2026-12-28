@@ -1,6 +1,9 @@
 id: ayr
-name_en: ayr
-name_fr: Ayr
+names:
+  en:
+    name: ayr
+  fr:
+    name: Ayr
 serving_mode: weight
 food_group: fish
 states:

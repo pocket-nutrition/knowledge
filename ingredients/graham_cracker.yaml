@@ -1,6 +1,9 @@
 id: graham_cracker
-name_en: graham cracker
-name_fr: biscuit Graham
+names:
+  en:
+    name: graham cracker
+  fr:
+    name: biscuit Graham
 food_group: baked_good
 states:
   raw:

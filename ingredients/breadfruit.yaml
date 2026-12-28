@@ -1,12 +1,20 @@
 id: breadfruit
-name_en: breadfruit
-name_fr: fruit à pain
+names:
+  en:
+    name: breadfruit
+    aliases:
+    - powderpuff squash
+  fr:
+    name: fruit à pain
 serving_mode: weight
 food_group: vegetable
+foodex2: A01LQ
 states:
   raw:
     portion_g: 220.0
-    density_g_ml: 1.113
+    density_g_ml: 0.93
+  cooked:
+    density_g_ml: 0.72
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

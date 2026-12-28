@@ -1,0 +1,9 @@
+source: frida
+source_id: '844'
+label: Pheasant, flesh only, raw
+meta:
+  foodex2: A01SZ
+  name_original: Fasan, kød, rå
+canonical_ingredient_id: pheasant
+confidence: 0.8
+match_method: foodex2

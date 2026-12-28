@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2478'
+label: Agave syrup
+meta:
+  foodex2: A033Z
+  name_original: Agavesirup
+canonical_ingredient_id: agave_nectar
+confidence: 0.8
+match_method: name_en_exact

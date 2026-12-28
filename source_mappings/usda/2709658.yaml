@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709658'
-canonical_ingredient_id: chinese_broccoli
+canonical_ingredient_id: null
 label: Broccoli, Chinese, cooked
 cooking_method: cooked
 match_method: ai_review

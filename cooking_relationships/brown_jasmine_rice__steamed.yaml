@@ -1,0 +1,6 @@
+confidence: 0.72
+cooking_method: steamed
+notes: 'Inherited from brown_rice (fsanz_npc): variant_of in ingredients/brown_jasmine_rice.yaml'
+raw_id: brown_jasmine_rice
+source: variant
+yield_factor: 2.7

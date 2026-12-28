@@ -1,6 +1,9 @@
 id: drambuie
-name_en: drambuie
-name_fr: drambuie
+names:
+  en:
+    name: drambuie
+  fr:
+    name: drambuie
 serving_mode: volume
 food_group: alcohol
 states:

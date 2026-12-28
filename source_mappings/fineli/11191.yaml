@@ -1,0 +1,10 @@
+source: fineli
+source_id: '11191'
+label: OREGANO, DRIED
+meta:
+  foodex2: A017G
+  name_original: OREGANO, KUIVATTU
+canonical_ingredient_id: oregano
+confidence: 0.8
+match_method: manual
+cooking_method: dry

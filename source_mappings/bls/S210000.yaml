@@ -1,0 +1,10 @@
+source: bls
+source_id: S210000
+label: Ice cream (containing egg yolk)
+meta:
+  group: S
+  name_de: Cremeeis/Kremeis
+canonical_ingredient_id: ice_cream
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

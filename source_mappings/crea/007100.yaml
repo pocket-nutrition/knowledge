@@ -1,0 +1,9 @@
+source: crea
+source_id: '007100'
+label: Pomegranate, fresh
+meta:
+  foodex2: A01LH
+  name_original: Melagrane, fresche
+canonical_ingredient_id: pomegranate
+confidence: 0.8
+match_method: foodex2

@@ -1,8 +1,12 @@
 id: pineapple_juice
-name_en: pineapple juice
-name_fr: jus d'ananas
+names:
+  en:
+    name: pineapple juice
+  fr:
+    name: jus d’ananas
 serving_mode: volume
 food_group: beverage
+foodex2: A03AF
 states:
   raw:
     portion_g: 141.0

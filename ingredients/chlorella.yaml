@@ -1,8 +1,12 @@
 id: chlorella
-name_en: chlorella
-name_fr: Chlorelle
+names:
+  en:
+    name: chlorella
+  fr:
+    name: Chlorelle
 serving_mode: measure
 food_group: seaweed
+foodex2: A00ZQ
 states:
   raw:
     portion_g: 5.0

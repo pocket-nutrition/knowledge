@@ -1,6 +1,9 @@
 id: tofu_skin
-name_en: tofu skin
-name_fr: peau de tofu (yuba)
+names:
+  en:
+    name: tofu skin
+  fr:
+    name: peau de tofu (yuba)
 serving_mode: weight
 food_group: legume
 states:

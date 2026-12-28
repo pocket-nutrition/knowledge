@@ -1,8 +1,7 @@
 source: usda
 source_id: '2707383'
-canonical_ingredient_id: canned_kidney_bean
+canonical_ingredient_id: null
 label: Kidney beans, from canned, no added fat
-cooking_method: cooked
 match_method: auto_token
 confidence: 0.65
 meta:

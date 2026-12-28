@@ -1,9 +1,12 @@
 id: tangelo
-name_en: tangelo
-name_fr: tangelo
+names:
+  en:
+    name: tangelo
+    unit_label: tangelo
+  fr:
+    name: tangelo
+    unit_label: tangelo
 serving_mode: item
-unit_label_en: tangelo
-unit_label_fr: tangelo
 food_group: fruit
 states:
   raw:

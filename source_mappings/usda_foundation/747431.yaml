@@ -1,6 +1,6 @@
 source: usda_foundation
 source_id: '747431'
-canonical_ingredient_id: dried_beans
+canonical_ingredient_id: null
 label: Beans, Dry, Red (0% moisture)
 cooking_method: dry
 match_method: auto_ai

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '592'
+label: Croissant
+meta:
+  foodex2: A00CD
+  name_original: SMJÖRDEIGSHORN
+canonical_ingredient_id: croissant
+confidence: 0.8
+match_method: foodex2

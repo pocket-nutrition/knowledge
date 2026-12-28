@@ -1,0 +1,10 @@
+source: bls
+source_id: G640152
+label: Parsnip stewed
+meta:
+  group: G
+  name_de: Pastinake gedünstet
+canonical_ingredient_id: parsnip
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

@@ -1,6 +1,9 @@
 id: kecap_mani
-name_en: sweet soy sauce (kecap manis)
-name_fr: sauce soja sucrée (kecap manis)
+names:
+  en:
+    name: sweet soy sauce (kecap manis)
+  fr:
+    name: sauce soja sucrée (kecap manis)
 serving_mode: measure
 food_group: sauce
 states:

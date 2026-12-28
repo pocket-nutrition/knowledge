@@ -1,8 +1,12 @@
 id: texmati_rice
-name_en: texmati rice
-name_fr: riz texmati
+names:
+  en:
+    name: texmati rice
+  fr:
+    name: riz texmati
 serving_mode: weight
 food_group: cereal
+variant_of: rice_white
 states:
   raw:
     portion_g: 75.0

@@ -1,11 +1,15 @@
 id: white_pea
-name_en: white pea
-name_fr: pois blanc
+names:
+  en:
+    name: white pea
+  fr:
+    name: pois blanc
 serving_mode: weight
 food_group: legume
+variant_of: split_pea
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 200.0
   raw:
     portion_g: 70.0
     density_g_ml: 0.85

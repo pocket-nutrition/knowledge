@@ -1,8 +1,12 @@
 id: cutlassfish
-name_en: cutlassfish
-name_fr: poisson-sabre
+names:
+  en:
+    name: cutlassfish
+  fr:
+    name: poisson-sabre
 serving_mode: weight
 food_group: fish
+foodex2: A02BM
 states:
   cooked:
     portion_g: 130.0

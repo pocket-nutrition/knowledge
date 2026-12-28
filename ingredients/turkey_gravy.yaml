@@ -1,6 +1,9 @@
 id: turkey_gravy
-name_en: turkey gravy
-name_fr: sauce au jus de dinde
+names:
+  en:
+    name: turkey gravy
+  fr:
+    name: sauce au jus de dinde
 serving_mode: volume
 food_group: sauce
 states:

@@ -1,16 +1,20 @@
 id: pork_brain
-name_en: pork brain
-name_fr: cervelle de porc
+names:
+  en:
+    name: pork brain
+    aliases:
+    - pig brain
+  fr:
+    name: cervelle de porc
+    aliases:
+    - cervelle
 serving_mode: weight
 food_group: meat
+foodex2: A021A
 states:
   raw:
     portion_g: 150.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- pig brain
-aliases_fr:
-- cervelle
+typical_state: boiled
 display_unit: g

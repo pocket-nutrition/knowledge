@@ -1,0 +1,10 @@
+source: bls
+source_id: U522272
+label: Pork chop (loin) deep-frozen, grilled
+meta:
+  group: U
+  name_de: Schwein Stielkotelett, tiefgefroren, gegrillt
+canonical_ingredient_id: pork_chop
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

@@ -1,6 +1,9 @@
 id: mixed_peel
-name_en: mixed peel
-name_fr: écorces d'agrumes confits
+names:
+  en:
+    name: mixed peel
+  fr:
+    name: écorces d’agrumes confits
 serving_mode: weight
 food_group: sweetener
 states:

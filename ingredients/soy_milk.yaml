@@ -1,8 +1,12 @@
 id: soy_milk
-name_en: soy milk
-name_fr: lait de soja
+names:
+  en:
+    name: soy milk
+  fr:
+    name: lait de soja
 serving_mode: volume
 food_group: legume
+foodex2: A03TJ
 states:
   raw:
     portion_g: 100.0

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11689'
+label: ASPARAGUS, RAW, CLEANED
+meta:
+  foodex2: A00RT
+  name_original: PARSA, RAAKA, PUHDISTETTU
+canonical_ingredient_id: asparagus
+confidence: 0.8
+match_method: foodex2

@@ -1,8 +1,12 @@
 id: cod_roe
-name_en: cod roe
-name_fr: œufs de cabillaud
+names:
+  en:
+    name: cod roe
+  fr:
+    name: œufs de cabillaud
 serving_mode: weight
 food_group: fish
+foodex2: A02EP
 states:
   raw:
     portion_g: 40.0

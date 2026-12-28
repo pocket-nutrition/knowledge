@@ -1,4 +1,4 @@
-canonical_ingredient_id: yeast_extract_spread
+canonical_ingredient_id: null
 confidence: 0.9
 label: Yeast extract spread
 match_method: name_en_exact

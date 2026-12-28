@@ -1,0 +1,9 @@
+source: frida
+source_id: '561'
+label: Perch, raw
+meta:
+  foodex2: A027N
+  name_original: Aborre, rå
+canonical_ingredient_id: perch
+confidence: 0.8
+match_method: name_en_exact

@@ -1,0 +1,14 @@
+source: crea
+source_id: '183800'
+label: Chicken Egg, yolk, frozen
+meta:
+  foodex2: A031S
+  name_original: Uova di gallina, tuorlo, congelato
+canonical_ingredient_id: egg_yolk
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Frozen yolk counted as raw; still the same food.
+  reader: ai

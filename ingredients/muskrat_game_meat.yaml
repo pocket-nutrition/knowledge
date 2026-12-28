@@ -1,6 +1,9 @@
 id: muskrat_game_meat
-name_en: muskrat game meat
-name_fr: viande de rat musqué
+names:
+  en:
+    name: muskrat game meat
+  fr:
+    name: viande de rat musqué
 serving_mode: weight
 food_group: meat
 states:

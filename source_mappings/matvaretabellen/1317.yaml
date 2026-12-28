@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1317'
+label: Popcorn, air popped, micro pop
+meta:
+  foodex2: A00DC
+  name_original: Popcorn, poppet, mikropop
+canonical_ingredient_id: popcorn
+confidence: 0.8
+match_method: foodex2

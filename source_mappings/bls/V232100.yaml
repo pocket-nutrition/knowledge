@@ -1,0 +1,10 @@
+source: bls
+source_id: V232100
+label: Hare meat, raw
+meta:
+  group: V
+  name_de: Hase Fleisch, roh
+canonical_ingredient_id: hare
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

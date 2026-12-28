@@ -1,0 +1,16 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor -17 % for "Smoked fish" (Microwaved, Poached,
+  Steamed)
+nutrient_retention:
+  iron_mg: 0.9
+  niacin_mg: 0.72
+  phosphorus_mg: 0.72
+  potassium_mg: 0.68
+  vitamin_b12_ug: 0.73
+  vitamin_b6_mg: 0.62
+  vitamin_d_ug: 0.8
+  zinc_mg: 0.88
+raw_id: smoked_fish
+source: fsanz_npc
+yield_factor: 0.83

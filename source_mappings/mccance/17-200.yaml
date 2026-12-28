@@ -1,8 +1,13 @@
 canonical_ingredient_id: lime_cordial
-confidence: 0.65
+confidence: 0.9
 label: Lime juice cordial, undiluted
-match_method: auto_token
+match_method: ai_review
 meta:
   group: PCC
 source: mccance
 source_id: 17-200
+review:
+  ingredient: lime_cordial
+  verdict: same_food
+  reader: ai
+  reason: undiluted lime cordial

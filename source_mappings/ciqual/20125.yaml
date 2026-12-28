@@ -2,8 +2,14 @@ source: ciqual
 source_id: '20125'
 canonical_ingredient_id: button_mushroom
 label: Champignon de Paris ou champignon de couche, sauté/poêlé, sans matière grasse
-cooking_method: grilled
-match_method: manual
-confidence: 1.0
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reader: ai
+  reason: Button mushroom, pan-fried without fat.
+  rechecked_by: ai

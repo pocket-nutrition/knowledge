@@ -1,13 +1,19 @@
 id: macadamia_nut
-name_en: macadamia nut
-name_fr: noix de macadamia
-name_en_plural: macadamia nuts
+names:
+  en:
+    name: macadamia nut
+    plural: macadamia nuts
+    aliases:
+    - macadamia
+  fr:
+    name: noix de macadamia
 serving_mode: weight
 food_group: nut_seed
+foodex2: A014M
 states:
   raw:
     portion_g: 30.0
-    density_g_ml: 0.6
+    density_g_ml: 0.56
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

@@ -1,7 +1,11 @@
 id: pretzel
-name_en: pretzel
-name_fr: bretzel
+names:
+  en:
+    name: pretzel
+  fr:
+    name: bretzel
 food_group: baked_good
+foodex2: A005V
 states:
   raw:
     portion_g: 100.0

@@ -1,4 +1,4 @@
-canonical_ingredient_id: corn_tortilla
+canonical_ingredient_id: null
 confidence: 0.9
 label: Tortilla, corn
 match_method: auto_ai

@@ -1,6 +1,9 @@
 id: eggplant_dip
-name_en: eggplant dip
-name_fr: caviar d'aubergine
+names:
+  en:
+    name: eggplant dip
+  fr:
+    name: caviar d’aubergine
 food_group: other
 states:
   raw:

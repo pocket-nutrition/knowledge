@@ -1,18 +1,26 @@
 id: adzuki_bean
-name_en: adzuki bean
-name_fr: haricot azuki
+names:
+  en:
+    name: adzuki bean
+    aliases:
+    - azuki bean
+    - aduki bean
+  fr:
+    name: haricot azuki
+    aliases:
+    - haricot adzuki
+    - haricot rouge du Japon
+    - haricot aduki
 serving_mode: weight
 food_group: legume
+variant_of: black_eyed_pea
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.83
+  cooked:
+    density_g_ml: 0.97
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- azuki bean
-- aduki bean
-aliases_fr:
-- haricot adzuki
-- haricot rouge du Japon
 display_unit: g

@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: fried
+notes: Livsmedelsverket weight yield factor, recipe "Hare steak fried" (1031)
+raw_id: hare
+source: livsmedelsverket_yield
+yield_factor: 0.813

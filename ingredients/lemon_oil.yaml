@@ -1,6 +1,9 @@
 id: lemon_oil
-name_en: lemon oil
-name_fr: huile de citron
+names:
+  en:
+    name: lemon oil
+  fr:
+    name: huile de citron
 serving_mode: measure
 food_group: fat
 states:

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '836'
+label: CRAYFISH
+meta:
+  foodex2: A02FG
+  name_original: RAPU
+canonical_ingredient_id: crayfish
+confidence: 0.8
+match_method: foodex2

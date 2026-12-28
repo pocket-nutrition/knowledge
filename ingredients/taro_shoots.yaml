@@ -1,11 +1,17 @@
 id: taro_shoots
-name_en: taro shoots
-name_fr: pousses de taro
+names:
+  en:
+    name: taro shoots
+  fr:
+    name: pousses de taro
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 83.0
+    density_g_ml: 0.36
+  cooked:
+    density_g_ml: 0.59
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

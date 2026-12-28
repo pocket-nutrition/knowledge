@@ -1,6 +1,9 @@
 id: steak_seasoning
-name_en: steak seasoning
-name_fr: assaisonnement pour steak
+names:
+  en:
+    name: steak seasoning
+  fr:
+    name: assaisonnement pour steak
 serving_mode: measure
 food_group: spice_herb
 states:

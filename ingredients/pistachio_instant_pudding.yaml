@@ -1,6 +1,9 @@
 id: pistachio_instant_pudding
-name_en: pistachio instant pudding
-name_fr: pudding instantané aux pistaches
+names:
+  en:
+    name: pistachio instant pudding
+  fr:
+    name: pudding instantané aux pistaches
 serving_mode: weight
 food_group: sweetener
 states:

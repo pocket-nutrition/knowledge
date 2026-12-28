@@ -1,6 +1,13 @@
 id: quorn
-name_en: quorn
-name_fr: quorn
+names:
+  en:
+    name: quorn
+    aliases:
+    - mycoprotein
+  fr:
+    name: quorn
+    aliases:
+    - mycoprotéine
 serving_mode: weight
 food_group: other
 states:
@@ -9,8 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- mycoprotein
-aliases_fr:
-- mycoprotéine
 display_unit: g

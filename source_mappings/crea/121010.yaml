@@ -1,0 +1,9 @@
+source: crea
+source_id: '121010'
+label: Halibut
+meta:
+  foodex2: A02AY
+  name_original: Halibut
+canonical_ingredient_id: halibut
+confidence: 0.8
+match_method: name_en_exact

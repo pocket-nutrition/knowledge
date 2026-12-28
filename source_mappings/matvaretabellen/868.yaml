@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '868'
+label: Cardamom, ground
+meta:
+  foodex2: A018V
+  name_original: Kardemomme, malt
+canonical_ingredient_id: cardamom
+confidence: 0.8
+match_method: manual

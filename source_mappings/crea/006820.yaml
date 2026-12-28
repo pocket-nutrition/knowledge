@@ -1,0 +1,9 @@
+source: crea
+source_id: 006820
+label: Pepper, black, grains
+meta:
+  foodex2: A019C
+  name_original: Pepe nero
+canonical_ingredient_id: black_pepper
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705896'
-canonical_ingredient_id: pork_ear
+canonical_ingredient_id: null
 label: Pork, ears
 cooking_method: raw
 match_method: auto_ai

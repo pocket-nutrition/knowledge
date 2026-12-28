@@ -1,11 +1,14 @@
 id: chicken_foot
-name_en: chicken foot
-name_fr: pied de poulet
-name_en_plural: chicken feet
-name_fr_plural: pieds de poulet
+names:
+  en:
+    name: chicken foot
+    plural: chicken feet
+    unit_label: foot
+  fr:
+    name: pied de poulet
+    plural: pieds de poulet
+    unit_label: pied
 serving_mode: item
-unit_label_en: foot
-unit_label_fr: pied
 food_group: meat
 states:
   cooked: {}
@@ -13,5 +16,5 @@ states:
     portion_g: 30.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

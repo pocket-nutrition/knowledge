@@ -1,9 +1,12 @@
 id: pickled_egg
-name_en: pickled egg
-name_fr: œuf mariné
+names:
+  en:
+    name: pickled egg
+    unit_label: egg
+  fr:
+    name: œuf mariné
+    unit_label: œuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: œuf
 food_group: egg
 states:
   raw:

@@ -1,8 +1,12 @@
 id: brazil_nut
-name_en: brazil nut
-name_fr: noix du Brésil
+names:
+  en:
+    name: brazil nut
+  fr:
+    name: noix du Brésil
 serving_mode: weight
 food_group: nut_seed
+foodex2: A014G
 states:
   raw:
     portion_g: 30.0

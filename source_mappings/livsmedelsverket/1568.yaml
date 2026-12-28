@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1568'
+label: Brazil nuts
+meta:
+  foodex2: A0F0N
+  name_original: Paranötter
+canonical_ingredient_id: brazil_nut
+confidence: 0.8
+match_method: name_en_exact

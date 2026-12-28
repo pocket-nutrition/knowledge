@@ -1,0 +1,12 @@
+source: fineli
+source_id: '31216'
+label: BEAN, ADZUKI BEAN, DRIED / PAPU, ADUKIPAPU, KUIVATTU
+canonical_ingredient_id: adzuki_bean
+cooking_method: dry
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: adzuki_bean
+  verdict: same_food
+  reason: Dried adzuki beans counted as raw; values fit.
+  reader: ai

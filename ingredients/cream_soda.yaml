@@ -1,6 +1,12 @@
 id: cream_soda
-name_en: cream soda
-name_fr: soda à la vanille
+names:
+  en:
+    name: cream soda
+  fr:
+    name: soda à la vanille
+    aliases:
+    - cream soda
+    - soda crème
 serving_mode: volume
 food_group: beverage
 states:
@@ -10,9 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: processed
-aliases_fr:
-- cream soda
-- soda crème
 serving_unit_types:
 - glass
 - cup

@@ -1,8 +1,12 @@
 id: ginger_powder
-name_en: ginger powder
-name_fr: poudre de gingembre
+names:
+  en:
+    name: ginger powder
+  fr:
+    name: poudre de gingembre
 serving_mode: measure
 food_group: spice_herb
+foodex2: A01AB
 states:
   raw:
     portion_g: 2.0

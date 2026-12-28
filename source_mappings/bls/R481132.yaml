@@ -1,0 +1,9 @@
+source: bls
+source_id: R481132
+label: Vanilla pudding made from powder, milk 3.5 % fat and sugar
+meta:
+  group: R
+  name_de: Vanillepudding, Flammeri, zubereitet aus Pulver und Milch 3,5 % Fett, gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

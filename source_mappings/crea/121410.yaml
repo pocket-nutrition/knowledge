@@ -1,0 +1,14 @@
+source: crea
+source_id: '121410'
+label: Cod, raw
+meta:
+  foodex2: A02BV
+  name_original: Merluzzo o nasello
+canonical_ingredient_id: cod
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: English label Cod; Italian merluzzo is cod; values fit.
+  reader: ai

@@ -1,0 +1,9 @@
+source: crea
+source_id: '007460'
+label: Pineapple, fresh
+meta:
+  foodex2: A01LP
+  name_original: Ananas, fresco
+canonical_ingredient_id: pineapple
+confidence: 0.8
+match_method: foodex2

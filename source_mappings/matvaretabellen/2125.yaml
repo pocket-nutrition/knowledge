@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2125'
+label: Oat based beverage, organic
+meta:
+  foodex2: A03TL
+  name_original: Havrebasert drikke, økologisk
+canonical_ingredient_id: oat_milk
+confidence: 0.8
+match_method: foodex2

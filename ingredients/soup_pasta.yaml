@@ -1,6 +1,9 @@
 id: soup_pasta
-name_en: soup pasta
-name_fr: pâtes à potage
+names:
+  en:
+    name: soup pasta
+  fr:
+    name: pâtes à potage
 serving_mode: weight
 food_group: cereal
 states:

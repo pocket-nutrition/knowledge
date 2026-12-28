@@ -1,6 +1,9 @@
 id: colby_cheese
-name_en: colby cheese
-name_fr: fromage colby
+names:
+  en:
+    name: colby cheese
+  fr:
+    name: fromage colby
 serving_mode: weight
 food_group: dairy
 states:

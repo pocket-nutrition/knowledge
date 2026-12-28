@@ -1,8 +1,12 @@
 id: catfish
-name_en: catfish
-name_fr: poisson-chat
+names:
+  en:
+    name: catfish
+  fr:
+    name: poisson-chat
 serving_mode: weight
 food_group: fish
+foodex2: A027J
 states:
   cooked:
     portion_g: 130.0

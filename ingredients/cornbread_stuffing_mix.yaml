@@ -1,6 +1,9 @@
 id: cornbread_stuffing_mix
-name_en: cornbread stuffing mix
-name_fr: farce pour pain de maïs
+names:
+  en:
+    name: cornbread stuffing mix
+  fr:
+    name: farce pour pain de maïs
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2510'
+label: Buckwheat flakes
+meta:
+  foodex2: A000N
+  name_original: Bokhveteflak
+canonical_ingredient_id: buckwheat
+confidence: 0.8
+match_method: foodex2

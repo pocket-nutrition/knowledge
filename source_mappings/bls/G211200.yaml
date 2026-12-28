@@ -1,0 +1,10 @@
+source: bls
+source_id: G211200
+label: Spinach deep-frozen
+meta:
+  group: G
+  name_de: Spinat tiefgefroren
+canonical_ingredient_id: spinach
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

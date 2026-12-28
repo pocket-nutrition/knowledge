@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11074'
+label: SPROUT, ALFALFA
+meta:
+  foodex2: A00SH
+  name_original: ITU, SINIMAILASEN ITU
+canonical_ingredient_id: alfalfa
+confidence: 0.8
+match_method: foodex2

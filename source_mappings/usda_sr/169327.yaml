@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '169327'
-canonical_ingredient_id: yellow_snap_beans
+canonical_ingredient_id: wax_bean
 label: Beans, snap, yellow, frozen, cooked, boiled, drained, with salt
 cooking_method: boiled
 match_method: auto_ai

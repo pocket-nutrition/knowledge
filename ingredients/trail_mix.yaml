@@ -1,6 +1,9 @@
 id: trail_mix
-name_en: trail mix
-name_fr: mélange montagnard
+names:
+  en:
+    name: trail mix
+  fr:
+    name: mélange montagnard
 serving_mode: weight
 food_group: nut_seed
 states:

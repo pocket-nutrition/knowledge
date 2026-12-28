@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '480'
+label: Cloves, ground
+meta:
+  foodex2: A01AL
+  name_original: Nellik, malt
+canonical_ingredient_id: clove
+confidence: 0.8
+match_method: foodex2

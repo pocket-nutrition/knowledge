@@ -1,9 +1,12 @@
 id: crumpet
-name_en: crumpet
-name_fr: crumpet
+names:
+  en:
+    name: crumpet
+    unit_label: crumpet
+  fr:
+    name: crumpet
+    unit_label: crumpet
 serving_mode: item
-unit_label_en: crumpet
-unit_label_fr: crumpet
 food_group: baked_good
 states:
   raw:

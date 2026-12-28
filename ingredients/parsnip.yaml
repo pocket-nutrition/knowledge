@@ -1,12 +1,18 @@
 id: parsnip
-name_en: parsnip
-name_fr: panais
+names:
+  en:
+    name: parsnip
+  fr:
+    name: panais
 serving_mode: weight
 food_group: vegetable
+foodex2: A00QR
 states:
   raw:
     portion_g: 80.0
     density_g_ml: 1.074
+  cooked:
+    density_g_ml: 0.68
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

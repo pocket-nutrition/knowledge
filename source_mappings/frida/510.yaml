@@ -1,0 +1,9 @@
+source: frida
+source_id: '510'
+label: Papaya, raw
+meta:
+  foodex2: A01LG
+  name_original: Papaya, rå
+canonical_ingredient_id: papaya
+confidence: 0.8
+match_method: name_en_exact

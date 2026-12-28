@@ -1,19 +1,26 @@
 id: amaranth_leaves
-name_en: Amaranth leaves
-name_fr: Feuilles d'amarante
+names:
+  en:
+    name: Amaranth leaves
+    aliases:
+    - callaloo
+    - Chinese spinach
+    - amaranth greens
+  fr:
+    name: Feuilles d’amarante
+    aliases:
+    - épinard chinois
+    - callaloo
 serving_mode: weight
 food_group: vegetable
+foodex2: A0DKE
 states:
   raw:
     portion_g: 21.0
-    density_g_ml: 0.118
+    density_g_ml: 0.12
+  cooked:
+    density_g_ml: 0.56
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- callaloo
-- Chinese spinach
-- amaranth greens
-aliases_fr:
-- épinard chinois
 display_unit: g

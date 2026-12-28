@@ -1,0 +1,9 @@
+source: bls
+source_id: M1A7300
+label: Whole milk, 3.5 % fat, lactose-free, ultra-heated
+meta:
+  group: M
+  name_de: H-Vollmilch 3,5 % Fett, laktosefrei, ultrahocherhitzt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,8 +1,12 @@
 id: burrata_cheese
-name_en: burrata cheese
-name_fr: fromage burrata
+names:
+  en:
+    name: burrata cheese
+  fr:
+    name: fromage burrata
 serving_mode: weight
 food_group: dairy
+foodex2: A02QP
 states:
   raw:
     portion_g: 60.0

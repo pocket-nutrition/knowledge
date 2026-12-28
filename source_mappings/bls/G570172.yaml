@@ -1,0 +1,10 @@
+source: bls
+source_id: G570172
+label: Sweetcorn grilled
+meta:
+  group: G
+  name_de: Zuckermais gegrillt
+canonical_ingredient_id: sweet_corn
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

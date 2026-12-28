@@ -1,0 +1,9 @@
+source: bls
+source_id: M771400
+label: Processed cheese sliceable min. 30 % fat in dry matter
+meta:
+  group: M
+  name_de: Schmelzkäse schnittfest, mind. 30 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

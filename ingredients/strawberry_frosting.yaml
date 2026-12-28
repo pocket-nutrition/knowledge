@@ -1,6 +1,9 @@
 id: strawberry_frosting
-name_en: strawberry frosting
-name_fr: glaçage à la fraise
+names:
+  en:
+    name: strawberry frosting
+  fr:
+    name: glaçage à la fraise
 serving_mode: measure
 food_group: sweetener
 states:

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '35220'
+label: HEMP SEED, WITHOUT HULL
+meta:
+  foodex2: A016B
+  name_original: HAMPUNSIEMEN, KUORITTU
+canonical_ingredient_id: hemp_seed
+confidence: 0.8
+match_method: foodex2

@@ -1,18 +1,22 @@
 id: pork_liver
-name_en: pork liver
-name_fr: foie de porc
+names:
+  en:
+    name: pork liver
+    aliases:
+    - pig liver
+    - pig's liver
+  fr:
+    name: foie de porc
+    aliases:
+    - foie de cochon
 serving_mode: weight
 food_group: meat
+foodex2: A01XJ
 states:
   raw:
     portion_g: 33.0
     density_g_ml: 1.09
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- pig liver
-- pig's liver
-aliases_fr:
-- foie de cochon
+typical_state: fried
 display_unit: g

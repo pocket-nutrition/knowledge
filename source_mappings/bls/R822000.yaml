@@ -1,0 +1,9 @@
+source: bls
+source_id: R822000
+label: Chicken bouillon/stock/soup (stock cubes, powder)
+meta:
+  group: R
+  name_de: Hühner Bouillon/Brühe/Suppe (Brühwürfel, Pulver)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

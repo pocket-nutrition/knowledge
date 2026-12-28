@@ -1,6 +1,13 @@
 id: shiso
-name_en: shiso
-name_fr: shiso
+names:
+  en:
+    name: shiso
+    aliases:
+    - perilla
+  fr:
+    name: shiso
+    aliases:
+    - périlla
 serving_mode: weight
 food_group: spice_herb
 states:
@@ -10,8 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- perilla
-aliases_fr:
-- périlla
 display_unit: g

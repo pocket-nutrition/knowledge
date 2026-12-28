@@ -3,13 +3,16 @@ cooking_method: fried
 notes: USDA Cooking Yields for Meat and Poultry, Release 2 (2014) — Chicken, broiler-fryer,
   wing, meat and skin, floured / Fried in deep fat
 nutrient_retention:
-  iron_mg: 0.92
-  niacin_mg: 0.78
-  phosphorus_mg: 0.83
-  potassium_mg: 0.78
-  vitamin_b12_ug: 0.8
-  vitamin_b6_mg: 0.7
-  zinc_mg: 0.92
+  iron_mg: 0.94
+  magnesium_mg: 0.91
+  niacin_mg: 0.8
+  phosphorus_mg: 0.84
+  potassium_mg: 0.84
+  sodium_mg: 0.93
+  vitamin_b12_ug: 0.75
+  vitamin_b6_mg: 0.64
+  vitamin_d_ug: 0.88
+  zinc_mg: 0.96
 raw_id: chicken_wing
 source: usda_yield_mp_r2
 yield_factor: 0.66

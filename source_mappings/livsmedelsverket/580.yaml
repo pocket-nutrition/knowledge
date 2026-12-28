@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '580'
+label: Peach nectarine
+meta:
+  foodex2: A01GM
+  name_original: Persika nektarin
+canonical_ingredient_id: peach
+confidence: 0.8
+match_method: foodex2

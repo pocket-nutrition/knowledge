@@ -1,8 +1,14 @@
 id: black_rice
-name_en: black rice
-name_fr: riz noir
+names:
+  en:
+    name: black rice
+    aliases:
+    - forbidden rice
+  fr:
+    name: riz noir
 serving_mode: weight
 food_group: cereal
+variant_of: brown_rice
 states:
   raw:
     portion_g: 75.0
@@ -10,6 +16,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- forbidden rice
 display_unit: g

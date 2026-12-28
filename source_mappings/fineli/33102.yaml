@@ -1,0 +1,14 @@
+source: fineli
+source_id: '33102'
+label: NUT, PEANUT, HONEY-ROASTED
+meta:
+  foodex2: A015H
+  name_original: PÄHKINÄ, HUNAJAPAAHDETTU MAAPÄHKINÄ
+canonical_ingredient_id: honey_roasted_peanut
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: honey_roasted_peanut
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

@@ -1,0 +1,9 @@
+source: crea
+source_id: '504010'
+label: Flour, chestnut
+meta:
+  foodex2: A0F0N
+  name_original: Farina di castagne
+canonical_ingredient_id: chestnut_flour
+confidence: 0.8
+match_method: name_en_exact

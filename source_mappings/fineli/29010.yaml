@@ -1,0 +1,9 @@
+source: fineli
+source_id: '29010'
+label: FISH STOCK CUBE
+meta:
+  foodex2: A043F
+  name_original: KALALIEMIKUUTIO
+canonical_ingredient_id: bouillon_cube
+confidence: 0.8
+match_method: manual

@@ -1,0 +1,10 @@
+source: bls
+source_id: D741600
+label: Doughnut (yeast dough) deep-fried
+meta:
+  group: D
+  name_de: Donut (Hefeteig) frittiert
+canonical_ingredient_id: doughnut
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

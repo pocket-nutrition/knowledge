@@ -1,9 +1,14 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: beef_steak_raw
 confidence: 0.9
 label: Beef, sirloin steak, raw, lean and fat
-match_method: auto_ai
+match_method: ai_review
 meta:
   description: Calculated from 80% lean and 18% fat
   food_group: MAC
 source: mccance
 source_id: 18-065
+review:
+  ingredient: beef_steak_raw
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1316'
+label: Barley, pearl barley
+meta:
+  foodex2: A002K
+  name_original: BYGG, perlubygg
+canonical_ingredient_id: pearl_barley
+confidence: 0.8
+match_method: foodex2

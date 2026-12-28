@@ -1,11 +1,22 @@
 id: burdock_root
-name_en: burdock root
-name_fr: racine de bardane
+names:
+  en:
+    name: burdock root
+    aliases:
+    - burdock
+    - gobo
+  fr:
+    name: racine de bardane
+    aliases:
+    - bardane
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.5
+  cooked:
+    density_g_ml: 0.53
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

@@ -1,6 +1,9 @@
 id: cherry_syrup
-name_en: cherry syrup
-name_fr: sirop de cerise
+names:
+  en:
+    name: cherry syrup
+  fr:
+    name: sirop de cerise
 serving_mode: measure
 food_group: sweetener
 states:

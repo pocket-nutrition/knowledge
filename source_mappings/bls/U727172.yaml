@@ -1,0 +1,10 @@
+source: bls
+source_id: U727172
+label: Lamb chop (loin) grilled
+meta:
+  group: U
+  name_de: Lamm Kotelett, gegrillt
+canonical_ingredient_id: lamb_chop
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

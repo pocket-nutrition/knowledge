@@ -1,8 +1,15 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: couscous
+confidence: 0.9
 label: Couscous, dry
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '169699'
+cooking_method: raw
+review:
+  ingredient: couscous
+  verdict: same_food
+  reader: ai
+  reason: Same food, same table as its other row; label and values fit.
+  rechecked_by: ai

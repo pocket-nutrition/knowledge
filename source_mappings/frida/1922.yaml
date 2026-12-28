@@ -1,0 +1,9 @@
+source: frida
+source_id: '1922'
+label: Chocolate ice cream, sugar free
+meta:
+  foodex2: A02QA
+  name_original: Chokoladeis, sukkerfri
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

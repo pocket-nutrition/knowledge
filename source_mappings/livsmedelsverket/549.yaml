@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '549'
+label: Watermelon
+meta:
+  foodex2: A00KJ
+  name_original: Vattenmelon
+canonical_ingredient_id: watermelon
+confidence: 0.8
+match_method: foodex2

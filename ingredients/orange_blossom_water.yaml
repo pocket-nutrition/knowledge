@@ -1,6 +1,11 @@
 id: orange_blossom_water
-name_en: orange blossom water
-name_fr: eau de fleur d’oranger
+names:
+  en:
+    name: orange blossom water
+    aliases:
+    - orange flower water
+  fr:
+    name: eau de fleur d’oranger
 serving_mode: measure
 food_group: other
 states:
@@ -10,8 +15,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- orange flower water
 serving_unit_types:
 - teaspoon
 - tablespoon

@@ -1,6 +1,9 @@
 id: whole_turkey
-name_en: whole turkey
-name_fr: dinde entière
+names:
+  en:
+    name: whole turkey
+  fr:
+    name: dinde entière
 serving_mode: weight
 food_group: meat
 states:

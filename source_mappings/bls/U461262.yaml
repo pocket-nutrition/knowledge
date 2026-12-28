@@ -1,0 +1,10 @@
+source: bls
+source_id: U461262
+label: Veal shoulder, deep-frozen, fried without fat (oven)
+meta:
+  group: U
+  name_de: Kalb Bug/Schulter, tiefgefroren, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: veal_shoulder
+confidence: 0.92
+match_method: auto_precise
+cooking_method: roasted

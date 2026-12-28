@@ -1,6 +1,9 @@
 id: baobab
-name_en: baobab powder
-name_fr: poudre de baobab
+names:
+  en:
+    name: baobab powder
+  fr:
+    name: poudre de baobab
 serving_mode: weight
 food_group: fruit
 states:

@@ -1,7 +1,11 @@
 id: radish
-name_en: radish
-name_fr: radis
+names:
+  en:
+    name: radish
+  fr:
+    name: radis
 food_group: vegetable
+foodex2: A0DNJ
 states:
   raw:
     portion_g: 147.0

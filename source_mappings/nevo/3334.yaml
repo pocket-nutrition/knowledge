@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3334'
+label: Oil rice bran
+meta:
+  foodex2: A037L
+  name_original: Olie rijst-
+canonical_ingredient_id: rice_bran_oil
+confidence: 0.8
+match_method: name_en_exact

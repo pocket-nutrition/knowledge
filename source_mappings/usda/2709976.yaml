@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709976'
-canonical_ingredient_id: bell_pepper
+canonical_ingredient_id: null
 label: Peppers, green, cooked
 cooking_method: cooked
 match_method: auto_ai

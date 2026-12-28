@@ -1,0 +1,10 @@
+source: bls
+source_id: U741272
+label: Sheep schnitzel (leg, lean) deep-frozen, grilled
+meta:
+  group: U
+  name_de: Schaf Schnitzel (Keule, mager) tiefgefroren, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

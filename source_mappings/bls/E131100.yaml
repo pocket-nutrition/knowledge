@@ -1,0 +1,10 @@
+source: bls
+source_id: E131100
+label: Duck egg raw
+meta:
+  group: E
+  name_de: Entenei roh
+canonical_ingredient_id: duck_egg
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

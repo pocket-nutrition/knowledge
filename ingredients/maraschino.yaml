@@ -1,6 +1,9 @@
 id: maraschino
-name_en: maraschino
-name_fr: marasquin
+names:
+  en:
+    name: maraschino
+  fr:
+    name: marasquin
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,15 +1,19 @@
 id: black_tea
-name_en: black tea
-name_fr: thé noir
+names:
+  en:
+    name: black tea
+  fr:
+    name: thé noir
 serving_mode: volume
 food_group: beverage
+foodex2: A03LC
 states:
   raw:
     portion_g: 200.0
     density_g_ml: 0.999
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - glass
 - cup

@@ -1,0 +1,10 @@
+source: bls
+source_id: H764400
+label: Soya flour full fat
+meta:
+  group: H
+  name_de: Sojamehl vollfett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

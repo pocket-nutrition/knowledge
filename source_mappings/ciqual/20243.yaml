@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '20243'
-canonical_ingredient_id: snap_pea
+canonical_ingredient_id: snow_pea
 label: Pois mange-tout ou pois gourmands, cuits
 cooking_method: cooked
 match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: snow_pea
+  verdict: same_food
+  reader: ai
+  reason: Mange-tout, whose raw row is linked to snow pea.
+  rechecked_by: ai

@@ -1,0 +1,9 @@
+source: frida
+source_id: '1299'
+label: Cheese, semihard, Mozzarella, 30 % fidm.
+meta:
+  foodex2: A02QJ
+  name_original: Mozzarella, 30+
+canonical_ingredient_id: fresh_mozzarella_cheese
+confidence: 0.8
+match_method: foodex2

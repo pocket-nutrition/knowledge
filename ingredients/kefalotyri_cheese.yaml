@@ -1,6 +1,9 @@
 id: kefalotyri_cheese
-name_en: kefalotyri cheese
-name_fr: fromage kefalotyri
+names:
+  en:
+    name: kefalotyri cheese
+  fr:
+    name: fromage kefalotyri
 serving_mode: weight
 food_group: dairy
 states:

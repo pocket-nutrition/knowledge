@@ -1,7 +1,11 @@
 id: loquat
-name_en: loquat
-name_fr: nèfle
+names:
+  en:
+    name: loquat
+  fr:
+    name: nèfle
 food_group: fruit
+foodex2: A01DM
 states:
   raw:
     portion_g: 120.0

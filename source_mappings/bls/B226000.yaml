@@ -1,0 +1,10 @@
+source: bls
+source_id: B226000
+label: Rye bread with oilseeds
+meta:
+  group: B
+  name_de: Roggenbrot mit Ölsamen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,10 @@
+source: bls
+source_id: G583132
+label: Chayote boiled
+meta:
+  group: G
+  name_de: Chayote gekocht
+canonical_ingredient_id: chayote
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

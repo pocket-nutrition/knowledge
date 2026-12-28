@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2518'
+label: Cheese goat hard
+meta:
+  foodex2: A02SV
+  name_original: Kaas geiten- hard
+canonical_ingredient_id: hard_goat_cheese
+confidence: 0.8
+match_method: name_en_exact

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '231'
+label: Wheat germ
+meta:
+  foodex2: A004Q
+  name_original: Kiemen tarwe-
+canonical_ingredient_id: wheat_germ
+confidence: 0.8
+match_method: foodex2

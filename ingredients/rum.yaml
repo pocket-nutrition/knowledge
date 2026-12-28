@@ -1,8 +1,12 @@
 id: rum
-name_en: rum
-name_fr: rhum
+names:
+  en:
+    name: rum
+  fr:
+    name: rhum
 serving_mode: volume
 food_group: alcohol
+foodex2: A03PJ
 states:
   raw:
     portion_g: 100.0

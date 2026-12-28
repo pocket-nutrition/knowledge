@@ -1,0 +1,9 @@
+source: bls
+source_id: M172700
+label: Sour cream min. 20 % fat
+meta:
+  group: M
+  name_de: Sauerrahm/Schmand, mind. 20 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

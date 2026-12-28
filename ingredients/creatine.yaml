@@ -1,6 +1,9 @@
 id: creatine
-name_en: creatine
-name_fr: créatine
+names:
+  en:
+    name: creatine
+  fr:
+    name: créatine
 serving_mode: measure
 food_group: other
 states:

@@ -1,0 +1,15 @@
+source: bls
+source_id: G992902
+label: Mixed vegetables peas and carrots, canned, drained
+meta:
+  group: G
+  name_de: Gemüsemischung Erbsen-Karotten, Konserve, abgetropft
+canonical_ingredient_id: canned_peas_and_carrot
+confidence: 0.9
+match_method: ai_review
+cooking_method: raw
+review:
+  ingredient: canned_peas_and_carrot
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

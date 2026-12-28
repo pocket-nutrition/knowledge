@@ -1,6 +1,9 @@
 id: pomfret
-name_en: pomfret
-name_fr: grande castagnole
+names:
+  en:
+    name: pomfret
+  fr:
+    name: grande castagnole
 serving_mode: weight
 food_group: fish
 states:

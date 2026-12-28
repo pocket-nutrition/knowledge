@@ -1,6 +1,9 @@
 id: dutch_process_cocoa
-name_en: dutch-process cocoa
-name_fr: cacao néerlandais
+names:
+  en:
+    name: dutch-process cocoa
+  fr:
+    name: cacao néerlandais
 serving_mode: measure
 food_group: other
 states:

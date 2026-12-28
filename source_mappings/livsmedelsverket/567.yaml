@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '567'
+label: Physalis
+meta:
+  foodex2: A00JG
+  name_original: Physalis
+canonical_ingredient_id: physali
+confidence: 0.8
+match_method: foodex2

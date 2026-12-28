@@ -1,0 +1,10 @@
+source: bls
+source_id: E151100
+label: Turkey egg raw
+meta:
+  group: E
+  name_de: Putenei roh
+canonical_ingredient_id: turkey_egg
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,6 @@
 source: mccance
 source_id: 13-229
-canonical_ingredient_id: kale
+canonical_ingredient_id: null
 label: Cole leaves, dried, boiled in unsalted water
 cooking_method: boiled
 match_method: ai_review
@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 10 samples; boiled 2 hours
   food_group: DG
+review:
+  ingredient: kale
+  verdict: other_food
+  reader: ai
+  reason: Dried cole leaves boiled two hours, not fresh kale.

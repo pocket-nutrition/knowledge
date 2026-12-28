@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1541'
+label: Beef rib prepared / Runderklapstuk bereid
+canonical_ingredient_id: beef_rib
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: beef_rib
+  verdict: same_food
+  reason: Cooked rib cut counted as cooked; values fit cooking.
+  reader: ai

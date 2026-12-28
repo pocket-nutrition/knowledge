@@ -1,0 +1,9 @@
+source: crea
+source_id: '006620'
+label: Tomatoes, type San Marzano, fresh
+meta:
+  foodex2: A0DMX
+  name_original: Pomodori, San Marzano, freschi
+canonical_ingredient_id: tomato
+confidence: 0.8
+match_method: foodex2

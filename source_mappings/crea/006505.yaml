@@ -1,0 +1,12 @@
+source: crea
+source_id: '006505'
+label: Potatoes, boiled in distilled water, no salt / Patate, con buccia, cotte, bollite
+canonical_ingredient_id: potato
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: potato
+  verdict: same_food
+  reason: Boiled with skin, no salt; values fit boiled potato
+  reader: ai

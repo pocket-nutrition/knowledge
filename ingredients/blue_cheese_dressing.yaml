@@ -1,6 +1,9 @@
 id: blue_cheese_dressing
-name_en: blue cheese dressing
-name_fr: sauce au fromage bleu
+names:
+  en:
+    name: blue cheese dressing
+  fr:
+    name: sauce au fromage bleu
 serving_mode: measure
 food_group: sauce
 states:

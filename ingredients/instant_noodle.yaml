@@ -1,6 +1,9 @@
 id: instant_noodle
-name_en: instant noodle
-name_fr: nouille instantanée
+names:
+  en:
+    name: instant noodle
+  fr:
+    name: nouille instantanée
 serving_mode: weight
 food_group: cereal
 states:

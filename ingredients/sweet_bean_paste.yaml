@@ -1,6 +1,9 @@
 id: sweet_bean_paste
-name_en: sweet bean paste
-name_fr: pâte de haricot sucrée (anko)
+names:
+  en:
+    name: sweet bean paste
+  fr:
+    name: pâte de haricot sucrée (anko)
 serving_mode: measure
 food_group: other
 states:

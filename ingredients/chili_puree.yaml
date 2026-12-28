@@ -1,6 +1,9 @@
 id: chili_puree
-name_en: chili purée
-name_fr: purée de piment
+names:
+  en:
+    name: chili purée
+  fr:
+    name: purée de piment
 serving_mode: measure
 food_group: sauce
 states:

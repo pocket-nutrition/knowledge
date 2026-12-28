@@ -1,6 +1,9 @@
 id: fig_balsamic
-name_en: fig balsamic
-name_fr: balsamique à la figue
+names:
+  en:
+    name: fig balsamic
+  fr:
+    name: balsamique à la figue
 serving_mode: measure
 food_group: sauce
 states:

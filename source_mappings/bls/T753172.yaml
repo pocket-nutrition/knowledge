@@ -1,0 +1,10 @@
+source: bls
+source_id: T753172
+label: Common shrimp boiled, grilled
+meta:
+  group: T
+  name_de: Garnele/Granat/Krabbe, gekocht, gegrillt
+canonical_ingredient_id: shrimp
+confidence: 0.85
+match_method: ai_review
+cooking_method: grilled

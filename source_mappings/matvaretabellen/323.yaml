@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '323'
+label: Haddock, raw
+meta:
+  foodex2: A02CA
+  name_original: Hyse, kolje, rå
+canonical_ingredient_id: haddock
+confidence: 0.8
+match_method: foodex2

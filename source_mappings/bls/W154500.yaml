@@ -1,0 +1,10 @@
+source: bls
+source_id: W154500
+label: Salami Croatian-type
+meta:
+  group: W
+  name_de: Salami Kroatische Art
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,9 @@
+source: bls
+source_id: P7A3000
+label: Caraway-flavoured spirit drink or Kümmel/Aquavit
+meta:
+  group: P
+  name_de: Spirituosen mit Kümmel/Aquavit
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

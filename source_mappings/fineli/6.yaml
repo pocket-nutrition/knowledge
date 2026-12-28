@@ -1,0 +1,9 @@
+source: fineli
+source_id: '6'
+label: CHOCOLATE, AVERAGE
+meta:
+  foodex2: A034J
+  name_original: SUKLAA, KESKIARVO, MAITO-, TUMMA-, VALKO-
+canonical_ingredient_id: chocolate
+confidence: 0.8
+match_method: name_en_exact

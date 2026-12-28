@@ -1,0 +1,10 @@
+source: bls
+source_id: G210232
+label: Spinach deep-frozen, boiled
+meta:
+  group: G
+  name_de: Spinat tiefgefroren, gekocht
+canonical_ingredient_id: spinach
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

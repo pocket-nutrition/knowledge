@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1021'
+label: Sugar, brown
+meta:
+  foodex2: A032M
+  name_original: Sukker, brunt
+canonical_ingredient_id: brown_sugar
+confidence: 0.8
+match_method: foodex2

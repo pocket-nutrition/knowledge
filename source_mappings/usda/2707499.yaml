@@ -1,4 +1,4 @@
-canonical_ingredient_id: chestnut
+canonical_ingredient_id: null
 confidence: 0.9
 label: Chestnuts
 match_method: auto_ai

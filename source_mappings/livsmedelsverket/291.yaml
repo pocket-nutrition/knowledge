@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '291'
+label: Horseradish
+meta:
+  foodex2: A00QK
+  name_original: Pepparrot
+canonical_ingredient_id: horseradish
+confidence: 0.8
+match_method: foodex2

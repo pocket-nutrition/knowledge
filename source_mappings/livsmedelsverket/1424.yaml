@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1424'
+label: Beef blood raw
+meta:
+  foodex2: A0F1T
+  name_original: Nöt blod rått
+canonical_ingredient_id: blood
+confidence: 0.8
+match_method: foodex2

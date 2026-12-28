@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1578'
+label: Lamb saddle prepared / Lamszadel bereid
+canonical_ingredient_id: lamb_saddle
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lamb_saddle
+  verdict: same_food
+  reason: Cooked lamb saddle; fat level consistent with raw row.
+  reader: ai

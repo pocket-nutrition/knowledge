@@ -1,6 +1,9 @@
 id: canned_jackfruit
-name_en: canned jackfruit
-name_fr: jacquier en boîte
+names:
+  en:
+    name: canned jackfruit
+  fr:
+    name: jacquier en boîte
 serving_mode: weight
 food_group: fruit
 states:

@@ -1,6 +1,14 @@
 id: buffalo_meat
-name_en: buffalo meat
-name_fr: viande de buffle
+names:
+  en:
+    name: buffalo meat
+    aliases:
+    - water buffalo meat
+  fr:
+    name: viande de buffle
+    aliases:
+    - buffle
+    - viande de bufflonne
 serving_mode: weight
 food_group: meat
 states:
@@ -9,9 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: roasted
-aliases_en:
-- water buffalo meat
-aliases_fr:
-- buffle
-- viande de bufflonne
 display_unit: g

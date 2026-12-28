@@ -1,0 +1,9 @@
+source: crea
+source_id: '005420'
+label: Iceberg Lettuce, fresh
+meta:
+  foodex2: A00KZ
+  name_original: Lattuga, a cappuccio, fresca
+canonical_ingredient_id: iceberg_lettuce
+confidence: 0.8
+match_method: foodex2

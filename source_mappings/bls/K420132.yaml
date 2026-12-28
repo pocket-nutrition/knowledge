@@ -1,0 +1,10 @@
+source: bls
+source_id: K420132
+label: Batata/sweet potato, boiled
+meta:
+  group: K
+  name_de: Batate/Süßkartoffel, gekocht
+canonical_ingredient_id: sweet_potato
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

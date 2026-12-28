@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor +140 % for "Millet" (Boiled, Stewed, Pressure
+  cooker stewed, Microwave stewed)
+raw_id: millet
+source: fsanz_npc
+yield_factor: 2.4

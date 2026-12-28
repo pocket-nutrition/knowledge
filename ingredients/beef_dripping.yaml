@@ -1,6 +1,15 @@
 id: beef_dripping
-name_en: beef dripping
-name_fr: graisse de bœuf
+names:
+  en:
+    name: beef dripping
+    aliases:
+    - dripping
+    - beef fat
+  fr:
+    name: graisse de bœuf
+    aliases:
+    - graisse de rôti de bœuf
+    - graisse de rôti
 serving_mode: measure
 food_group: fat
 states:
@@ -10,12 +19,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- dripping
-- beef fat
-aliases_fr:
-- graisse de rôti de bœuf
-- graisse de rôti
 serving_unit_types:
 - teaspoon
 - tablespoon

@@ -1,0 +1,12 @@
+source: nevo
+source_id: '64'
+label: Onions boiled / Ui gekookt
+canonical_ingredient_id: onion
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: onion
+  verdict: same_food
+  reason: Boiled onion, no fat; matches other boiled onion rows.
+  reader: ai

@@ -1,10 +1,14 @@
 can_eat_cooked: true
 can_eat_raw: false
 food_group: meat
+foodex2: A01SP
 id: chicken_wing
-name_en: chicken wing
-name_en_plural: chicken wings
-name_fr: aile de poulet
+names:
+  en:
+    name: chicken wing
+    plural: chicken wings
+  fr:
+    name: aile de poulet
 states:
   cooked:
     portion_g: 150

@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.0
+canonical_ingredient_id: hot_dog
+confidence: 0.9
 label: Frankfurter, meat
-match_method: auto_name
+match_method: ai_review
 meta:
   category: Sausages and Luncheon Meats
 source: usda_sr
 source_id: '172968'
+review:
+  ingredient: hot_dog
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

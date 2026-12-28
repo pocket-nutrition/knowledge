@@ -1,0 +1,9 @@
+source: frida
+source_id: '1180'
+label: Human milk, mature
+meta:
+  foodex2: A02MJ
+  name_original: Modermælk, moden
+canonical_ingredient_id: human_milk
+confidence: 0.8
+match_method: manual

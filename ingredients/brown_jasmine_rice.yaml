@@ -1,7 +1,11 @@
 id: brown_jasmine_rice
-name_en: brown jasmine rice
-name_fr: riz jasmin complet
+names:
+  en:
+    name: brown jasmine rice
+  fr:
+    name: riz jasmin complet
 food_group: cereal
+variant_of: brown_rice
 states:
   raw:
     portion_g: 75.0

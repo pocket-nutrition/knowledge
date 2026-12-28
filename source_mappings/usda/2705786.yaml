@@ -1,4 +1,4 @@
-canonical_ingredient_id: cheese_dip
+canonical_ingredient_id: null
 confidence: 0.9
 label: Cheese dip
 match_method: name_en_exact

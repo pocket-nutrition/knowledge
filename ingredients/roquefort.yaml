@@ -1,6 +1,9 @@
 id: roquefort
-name_en: Roquefort
-name_fr: Roquefort
+names:
+  en:
+    name: Roquefort
+  fr:
+    name: Roquefort
 serving_mode: weight
 food_group: dairy
 states:

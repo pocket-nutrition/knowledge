@@ -1,0 +1,10 @@
+source: bls
+source_id: S358100
+label: Chocolate fondant
+meta:
+  group: S
+  name_de: Schokoladenfondant
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,15 @@
+source: bls
+source_id: G322100
+label: Curly kale raw
+meta:
+  group: G
+  name_de: Grünkohl roh
+canonical_ingredient_id: kale
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw
+review:
+  ingredient: kale
+  verdict: variety
+  reason: Curly kale raw; a kale variety, values fit.
+  reader: ai

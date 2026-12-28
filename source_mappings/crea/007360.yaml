@@ -1,0 +1,9 @@
+source: crea
+source_id: '007360'
+label: Plums, red, fresh
+meta:
+  foodex2: A01GQ
+  name_original: Prugne, rosse
+canonical_ingredient_id: plum
+confidence: 0.8
+match_method: foodex2

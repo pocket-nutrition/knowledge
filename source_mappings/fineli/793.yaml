@@ -1,0 +1,12 @@
+source: fineli
+source_id: '793'
+label: TONGUE, BEEF / KIELI, NAUDAN
+canonical_ingredient_id: beef_tongue
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: beef_tongue
+  verdict: same_food
+  reason: Raw beef tongue; values fit.
+  reader: ai

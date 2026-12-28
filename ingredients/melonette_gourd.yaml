@@ -1,7 +1,11 @@
 id: melonette_gourd
-name_en: melonette gourd
-name_fr: courge melonnette
+names:
+  en:
+    name: melonette gourd
+  fr:
+    name: courge melonnette
 food_group: vegetable
+foodex2: A00JS
 states:
   raw:
     portion_g: 80.0

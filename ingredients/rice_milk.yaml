@@ -1,6 +1,9 @@
 id: rice_milk
-name_en: rice milk
-name_fr: lait de riz
+names:
+  en:
+    name: rice milk
+  fr:
+    name: lait de riz
 serving_mode: volume
 food_group: beverage
 states:

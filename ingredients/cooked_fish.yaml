@@ -1,6 +1,9 @@
 id: cooked_fish
-name_en: cooked fish
-name_fr: poisson cuit
+names:
+  en:
+    name: cooked fish
+  fr:
+    name: poisson cuit
 serving_mode: weight
 food_group: fish
 states:
@@ -9,5 +12,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

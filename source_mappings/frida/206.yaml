@@ -1,0 +1,9 @@
+source: frida
+source_id: '206'
+label: Wine, rosé
+meta:
+  foodex2: A03MY
+  name_original: Rosévin
+canonical_ingredient_id: rose_wine
+confidence: 0.8
+match_method: foodex2

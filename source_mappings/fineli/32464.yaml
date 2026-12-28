@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32464'
+label: NUT, BRAZIL NUT
+meta:
+  foodex2: A014G
+  name_original: PÄHKINÄ, PARAPÄHKINÄ
+canonical_ingredient_id: brazil_nut
+confidence: 0.8
+match_method: foodex2

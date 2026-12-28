@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: roasted
+notes: FSANZ NPC 2026 weight change factor -29 % for "Goat" (Roasted, Baked)
+raw_id: goat_meat
+source: fsanz_npc
+yield_factor: 0.71

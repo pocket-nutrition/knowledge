@@ -1,9 +1,12 @@
 id: chicken_milanesa
-name_en: chicken milanesa
-name_fr: poulet milanaise
+names:
+  en:
+    name: chicken milanesa
+    unit_label: cutlet
+  fr:
+    name: poulet milanaise
+    unit_label: escalope
 serving_mode: item
-unit_label_en: cutlet
-unit_label_fr: escalope
 food_group: meat
 states:
   cooked:

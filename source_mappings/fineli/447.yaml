@@ -1,0 +1,9 @@
+source: fineli
+source_id: '447'
+label: STRAWBERRY, FRESH
+meta:
+  foodex2: A01EA
+  name_original: MANSIKKA
+canonical_ingredient_id: strawberry
+confidence: 0.8
+match_method: foodex2

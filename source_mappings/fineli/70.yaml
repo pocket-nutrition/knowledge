@@ -1,0 +1,9 @@
+source: fineli
+source_id: '70'
+label: SWEETENER, SACCHARIN
+meta:
+  foodex2: A0F7R
+  name_original: MAKEUTUSAINE, HERMESETAS, SAKARIINI
+canonical_ingredient_id: saccharin_sweetener
+confidence: 0.8
+match_method: name_en_exact

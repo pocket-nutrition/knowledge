@@ -1,6 +1,9 @@
 id: bean_pasta
-name_en: bean pasta
-name_fr: pâtes de haricots
+names:
+  en:
+    name: bean pasta
+  fr:
+    name: pâtes de haricots
 serving_mode: weight
 food_group: legume
 states:

@@ -5,3 +5,8 @@ label: Chou kale, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: kale
+  verdict: same_food
+  reason: Chou kale cru; values match raw kale.
+  reader: ai

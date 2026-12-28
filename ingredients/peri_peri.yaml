@@ -1,6 +1,9 @@
 id: peri_peri
-name_en: peri peri
-name_fr: peri peri
+names:
+  en:
+    name: peri peri
+  fr:
+    name: peri peri
 serving_mode: measure
 food_group: spice_herb
 states:

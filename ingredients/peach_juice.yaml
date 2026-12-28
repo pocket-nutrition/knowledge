@@ -1,6 +1,9 @@
 id: peach_juice
-name_en: peach juice
-name_fr: jus de pêche
+names:
+  en:
+    name: peach juice
+  fr:
+    name: jus de pêche
 serving_mode: volume
 food_group: beverage
 states:

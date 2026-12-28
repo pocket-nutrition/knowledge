@@ -1,6 +1,9 @@
 id: cashew_milk
-name_en: cashew milk
-name_fr: lait de noix de cajou
+names:
+  en:
+    name: cashew milk
+  fr:
+    name: lait de noix de cajou
 serving_mode: volume
 food_group: beverage
 states:

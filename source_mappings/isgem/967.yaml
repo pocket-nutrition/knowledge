@@ -1,0 +1,9 @@
+source: isgem
+source_id: '967'
+label: Energy drink, Magic
+meta:
+  foodex2: A03GA
+  name_original: ORKUDRYKKUR, Magic
+canonical_ingredient_id: energy_drink
+confidence: 0.8
+match_method: foodex2

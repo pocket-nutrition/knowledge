@@ -1,6 +1,9 @@
 id: tarragon
-name_en: tarragon
-name_fr: estragon
+names:
+  en:
+    name: tarragon
+  fr:
+    name: estragon
 serving_mode: weight
 food_group: spice_herb
 states:

@@ -1,4 +1,4 @@
-canonical_ingredient_id: enchilada_sauce
+canonical_ingredient_id: null
 confidence: 0.75
 label: Enchilada sauce, red
 match_method: name_en_before_comma

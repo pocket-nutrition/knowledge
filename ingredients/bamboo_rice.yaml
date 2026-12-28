@@ -1,8 +1,12 @@
 id: bamboo_rice
-name_en: bamboo rice
-name_fr: riz de bambou
+names:
+  en:
+    name: bamboo rice
+  fr:
+    name: riz de bambou
 serving_mode: weight
 food_group: cereal
+variant_of: rice_white
 states:
   raw:
     portion_g: 75.0

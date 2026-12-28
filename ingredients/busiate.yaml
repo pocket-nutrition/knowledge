@@ -1,6 +1,9 @@
 id: busiate
-name_en: busiate
-name_fr: busiate
+names:
+  en:
+    name: busiate
+  fr:
+    name: busiate
 serving_mode: weight
 food_group: cereal
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: K270082
+label: Gnocchi boiled, fried without fat (pan)
+meta:
+  group: K
+  name_de: Gnocchi gekocht, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: gnocchi
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

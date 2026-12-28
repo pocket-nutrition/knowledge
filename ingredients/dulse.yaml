@@ -1,7 +1,13 @@
 id: dulse
-name_en: dulse
-name_fr: dulse
+names:
+  en:
+    name: dulse
+    aliases:
+    - dulse seaweed
+  fr:
+    name: dulse
 food_group: seaweed
+foodex2: A00ZQ
 states:
   raw:
     portion_g: 10.0

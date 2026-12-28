@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.65
+canonical_ingredient_id: honey_mustard_dressing
+confidence: 0.9
 label: Salad dressing, honey mustard, regular
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '171043'
+review:
+  ingredient: honey_mustard_dressing
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

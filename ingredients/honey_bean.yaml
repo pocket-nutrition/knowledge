@@ -1,6 +1,9 @@
 id: honey_bean
-name_en: honey bean
-name_fr: haricot sucré
+names:
+  en:
+    name: honey bean
+  fr:
+    name: haricot sucré
 serving_mode: weight
 food_group: legume
 states:

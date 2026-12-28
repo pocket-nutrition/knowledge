@@ -1,0 +1,10 @@
+source: bls
+source_id: U508100
+label: Pork mask, without lean and fat jowl (S XII) raw
+meta:
+  group: U
+  name_de: Schwein Maske, ohne Mager- und Fettbacke (S XII) roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,4 +1,4 @@
-canonical_ingredient_id: coffee
+canonical_ingredient_id: null
 confidence: 0.8
 label: Coffee, bottled/canned, light
 match_method: auto_before_comma

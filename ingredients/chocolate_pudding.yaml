@@ -1,6 +1,9 @@
 id: chocolate_pudding
-name_en: chocolate pudding
-name_fr: pudding au chocolat
+names:
+  en:
+    name: chocolate pudding
+  fr:
+    name: pudding au chocolat
 serving_mode: weight
 food_group: other
 states:

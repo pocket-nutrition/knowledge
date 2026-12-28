@@ -1,0 +1,10 @@
+source: bls
+source_id: U020162
+label: Pork mince, fried without fat (oven)
+meta:
+  group: U
+  name_de: Schwein Hackfleisch, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

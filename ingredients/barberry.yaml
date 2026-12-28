@@ -1,6 +1,11 @@
 id: barberry
-name_en: barberry
-name_fr: épine-vinette
+names:
+  en:
+    name: barberry
+  fr:
+    name: épine-vinette
+    aliases:
+    - berbéris
 serving_mode: weight
 food_group: fruit
 states:
@@ -9,6 +14,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_fr:
-- berbéris
 display_unit: g

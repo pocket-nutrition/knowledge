@@ -1,8 +1,18 @@
 id: sour_cherry
-name_en: sour cherry
-name_fr: griotte
+names:
+  en:
+    name: sour cherry
+    aliases:
+    - tart cherry
+    - morello cherry
+  fr:
+    name: griotte
+    aliases:
+    - cerise acide
+    - cerise aigre
 serving_mode: weight
 food_group: fruit
+foodex2: A01GH
 states:
   raw:
     portion_g: 80.0
@@ -10,10 +20,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- tart cherry
-- morello cherry
-aliases_fr:
-- cerise acide
-- cerise aigre
 display_unit: g

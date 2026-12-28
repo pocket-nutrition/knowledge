@@ -1,0 +1,9 @@
+source: crea
+source_id: '161600'
+label: Cheese, edam
+meta:
+  foodex2: A02TV
+  name_original: Edam
+canonical_ingredient_id: edam_cheese
+confidence: 0.8
+match_method: foodex2

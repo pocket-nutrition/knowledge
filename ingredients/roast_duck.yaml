@@ -1,6 +1,9 @@
 id: roast_duck
-name_en: roast duck
-name_fr: canard rôti
+names:
+  en:
+    name: roast duck
+  fr:
+    name: canard rôti
 serving_mode: weight
 food_group: meat
 states:

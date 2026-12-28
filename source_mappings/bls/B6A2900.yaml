@@ -1,0 +1,10 @@
+source: bls
+source_id: B6A2900
+label: Wholemeal rye crispbread with linseed and wheat germ
+meta:
+  group: B
+  name_de: Roggenvollkornknäckebrot mit Leinsamen und Weizenkeimen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,10 @@
+source: bls
+source_id: F203152
+label: Peach stewed
+meta:
+  group: F
+  name_de: Pfirsich gedünstet
+canonical_ingredient_id: peach
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

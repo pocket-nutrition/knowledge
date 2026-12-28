@@ -1,6 +1,14 @@
 id: jello
-name_en: jello
-name_fr: jello
+names:
+  en:
+    name: jello
+    aliases:
+    - gelatin dessert
+    - jelly
+  fr:
+    name: jello
+    aliases:
+    - gelée
 serving_mode: weight
 food_group: other
 states:
@@ -8,10 +16,5 @@ states:
     portion_g: 60.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- gelatin dessert
-- jelly
-aliases_fr:
-- gelée
+typical_state: processed
 display_unit: g

@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20196'
-canonical_ingredient_id: topinambur
+canonical_ingredient_id: jerusalem_artichoke
 label: Topinambour, cru
 cooking_method: raw
 match_method: auto_ai

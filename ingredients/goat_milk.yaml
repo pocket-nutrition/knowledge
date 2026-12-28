@@ -1,8 +1,14 @@
 id: goat_milk
-name_en: goat milk
-name_fr: lait de chèvre
+names:
+  en:
+    name: goat milk
+    aliases:
+    - goat's milk
+  fr:
+    name: lait de chèvre
 serving_mode: volume
 food_group: dairy
+foodex2: A02MB
 states:
   raw:
     portion_g: 250.0
@@ -10,8 +16,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- goat's milk
 serving_unit_types:
 - glass
 - cup

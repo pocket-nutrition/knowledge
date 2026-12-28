@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2782'
+label: Wheat bread wholemeal coarse
+meta:
+  foodex2: A005E
+  name_original: Tarwebrood volkoren grof
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

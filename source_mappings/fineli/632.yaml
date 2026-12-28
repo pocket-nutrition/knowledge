@@ -1,0 +1,9 @@
+source: fineli
+source_id: '632'
+label: COOKING CREAM, 19% FAT
+meta:
+  foodex2: A02ML
+  name_original: RUOANVALMISTUSKERMA, RASVAA 19 %, KAHVIKERMA
+canonical_ingredient_id: light_cream
+confidence: 0.8
+match_method: manual

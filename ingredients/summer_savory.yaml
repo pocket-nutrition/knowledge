@@ -1,6 +1,9 @@
 id: summer_savory
-name_en: summer savory
-name_fr: sarriette commune
+names:
+  en:
+    name: summer savory
+  fr:
+    name: sarriette commune
 serving_mode: measure
 food_group: spice_herb
 states:

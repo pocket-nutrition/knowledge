@@ -1,6 +1,9 @@
 id: mexican_cheese_blend
-name_en: mexican cheese blend
-name_fr: Mélange de fromage mexicain
+names:
+  en:
+    name: mexican cheese blend
+  fr:
+    name: Mélange de fromage mexicain
 serving_mode: weight
 food_group: dairy
 states:

@@ -1,6 +1,9 @@
 id: soy_milk_powder
-name_en: soy milk powder
-name_fr: lait de soja en poudre
+names:
+  en:
+    name: soy milk powder
+  fr:
+    name: lait de soja en poudre
 serving_mode: measure
 food_group: legume
 states:

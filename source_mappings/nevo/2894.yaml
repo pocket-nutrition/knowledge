@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2894'
+label: Biscuit digestive
+meta:
+  foodex2: A009X
+  name_original: Biscuit digestive-
+canonical_ingredient_id: digestive_biscuit
+confidence: 0.8
+match_method: name_en_exact

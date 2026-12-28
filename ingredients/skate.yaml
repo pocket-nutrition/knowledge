@@ -1,8 +1,12 @@
 id: skate
-name_en: skate
-name_fr: raie
+names:
+  en:
+    name: skate
+  fr:
+    name: raie
 serving_mode: weight
 food_group: fish
+foodex2: A02DQ
 states:
   raw:
     portion_g: 130.0

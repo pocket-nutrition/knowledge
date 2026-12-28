@@ -1,6 +1,9 @@
 id: rye_flour
-name_en: rye flour
-name_fr: farine de seigle
+names:
+  en:
+    name: rye flour
+  fr:
+    name: farine de seigle
 serving_mode: weight
 food_group: cereal
 states:

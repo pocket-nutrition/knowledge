@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706284'
-canonical_ingredient_id: salmon_fillet
+canonical_ingredient_id: null
 label: Fish, salmon, raw
 cooking_method: raw
 match_method: auto_ai

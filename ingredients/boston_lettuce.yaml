@@ -1,8 +1,12 @@
 id: boston_lettuce
-name_en: boston lettuce
-name_fr: laitue Boston
+names:
+  en:
+    name: boston lettuce
+  fr:
+    name: laitue Boston
 serving_mode: weight
 food_group: vegetable
+variant_of: lettuce
 states:
   raw:
     portion_g: 80.0

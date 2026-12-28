@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2844'
+label: Nuts macadamia unsalted
+meta:
+  foodex2: A014M
+  name_original: Noten macadamia- ongezouten
+canonical_ingredient_id: macadamia_nut
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: candy_corn
-name_en: candy corn
-name_fr: candy corn
+names:
+  en:
+    name: candy corn
+  fr:
+    name: candy corn
 serving_mode: weight
 food_group: sweetener
 states:

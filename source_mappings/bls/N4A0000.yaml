@@ -1,0 +1,9 @@
+source: bls
+source_id: N4A0000
+label: Coffee (infusion) with oat drink, unsweetened
+meta:
+  group: N
+  name_de: Kaffee (Getränk) mit Haferdrink, ungesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

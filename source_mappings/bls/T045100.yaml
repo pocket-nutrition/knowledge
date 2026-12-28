@@ -1,0 +1,10 @@
+source: bls
+source_id: T045100
+label: Cod liver raw
+meta:
+  group: T
+  name_de: Dorschleber roh
+canonical_ingredient_id: cod_liver
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

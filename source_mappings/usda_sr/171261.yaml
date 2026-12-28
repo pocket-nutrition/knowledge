@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.65
+canonical_ingredient_id: coffee_creamer
+confidence: 0.9
 label: Cream substitute, liquid, with hydrogenated vegetable oil and soy protein
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '171261'
+review:
+  ingredient: coffee_creamer
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

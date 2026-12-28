@@ -1,4 +1,4 @@
-canonical_ingredient_id: candied_cherry
+canonical_ingredient_id: null
 confidence: 0.9
 label: Cherries, maraschino
 match_method: auto_ai

@@ -1,0 +1,9 @@
+source: bls
+source_id: M741600
+label: Ricotta min. 45 % fat in dry matter
+meta:
+  group: M
+  name_de: Ricotta, Molkeneiweißkäse, mind. 45 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

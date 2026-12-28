@@ -1,14 +1,20 @@
 id: garlic
-name_en: garlic
-name_fr: ail
+names:
+  en:
+    name: garlic
+    unit_label: clove
+  fr:
+    name: ail
+    unit_label: gousse
 serving_mode: item
-unit_label_en: clove
-unit_label_fr: gousse
 food_group: vegetable
+foodex2: A00GZ
 states:
   raw:
     portion_g: 5.0
-    density_g_ml: 1.138
+    density_g_ml: 0.68
+  cooked:
+    density_g_ml: 1.01
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

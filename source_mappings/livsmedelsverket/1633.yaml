@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1633'
+label: Wafers plain
+meta:
+  foodex2: A0BYR
+  name_original: Kex smörgåsrån
+canonical_ingredient_id: wafer
+confidence: 0.8
+match_method: foodex2

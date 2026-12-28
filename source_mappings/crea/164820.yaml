@@ -1,0 +1,9 @@
+source: crea
+source_id: '164820'
+label: Mozzarella, cow milk
+meta:
+  foodex2: A02QJ
+  name_original: Mozzarella di vacca
+canonical_ingredient_id: fresh_mozzarella_cheese
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2642'
+label: Lobster, raw
+meta:
+  foodex2: A02FP
+  name_original: Hummer, rå
+canonical_ingredient_id: lobster
+confidence: 0.8
+match_method: foodex2

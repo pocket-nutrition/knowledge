@@ -1,6 +1,9 @@
 id: coconut_sugar
-name_en: coconut sugar
-name_fr: sucre de coco
+names:
+  en:
+    name: coconut sugar
+  fr:
+    name: sucre de coco
 serving_mode: measure
 food_group: sweetener
 states:

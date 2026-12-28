@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32701'
+label: SOFT ICE CREAM
+meta:
+  foodex2: A02QA
+  name_original: JÄÄTELÖ, PEHMYTJÄÄTELÖ, EI VOHVELIA
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

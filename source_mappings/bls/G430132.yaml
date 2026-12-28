@@ -1,0 +1,17 @@
+source: bls
+source_id: G430132
+label: Fennel/Florence fennel, boiled
+meta:
+  group: G
+  name_de: Gemüsefenchel gekocht
+canonical_ingredient_id: fennel
+confidence: 0.9
+match_method: ai_review
+cooking_method: boiled
+review:
+  ingredient: fennel
+  verdict: same_food
+  reader: ai
+  reason: 'Copy of the raw row of its table: no cooking was measured.'
+  rechecked_by: ai
+ignored: 'Copy of the raw row of its table: no cooking was measured.'

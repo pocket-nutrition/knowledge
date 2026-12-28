@@ -1,0 +1,9 @@
+source: fineli
+source_id: '30190'
+label: FLOUR, OAT FLOUR
+meta:
+  foodex2: A002Y
+  name_original: JAUHO, KAURAJAUHO
+canonical_ingredient_id: oat_flour
+confidence: 0.8
+match_method: foodex2

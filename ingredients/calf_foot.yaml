@@ -1,13 +1,19 @@
 id: calf_foot
-name_en: calf foot
-name_fr: pied de veau
+names:
+  en:
+    name: calf foot
+    aliases:
+    - veal foot
+  fr:
+    name: pied de veau
 serving_mode: weight
 food_group: meat
+foodex2: A020Z
 states:
   raw:
     portion_g: 150.0
     density_g_ml: 1.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

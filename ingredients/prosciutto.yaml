@@ -1,10 +1,19 @@
 id: prosciutto
-name_en: prosciutto
-name_fr: prosciutto
+names:
+  en:
+    name: prosciutto
+    aliases:
+    - parma ham
+    unit_label: slice
+  fr:
+    name: prosciutto
+    aliases:
+    - jambon de Parme
+    - jambon sec italien
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: processed_meat
+foodex2: A022T
 states:
   processed:
     portion_g: 15.0
@@ -12,9 +21,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- parma ham
-aliases_fr:
-- jambon de Parme
-- jambon sec italien
 display_unit: g

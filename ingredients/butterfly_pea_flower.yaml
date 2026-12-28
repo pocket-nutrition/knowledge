@@ -1,6 +1,9 @@
 id: butterfly_pea_flower
-name_en: butterfly pea flower
-name_fr: fleur de pois papillon
+names:
+  en:
+    name: butterfly pea flower
+  fr:
+    name: fleur de pois papillon
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708419'
-canonical_ingredient_id: yellow_rice
+canonical_ingredient_id: null
 label: Yellow rice, cooked, NS as to fat
 cooking_method: cooked
 match_method: auto_before_comma

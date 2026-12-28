@@ -1,11 +1,21 @@
 id: green_peas
-name_en: green peas
-name_fr: petits pois
+names:
+  en:
+    name: green peas
+    aliases:
+    - pea
+  fr:
+    name: petits pois
+    aliases:
+    - pois
 food_group: legume
+foodex2: A012J
 states:
   raw:
     portion_g: 80.0
-    density_g_ml: 1.068
+    density_g_ml: 0.61
+  cooked:
+    density_g_ml: 0.69
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

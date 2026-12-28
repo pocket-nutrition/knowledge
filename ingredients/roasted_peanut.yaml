@@ -1,6 +1,9 @@
 id: roasted_peanut
-name_en: roasted peanut
-name_fr: cacahuète grillée
+names:
+  en:
+    name: roasted peanut
+  fr:
+    name: cacahuète grillée
 serving_mode: weight
 food_group: nut_seed
 states:

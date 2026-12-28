@@ -1,6 +1,9 @@
 id: foie_gra
-name_en: foie gra
-name_fr: foie gras
+names:
+  en:
+    name: foie gra
+  fr:
+    name: foie gras
 food_group: meat
 states:
   cooked:

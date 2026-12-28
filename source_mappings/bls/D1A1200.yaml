@@ -1,0 +1,10 @@
+source: bls
+source_id: D1A1200
+label: Rhubarb crumble cake (yeast dough)
+meta:
+  group: D
+  name_de: Rhabarber-Streuselkuchen (Hefeteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

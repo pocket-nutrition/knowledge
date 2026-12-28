@@ -1,0 +1,15 @@
+source: bls
+source_id: F211400
+label: Sweet cherry dried
+meta:
+  group: F
+  name_de: Süßkirsche getrocknet
+canonical_ingredient_id: dried_cherry
+confidence: 0.9
+match_method: ai_review
+cooking_method: raw
+review:
+  ingredient: dried_cherry
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

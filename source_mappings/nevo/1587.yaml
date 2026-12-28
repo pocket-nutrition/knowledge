@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1587'
+label: Salmon farmed raw
+meta:
+  foodex2: A0C75
+  name_original: Zalm kweek- rauw
+canonical_ingredient_id: salmon
+confidence: 0.8
+match_method: foodex2

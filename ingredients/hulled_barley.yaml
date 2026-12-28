@@ -1,8 +1,12 @@
 id: hulled_barley
-name_en: hulled barley
-name_fr: orge mondée
+names:
+  en:
+    name: hulled barley
+  fr:
+    name: orge mondée
 serving_mode: weight
 food_group: cereal
+variant_of: barley
 states:
   raw:
     portion_g: 75.0

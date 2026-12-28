@@ -1,0 +1,9 @@
+source: frida
+source_id: '781'
+label: Liver, pig, raw
+meta:
+  foodex2: A01XJ
+  name_original: Lever, gris, rå
+canonical_ingredient_id: pork_liver
+confidence: 0.8
+match_method: foodex2

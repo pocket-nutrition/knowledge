@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.0
+canonical_ingredient_id: jello
+confidence: 0.9
 label: Jelly, made with water
-match_method: auto_name
+match_method: ai_review
 meta:
   group: BR
 source: mccance
 source_id: 12-237
+review:
+  ingredient: jello
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

@@ -1,0 +1,6 @@
+confidence: 0.72
+cooking_method: steamed
+notes: 'Inherited from millet (fsanz_npc): variant_of in ingredients/little_millet.yaml'
+raw_id: little_millet
+source: variant
+yield_factor: 2.4

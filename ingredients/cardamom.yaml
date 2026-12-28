@@ -1,6 +1,13 @@
 id: cardamom
-name_en: cardamom
-name_fr: cardamome
+names:
+  en:
+    name: cardamom
+    aliases:
+    - cardamom powder
+  fr:
+    name: cardamome
+    aliases:
+    - cardamome en poudre
 serving_mode: measure
 food_group: spice_herb
 states:

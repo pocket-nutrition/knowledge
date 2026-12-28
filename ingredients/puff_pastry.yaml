@@ -1,8 +1,12 @@
 id: puff_pastry
-name_en: puff pastry
-name_fr: pâte feuilletée
+names:
+  en:
+    name: puff pastry
+  fr:
+    name: pâte feuilletée
 serving_mode: weight
 food_group: baked_good
+foodex2: A00CC
 states:
   raw:
     portion_g: 40.0

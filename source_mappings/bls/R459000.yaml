@@ -1,0 +1,9 @@
+source: bls
+source_id: R459000
+label: Baker's yeast fresh, pressed
+meta:
+  group: R
+  name_de: Backhefe frisch (Frischbackhefe)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

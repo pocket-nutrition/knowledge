@@ -1,6 +1,9 @@
 id: crab_boil_seasoning
-name_en: crab boil seasoning
-name_fr: épices pour court-bouillon de crabe
+names:
+  en:
+    name: crab boil seasoning
+  fr:
+    name: épices pour court-bouillon de crabe
 serving_mode: measure
 food_group: spice_herb
 states:

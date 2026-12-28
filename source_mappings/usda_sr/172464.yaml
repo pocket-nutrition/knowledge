@@ -1,4 +1,4 @@
-canonical_ingredient_id: extra_firm_tofu
+canonical_ingredient_id: silken_tofu
 confidence: 0.65
 label: MORI-NU, Tofu, silken, lite extra firm
 match_method: auto_token

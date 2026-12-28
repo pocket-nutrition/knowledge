@@ -1,0 +1,9 @@
+source: isgem
+source_id: '474'
+label: Olive oil
+meta:
+  foodex2: A036P
+  name_original: ÓLÍFUOLÍA
+canonical_ingredient_id: olive_oil
+confidence: 0.8
+match_method: foodex2

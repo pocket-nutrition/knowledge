@@ -1,0 +1,9 @@
+source: crea
+source_id: '007050'
+label: Figs, fresh
+meta:
+  foodex2: A01HG
+  name_original: Fichi, freschi
+canonical_ingredient_id: fig
+confidence: 0.8
+match_method: foodex2

@@ -1,9 +1,12 @@
 id: baguette
-name_en: baguette
-name_fr: baguette
+names:
+  en:
+    name: baguette
+    unit_label: slice
+  fr:
+    name: baguette
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: baked_good
 states:
   processed:

@@ -1,0 +1,10 @@
+source: bls
+source_id: H800200
+label: Almond drink sweetened, flavoured
+meta:
+  group: H
+  name_de: Mandeldrink gesüßt, aromatisiert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

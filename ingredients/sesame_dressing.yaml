@@ -1,6 +1,9 @@
 id: sesame_dressing
-name_en: sesame dressing
-name_fr: vinaigrette au sésame
+names:
+  en:
+    name: sesame dressing
+  fr:
+    name: vinaigrette au sésame
 serving_mode: measure
 food_group: sauce
 states:

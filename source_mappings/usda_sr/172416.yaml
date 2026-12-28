@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '172416'
-canonical_ingredient_id: guinea_hen
+canonical_ingredient_id: guinea_fowl
 label: Guinea hen, meat and skin, raw
 cooking_method: raw
 match_method: auto_ai

@@ -1,0 +1,14 @@
+source: frida
+source_id: '764'
+label: Beans, green, raw
+meta:
+  foodex2: A00PG
+  name_original: Grønne bønner, rå
+canonical_ingredient_id: green_bean
+confidence: 0.8
+match_method: name_en_exact
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Raw green beans; values consistent.
+  reader: ai

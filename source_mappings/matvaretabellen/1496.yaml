@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1496'
+label: Cheese, Halloumi
+meta:
+  foodex2: A065R
+  name_original: Halloumi, ost
+canonical_ingredient_id: halloumi_cheese
+confidence: 0.8
+match_method: foodex2

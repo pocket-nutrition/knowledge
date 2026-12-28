@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Snacks
+review:
+  ingredient: pork_rind
+  verdict: prepared_form
+  reader: ai
+  reason: Puffed pork skin snack, not rind fried at home.
+  rechecked_by: ai
+ignored: Puffed pork skin snack, not rind fried at home.

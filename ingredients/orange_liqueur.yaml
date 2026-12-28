@@ -1,6 +1,9 @@
 id: orange_liqueur
-name_en: orange liqueur
-name_fr: liqueur d'orange
+names:
+  en:
+    name: orange liqueur
+  fr:
+    name: liqueur d’orange
 serving_mode: volume
 food_group: alcohol
 states:

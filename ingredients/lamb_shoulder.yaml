@@ -1,8 +1,12 @@
 id: lamb_shoulder
-name_en: lamb shoulder
-name_fr: épaule d'agneau
+names:
+  en:
+    name: lamb shoulder
+  fr:
+    name: épaule d’agneau
 serving_mode: weight
 food_group: meat
+foodex2: A01RK
 states:
   raw:
     portion_g: 100.0

@@ -1,0 +1,10 @@
+source: bls
+source_id: F960800
+label: Cashew butter (100 % pure)
+meta:
+  group: F
+  name_de: Cashewnussmus
+canonical_ingredient_id: cashew_butter
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,11 +1,15 @@
 id: button_mushroom
-name_en: button mushroom
-name_fr: champignon de Paris
+names:
+  en:
+    name: button mushroom
+  fr:
+    name: champignon de Paris
 food_group: vegetable
+foodex2: A00TQ
 states:
   cooked:
     portion_g: 80.0
-    density_g_ml: 1.036
+    density_g_ml: 0.62
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

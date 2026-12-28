@@ -1,0 +1,9 @@
+source: fineli
+source_id: '33872'
+label: BREAST MILK
+meta:
+  foodex2: A02MJ
+  name_original: ÄIDINMAITO, RINTAMAITO
+canonical_ingredient_id: human_milk
+confidence: 0.8
+match_method: manual

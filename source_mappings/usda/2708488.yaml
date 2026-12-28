@@ -1,4 +1,4 @@
-canonical_ingredient_id: wheat_bran
+canonical_ingredient_id: null
 confidence: 0.9
 label: Wheat bran
 match_method: name_en_exact

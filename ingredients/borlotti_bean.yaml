@@ -1,13 +1,25 @@
 id: borlotti_bean
-name_en: borlotti bean
-name_fr: haricot borlotti
+names:
+  en:
+    name: borlotti bean
+    aliases:
+    - cranberry beans
+    - borlotti beans
+    - roman beans
+  fr:
+    name: haricot borlotti
+    aliases:
+    - haricots borlotti
 serving_mode: weight
 food_group: legume
+variant_of: kidney_bean
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 200.0
+    density_g_ml: 0.75
   raw:
     portion_g: 70.0
+    density_g_ml: 0.82
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

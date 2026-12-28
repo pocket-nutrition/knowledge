@@ -1,0 +1,6 @@
+confidence: 0.72
+cooking_method: steamed
+notes: 'Inherited from rice_white (fsanz_npc): variant_of in ingredients/paella_rice.yaml'
+raw_id: paella_rice
+source: variant
+yield_factor: 2.7

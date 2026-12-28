@@ -1,0 +1,8 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor +200 % for "Other grains including barley,
+  buckwheat, oat flakes, amaranth, quinoa and wheat" (Boiled, Stewed, Pressure cooker
+  stewed, Microwave stewed)
+raw_id: barley
+source: fsanz_npc
+yield_factor: 3.0

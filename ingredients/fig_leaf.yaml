@@ -1,6 +1,9 @@
 id: fig_leaf
-name_en: fig leaf
-name_fr: feuille de figuier
+names:
+  en:
+    name: fig leaf
+  fr:
+    name: feuille de figuier
 serving_mode: weight
 food_group: vegetable
 states:

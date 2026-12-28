@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '906'
+label: Soy flour app. 20% fat
+meta:
+  foodex2: A18SV
+  name_original: Sojamjöl fett ca 20%
+canonical_ingredient_id: soy_flour
+confidence: 0.8
+match_method: foodex2

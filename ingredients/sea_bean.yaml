@@ -1,8 +1,18 @@
 id: sea_bean
-name_en: sea spaghetti
-name_fr: haricot de mer
+names:
+  en:
+    name: sea spaghetti
+    aliases:
+    - thongweed
+    - sea bean
+  fr:
+    name: haricot de mer
+    aliases:
+    - spaghetti de mer
+    - himanthale
 serving_mode: weight
 food_group: seaweed
+foodex2: A00ZQ
 states:
   processed:
     portion_g: 10.0
@@ -11,10 +21,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- thongweed
-- sea bean
-aliases_fr:
-- spaghetti de mer
-- himanthale
 display_unit: g

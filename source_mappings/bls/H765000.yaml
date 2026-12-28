@@ -1,0 +1,10 @@
+source: bls
+source_id: H765000
+label: Plant-based mince, made from texturised soya protein, plain, dry
+meta:
+  group: H
+  name_de: Sojaschnetzel/Sojagranulat, texturiert, trocken
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

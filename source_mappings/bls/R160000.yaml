@@ -1,0 +1,9 @@
+source: bls
+source_id: R160000
+label: Tomato paste
+meta:
+  group: R
+  name_de: Tomatenmark
+canonical_ingredient_id: tomato_paste
+confidence: 0.95
+match_method: auto_precise

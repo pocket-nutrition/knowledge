@@ -1,0 +1,12 @@
+source: crea
+source_id: '004505'
+label: Lentils, dried, boiled in distilled water, no salt, drained / Lenticchie, secche, cotte, bollite
+canonical_ingredient_id: lentil
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lentil
+  verdict: same_food
+  reason: Boiled dried lentils; values fit boiled rows.
+  reader: ai

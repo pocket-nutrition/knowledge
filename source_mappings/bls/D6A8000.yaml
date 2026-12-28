@@ -1,0 +1,10 @@
+source: bls
+source_id: D6A8000
+label: Sponge cake base gluten-free
+meta:
+  group: D
+  name_de: Biskuitboden glutenfrei
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

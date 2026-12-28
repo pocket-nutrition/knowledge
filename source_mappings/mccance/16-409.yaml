@@ -1,6 +1,6 @@
 source: mccance
 source_id: 16-409
-canonical_ingredient_id: scampi
+canonical_ingredient_id: langoustine
 label: Scampi, coated in breadcrumbs, baked
 cooking_method: roasted
 match_method: auto_before_comma

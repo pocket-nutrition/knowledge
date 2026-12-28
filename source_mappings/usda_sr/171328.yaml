@@ -1,4 +1,4 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: oregano
 confidence: 0.9
 label: Spices, oregano, dried
 match_method: auto_ai
@@ -6,3 +6,4 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '171328'
+cooking_method: dry

@@ -1,6 +1,9 @@
 id: brick_cheese
-name_en: brick cheese
-name_fr: fromage brick
+names:
+  en:
+    name: brick cheese
+  fr:
+    name: fromage brick
 serving_mode: weight
 food_group: dairy
 states:

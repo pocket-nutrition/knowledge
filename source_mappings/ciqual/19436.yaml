@@ -1,6 +1,6 @@
-canonical_ingredient_id: cream
+canonical_ingredient_id: light_cream
 confidence: 0.7
 label: Crème 12 à 20% MG, légère, fluide, rayon frais
-match_method: name_fr_partial
+match_method: manual
 source: ciqual
 source_id: '19436'

@@ -1,6 +1,9 @@
 id: champagne_vinaigrette
-name_en: champagne vinaigrette
-name_fr: vinaigrette au champagne
+names:
+  en:
+    name: champagne vinaigrette
+  fr:
+    name: vinaigrette au champagne
 serving_mode: measure
 food_group: sauce
 states:

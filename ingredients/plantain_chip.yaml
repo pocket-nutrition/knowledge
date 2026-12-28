@@ -1,6 +1,9 @@
 id: plantain_chip
-name_en: plantain chip
-name_fr: chips de banane plantain
+names:
+  en:
+    name: plantain chip
+  fr:
+    name: chips de banane plantain
 serving_mode: weight
 food_group: other
 states:

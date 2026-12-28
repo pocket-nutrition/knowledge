@@ -1,0 +1,9 @@
+source: crea
+source_id: '502260'
+label: Tomato Ketchup
+meta:
+  foodex2: A044P
+  name_original: Ketchup, salsa
+canonical_ingredient_id: ketchup
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,19 @@
+confidence: 0.8
+cooking_method: boiled
+notes: FSANZ NPC 2026 weight change factor -20 % for "Prawn, king, garlic, homemade"
+  (Poached)
+nutrient_retention:
+  iron_mg: 0.85
+  magnesium_mg: 0.93
+  niacin_mg: 0.85
+  phosphorus_mg: 0.93
+  potassium_mg: 0.88
+  sodium_mg: 0.93
+  vitamin_b12_ug: 0.76
+  vitamin_b6_mg: 0.85
+  vitamin_c_mg: 0.9
+  vitamin_d_ug: 0.92
+  zinc_mg: 0.94
+raw_id: shrimp
+source: fsanz_npc
+yield_factor: 0.8

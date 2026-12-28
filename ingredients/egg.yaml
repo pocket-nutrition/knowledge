@@ -1,16 +1,22 @@
 id: egg
-name_en: egg
-name_fr: œuf
-name_en_plural: eggs
-name_fr_plural: œufs
+names:
+  en:
+    name: egg
+    plural: eggs
+    unit_label: egg
+  fr:
+    name: œuf
+    plural: œufs
+    unit_label: oeuf
 serving_mode: item
-unit_label_en: egg
-unit_label_fr: oeuf
 food_group: egg
+foodex2: A031G
 states:
   raw:
     portion_g: 58.0
-    density_g_ml: 1.029
+    density_g_ml: 1.04
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

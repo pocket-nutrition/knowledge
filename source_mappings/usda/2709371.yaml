@@ -1,4 +1,4 @@
-canonical_ingredient_id: prune
+canonical_ingredient_id: null
 confidence: 0.9
 label: Baby Toddler prunes
 match_method: auto_ai

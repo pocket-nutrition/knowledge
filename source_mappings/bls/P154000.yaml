@@ -1,0 +1,9 @@
+source: bls
+source_id: P154000
+label: Koelsch (beer from Cologne)
+meta:
+  group: P
+  name_de: Kölsch
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

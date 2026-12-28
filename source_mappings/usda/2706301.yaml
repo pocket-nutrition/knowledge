@@ -1,4 +1,4 @@
-canonical_ingredient_id: swordfish
+canonical_ingredient_id: null
 confidence: 0.9
 label: Fish, swordfish
 match_method: auto_ai

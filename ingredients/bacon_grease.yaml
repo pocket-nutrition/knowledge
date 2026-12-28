@@ -1,6 +1,9 @@
 id: bacon_grease
-name_en: bacon grease
-name_fr: graisse de bacon
+names:
+  en:
+    name: bacon grease
+  fr:
+    name: graisse de bacon
 serving_mode: measure
 food_group: fat
 states:

@@ -1,0 +1,10 @@
+source: bls
+source_id: T753252
+label: Common shrimp deep-frozen, stewed
+meta:
+  group: T
+  name_de: Garnele/Granat/Krabbe, tiefgefroren, gedünstet
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: steamed

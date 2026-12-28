@@ -1,0 +1,10 @@
+source: bls
+source_id: U941100
+label: '"Königsberger Klopse" meatballs, canned'
+meta:
+  group: U
+  name_de: Königsberger Klopse, Konserve
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

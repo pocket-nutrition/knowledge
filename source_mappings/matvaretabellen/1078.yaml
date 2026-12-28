@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1078'
+label: Persimmon, kaki fruit, raw
+meta:
+  foodex2: A01HQ
+  name_original: Sharon, kakifrukt, rå
+canonical_ingredient_id: persimmon
+confidence: 0.8
+match_method: foodex2

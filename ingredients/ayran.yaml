@@ -1,6 +1,9 @@
 id: ayran
-name_en: ayran
-name_fr: ayran
+names:
+  en:
+    name: ayran
+  fr:
+    name: ayran
 serving_mode: volume
 food_group: dairy
 states:

@@ -1,6 +1,13 @@
 id: pioppini
-name_en: pioppini
-name_fr: pholiote du peuplier
+names:
+  en:
+    name: pioppini
+    aliases:
+    - black poplar mushroom
+  fr:
+    name: pholiote du peuplier
+    aliases:
+    - pioppini
 serving_mode: weight
 food_group: vegetable
 states:
@@ -10,8 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- black poplar mushroom
-aliases_fr:
-- pioppini
 display_unit: g

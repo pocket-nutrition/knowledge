@@ -1,6 +1,9 @@
 id: cannelloni
-name_en: cannelloni
-name_fr: cannelloni
+names:
+  en:
+    name: cannelloni
+  fr:
+    name: cannelloni
 serving_mode: weight
 food_group: cereal
 states:

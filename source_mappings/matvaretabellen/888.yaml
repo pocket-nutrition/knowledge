@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '888'
+label: Turmeric, ground
+meta:
+  foodex2: A01AC
+  name_original: Gurkemeie, malt
+canonical_ingredient_id: turmeric
+confidence: 0.8
+match_method: foodex2

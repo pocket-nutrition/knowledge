@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2750'
+label: Grapes white w skin
+meta:
+  foodex2: A01DX
+  name_original: Druiven witte m schil
+canonical_ingredient_id: grape
+confidence: 0.8
+match_method: foodex2

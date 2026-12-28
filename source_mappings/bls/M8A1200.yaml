@@ -1,0 +1,11 @@
+source: bls
+source_id: M8A1200
+label: Cream cheese preparation min. 10 % fat in dry matter, with fruit preparation,
+  sweetened, fortified with vitamin D and Calcium
+meta:
+  group: M
+  name_de: Frischkäsezubereitung mind. 10 % Fett i. Tr., mit Fruchtzubereitung, gesüßt,
+    angereichert mit Vitamin D und Calcium
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

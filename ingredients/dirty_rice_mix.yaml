@@ -1,6 +1,9 @@
 id: dirty_rice_mix
-name_en: dirty rice mix
-name_fr: mélange pour dirty rice
+names:
+  en:
+    name: dirty rice mix
+  fr:
+    name: mélange pour dirty rice
 food_group: other
 states:
   raw:

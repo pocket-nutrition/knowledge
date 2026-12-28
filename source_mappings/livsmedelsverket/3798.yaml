@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '3798'
+label: Hot dog bun fiber rich
+meta:
+  foodex2: A0BB2
+  name_original: Korvbröd grovt
+canonical_ingredient_id: burger_bun
+confidence: 0.8
+match_method: foodex2

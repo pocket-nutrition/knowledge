@@ -1,8 +1,12 @@
 id: leek
-name_en: leek
-name_fr: poireau
-name_en_plural: leeks
+names:
+  en:
+    name: leek
+    plural: leeks
+  fr:
+    name: poireau
 food_group: vegetable
+foodex2: A00SB
 states:
   raw:
     portion_g: 124.0

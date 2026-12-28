@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709949'
-canonical_ingredient_id: lettuce
+canonical_ingredient_id: null
 label: Lettuce, cooked
 cooking_method: cooked
 match_method: auto_before_comma

@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2463'
+label: Beans, white, cooked / Hvite bønner, kokt
+canonical_ingredient_id: white_bean
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: white_bean
+  verdict: same_food
+  reason: Cooked white beans counted as boiled; values fit, fibre high.
+  reader: ai

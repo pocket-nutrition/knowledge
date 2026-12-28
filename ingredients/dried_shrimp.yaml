@@ -1,10 +1,16 @@
 id: dried_shrimp
-name_en: dried shrimp
-name_fr: crevette séchée
+names:
+  en:
+    name: dried shrimp
+    aliases:
+    - dried prawn
+  fr:
+    name: crevette séchée
 food_group: shellfish
 states:
   raw:
     portion_g: 15.0
+    density_g_ml: 0.57
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed

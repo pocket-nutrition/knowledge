@@ -1,0 +1,9 @@
+confidence: 0.765
+cooking_method: fried
+notes: 'Inherited from scallop (bls_pair): variant_of in ingredients/bay_scallop.yaml'
+nutrient_retention:
+  iron_mg: 0.91
+  vitamin_b12_ug: 0.77
+  zinc_mg: 0.9
+raw_id: bay_scallop
+source: variant

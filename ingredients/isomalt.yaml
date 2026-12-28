@@ -1,6 +1,9 @@
 id: isomalt
-name_en: isomalt
-name_fr: isomalt
+names:
+  en:
+    name: isomalt
+  fr:
+    name: isomalt
 serving_mode: weight
 food_group: sweetener
 states:

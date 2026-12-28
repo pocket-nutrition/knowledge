@@ -1,6 +1,9 @@
 id: mole_paste
-name_en: mole paste
-name_fr: pâte de mole
+names:
+  en:
+    name: mole paste
+  fr:
+    name: pâte de mole
 serving_mode: measure
 food_group: sauce
 states:

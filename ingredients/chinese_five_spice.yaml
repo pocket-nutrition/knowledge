@@ -1,6 +1,9 @@
 id: chinese_five_spice
-name_en: chinese five spice
-name_fr: cinq épices chinoises
+names:
+  en:
+    name: chinese five spice
+  fr:
+    name: cinq épices chinoises
 serving_mode: measure
 food_group: spice_herb
 states:

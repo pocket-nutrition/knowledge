@@ -1,6 +1,9 @@
 id: instant_pudding
-name_en: instant pudding
-name_fr: pudding instantané
+names:
+  en:
+    name: instant pudding
+  fr:
+    name: pudding instantané
 serving_mode: measure
 food_group: sweetener
 states:

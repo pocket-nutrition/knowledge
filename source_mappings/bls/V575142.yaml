@@ -1,0 +1,10 @@
+source: bls
+source_id: V575142
+label: Lamb kidney, braised without fat
+meta:
+  group: V
+  name_de: Lamm Niere, geschmort ohne Fett
+canonical_ingredient_id: lamb_kidney
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

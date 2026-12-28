@@ -1,8 +1,12 @@
 id: andouille
-name_en: andouille
-name_fr: andouille
+names:
+  en:
+    name: andouille
+  fr:
+    name: andouille
 serving_mode: weight
 food_group: processed_meat
+foodex2: A025N
 states:
   raw:
     portion_g: 100.0

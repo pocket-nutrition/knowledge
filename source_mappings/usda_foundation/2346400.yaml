@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Raw snap green beans; carbs include fibre, plausible.
+  reader: ai

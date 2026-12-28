@@ -1,13 +1,17 @@
 id: tripes
-name_en: tripe
-name_fr: tripes
+names:
+  en:
+    name: tripe
+  fr:
+    name: tripes
 serving_mode: weight
 food_group: meat
+foodex2: A020V
 states:
   raw:
     portion_g: 150.0
     density_g_ml: 1.026
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

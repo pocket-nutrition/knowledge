@@ -1,6 +1,9 @@
 id: acai_powder
-name_en: acai powder
-name_fr: açaï en poudre
+names:
+  en:
+    name: acai powder
+  fr:
+    name: açaï en poudre
 serving_mode: measure
 food_group: fruit
 states:

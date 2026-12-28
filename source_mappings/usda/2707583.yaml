@@ -1,4 +1,4 @@
-canonical_ingredient_id: sunflower_seed
+canonical_ingredient_id: null
 confidence: 0.9
 label: Sunflower seeds, plain, salted
 match_method: auto_ai

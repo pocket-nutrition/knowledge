@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '808'
+label: Celeriac root, raw
+meta:
+  foodex2: A00QJ
+  name_original: Sellerirot, rå
+canonical_ingredient_id: celeriac
+confidence: 0.8
+match_method: foodex2

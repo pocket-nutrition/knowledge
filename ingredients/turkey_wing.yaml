@@ -1,11 +1,15 @@
 can_eat_cooked: true
 can_eat_raw: false
 food_group: meat
+foodex2: A01SQ
 id: turkey_wing
-name_en: turkey wing
-name_fr: aile de dinde
+names:
+  en:
+    name: turkey wing
+  fr:
+    name: aile de dinde
 states:
   cooked:
-    density_g_ml: 1.047
+    density_g_ml: 0.57
     portion_g: 150
 typical_state: roasted

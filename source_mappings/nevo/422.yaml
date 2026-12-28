@@ -1,0 +1,9 @@
+source: nevo
+source_id: '422'
+label: Wine red
+meta:
+  foodex2: A03MX
+  name_original: Wijn rode
+canonical_ingredient_id: red_wine
+confidence: 0.8
+match_method: foodex2

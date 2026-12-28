@@ -5,3 +5,8 @@ label: Châtaigne, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: chestnut
+  verdict: same_food
+  reason: Châtaigne crue; values fit raw chestnut.
+  reader: ai

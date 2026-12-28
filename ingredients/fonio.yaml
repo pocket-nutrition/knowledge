@@ -1,6 +1,9 @@
 id: fonio
-name_en: fonio
-name_fr: fonio
+names:
+  en:
+    name: fonio
+  fr:
+    name: fonio
 serving_mode: weight
 food_group: cereal
 states:

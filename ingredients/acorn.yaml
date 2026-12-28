@@ -1,6 +1,9 @@
 id: acorn
-name_en: acorn
-name_fr: gland
+names:
+  en:
+    name: acorn
+  fr:
+    name: gland
 serving_mode: weight
 food_group: nut_seed
 states:

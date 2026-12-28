@@ -1,6 +1,9 @@
 id: jackfruit_seed
-name_en: jackfruit seed
-name_fr: graine de jacquier
+names:
+  en:
+    name: jackfruit seed
+  fr:
+    name: graine de jacquier
 serving_mode: weight
 food_group: nut_seed
 states:

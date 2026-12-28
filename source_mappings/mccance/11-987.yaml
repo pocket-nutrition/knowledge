@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.0
+canonical_ingredient_id: chapati
+confidence: 0.9
 label: Chapatis, made with fat, retail
-match_method: auto_name
+match_method: ai_review
 meta:
   group: AF
 source: mccance
 source_id: 11-987
+review:
+  ingredient: chapati
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

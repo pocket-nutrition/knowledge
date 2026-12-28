@@ -1,8 +1,12 @@
 id: sardine_oil
-name_en: sardine oil
-name_fr: huile de sardine
+names:
+  en:
+    name: sardine oil
+  fr:
+    name: huile de sardine
 serving_mode: volume
 food_group: fat
+foodex2: A038P
 states:
   processed:
     portion_g: 5.0

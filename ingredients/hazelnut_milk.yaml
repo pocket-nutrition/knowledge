@@ -1,6 +1,9 @@
 id: hazelnut_milk
-name_en: hazelnut milk
-name_fr: lait de noisette
+names:
+  en:
+    name: hazelnut milk
+  fr:
+    name: lait de noisette
 serving_mode: volume
 food_group: beverage
 states:

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710096'
-canonical_ingredient_id: jalapeno
+canonical_ingredient_id: null
 label: Peppers, jalapenos
 cooking_method: raw
 match_method: auto_ai

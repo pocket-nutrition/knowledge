@@ -1,16 +1,20 @@
 id: marshmallow
-name_en: marshmallow
-name_fr: guimauve
+names:
+  en:
+    name: marshmallow
+    unit_label: marshmallow
+  fr:
+    name: guimauve
+    aliases:
+    - chamallow
+    unit_label: guimauve
 serving_mode: item
-unit_label_en: marshmallow
-unit_label_fr: guimauve
 food_group: sweetener
+foodex2: A035H
 states:
   raw:
     portion_g: 7.0
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- chamallow
 display_unit: g

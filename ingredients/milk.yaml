@@ -1,6 +1,9 @@
 id: milk
-name_en: milk
-name_fr: lait
+names:
+  en:
+    name: milk
+  fr:
+    name: lait
 serving_mode: volume
 food_group: dairy
 states:

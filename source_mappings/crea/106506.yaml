@@ -1,0 +1,12 @@
+source: crea
+source_id: '106506'
+label: Chicken, breast, cooked in pan, no salt, no fat added / Pollo, petto, cotto, in padella
+canonical_ingredient_id: chicken_breast
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Pan-cooked without fat or salt; values fit breast.
+  reader: ai

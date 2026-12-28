@@ -1,0 +1,9 @@
+source: frida
+source_id: '65'
+label: Fennel, bulb, raw
+meta:
+  foodex2: A00SA
+  name_original: Fennikel, knold, rå
+canonical_ingredient_id: fennel
+confidence: 0.8
+match_method: foodex2

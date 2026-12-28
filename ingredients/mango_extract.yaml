@@ -1,6 +1,9 @@
 id: mango_extract
-name_en: mango extract
-name_fr: extrait de mangue
+names:
+  en:
+    name: mango extract
+  fr:
+    name: extrait de mangue
 serving_mode: measure
 food_group: spice_herb
 states:

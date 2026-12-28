@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: steamed
+notes: FSANZ NPC 2026 weight change factor -10 % for "Tomato" (Stewed)
+raw_id: tomato
+source: fsanz_npc
+yield_factor: 0.9

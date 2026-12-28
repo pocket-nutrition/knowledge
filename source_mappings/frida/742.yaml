@@ -1,0 +1,9 @@
+source: frida
+source_id: '742'
+label: Liver, ox, raw
+meta:
+  foodex2: A01XG
+  name_original: Lever, okse, rå
+canonical_ingredient_id: beef_liver
+confidence: 0.8
+match_method: foodex2

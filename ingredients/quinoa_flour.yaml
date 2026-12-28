@@ -1,6 +1,9 @@
 id: quinoa_flour
-name_en: quinoa flour
-name_fr: farine de quinoa
+names:
+  en:
+    name: quinoa flour
+  fr:
+    name: farine de quinoa
 food_group: cereal
 states:
   cooked: {}

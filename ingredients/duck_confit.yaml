@@ -1,13 +1,17 @@
 id: duck_confit
-name_en: duck confit
-name_fr: confit de canard
+names:
+  en:
+    name: duck confit
+  fr:
+    name: confit de canard
 serving_mode: weight
 food_group: processed_meat
+foodex2: A023S
 states:
   cooked:
     portion_g: 150.0
     density_g_ml: 1.087
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

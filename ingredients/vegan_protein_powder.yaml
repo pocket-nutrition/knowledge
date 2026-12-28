@@ -1,6 +1,9 @@
 id: vegan_protein_powder
-name_en: vegan protein powder
-name_fr: vegan protein powder
+names:
+  en:
+    name: vegan protein powder
+  fr:
+    name: vegan protein powder
 serving_mode: measure
 food_group: other
 states:

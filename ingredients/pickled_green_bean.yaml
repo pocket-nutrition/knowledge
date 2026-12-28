@@ -1,6 +1,11 @@
 id: pickled_green_bean
-name_en: pickled green bean
-name_fr: haricot vert au vinaigre
+names:
+  en:
+    name: pickled green bean
+  fr:
+    name: haricot vert au vinaigre
+    aliases:
+    - haricots verts marinés
 serving_mode: weight
 food_group: vegetable
 states:
@@ -10,6 +15,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- haricots verts marinés
 display_unit: g

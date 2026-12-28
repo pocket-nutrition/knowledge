@@ -1,6 +1,13 @@
 id: dahi
-name_en: dahi
-name_fr: dahi
+names:
+  en:
+    name: dahi
+    aliases:
+    - curd
+  fr:
+    name: dahi
+    aliases:
+    - yaourt indien
 serving_mode: weight
 food_group: dairy
 states:
@@ -11,10 +18,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- curd
-aliases_fr:
-- yaourt indien
 serving_unit_types:
 - tablespoon
 display_unit: g

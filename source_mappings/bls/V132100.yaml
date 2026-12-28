@@ -1,0 +1,10 @@
+source: bls
+source_id: V132100
+label: Domestic rabbit meat, raw
+meta:
+  group: V
+  name_de: Kaninchen Fleisch, roh
+canonical_ingredient_id: rabbit
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

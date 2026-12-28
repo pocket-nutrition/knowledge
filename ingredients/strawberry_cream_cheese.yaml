@@ -1,6 +1,9 @@
 id: strawberry_cream_cheese
-name_en: strawberry cream cheese
-name_fr: fromage à la crème à la fraise
+names:
+  en:
+    name: strawberry cream cheese
+  fr:
+    name: fromage à la crème à la fraise
 serving_mode: measure
 food_group: dairy
 states:

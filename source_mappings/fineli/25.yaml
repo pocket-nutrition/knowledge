@@ -1,0 +1,9 @@
+source: fineli
+source_id: '25'
+label: GELATIN
+meta:
+  foodex2: A0F5E
+  name_original: LIIVATE
+canonical_ingredient_id: gelatin
+confidence: 0.8
+match_method: foodex2

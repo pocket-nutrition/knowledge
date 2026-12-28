@@ -1,6 +1,9 @@
 id: black_glutinous_rice
-name_en: black glutinous rice
-name_fr: riz glutineux noir
+names:
+  en:
+    name: black glutinous rice
+  fr:
+    name: riz glutineux noir
 food_group: cereal
 states:
   raw:

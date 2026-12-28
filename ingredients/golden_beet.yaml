@@ -1,9 +1,12 @@
 id: golden_beet
-name_en: golden beet
-name_fr: betterave jaune
+names:
+  en:
+    name: golden beet
+    unit_label: beet
+  fr:
+    name: betterave jaune
+    unit_label: betterave
 serving_mode: item
-unit_label_en: beet
-unit_label_fr: betterave
 food_group: vegetable
 states:
   raw:

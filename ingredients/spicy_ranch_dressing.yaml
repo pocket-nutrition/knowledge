@@ -1,6 +1,9 @@
 id: spicy_ranch_dressing
-name_en: spicy ranch dressing
-name_fr: sauce ranch épicée
+names:
+  en:
+    name: spicy ranch dressing
+  fr:
+    name: sauce ranch épicée
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '375'
+label: NUT, HAZELNUT
+meta:
+  foodex2: A014L
+  name_original: PÄHKINÄ, HASSELPÄHKINÄ
+canonical_ingredient_id: hazelnut
+confidence: 0.8
+match_method: foodex2

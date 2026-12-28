@@ -1,8 +1,12 @@
 id: rice_bran_oil
-name_en: rice bran oil
-name_fr: huile de son de riz
+names:
+  en:
+    name: rice bran oil
+  fr:
+    name: huile de son de riz
 serving_mode: volume
 food_group: fat
+foodex2: A037L
 states:
   processed:
     portion_g: 14.0

@@ -1,9 +1,12 @@
 id: potato_waffle
-name_en: potato waffle
-name_fr: galette de pomme de terre
+names:
+  en:
+    name: potato waffle
+    unit_label: waffle
+  fr:
+    name: galette de pomme de terre
+    unit_label: galette
 serving_mode: item
-unit_label_en: waffle
-unit_label_fr: galette
 food_group: baked_good
 states:
   raw:

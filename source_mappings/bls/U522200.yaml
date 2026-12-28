@@ -1,0 +1,10 @@
+source: bls
+source_id: U522200
+label: Pork chop (loin) deep-frozen
+meta:
+  group: U
+  name_de: Schwein Stielkotelett, tiefgefroren
+canonical_ingredient_id: pork_chop
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

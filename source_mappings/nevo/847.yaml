@@ -1,0 +1,9 @@
+source: nevo
+source_id: '847'
+label: Millet raw
+meta:
+  foodex2: A001B
+  name_original: Gierst rauw
+canonical_ingredient_id: millet
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,13 @@
 id: gochujang
-name_en: gochujang
-name_fr: gochujang
+names:
+  en:
+    name: gochujang
+    aliases:
+    - korean chili paste
+  fr:
+    name: gochujang
+    aliases:
+    - pâte de piment coréenne
 serving_mode: measure
 food_group: sauce
 states:
@@ -10,10 +17,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- korean chili paste
-aliases_fr:
-- pâte de piment coréenne
 serving_unit_types:
 - teaspoon
 - tablespoon

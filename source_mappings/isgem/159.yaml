@@ -1,0 +1,9 @@
+source: isgem
+source_id: '159'
+label: Cream, coffee, fat 12%
+meta:
+  foodex2: A02ML
+  name_original: RJÓMI, kaffirjómi
+canonical_ingredient_id: light_cream
+confidence: 0.8
+match_method: manual

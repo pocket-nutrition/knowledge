@@ -1,0 +1,9 @@
+source: bls
+source_id: R121000
+label: Wine vinegar
+meta:
+  group: R
+  name_de: Weinessig
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

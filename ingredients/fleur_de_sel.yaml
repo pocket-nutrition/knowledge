@@ -1,8 +1,12 @@
 id: fleur_de_sel
-name_en: fleur de sel
-name_fr: fleur de sel
+names:
+  en:
+    name: fleur de sel
+  fr:
+    name: fleur de sel
 serving_mode: measure
 food_group: other
+foodex2: A042X
 states:
   raw:
     portion_g: 1.0

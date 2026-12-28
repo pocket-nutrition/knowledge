@@ -1,13 +1,20 @@
 id: red_lentil
-name_en: red lentil
-name_fr: lentille rouge
+names:
+  en:
+    name: red lentil
+  fr:
+    name: lentille rouge
 serving_mode: weight
 food_group: legume
+foodex2: A013Q
+variant_of: lentil
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 170.0
     density_g_ml: 0.85
+  raw:
+    portion_g: 60.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

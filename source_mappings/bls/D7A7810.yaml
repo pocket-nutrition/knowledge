@@ -1,0 +1,10 @@
+source: bls
+source_id: D7A7810
+label: Turnover (puff pastry) filled with cherries
+meta:
+  group: D
+  name_de: Kirschtasche (Blätterteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

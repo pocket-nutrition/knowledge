@@ -1,0 +1,10 @@
+source: bls
+source_id: B314100
+label: Wheat toast with rye
+meta:
+  group: B
+  name_de: Weizentoastbrot mit Roggen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,11 @@
 id: germinated_wheat
-name_en: germinated wheat
-name_fr: blé germé
+names:
+  en:
+    name: germinated wheat
+    aliases:
+    - sprouted wheat
+  fr:
+    name: blé germé
 serving_mode: weight
 food_group: cereal
 states:

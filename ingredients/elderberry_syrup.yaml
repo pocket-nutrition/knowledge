@@ -1,6 +1,9 @@
 id: elderberry_syrup
-name_en: elderberry syrup
-name_fr: sirop de sureau
+names:
+  en:
+    name: elderberry syrup
+  fr:
+    name: sirop de sureau
 serving_mode: measure
 food_group: sweetener
 states:

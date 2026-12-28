@@ -1,10 +1,19 @@
 id: chicken_giblet
-name_en: chicken giblet
-name_fr: abats de poulet
-name_en_plural: chicken giblets
-name_fr_plural: abats de poulet
+names:
+  en:
+    name: chicken giblet
+    plural: chicken giblets
+    aliases:
+    - chicken giblets
+    - giblets
+  fr:
+    name: abats de poulet
+    plural: abats de poulet
+    aliases:
+    - abattis de poulet
 serving_mode: weight
 food_group: meat
+foodex2: A022B
 states:
   cooked:
     portion_g: 150.0
@@ -13,9 +22,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
-aliases_en:
-- chicken giblets
-- giblets
-aliases_fr:
-- abattis de poulet
 display_unit: g

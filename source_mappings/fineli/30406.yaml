@@ -1,0 +1,9 @@
+source: fineli
+source_id: '30406'
+label: COTTAGE CHEESE, 2-5% FAT, LACTOSE-FREE
+meta:
+  foodex2: A02QG
+  name_original: RAEJUUSTO, RASVAA 2-5 %, LAKTOOSITON
+canonical_ingredient_id: cottage_cheese
+confidence: 0.8
+match_method: foodex2

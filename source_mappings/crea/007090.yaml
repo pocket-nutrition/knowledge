@@ -1,0 +1,9 @@
+source: crea
+source_id: 007090
+label: Persimmon, fresh
+meta:
+  foodex2: A01HQ
+  name_original: Loti o kaki, freschi
+canonical_ingredient_id: persimmon
+confidence: 0.8
+match_method: foodex2

@@ -1,8 +1,12 @@
 id: apple_syrup
-name_en: apple syrup
-name_fr: sirop de pomme
+names:
+  en:
+    name: apple syrup
+  fr:
+    name: sirop de pomme
 serving_mode: measure
 food_group: sweetener
+foodex2: A16MQ
 states:
   processed:
     portion_g: 20.0

@@ -1,8 +1,12 @@
 id: sorrel
-name_en: sorrel
-name_fr: oseille
+names:
+  en:
+    name: sorrel
+  fr:
+    name: oseille
 serving_mode: weight
 food_group: vegetable
+foodex2: A00YL
 states:
   raw:
     portion_g: 100.0

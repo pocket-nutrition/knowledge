@@ -1,0 +1,9 @@
+source: frida
+source_id: '1377'
+label: Palm kernel oil
+meta:
+  foodex2: A037P
+  name_original: Palmekerneolie
+canonical_ingredient_id: palm_kernel_oil
+confidence: 0.8
+match_method: name_en_exact

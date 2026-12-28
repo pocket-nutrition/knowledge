@@ -1,0 +1,9 @@
+source: bls
+source_id: N340000
+label: Cola beverage decaffeinated
+meta:
+  group: N
+  name_de: Colagetränk koffeinfrei
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

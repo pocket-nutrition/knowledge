@@ -1,0 +1,10 @@
+source: bls
+source_id: H861042
+label: Tofu braised without fat
+meta:
+  group: H
+  name_de: Tofu geschmort ohne Fett
+canonical_ingredient_id: tofu
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

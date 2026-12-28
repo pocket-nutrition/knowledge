@@ -1,0 +1,9 @@
+source: nevo
+source_id: '654'
+label: Cheese cottage
+meta:
+  foodex2: A02QG
+  name_original: Kaas huttenkase
+canonical_ingredient_id: cottage_cheese
+confidence: 0.8
+match_method: foodex2

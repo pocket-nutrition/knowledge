@@ -1,0 +1,10 @@
+source: bls
+source_id: H190100
+label: Macadamia nut
+meta:
+  group: H
+  name_de: Macadamianuss
+canonical_ingredient_id: macadamia_nut
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,14 @@
 id: runner_beans
-name_en: runner beans
-name_fr: haricots d'Espagne
+names:
+  en:
+    name: runner beans
+    aliases:
+    - scarlet runner bean
+    - runner bean
+  fr:
+    name: haricots d’Espagne
+    aliases:
+    - haricot d’Espagne
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,9 +17,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- scarlet runner bean
-- runner bean
-aliases_fr:
-- haricot d'Espagne
 display_unit: g

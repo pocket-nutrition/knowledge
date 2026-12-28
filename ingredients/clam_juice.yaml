@@ -1,6 +1,9 @@
 id: clam_juice
-name_en: clam juice
-name_fr: jus de palourde
+names:
+  en:
+    name: clam juice
+  fr:
+    name: jus de palourde
 serving_mode: volume
 food_group: sauce
 states:

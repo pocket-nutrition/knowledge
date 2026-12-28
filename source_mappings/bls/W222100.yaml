@@ -1,0 +1,10 @@
+source: bls
+source_id: W222100
+label: Bratwurst medium-coarsely minced
+meta:
+  group: W
+  name_de: Bratwurst mittelgrob
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

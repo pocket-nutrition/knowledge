@@ -1,0 +1,10 @@
+source: bls
+source_id: W234032
+label: Bologna boiled
+meta:
+  group: W
+  name_de: Fleischwurst gekocht
+canonical_ingredient_id: bologna
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

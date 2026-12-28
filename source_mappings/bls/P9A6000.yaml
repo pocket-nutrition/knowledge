@@ -1,0 +1,9 @@
+source: bls
+source_id: P9A6000
+label: Cocktail, Tequila sunrise
+meta:
+  group: P
+  name_de: Cocktail, Tequila Sunrise
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.0
+canonical_ingredient_id: pancake_syrup
+confidence: 0.9
 label: Syrups, table blends, pancake
-match_method: auto_name
+match_method: ai_review
 meta:
   category: Sweets
 source: usda_sr
 source_id: '169578'
+review:
+  ingredient: pancake_syrup
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

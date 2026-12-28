@@ -1,9 +1,17 @@
 id: puff_pastry_shell
-name_en: puff pastry shell
-name_fr: fond de pâte feuilletée
+names:
+  en:
+    name: puff pastry shell
+    aliases:
+    - vol-au-vent shell
+    unit_label: shell
+  fr:
+    name: fond de pâte feuilletée
+    aliases:
+    - croûte de vol-au-vent
+    - vol-au-vent
+    unit_label: croûte
 serving_mode: item
-unit_label_en: shell
-unit_label_fr: croûte
 food_group: baked_good
 states:
   cooked:
@@ -11,10 +19,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- vol-au-vent shell
-aliases_fr:
-- croûte de vol-au-vent
-- vol-au-vent
+typical_state: processed
 display_unit: g

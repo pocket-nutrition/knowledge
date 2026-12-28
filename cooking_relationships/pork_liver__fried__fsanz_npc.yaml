@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: fried
+notes: FSANZ NPC 2026 weight change factor -18 % for "Liver, beef, pork or chicken"
+  (Pan-fried)
+raw_id: pork_liver
+source: fsanz_npc
+yield_factor: 0.82

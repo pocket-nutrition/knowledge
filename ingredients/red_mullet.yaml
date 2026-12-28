@@ -1,8 +1,16 @@
 id: red_mullet
-name_en: red mullet
-name_fr: rouget
+names:
+  en:
+    name: red mullet
+    aliases:
+    - rouget
+  fr:
+    name: rouget
+    aliases:
+    - rouget-barbet de roche
 serving_mode: weight
 food_group: fish
+foodex2: A02AD
 states:
   cooked:
     portion_g: 130.0
@@ -10,6 +18,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: steamed
-aliases_en:
-- rouget
 display_unit: g

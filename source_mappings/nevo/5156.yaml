@@ -1,0 +1,9 @@
+source: nevo
+source_id: '5156'
+label: Anise seed
+meta:
+  foodex2: A017Y
+  name_original: Anijszaad
+canonical_ingredient_id: anise_seed
+confidence: 0.8
+match_method: foodex2

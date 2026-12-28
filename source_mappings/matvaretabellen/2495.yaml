@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2495'
+label: Potatoes, storage, boiled / Potet, lagringspotet, kokt
+canonical_ingredient_id: potato
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: potato
+  verdict: variety
+  reason: Storage potato type, boiled; values fit
+  reader: ai

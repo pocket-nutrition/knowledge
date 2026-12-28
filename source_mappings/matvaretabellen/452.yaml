@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '452'
+label: Sashimi, halibut, Atlantic
+meta:
+  foodex2: A02AZ
+  name_original: Sashimi, kveite
+canonical_ingredient_id: halibut
+confidence: 0.8
+match_method: foodex2

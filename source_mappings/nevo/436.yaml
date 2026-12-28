@@ -1,0 +1,9 @@
+source: nevo
+source_id: '436'
+label: Spread chocolate hazelnut
+meta:
+  foodex2: A0C6P
+  name_original: Pasta chocolade- hazelnoot
+canonical_ingredient_id: chocolate_hazelnut_spread
+confidence: 0.8
+match_method: foodex2

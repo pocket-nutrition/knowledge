@@ -1,6 +1,9 @@
 id: vodka_sauce
-name_en: vodka sauce
-name_fr: sauce à la vodka
+names:
+  en:
+    name: vodka sauce
+  fr:
+    name: sauce à la vodka
 serving_mode: volume
 food_group: sauce
 states:

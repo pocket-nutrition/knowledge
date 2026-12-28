@@ -1,6 +1,9 @@
 id: chaat_masala
-name_en: chaat masala
-name_fr: mélange chaat masala
+names:
+  en:
+    name: chaat masala
+  fr:
+    name: mélange chaat masala
 serving_mode: measure
 food_group: spice_herb
 states:

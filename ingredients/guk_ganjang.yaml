@@ -1,6 +1,9 @@
 id: guk_ganjang
-name_en: guk ganjang
-name_fr: sauce soja pour soupe
+names:
+  en:
+    name: guk ganjang
+  fr:
+    name: sauce soja pour soupe
 serving_mode: measure
 food_group: sauce
 states:

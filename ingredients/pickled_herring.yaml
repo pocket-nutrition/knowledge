@@ -1,8 +1,17 @@
 id: pickled_herring
-name_en: pickled herring
-name_fr: hareng mariné
+names:
+  en:
+    name: pickled herring
+    aliases:
+    - soused herring
+    - rollmops
+  fr:
+    name: hareng mariné
+    aliases:
+    - rollmops
 serving_mode: weight
 food_group: fish
+foodex2: A0F0P
 states:
   cooked: {}
   processed:

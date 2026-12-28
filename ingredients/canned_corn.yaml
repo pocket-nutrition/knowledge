@@ -1,6 +1,9 @@
 id: canned_corn
-name_en: canned corn
-name_fr: maïs en conserve
+names:
+  en:
+    name: canned corn
+  fr:
+    name: maïs en conserve
 food_group: vegetable
 states:
   raw:

@@ -1,6 +1,9 @@
 id: magnesium
-name_en: magnesium
-name_fr: magnésium
+names:
+  en:
+    name: magnesium
+  fr:
+    name: magnésium
 serving_mode: measure
 food_group: other
 states:

@@ -1,11 +1,17 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: vegetable
+foodex2: A00QJ
 id: celeriac
-name_en: celeriac
-name_fr: céleri-rave
+names:
+  en:
+    name: celeriac
+  fr:
+    name: céleri-rave
 states:
   raw:
-    density_g_ml: 1.029
+    density_g_ml: 0.66
     portion_g: 155
+  cooked:
+    density_g_ml: 0.66
 typical_state: raw

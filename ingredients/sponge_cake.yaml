@@ -1,7 +1,11 @@
 id: sponge_cake
-name_en: sponge cake
-name_fr: génoise
+names:
+  en:
+    name: sponge cake
+  fr:
+    name: génoise
 food_group: baked_good
+foodex2: A00AQ
 states:
   raw:
     portion_g: 35.0

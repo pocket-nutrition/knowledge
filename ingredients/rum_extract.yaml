@@ -1,6 +1,9 @@
 id: rum_extract
-name_en: rum extract
-name_fr: extrait de rhum
+names:
+  en:
+    name: rum extract
+  fr:
+    name: extrait de rhum
 serving_mode: measure
 food_group: spice_herb
 states:

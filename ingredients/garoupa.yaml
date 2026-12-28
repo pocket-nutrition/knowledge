@@ -1,7 +1,11 @@
 id: garoupa
-name_en: grouper
-name_fr: mérou
+names:
+  en:
+    name: grouper
+  fr:
+    name: mérou
 food_group: fish
+foodex2: A0FAS
 states:
   cooked: {}
   raw:

@@ -1,0 +1,9 @@
+source: bls
+source_id: N003000
+label: Aperitif alcohol-free
+meta:
+  group: N
+  name_de: Aperitif alkoholfrei
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

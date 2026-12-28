@@ -1,6 +1,9 @@
 id: garlic_bread
-name_en: garlic bread
-name_fr: pain à l'ail
+names:
+  en:
+    name: garlic bread
+  fr:
+    name: pain à l’ail
 serving_mode: weight
 food_group: baked_good
 states:

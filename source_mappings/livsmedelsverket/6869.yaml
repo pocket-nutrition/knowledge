@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '6869'
+label: Teff flour
+meta:
+  foodex2: A04KS
+  name_original: Teffmjöl
+canonical_ingredient_id: teff_flour
+confidence: 0.8
+match_method: name_en_exact

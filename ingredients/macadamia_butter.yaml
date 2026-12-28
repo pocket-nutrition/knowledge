@@ -1,6 +1,9 @@
 id: macadamia_butter
-name_en: macadamia butter
-name_fr: beurre de macadamia
+names:
+  en:
+    name: macadamia butter
+  fr:
+    name: beurre de macadamia
 serving_mode: measure
 food_group: nut_seed
 states:

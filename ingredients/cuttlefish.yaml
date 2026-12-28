@@ -1,7 +1,11 @@
 id: cuttlefish
-name_en: cuttlefish
-name_fr: seiche
+names:
+  en:
+    name: cuttlefish
+  fr:
+    name: seiche
 food_group: fish
+foodex2: A02JB
 states:
   cooked:
     portion_g: 130.0

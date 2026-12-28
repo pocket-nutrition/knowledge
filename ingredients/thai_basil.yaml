@@ -1,6 +1,9 @@
 id: thai_basil
-name_en: thai basil
-name_fr: basilic thaï
+names:
+  en:
+    name: thai basil
+  fr:
+    name: basilic thaï
 serving_mode: weight
 food_group: spice_herb
 states:

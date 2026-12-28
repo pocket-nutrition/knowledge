@@ -1,0 +1,9 @@
+source: crea
+source_id: 000280
+label: Flour, rye
+meta:
+  foodex2: A003J
+  name_original: Farina di segale
+canonical_ingredient_id: rye_flour
+confidence: 0.8
+match_method: name_en_exact

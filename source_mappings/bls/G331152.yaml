@@ -1,0 +1,10 @@
+source: bls
+source_id: G331152
+label: Kohlrabi stewed
+meta:
+  group: G
+  name_de: Kohlrabi gedünstet
+canonical_ingredient_id: kohl_rabi
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

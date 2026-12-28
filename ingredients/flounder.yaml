@@ -1,7 +1,11 @@
 id: flounder
-name_en: flounder
-name_fr: flet
+names:
+  en:
+    name: flounder
+  fr:
+    name: flet
 food_group: fish
+foodex2: A02AT
 states:
   cooked:
     portion_g: 130.0

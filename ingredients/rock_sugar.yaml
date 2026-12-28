@@ -1,6 +1,9 @@
 id: rock_sugar
-name_en: rock sugar
-name_fr: sucre candi
+names:
+  en:
+    name: rock sugar
+  fr:
+    name: sucre candi
 serving_mode: weight
 food_group: sweetener
 states:

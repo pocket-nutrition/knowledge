@@ -1,8 +1,17 @@
 id: abalone
-name_en: abalone
-name_fr: ormeau
+names:
+  en:
+    name: abalone
+    aliases:
+    - ormer
+    - sea ear
+  fr:
+    name: ormeau
+    aliases:
+    - oreille de mer
 serving_mode: weight
 food_group: shellfish
+foodex2: A02GS
 states:
   raw:
     portion_g: 100.0
@@ -10,9 +19,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- ormer
-- sea ear
-aliases_fr:
-- oreille de mer
 display_unit: g

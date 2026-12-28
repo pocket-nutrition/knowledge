@@ -1,8 +1,12 @@
 id: vegetable_oil
-name_en: vegetable oil
-name_fr: huile végétale
+names:
+  en:
+    name: vegetable oil
+  fr:
+    name: huile végétale
 serving_mode: measure
 food_group: fat
+foodex2: A036N
 states:
   raw:
     portion_g: 14.0

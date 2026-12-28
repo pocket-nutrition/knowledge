@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708362'
-canonical_ingredient_id: buckwheat
+canonical_ingredient_id: null
 label: Buckwheat groats
 cooking_method: dry
 match_method: auto_ai

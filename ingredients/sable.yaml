@@ -1,6 +1,9 @@
 id: sable
-name_en: sable
-name_fr: sable
+names:
+  en:
+    name: sable
+  fr:
+    name: sable
 food_group: vegetable
 states:
   raw:

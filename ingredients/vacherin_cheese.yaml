@@ -1,6 +1,9 @@
 id: vacherin_cheese
-name_en: vacherin cheese
-name_fr: fromage vacherin
+names:
+  en:
+    name: vacherin cheese
+  fr:
+    name: fromage vacherin
 serving_mode: weight
 food_group: dairy
 states:

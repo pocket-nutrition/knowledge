@@ -1,0 +1,10 @@
+source: bls
+source_id: G993100
+label: Mixed vegetables Mexican style, raw
+meta:
+  group: G
+  name_de: Gemüsemischung mexikanische Art, roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

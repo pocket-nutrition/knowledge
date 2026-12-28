@@ -1,8 +1,12 @@
 id: champagne
-name_en: champagne
-name_fr: champagne
+names:
+  en:
+    name: champagne
+  fr:
+    name: champagne
 serving_mode: volume
 food_group: alcohol
+foodex2: A03NA
 states:
   raw:
     portion_g: 100.0

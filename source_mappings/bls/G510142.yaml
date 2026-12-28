@@ -1,0 +1,10 @@
+source: bls
+source_id: G510142
+label: Aubergine braised without fat
+meta:
+  group: G
+  name_de: Aubergine geschmort ohne Fett
+canonical_ingredient_id: eggplant
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

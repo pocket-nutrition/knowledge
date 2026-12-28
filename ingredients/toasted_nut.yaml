@@ -1,6 +1,9 @@
 id: toasted_nut
-name_en: toasted nut
-name_fr: noix grillées
+names:
+  en:
+    name: toasted nut
+  fr:
+    name: noix grillées
 serving_mode: weight
 food_group: nut_seed
 states:

@@ -1,6 +1,9 @@
 id: onion_salad_dressing
-name_en: onion salad dressing
-name_fr: vinaigrette à l'oignon
+names:
+  en:
+    name: onion salad dressing
+  fr:
+    name: vinaigrette à l’oignon
 food_group: sauce
 states:
   raw:

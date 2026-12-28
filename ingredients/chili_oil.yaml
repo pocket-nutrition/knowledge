@@ -1,6 +1,9 @@
 id: chili_oil
-name_en: chili oil
-name_fr: huile pimentée
+names:
+  en:
+    name: chili oil
+  fr:
+    name: huile pimentée
 serving_mode: measure
 food_group: fat
 states:

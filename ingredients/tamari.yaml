@@ -1,6 +1,9 @@
 id: tamari
-name_en: tamari
-name_fr: tamari
+names:
+  en:
+    name: tamari
+  fr:
+    name: tamari
 serving_mode: measure
 food_group: sauce
 states:

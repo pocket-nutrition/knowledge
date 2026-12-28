@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1290'
+label: Gelatin
+meta:
+  foodex2: A0F5E
+  name_original: Gelatin, plater/pulver
+canonical_ingredient_id: gelatin
+confidence: 0.8
+match_method: foodex2

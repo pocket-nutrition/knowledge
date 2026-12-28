@@ -1,6 +1,9 @@
 id: anthotyro_cheese
-name_en: anthotyro cheese
-name_fr: fromage anthotyro
+names:
+  en:
+    name: anthotyro cheese
+  fr:
+    name: fromage anthotyro
 serving_mode: weight
 food_group: dairy
 states:

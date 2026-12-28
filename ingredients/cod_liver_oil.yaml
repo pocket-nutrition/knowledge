@@ -1,8 +1,12 @@
 id: cod_liver_oil
-name_en: cod liver oil
-name_fr: huile de foie de morue
+names:
+  en:
+    name: cod liver oil
+  fr:
+    name: huile de foie de morue
 serving_mode: measure
 food_group: fat
+foodex2: A038Q
 states:
   raw:
     portion_g: 15.0

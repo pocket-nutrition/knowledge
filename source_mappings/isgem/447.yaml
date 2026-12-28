@@ -1,0 +1,9 @@
+source: isgem
+source_id: '447'
+label: Corn starch
+meta:
+  foodex2: A002R
+  name_original: MAÍSSTERKJA
+canonical_ingredient_id: corn_starch
+confidence: 0.8
+match_method: foodex2

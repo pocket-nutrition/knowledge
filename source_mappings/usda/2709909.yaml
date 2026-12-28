@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709909'
-canonical_ingredient_id: corn
+canonical_ingredient_id: null
 label: Corn, cooked, from restaurant
 cooking_method: cooked
 match_method: auto_ai

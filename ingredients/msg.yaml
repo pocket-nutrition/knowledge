@@ -1,8 +1,12 @@
 id: msg
-name_en: monosodium glutamate
-name_fr: glutamate monosodique
+names:
+  en:
+    name: monosodium glutamate
+  fr:
+    name: glutamate monosodique
 serving_mode: measure
 food_group: other
+foodex2: A048A
 states:
   raw:
     portion_g: 1.0

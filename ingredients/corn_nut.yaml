@@ -1,12 +1,15 @@
 id: corn_nut
-name_en: corn nut
-name_fr: grains de maïs grillés
+names:
+  en:
+    name: corn nut
+  fr:
+    name: grains de maïs grillés
 serving_mode: weight
 food_group: cereal
 states:
   cooked:
     portion_g: 30.0
-    density_g_ml: 0.7
+    density_g_ml: 0.4
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true

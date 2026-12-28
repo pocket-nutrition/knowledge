@@ -1,17 +1,21 @@
 id: pitanga
-name_en: pitanga
-name_fr: cerise de Cayenne
+names:
+  en:
+    name: pitanga
+    aliases:
+    - Surinam cherry
+  fr:
+    name: cerise de Cayenne
+    aliases:
+    - pitanga
+    - cerise de Surinam
 serving_mode: weight
 food_group: fruit
 states:
   raw:
     portion_g: 100.0
+    density_g_ml: 0.73
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- Surinam cherry
-aliases_fr:
-- pitanga
-- cerise de Surinam
 display_unit: g

@@ -1,6 +1,9 @@
 id: nigella_seed
-name_en: nigella seed
-name_fr: graine de nigelle
+names:
+  en:
+    name: nigella seed
+  fr:
+    name: graine de nigelle
 serving_mode: measure
 food_group: spice_herb
 states:

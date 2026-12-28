@@ -1,4 +1,4 @@
-canonical_ingredient_id: halibut
+canonical_ingredient_id: null
 confidence: 0.9
 label: Fish, halibut
 match_method: auto_ai

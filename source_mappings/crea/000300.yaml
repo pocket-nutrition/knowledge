@@ -1,0 +1,9 @@
+source: crea
+source_id: '000300'
+label: Corn, starch
+meta:
+  foodex2: A002R
+  name_original: Mais, amido
+canonical_ingredient_id: corn_starch
+confidence: 0.8
+match_method: foodex2

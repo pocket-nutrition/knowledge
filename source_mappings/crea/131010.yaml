@@ -1,0 +1,9 @@
+source: crea
+source_id: '131010'
+label: Milk, sheep
+meta:
+  foodex2: A02MC
+  name_original: Latte di pecora
+canonical_ingredient_id: sheep_milk
+confidence: 0.8
+match_method: foodex2

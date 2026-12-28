@@ -1,0 +1,12 @@
+source: crea
+source_id: '004120'
+label: Beans, Borlotti, dried, raw / Fagioli, Borlotti, secchi
+canonical_ingredient_id: borlotti_bean
+cooking_method: dry
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: borlotti_bean
+  verdict: same_food
+  reason: Dried borlotti beans, uncooked; values fit dry state.
+  reader: ai

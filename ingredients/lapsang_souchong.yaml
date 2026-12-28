@@ -1,6 +1,9 @@
 id: lapsang_souchong
-name_en: lapsang souchong
-name_fr: thé lapsang souchong
+names:
+  en:
+    name: lapsang souchong
+  fr:
+    name: thé lapsang souchong
 serving_mode: volume
 food_group: beverage
 states:

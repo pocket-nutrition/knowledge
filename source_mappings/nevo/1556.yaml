@@ -1,0 +1,12 @@
+source: nevo
+source_id: '1556'
+label: Pork tenderloin prepared / Varkenshaas bereid
+canonical_ingredient_id: pork_tenderloin
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: pork_tenderloin
+  verdict: same_food
+  reason: Prepared (cooked) tenderloin; values fit cooked rows.
+  reader: ai

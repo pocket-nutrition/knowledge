@@ -1,0 +1,9 @@
+source: isgem
+source_id: '365'
+label: Mayonnaise
+meta:
+  foodex2: A044X
+  name_original: SÓSA, MAJONES, 79% fita
+canonical_ingredient_id: mayonnaise
+confidence: 0.8
+match_method: name_en_exact

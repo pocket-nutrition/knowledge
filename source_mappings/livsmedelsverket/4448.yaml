@@ -1,0 +1,12 @@
+source: livsmedelsverket
+source_id: '4448'
+label: Rice noodles boiled / Nudlar risnudlar kokta
+canonical_ingredient_id: rice_noodle
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: rice_noodle
+  verdict: same_food
+  reason: Boiled rice noodles counted as boiled; values fit.
+  reader: ai

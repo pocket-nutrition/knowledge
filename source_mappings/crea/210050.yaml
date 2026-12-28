@@ -1,0 +1,9 @@
+source: crea
+source_id: '210050'
+label: Short cake, like sponge cake
+meta:
+  foodex2: A00AQ
+  name_original: Merendine, tipo pan di Spagna, industriale
+canonical_ingredient_id: sponge_cake
+confidence: 0.8
+match_method: foodex2

@@ -1,11 +1,19 @@
 id: rutabaga
-name_en: rutabaga
-name_fr: rutabaga
+names:
+  en:
+    name: rutabaga
+    aliases:
+    - swede
+  fr:
+    name: rutabaga
 food_group: vegetable
+foodex2: A00RD
 states:
   raw:
     portion_g: 386.0
-    density_g_ml: 1.029
+    density_g_ml: 0.59
+  cooked:
+    density_g_ml: 0.74
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2002'
+label: Teff flour
+meta:
+  foodex2: A000A
+  name_original: Teffmel
+canonical_ingredient_id: teff_flour
+confidence: 0.8
+match_method: name_en_exact

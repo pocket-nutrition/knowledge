@@ -1,0 +1,9 @@
+source: frida
+source_id: '654'
+label: Lobster, raw
+meta:
+  foodex2: A02FR
+  name_original: Hummer, rå
+canonical_ingredient_id: lobster
+confidence: 0.8
+match_method: name_en_exact

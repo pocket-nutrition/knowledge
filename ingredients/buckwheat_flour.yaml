@@ -1,8 +1,12 @@
 id: buckwheat_flour
-name_en: buckwheat flour
-name_fr: farine de sarrasin
+names:
+  en:
+    name: buckwheat flour
+  fr:
+    name: farine de sarrasin
 serving_mode: weight
 food_group: cereal
+foodex2: A002G
 states:
   cooked: {}
   processed:

@@ -1,0 +1,10 @@
+source: bls
+source_id: T102600
+label: Herring smoked
+meta:
+  group: T
+  name_de: Bückling (Hering) heiß geräuchert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

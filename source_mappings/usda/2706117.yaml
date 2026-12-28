@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706117'
-canonical_ingredient_id: turkey
+canonical_ingredient_id: null
 label: Turkey, light or dark meat, stewed, skin not eaten
 cooking_method: boiled
 match_method: auto_before_comma

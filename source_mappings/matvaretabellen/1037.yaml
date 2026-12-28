@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '1037'
+label: Leek, cooked / Purre, kokt
+canonical_ingredient_id: leek
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: leek
+  verdict: same_food
+  reason: Cooked leek, no fat; matches boiled leek rows.
+  reader: ai

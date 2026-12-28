@@ -1,0 +1,10 @@
+source: bls
+source_id: G230162
+label: Chard/leaf beet, baked
+meta:
+  group: G
+  name_de: Mangold gebacken
+canonical_ingredient_id: chard
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted

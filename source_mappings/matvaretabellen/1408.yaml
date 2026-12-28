@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1408'
+label: Milk, goat, UHT-treated
+meta:
+  foodex2: A02MB
+  name_original: Geitmelk, langtidsholdbar
+canonical_ingredient_id: goat_milk
+confidence: 0.8
+match_method: foodex2

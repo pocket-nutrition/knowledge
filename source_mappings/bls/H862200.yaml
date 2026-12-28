@@ -1,0 +1,10 @@
+source: bls
+source_id: H862200
+label: Miso/soya bean paste
+meta:
+  group: H
+  name_de: Miso/Sojabohnenpaste
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

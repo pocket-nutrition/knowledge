@@ -1,6 +1,9 @@
 id: muffin_mix
-name_en: muffin mix
-name_fr: préparation pour muffins
+names:
+  en:
+    name: muffin mix
+  fr:
+    name: préparation pour muffins
 serving_mode: weight
 food_group: cereal
 states:

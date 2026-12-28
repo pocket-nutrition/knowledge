@@ -1,6 +1,9 @@
 id: white_balsamic_vinegar
-name_en: white balsamic vinegar
-name_fr: vinaigre balsamique blanc
+names:
+  en:
+    name: white balsamic vinegar
+  fr:
+    name: vinaigre balsamique blanc
 serving_mode: measure
 food_group: sauce
 states:

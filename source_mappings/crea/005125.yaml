@@ -1,0 +1,12 @@
+source: crea
+source_id: '005125'
+label: Artichokes, boiled in distilled water, no salt, drained / Carciofi, cotti, bolliti
+canonical_ingredient_id: artichoke
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: artichoke
+  verdict: same_food
+  reason: Boiled artichoke, no salt; values fit.
+  reader: ai

@@ -1,0 +1,10 @@
+source: bls
+source_id: B780500
+label: Pumpernickel
+meta:
+  group: B
+  name_de: Pumpernickel
+canonical_ingredient_id: pumpernickel
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

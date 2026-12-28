@@ -1,0 +1,10 @@
+source: bls
+source_id: U532272
+label: Pork steak (neck) deep-frozen, grilled
+meta:
+  group: U
+  name_de: Schwein Kammsteak, tiefgefroren, gegrillt
+canonical_ingredient_id: pork_steak
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

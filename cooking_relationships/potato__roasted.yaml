@@ -1,10 +1,11 @@
-confidence: 0.9
+confidence: 0.8
 cooking_method: roasted
+notes: FSANZ NPC 2026 weight change factor -24 % for "Potatoes, chips, hot, regular (6cm x 1cm x 1cm)" (Baked)
 nutrient_retention:
   niacin_mg: 0.82
   potassium_mg: 0.82
   vitamin_b6_mg: 0.72
   vitamin_c_mg: 0.65
 raw_id: potato
-source: ciqual_pair
-yield_factor: 1.0306
+source: fsanz_npc
+yield_factor: 0.76

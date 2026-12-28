@@ -1,0 +1,9 @@
+source: crea
+source_id: '408010'
+label: Brandy,
+meta:
+  foodex2: A03PE
+  name_original: Brandy
+canonical_ingredient_id: brandy
+confidence: 0.8
+match_method: name_en_exact

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '972'
+label: Pork spare ribs raw
+meta:
+  foodex2: A01RG
+  name_original: Gris revbensspjäll rå
+canonical_ingredient_id: pork_spare_rib
+confidence: 0.8
+match_method: name_en_exact

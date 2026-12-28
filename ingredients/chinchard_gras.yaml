@@ -1,8 +1,12 @@
 id: chinchard_gras
-name_en: fatty horse mackerel
-name_fr: chinchard gras
+names:
+  en:
+    name: fatty horse mackerel
+  fr:
+    name: chinchard gras
 serving_mode: weight
 food_group: fish
+foodex2: A02CN
 states:
   raw:
     portion_g: 80.0

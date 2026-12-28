@@ -1,4 +1,4 @@
-canonical_ingredient_id: apple_juice
+canonical_ingredient_id: null
 confidence: 0.75
 label: Apple juice, 100%, with calcium added
 match_method: name_en_before_comma

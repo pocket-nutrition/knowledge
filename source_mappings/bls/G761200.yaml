@@ -1,0 +1,10 @@
+source: bls
+source_id: G761200
+label: Sugar pea deep-frozen
+meta:
+  group: G
+  name_de: Zuckererbse tiefgefroren
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32955'
+label: MULTIGRAIN BREAD, BREAD ROLL, CRUSHED GRAINS, WHEAT FLOUR, LEIPÄAITTA, LIDL
+meta:
+  foodex2: A005E
+  name_original: SEKALEIPÄ, ROUHESÄMPYLÄ, LEIPÄAITTA, LIDL, VEHNÄJAUHO, VEHNÄROUHE
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

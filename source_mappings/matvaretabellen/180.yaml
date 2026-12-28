@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '180'
+label: Turkey breast, without skin, roasted / Kalkun, brystfilet, uten skinn, ovnsstekt
+canonical_ingredient_id: turkey_breast
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: turkey_breast
+  verdict: same_food
+  reason: Oven-roasted breast; fat 1.4 g, no added fat evident
+  reader: ai

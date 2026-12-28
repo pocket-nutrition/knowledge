@@ -1,6 +1,9 @@
 id: walrus
-name_en: Walrus
-name_fr: Morse
+names:
+  en:
+    name: Walrus
+  fr:
+    name: Morse
 food_group: meat
 states:
   raw:

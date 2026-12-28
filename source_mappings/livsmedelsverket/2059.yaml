@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '2059'
+label: Ice cream stick w/ fruit milk 5.5% fat
+meta:
+  foodex2: A02QA
+  name_original: Glass glasspinne m. frukt  mjölk fett 5,5%
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

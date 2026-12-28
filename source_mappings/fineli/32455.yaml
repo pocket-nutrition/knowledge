@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32455'
+label: GRAPEFRUIT PINK/RED, WITHOUT SKIN
+meta:
+  foodex2: A01CY
+  name_original: VERIGREIPPI, KUORITTU
+canonical_ingredient_id: grapefruit
+confidence: 0.8
+match_method: foodex2

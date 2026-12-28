@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34248'
+label: FLOUR, BARLEY, WHOLE GRAIN BARLEY FLOUR
+meta:
+  foodex2: A002L
+  name_original: JAUHO, TÄYSJYVÄOHRAJAUHO
+canonical_ingredient_id: barley_flour
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '40'
+label: Rhubarb raw
+meta:
+  foodex2: A00SD
+  name_original: Rabarber rauw
+canonical_ingredient_id: rhubarb
+confidence: 0.8
+match_method: foodex2

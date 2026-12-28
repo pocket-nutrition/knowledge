@@ -1,8 +1,18 @@
 id: hoki
-name_en: hoki
-name_fr: hoki
+names:
+  en:
+    name: hoki
+    aliases:
+    - blue grenadier
+    - whiptail
+    - hoki fish
+  fr:
+    name: hoki
+    aliases:
+    - grenadier bleu
 serving_mode: weight
 food_group: fish
+foodex2: A02AG
 states:
   raw:
     portion_g: 130.0
@@ -10,9 +20,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_en:
-- blue grenadier
-- whiptail
-aliases_fr:
-- grenadier bleu
 display_unit: g

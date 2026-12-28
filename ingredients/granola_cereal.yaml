@@ -1,6 +1,9 @@
 id: granola_cereal
-name_en: granola cereal
-name_fr: céréale granola
+names:
+  en:
+    name: granola cereal
+  fr:
+    name: céréale granola
 food_group: cereal
 states:
   raw:

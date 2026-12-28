@@ -1,0 +1,10 @@
+source: bls
+source_id: T302282
+label: Turbot deep-frozen, fried without fat (pan)
+meta:
+  group: T
+  name_de: Steinbutt tiefgefroren, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: turbot
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

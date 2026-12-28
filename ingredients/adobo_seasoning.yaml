@@ -1,6 +1,9 @@
 id: adobo_seasoning
-name_en: adobo seasoning
-name_fr: assaisonnement adobo
+names:
+  en:
+    name: adobo seasoning
+  fr:
+    name: assaisonnement adobo
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: canned_chickpea
 confidence: 0.9
 label: Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '173800'
+review:
+  ingredient: canned_chickpea
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

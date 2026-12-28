@@ -2,8 +2,14 @@ source: ciqual
 source_id: '20068'
 canonical_ingredient_id: tomato_paste
 label: Tomate, concentré, appertisé
-cooking_method: cooked
+cooking_method: raw
 match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: tomato_paste
+  verdict: same_food
+  reader: ai
+  reason: Tomato paste as sold.
+  rechecked_by: ai

@@ -1,0 +1,9 @@
+source: frida
+source_id: '54'
+label: Grape, raw
+meta:
+  foodex2: A01DX
+  name_original: Vindrue, rå
+canonical_ingredient_id: grape
+confidence: 0.8
+match_method: foodex2

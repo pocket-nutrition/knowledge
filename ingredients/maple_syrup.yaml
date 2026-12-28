@@ -1,8 +1,12 @@
 id: maple_syrup
-name_en: maple syrup
-name_fr: sirop d'érable
+names:
+  en:
+    name: maple syrup
+  fr:
+    name: sirop d’érable
 serving_mode: volume
 food_group: sweetener
+foodex2: A033Z
 states:
   raw:
     portion_g: 20.0

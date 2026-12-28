@@ -7,3 +7,8 @@ meta:
   subgroup: oeufs
 source: ciqual
 source_id: '22000'
+review:
+  ingredient: egg
+  verdict: same_food
+  reason: Raw whole chicken egg.
+  reader: ai

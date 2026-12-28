@@ -1,0 +1,9 @@
+source: frida
+source_id: '581'
+label: Turbot, raw
+meta:
+  foodex2: A02BG
+  name_original: Pighvarre, rå
+canonical_ingredient_id: turbot
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '9902'
-canonical_ingredient_id: soy_vermicelli
+canonical_ingredient_id: glass_noodle
 label: Vermicelles de soja sèches, crues
 cooking_method: dry
 match_method: auto_ai

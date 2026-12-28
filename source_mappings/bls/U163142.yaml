@@ -1,0 +1,10 @@
+source: bls
+source_id: U163142
+label: Beef meat for olives (topside/top round) braised without fat
+meta:
+  group: U
+  name_de: Rind Roulade (Oberschale) geschmort ohne Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

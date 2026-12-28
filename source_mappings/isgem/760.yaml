@@ -1,0 +1,9 @@
+source: isgem
+source_id: '760'
+label: Tallow
+meta:
+  foodex2: A038B
+  name_original: TÓLG, bræddur lambamör
+canonical_ingredient_id: tallow
+confidence: 0.8
+match_method: name_en_exact

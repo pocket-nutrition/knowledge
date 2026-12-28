@@ -1,0 +1,10 @@
+source: bls
+source_id: G553100
+label: Chilli pepper green, raw
+meta:
+  group: G
+  name_de: Pfefferschote grün, roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

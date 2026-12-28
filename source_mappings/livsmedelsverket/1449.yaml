@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1449'
+label: Pork liver raw
+meta:
+  foodex2: A01XJ
+  name_original: Gris lever rå
+canonical_ingredient_id: pork_liver
+confidence: 0.8
+match_method: foodex2

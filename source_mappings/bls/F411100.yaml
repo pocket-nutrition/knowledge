@@ -1,0 +1,10 @@
+source: bls
+source_id: F411100
+label: Wild raspberry raw
+meta:
+  group: F
+  name_de: Wald-Himbeere roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

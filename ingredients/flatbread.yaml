@@ -1,9 +1,12 @@
 id: flatbread
-name_en: flatbread
-name_fr: pain plat
+names:
+  en:
+    name: flatbread
+    unit_label: flatbread
+  fr:
+    name: pain plat
+    unit_label: pain plat
 serving_mode: item
-unit_label_en: flatbread
-unit_label_fr: pain plat
 food_group: baked_good
 states:
   raw:

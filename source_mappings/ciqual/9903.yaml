@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '9903'
-canonical_ingredient_id: soy_vermicelli
+canonical_ingredient_id: glass_noodle
 label: Vermicelle de soja, cuite, sans sel ajouté
 cooking_method: boiled
 match_method: auto_ai

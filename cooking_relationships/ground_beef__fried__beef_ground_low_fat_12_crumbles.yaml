@@ -3,13 +3,17 @@ cooking_method: fried
 notes: USDA Cooking Yields for Meat and Poultry, Release 2 (2014) — Beef, ground,
   low fat (<12%), crumbles / Pan-fried
 nutrient_retention:
-  iron_mg: 0.92
-  niacin_mg: 0.78
-  phosphorus_mg: 0.83
-  potassium_mg: 0.78
-  vitamin_b12_ug: 0.8
-  vitamin_b6_mg: 0.7
-  zinc_mg: 0.92
+  calcium_mg: 0.95
+  iron_mg: 0.95
+  magnesium_mg: 0.93
+  niacin_mg: 0.77
+  phosphorus_mg: 0.84
+  potassium_mg: 0.73
+  sodium_mg: 0.93
+  vitamin_b12_ug: 0.77
+  vitamin_b6_mg: 0.62
+  vitamin_d_ug: 0.86
+  zinc_mg: 0.96
 raw_id: ground_beef
 source: usda_yield_mp_r2
 yield_factor: 0.69

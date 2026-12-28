@@ -1,10 +1,15 @@
 id: lambsquarters
-name_en: lambsquarters
-name_fr: chénopode blanc
+names:
+  en:
+    name: lambsquarters
+  fr:
+    name: chénopode blanc
 food_group: vegetable
 states:
   raw:
     portion_g: 180.0
+  cooked:
+    density_g_ml: 0.76
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

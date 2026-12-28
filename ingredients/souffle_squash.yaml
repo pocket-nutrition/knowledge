@@ -1,8 +1,12 @@
 id: souffle_squash
-name_en: souffle squash
-name_fr: courge d'été
+names:
+  en:
+    name: souffle squash
+  fr:
+    name: courge d’été
 serving_mode: weight
 food_group: vegetable
+variant_of: squash
 states:
   raw:
     portion_g: 80.0

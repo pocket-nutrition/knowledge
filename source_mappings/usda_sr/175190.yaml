@@ -1,9 +1,15 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: great_northern_beans
 confidence: 0.9
 label: Beans, great northern, mature seeds, raw (Includes foods for USDA's Food Distribution
   Program)
-match_method: auto_ai
+match_method: manual
 meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '175190'
+cooking_method: dry
+review:
+  ingredient: great_northern_beans
+  verdict: same_food
+  reason: Raw dry great northern beans; values fit.
+  reader: ai

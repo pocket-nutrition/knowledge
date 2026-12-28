@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '947'
+label: Beef brisket raw
+meta:
+  foodex2: A01QX
+  name_original: Nöt oxbringa rå
+canonical_ingredient_id: beef_brisket
+confidence: 0.8
+match_method: name_en_exact

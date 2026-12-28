@@ -1,0 +1,9 @@
+source: frida
+source_id: '703'
+label: Blackberry, frozen, unsweetened
+meta:
+  foodex2: A01EE
+  name_original: Brombær, dybfrost, usukrede
+canonical_ingredient_id: blackberry
+confidence: 0.8
+match_method: foodex2

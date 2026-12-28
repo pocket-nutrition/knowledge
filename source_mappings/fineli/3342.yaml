@@ -1,0 +1,13 @@
+source: fineli
+source_id: '3342'
+label: CAULIFLOWER, BOILED WITHOUT SALT / KUKKAKAALI, KEITETTY, SUOLATON
+canonical_ingredient_id: cauliflower
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+ignored: 'Copy of the raw row of its table: no cooking was measured.'
+review:
+  ingredient: cauliflower
+  verdict: same_food
+  reason: Boiled cauliflower without salt; values fit
+  reader: ai

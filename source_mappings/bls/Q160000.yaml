@@ -1,0 +1,10 @@
+source: bls
+source_id: Q160000
+label: Linseed oil
+meta:
+  group: Q
+  name_de: Leinöl
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

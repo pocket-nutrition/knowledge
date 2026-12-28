@@ -1,0 +1,9 @@
+source: frida
+source_id: '385'
+label: Millet, whole-grain
+meta:
+  foodex2: A001B
+  name_original: Hirse, hele korn
+canonical_ingredient_id: millet
+confidence: 0.8
+match_method: foodex2

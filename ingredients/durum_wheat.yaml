@@ -1,8 +1,12 @@
 id: durum_wheat
-name_en: durum wheat
-name_fr: blé dur
+names:
+  en:
+    name: durum wheat
+  fr:
+    name: blé dur
 serving_mode: weight
 food_group: cereal
+foodex2: A001P
 states:
   raw:
     portion_g: 60.0

@@ -1,0 +1,10 @@
+source: bls
+source_id: G554152
+label: Chilli pepper red, stewed
+meta:
+  group: G
+  name_de: Pfefferschote rot, gedünstet
+canonical_ingredient_id: chili_pepper
+confidence: 0.85
+match_method: ai_review
+cooking_method: steamed

@@ -1,6 +1,11 @@
 id: vital_wheat_gluten
-name_en: vital wheat gluten
-name_fr: gluten de blé vital
+names:
+  en:
+    name: vital wheat gluten
+  fr:
+    name: gluten de blé vital
+    aliases:
+    - gluten de blé
 serving_mode: weight
 food_group: cereal
 states:
@@ -11,8 +16,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- gluten de blé
 serving_unit_types:
 - tablespoon
 - cup

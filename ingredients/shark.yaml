@@ -1,15 +1,20 @@
 id: shark
-name_en: shark
-name_fr: requin
+names:
+  en:
+    name: shark
+    aliases:
+    - shark meat
+  fr:
+    name: requin
+    aliases:
+    - viande de requin
 serving_mode: weight
 food_group: fish
+foodex2: A02DJ
 states:
   raw:
     portion_g: 130.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled
-aliases_fr:
-- saumonette
-- roussette
 display_unit: g

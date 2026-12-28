@@ -1,8 +1,12 @@
 id: turbot
-name_en: turbot
-name_fr: turbot
+names:
+  en:
+    name: turbot
+  fr:
+    name: turbot
 serving_mode: weight
 food_group: fish
+foodex2: A02BG
 states:
   cooked:
     portion_g: 130.0

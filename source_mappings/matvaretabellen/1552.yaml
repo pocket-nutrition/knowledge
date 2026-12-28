@@ -1,0 +1,14 @@
+source: matvaretabellen
+source_id: '1552'
+label: Taco sauce
+meta:
+  foodex2: A045M
+  name_original: Tacosaus
+canonical_ingredient_id: taco_sauce
+confidence: 0.9
+match_method: ai_review
+review:
+  ingredient: taco_sauce
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

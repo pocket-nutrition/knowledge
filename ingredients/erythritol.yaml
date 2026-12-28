@@ -1,6 +1,9 @@
 id: erythritol
-name_en: erythritol
-name_fr: érythritol
+names:
+  en:
+    name: erythritol
+  fr:
+    name: érythritol
 serving_mode: weight
 food_group: sweetener
 states:

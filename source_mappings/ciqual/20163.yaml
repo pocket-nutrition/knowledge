@@ -4,3 +4,8 @@ canonical_ingredient_id: chicory
 label: Chicorée verte, crue
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: chicory
+  verdict: variety
+  reason: Green chicory (frisée type), a variety; values fit.
+  reader: ai

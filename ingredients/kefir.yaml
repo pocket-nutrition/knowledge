@@ -1,6 +1,9 @@
 id: kefir
-name_en: kefir
-name_fr: kéfir
+names:
+  en:
+    name: kefir
+  fr:
+    name: kéfir
 serving_mode: volume
 food_group: dairy
 states:

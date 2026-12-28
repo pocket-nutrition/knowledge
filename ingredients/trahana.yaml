@@ -1,6 +1,9 @@
 id: trahana
-name_en: trahana
-name_fr: trahana
+names:
+  en:
+    name: trahana
+  fr:
+    name: trahana
 serving_mode: weight
 food_group: cereal
 states:

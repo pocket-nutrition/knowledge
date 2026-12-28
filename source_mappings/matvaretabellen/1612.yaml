@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1612'
+label: Romaine lettuce
+meta:
+  foodex2: A00LC
+  name_original: Romanosalat, rå
+canonical_ingredient_id: romaine_lettuce
+confidence: 0.8
+match_method: foodex2

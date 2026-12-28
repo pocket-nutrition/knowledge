@@ -1,0 +1,9 @@
+source: isgem
+source_id: '220'
+label: Liver, pig, raw
+meta:
+  foodex2: A01XJ
+  name_original: SVÍNALIFUR, hrá
+canonical_ingredient_id: pork_liver
+confidence: 0.8
+match_method: foodex2

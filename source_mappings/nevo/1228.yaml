@@ -1,0 +1,10 @@
+source: nevo
+source_id: '1228'
+label: Oregano dried
+meta:
+  foodex2: A19EK
+  name_original: Oregano gedroogd
+canonical_ingredient_id: oregano
+confidence: 0.8
+match_method: manual
+cooking_method: dry

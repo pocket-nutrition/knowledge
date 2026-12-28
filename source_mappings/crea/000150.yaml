@@ -1,0 +1,9 @@
+source: crea
+source_id: '000150'
+label: Wheat bran
+meta:
+  foodex2: A004P
+  name_original: Crusca di frumento
+canonical_ingredient_id: wheat_bran
+confidence: 0.8
+match_method: foodex2

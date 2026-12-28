@@ -1,7 +1,11 @@
 id: nori
-name_en: nori
-name_fr: nori
+names:
+  en:
+    name: nori
+  fr:
+    name: nori
 food_group: seaweed
+foodex2: A00ZQ
 states:
   raw:
     portion_g: 100.0

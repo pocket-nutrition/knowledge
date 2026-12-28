@@ -1,6 +1,9 @@
 id: wensleydale_cheese
-name_en: wensleydale cheese
-name_fr: fromage wensleydale
+names:
+  en:
+    name: wensleydale cheese
+  fr:
+    name: fromage wensleydale
 serving_mode: weight
 food_group: dairy
 states:

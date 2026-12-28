@@ -1,8 +1,12 @@
 id: cumin
-name_en: cumin
-name_fr: cumin
+names:
+  en:
+    name: cumin
+  fr:
+    name: cumin
 serving_mode: measure
 food_group: spice_herb
+foodex2: A018E
 states:
   raw:
     portion_g: 2.0

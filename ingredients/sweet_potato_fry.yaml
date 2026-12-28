@@ -1,11 +1,16 @@
 id: sweet_potato_fry
-name_en: sweet potato fry
-name_fr: frite de patate douce
+names:
+  en:
+    name: sweet potato fry
+  fr:
+    name: frite de patate douce
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 100.0
+  cooked:
+    density_g_ml: 0.25
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried

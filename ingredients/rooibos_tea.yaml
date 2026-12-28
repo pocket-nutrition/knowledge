@@ -1,8 +1,12 @@
 id: rooibos_tea
-name_en: rooibos tea
-name_fr: thé rooibos
+names:
+  en:
+    name: rooibos tea
+  fr:
+    name: thé rooibos
 serving_mode: volume
 food_group: beverage
+foodex2: A03LT
 states:
   processed:
     portion_g: 200.0

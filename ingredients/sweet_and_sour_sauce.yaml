@@ -1,6 +1,9 @@
 id: sweet_and_sour_sauce
-name_en: sweet and sour sauce
-name_fr: sauce aigre-douce
+names:
+  en:
+    name: sweet and sour sauce
+  fr:
+    name: sauce aigre-douce
 serving_mode: measure
 food_group: sauce
 states:

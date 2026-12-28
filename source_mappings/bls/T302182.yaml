@@ -1,0 +1,10 @@
+source: bls
+source_id: T302182
+label: Turbot fried without fat (pan)
+meta:
+  group: T
+  name_de: Steinbutt gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: turbot
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

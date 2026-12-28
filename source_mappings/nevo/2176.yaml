@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2176'
+label: Pine nuts
+meta:
+  foodex2: A01BV
+  name_original: Pijnboompitten
+canonical_ingredient_id: pine_nut
+confidence: 0.8
+match_method: foodex2

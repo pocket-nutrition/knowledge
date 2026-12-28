@@ -1,10 +1,19 @@
 id: vanilla
-name_en: vanilla
-name_fr: vanille
+names:
+  en:
+    name: vanilla
+    aliases:
+    - vanilla bean
+    - vanilla pod
+    unit_label: pod
+  fr:
+    name: vanille
+    aliases:
+    - gousse de vanille
+    unit_label: gousse
 serving_mode: item
-unit_label_en: pod
-unit_label_fr: gousse
 food_group: spice_herb
+foodex2: A019H
 states:
   processed:
     portion_g: 3.0
@@ -12,9 +21,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- vanilla bean
-- vanilla pod
-aliases_fr:
-- gousse de vanille
 display_unit: g

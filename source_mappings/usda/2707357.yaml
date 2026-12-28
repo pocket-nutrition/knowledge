@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707357'
-canonical_ingredient_id: white_bean
+canonical_ingredient_id: null
 label: White beans, from canned, no added fat
 cooking_method: cooked
 match_method: auto_ai

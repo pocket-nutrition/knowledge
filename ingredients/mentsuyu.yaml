@@ -1,6 +1,9 @@
 id: mentsuyu
-name_en: mentsuyu
-name_fr: mentsuyu
+names:
+  en:
+    name: mentsuyu
+  fr:
+    name: mentsuyu
 serving_mode: measure
 food_group: sauce
 states:

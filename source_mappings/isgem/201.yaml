@@ -1,0 +1,9 @@
+source: isgem
+source_id: '201'
+label: White cabbage, raw
+meta:
+  foodex2: A00GC
+  name_original: HVÍTKÁL, hrátt
+canonical_ingredient_id: white_cabbage
+confidence: 0.8
+match_method: foodex2

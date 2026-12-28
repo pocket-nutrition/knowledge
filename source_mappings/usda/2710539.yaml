@@ -1,4 +1,4 @@
-canonical_ingredient_id: sparkling_water
+canonical_ingredient_id: null
 confidence: 0.9
 label: Water, carbonated, plain
 match_method: auto_ai

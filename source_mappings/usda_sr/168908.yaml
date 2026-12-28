@@ -1,9 +1,14 @@
 source: usda_sr
 source_id: '168908'
-canonical_ingredient_id: somen
+canonical_ingredient_id: somen_noodle
 label: Noodles, japanese, somen, dry
 cooking_method: dry
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: somen_noodle
+  verdict: same_food
+  reason: Dried Japanese somen wheat noodle, counted as dry; values plausible.
+  reader: ai

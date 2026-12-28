@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1414'
+label: Basil, fresh
+meta:
+  foodex2: A00VV
+  name_original: BASILÍKA, fersk
+canonical_ingredient_id: basil
+confidence: 0.8
+match_method: foodex2

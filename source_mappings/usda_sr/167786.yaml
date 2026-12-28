@@ -1,9 +1,14 @@
 source: usda_sr
 source_id: '167786'
-canonical_ingredient_id: nectar
+canonical_ingredient_id: tamarind_drink
 label: Tamarind nectar, canned
-cooking_method: cooked
+cooking_method: raw
 match_method: ai_review
 confidence: 0.9
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: tamarind_drink
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

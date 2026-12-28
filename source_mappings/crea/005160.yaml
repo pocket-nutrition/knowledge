@@ -1,0 +1,9 @@
+source: crea
+source_id: '005160'
+label: Cauliflower, raw
+meta:
+  foodex2: A00FR
+  name_original: Cavolfiore, crudo
+canonical_ingredient_id: cauliflower
+confidence: 0.8
+match_method: foodex2

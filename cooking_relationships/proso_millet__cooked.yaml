@@ -1,0 +1,12 @@
+confidence: 0.765
+cooking_method: cooked
+notes: 'Inherited from millet (usda_sr_pair): variant_of in ingredients/proso_millet.yaml'
+nutrient_retention:
+  magnesium_mg: 0.78
+  niacin_mg: 0.78
+  phosphorus_mg: 0.78
+  potassium_mg: 0.75
+  vitamin_b6_mg: 0.68
+  vitamin_c_mg: 0.6
+raw_id: proso_millet
+source: variant

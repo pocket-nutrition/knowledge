@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '748236'
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Raw large egg yolk; values match.
+  reader: ai

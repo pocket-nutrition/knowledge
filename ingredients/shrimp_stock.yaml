@@ -1,6 +1,9 @@
 id: shrimp_stock
-name_en: shrimp stock
-name_fr: fumet de crevette
+names:
+  en:
+    name: shrimp stock
+  fr:
+    name: fumet de crevette
 serving_mode: volume
 food_group: sauce
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 240.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: ml

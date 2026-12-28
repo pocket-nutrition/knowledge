@@ -1,6 +1,9 @@
 id: taleggio_cheese
-name_en: taleggio cheese
-name_fr: fromage taleggio
+names:
+  en:
+    name: taleggio cheese
+  fr:
+    name: fromage taleggio
 serving_mode: weight
 food_group: dairy
 states:

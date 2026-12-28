@@ -1,6 +1,9 @@
 id: ramen_noodle_soup
-name_en: ramen noodle soup
-name_fr: soupe de nouilles ramen
+names:
+  en:
+    name: ramen noodle soup
+  fr:
+    name: soupe de nouilles ramen
 serving_mode: weight
 food_group: prepared_dish
 states:
@@ -8,5 +11,5 @@ states:
     portion_g: 43.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

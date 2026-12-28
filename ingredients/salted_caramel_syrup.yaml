@@ -1,6 +1,9 @@
 id: salted_caramel_syrup
-name_en: salted caramel syrup
-name_fr: sirop de caramel salé
+names:
+  en:
+    name: salted caramel syrup
+  fr:
+    name: sirop de caramel salé
 serving_mode: measure
 food_group: sweetener
 states:

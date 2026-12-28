@@ -1,6 +1,9 @@
 id: peppermint_extract
-name_en: peppermint extract
-name_fr: extrait de menthe poivrée
+names:
+  en:
+    name: peppermint extract
+  fr:
+    name: extrait de menthe poivrée
 serving_mode: measure
 food_group: spice_herb
 states:

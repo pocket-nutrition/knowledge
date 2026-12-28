@@ -1,12 +1,18 @@
 id: ham_hock
-name_en: ham hock
-name_fr: jarret de porc
+names:
+  en:
+    name: ham hock
+    aliases:
+    - pork shin
+  fr:
+    name: jarret de porc
 serving_mode: weight
 food_group: meat
+foodex2: A01RG
 states:
   raw:
     portion_g: 150.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

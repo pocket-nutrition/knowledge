@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '832'
+label: Soy flour
+meta:
+  foodex2: A04KT
+  name_original: Soyamel
+canonical_ingredient_id: soy_flour
+confidence: 0.8
+match_method: name_en_exact

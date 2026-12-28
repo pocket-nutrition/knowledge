@@ -1,0 +1,9 @@
+source: fineli
+source_id: '428'
+label: RAISIN
+meta:
+  foodex2: A01ME
+  name_original: RUSINA
+canonical_ingredient_id: dried_raisin
+confidence: 0.8
+match_method: name_en_exact

@@ -1,6 +1,9 @@
 id: miso
-name_en: miso
-name_fr: miso
+names:
+  en:
+    name: miso
+  fr:
+    name: miso
 serving_mode: measure
 food_group: sauce
 states:

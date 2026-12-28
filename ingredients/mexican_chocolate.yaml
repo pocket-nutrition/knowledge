@@ -1,6 +1,9 @@
 id: mexican_chocolate
-name_en: mexican chocolate
-name_fr: chocolat mexicain
+names:
+  en:
+    name: mexican chocolate
+  fr:
+    name: chocolat mexicain
 serving_mode: weight
 food_group: sweetener
 states:

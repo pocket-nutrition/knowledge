@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: non_dairy_milk
+confidence: 0.9
 label: Milk, soya, non-dairy alternative to milk, unsweetened, fortified
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   group: BC
 source: mccance
 source_id: 12-524
+review:
+  ingredient: non_dairy_milk
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

@@ -1,6 +1,9 @@
 id: salsa
-name_en: salsa
-name_fr: salsa
+names:
+  en:
+    name: salsa
+  fr:
+    name: salsa
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,0 +1,9 @@
+source: bls
+source_id: M111200
+label: Milk low-fat, fresh, 1.5 % fat, pasteurised
+meta:
+  group: M
+  name_de: Milch fettarm, frisch, 1,5 % Fett, pasteurisiert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

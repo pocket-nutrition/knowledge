@@ -1,0 +1,10 @@
+source: bls
+source_id: G345082
+label: Sauerkraut drained, fried without fat (pan)
+meta:
+  group: G
+  name_de: Sauerkraut abgetropft, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: sauerkraut
+confidence: 0.92
+match_method: auto_precise
+cooking_method: fried

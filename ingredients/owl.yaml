@@ -1,6 +1,9 @@
 id: owl
-name_en: owl
-name_fr: hibou
+names:
+  en:
+    name: owl
+  fr:
+    name: hibou
 serving_mode: weight
 food_group: meat
 states:

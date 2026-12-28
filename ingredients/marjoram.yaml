@@ -1,8 +1,12 @@
 id: marjoram
-name_en: marjoram
-name_fr: marjolaine
+names:
+  en:
+    name: marjoram
+  fr:
+    name: marjolaine
 serving_mode: measure
 food_group: spice_herb
+foodex2: A017G
 states:
   raw:
     portion_g: 1.0

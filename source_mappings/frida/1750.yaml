@@ -1,0 +1,9 @@
+source: frida
+source_id: '1750'
+label: Cabbage, red, Danish, raw
+meta:
+  foodex2: A00GA
+  name_original: Rødkål, dansk, rå
+canonical_ingredient_id: red_cabbage
+confidence: 0.8
+match_method: foodex2

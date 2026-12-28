@@ -1,8 +1,12 @@
 id: kodo_millet
-name_en: kodo millet
-name_fr: millet kodo
+names:
+  en:
+    name: kodo millet
+  fr:
+    name: millet kodo
 serving_mode: weight
 food_group: cereal
+variant_of: millet
 states:
   raw:
     portion_g: 80.0

@@ -4,3 +4,8 @@ canonical_ingredient_id: chicory
 label: Chicorée rouge, crue
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: chicory
+  verdict: variety
+  reason: Red chicory, a variety of chicory; values fit.
+  reader: ai

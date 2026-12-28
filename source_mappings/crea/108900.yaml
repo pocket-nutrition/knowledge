@@ -1,0 +1,12 @@
+source: crea
+source_id: '108900'
+label: Ostrich, lean only, raw / Struzzo, solo tessuto muscolare, crudo
+canonical_ingredient_id: ostrich
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: ostrich
+  verdict: variety
+  reason: Lean-only cut; fat level differs from whole ostrich.
+  reader: ai

@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: oeufs
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Raw egg yolk; values match.
+  reader: ai

@@ -1,6 +1,9 @@
 id: kizami_nori
-name_en: kizami nori
-name_fr: nori émincé (kizami)
+names:
+  en:
+    name: kizami nori
+  fr:
+    name: nori émincé (kizami)
 serving_mode: weight
 food_group: seaweed
 states:

@@ -1,0 +1,9 @@
+source: crea
+source_id: '007760'
+label: Blueberry
+meta:
+  foodex2: A01EY
+  name_original: Mirtilli, freschi
+canonical_ingredient_id: blueberry
+confidence: 0.8
+match_method: foodex2

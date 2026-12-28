@@ -1,6 +1,9 @@
 id: pickled_vegetable
-name_en: pickled vegetable
-name_fr: légumes marinés
+names:
+  en:
+    name: pickled vegetable
+  fr:
+    name: légumes marinés
 serving_mode: weight
 food_group: vegetable
 states:

@@ -1,6 +1,9 @@
 id: orecchiette
-name_en: orecchiette
-name_fr: orecchiette
+names:
+  en:
+    name: orecchiette
+  fr:
+    name: orecchiette
 serving_mode: weight
 food_group: cereal
 states:

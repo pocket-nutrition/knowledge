@@ -2,8 +2,14 @@ source: ciqual
 source_id: '26046'
 canonical_ingredient_id: surimi
 label: Surimi, bâtonnets, tranche ou râpé saveur crabe
-cooking_method: cooked
-match_method: auto_before_comma
-confidence: 0.8
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: surimi
+  verdict: same_food
+  reader: ai
+  reason: Surimi sticks as sold.
+  rechecked_by: ai

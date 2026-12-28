@@ -1,0 +1,14 @@
+source: crea
+source_id: '005205'
+label: Cabbage, green, boiled in distilled water, no salt, drained, / Cavolo cappuccio, verde, cotto, bollito
+canonical_ingredient_id: cabbage
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+ignored: 'Copy of the raw row crea/005200 of its table: no cooking was measured.'
+review:
+  ingredient: cabbage
+  verdict: same_food
+  reason: Green cabbage boiled without salt; values plausible for boiled cabbage.
+  reader: ai
+  rechecked_by: ai

@@ -1,6 +1,9 @@
 id: popcorn_seasoning
-name_en: popcorn seasoning
-name_fr: assaisonnement pour popcorn
+names:
+  en:
+    name: popcorn seasoning
+  fr:
+    name: assaisonnement pour popcorn
 serving_mode: measure
 food_group: spice_herb
 states:

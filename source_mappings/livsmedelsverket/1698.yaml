@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1698'
+label: Ice cream app. 5% fat
+meta:
+  foodex2: A02QA
+  name_original: Glass lättglass fett ca 5%
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

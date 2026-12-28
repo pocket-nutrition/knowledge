@@ -1,12 +1,22 @@
 id: hyacinth_bean
-name_en: hyacinth bean
-name_fr: dolique d'Égypte
+names:
+  en:
+    name: hyacinth bean
+    aliases:
+    - hyacinth-beans
+  fr:
+    name: dolique d’Égypte
+    aliases:
+    - hyacinthe-beans
 serving_mode: weight
 food_group: legume
 states:
   cooked:
     portion_g: 87.0
+    density_g_ml: 0.59
+  raw:
+    density_g_ml: 0.34
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

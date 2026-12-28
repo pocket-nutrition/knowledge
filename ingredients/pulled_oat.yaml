@@ -1,6 +1,9 @@
 id: pulled_oat
-name_en: pulled oat
-name_fr: avoine étirée
+names:
+  en:
+    name: pulled oat
+  fr:
+    name: avoine étirée
 serving_mode: weight
 food_group: other
 states:

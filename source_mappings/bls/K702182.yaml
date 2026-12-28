@@ -1,0 +1,10 @@
+source: bls
+source_id: K702182
+label: Black truffle (Perigord black truffle) fried without fat (pan)
+meta:
+  group: K
+  name_de: Trüffel gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: black_truffle
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried

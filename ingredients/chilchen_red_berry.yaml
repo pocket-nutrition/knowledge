@@ -1,6 +1,9 @@
 id: chilchen_red_berry
-name_en: chilchen red berry beverage
-name_fr: Chilchen
+names:
+  en:
+    name: chilchen red berry beverage
+  fr:
+    name: Chilchen
 serving_mode: volume
 food_group: beverage
 states:

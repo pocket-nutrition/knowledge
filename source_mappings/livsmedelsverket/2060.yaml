@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '2060'
+label: Ice cream stick 10% fat
+meta:
+  foodex2: A02QA
+  name_original: Glass glasspinne fett 10%
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

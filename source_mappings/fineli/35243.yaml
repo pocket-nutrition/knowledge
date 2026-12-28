@@ -1,0 +1,12 @@
+source: fineli
+source_id: '35243'
+label: SPINACH BOILED WITHOUT SALT / PINAATTI, KEITETTY, SUOLATON
+canonical_ingredient_id: spinach
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: spinach
+  verdict: same_food
+  reason: Boiled spinach without salt; matches boiled spinach rows.
+  reader: ai

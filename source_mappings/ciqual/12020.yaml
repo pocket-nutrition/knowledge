@@ -1,4 +1,4 @@
-canonical_ingredient_id: brie_cheese
+canonical_ingredient_id: brie
 confidence: 0.8
 label: Brie, sans précision
 match_method: auto_before_comma

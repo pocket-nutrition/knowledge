@@ -1,0 +1,9 @@
+source: isgem
+source_id: '61'
+label: Cod liver, raw
+meta:
+  foodex2: A02EL
+  name_original: ÞORSKLIFUR, hrá
+canonical_ingredient_id: cod_liver
+confidence: 0.8
+match_method: foodex2

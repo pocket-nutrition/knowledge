@@ -1,8 +1,12 @@
 id: trumpet_mushroom
-name_en: trumpet mushroom
-name_fr: pleurote de panicaut
+names:
+  en:
+    name: trumpet mushroom
+  fr:
+    name: pleurote de panicaut
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked:
     portion_g: 80.0

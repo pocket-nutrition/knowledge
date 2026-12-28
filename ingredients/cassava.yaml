@@ -1,12 +1,24 @@
 id: cassava
-name_en: cassava
-name_fr: manioc
+names:
+  en:
+    name: cassava
+    aliases:
+    - cassava yuca
+    - yuca
+    - manioc
+  fr:
+    name: manioc
+    aliases:
+    - yuca
 serving_mode: weight
 food_group: vegetable
+foodex2: A00ZZ
 states:
   raw:
     portion_g: 307.0
-    density_g_ml: 1.05
+    density_g_ml: 0.87
+  cooked:
+    density_g_ml: 0.68
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: steamed

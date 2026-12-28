@@ -1,0 +1,9 @@
+source: isgem
+source_id: '23'
+label: Cod, roe, raw
+meta:
+  foodex2: A02EP
+  name_original: ÞORSKHROGN, hrá
+canonical_ingredient_id: cod_roe
+confidence: 0.8
+match_method: foodex2

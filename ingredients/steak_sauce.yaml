@@ -1,6 +1,9 @@
 id: steak_sauce
-name_en: steak sauce
-name_fr: sauce steak
+names:
+  en:
+    name: steak sauce
+  fr:
+    name: sauce steak
 serving_mode: measure
 food_group: sauce
 states:

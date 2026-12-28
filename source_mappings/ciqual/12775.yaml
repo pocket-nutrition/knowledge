@@ -1,5 +1,5 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: grated_cheese
+confidence: 0.9
 label: 'Mélange de fromages râpés (ex : spécial gratins, spécial pâtes, spécial pizzas…)'
 match_method: auto_name
 meta:

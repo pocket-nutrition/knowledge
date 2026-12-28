@@ -1,0 +1,12 @@
+source: fineli
+source_id: '1377'
+label: RICE, WHOLEGRAIN, BOILED WITHOUT SALT / TÄYSJYVÄRIISI, KEITETTY, SUOLATON
+canonical_ingredient_id: brown_rice
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: brown_rice
+  verdict: same_food
+  reason: Boiled wholegrain rice without salt; values fit.
+  reader: ai

@@ -1,0 +1,9 @@
+source: isgem
+source_id: '446'
+label: Corn oil
+meta:
+  foodex2: A036Y
+  name_original: MAÍSOLÍA
+canonical_ingredient_id: corn_oil
+confidence: 0.8
+match_method: foodex2

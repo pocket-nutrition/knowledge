@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '2609'
+label: Parsnip pan-fried or stir-fried / Palsternacka stekt el. wokad
+canonical_ingredient_id: parsnip
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: parsnip
+  verdict: added_fat
+  reason: Pan-fried; fat 4.1 g against 0.6 raw shows added fat
+  reader: ai
+  rechecked_by: ai

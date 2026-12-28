@@ -1,8 +1,12 @@
 id: rye_flake
-name_en: rye flake
-name_fr: flocon de seigle
+names:
+  en:
+    name: rye flake
+  fr:
+    name: flocon de seigle
 serving_mode: weight
 food_group: cereal
+foodex2: A00DV
 states:
   raw:
     portion_g: 40.0

@@ -1,16 +1,22 @@
 id: pokeberry_shoot
-name_en: pokeberry shoot
-name_fr: pousses de phytolaque
+names:
+  en:
+    name: pokeberry shoot
+    aliases:
+    - pokeweed shoots
+    - poke greens
+    - poke sallet
+  fr:
+    name: pousses de phytolaque
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.68
+  cooked:
+    density_g_ml: 0.69
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- pokeweed shoots
-- poke greens
-- poke sallet
 display_unit: g

@@ -1,6 +1,9 @@
 id: furikake
-name_en: furikake
-name_fr: furikake
+names:
+  en:
+    name: furikake
+  fr:
+    name: furikake
 serving_mode: measure
 food_group: spice_herb
 states:

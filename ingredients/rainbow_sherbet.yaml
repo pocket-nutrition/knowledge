@@ -1,6 +1,9 @@
 id: rainbow_sherbet
-name_en: rainbow sherbet
-name_fr: sorbet arc-en-ciel
+names:
+  en:
+    name: rainbow sherbet
+  fr:
+    name: sorbet arc-en-ciel
 food_group: dairy
 states:
   processed:

@@ -1,6 +1,9 @@
 id: hemp_heart
-name_en: hemp heart
-name_fr: graines de chanvre décortiquées
+names:
+  en:
+    name: hemp heart
+  fr:
+    name: graines de chanvre décortiquées
 serving_mode: measure
 food_group: nut_seed
 states:

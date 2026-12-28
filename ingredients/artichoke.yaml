@@ -1,8 +1,12 @@
 id: artichoke
-name_en: artichoke
-name_fr: artichaut
+names:
+  en:
+    name: artichoke
+  fr:
+    name: artichaut
 serving_mode: weight
 food_group: vegetable
+foodex2: A00RS
 states:
   raw:
     portion_g: 204.0

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710123'
-canonical_ingredient_id: sweet_potato
+canonical_ingredient_id: null
 label: Baby Toddler sweet potatoes, Stage 2
 cooking_method: cooked
 match_method: auto_ai

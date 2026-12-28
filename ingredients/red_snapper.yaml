@@ -1,8 +1,12 @@
 id: red_snapper
-name_en: red snapper
-name_fr: vivaneau
+names:
+  en:
+    name: red snapper
+  fr:
+    name: vivaneau
 serving_mode: weight
 food_group: fish
+foodex2: A0FAV
 states:
   cooked:
     portion_g: 130.0

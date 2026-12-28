@@ -1,8 +1,12 @@
 id: matta_rice
-name_en: matta rice
-name_fr: riz matta
+names:
+  en:
+    name: matta rice
+  fr:
+    name: riz matta
 serving_mode: weight
 food_group: cereal
+variant_of: brown_rice
 states:
   raw:
     portion_g: 75.0

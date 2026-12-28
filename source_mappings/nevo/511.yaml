@@ -1,0 +1,9 @@
+source: nevo
+source_id: '511'
+label: Cheese Edam 40+
+meta:
+  foodex2: A02SV
+  name_original: Kaas Edammer 40+
+canonical_ingredient_id: edam_cheese
+confidence: 0.8
+match_method: name_en_exact

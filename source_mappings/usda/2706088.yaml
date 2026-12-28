@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706088'
-canonical_ingredient_id: chicken_patty
+canonical_ingredient_id: null
 label: Chicken patty, breaded
 cooking_method: cooked
 match_method: name_en_before_comma

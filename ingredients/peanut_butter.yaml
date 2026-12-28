@@ -1,8 +1,17 @@
 id: peanut_butter
-name_en: peanut butter
-name_fr: Beurre de cacahuète ou pâte d'arachide
+names:
+  en:
+    name: peanut butter
+    aliases:
+    - groundnut butter
+  fr:
+    name: Beurre de cacahuète ou pâte d’arachide
+    aliases:
+    - beurre d’arachide
+    - pâte d’arachide
 serving_mode: measure
 food_group: nut_seed
+foodex2: A01BN
 states:
   raw:
     portion_g: 30.0
@@ -10,11 +19,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- groundnut butter
-aliases_fr:
-- beurre d'arachide
-- pâte d'arachide
 serving_unit_types:
 - teaspoon
 - tablespoon

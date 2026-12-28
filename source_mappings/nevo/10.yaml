@@ -1,0 +1,9 @@
+source: nevo
+source_id: '10'
+label: Aubergine/eggplant raw
+meta:
+  foodex2: A00JD
+  name_original: Aubergine rauw
+canonical_ingredient_id: eggplant
+confidence: 0.8
+match_method: foodex2

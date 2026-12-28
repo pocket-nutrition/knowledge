@@ -1,0 +1,12 @@
+source: fineli
+source_id: '34380'
+label: BEAN, WHITE BEAN, NAVY BEAN / PAPU, VALKOINEN, KUIVATTU
+canonical_ingredient_id: white_bean
+cooking_method: dry
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: white_bean
+  verdict: same_food
+  reason: Dried white/navy bean counted as raw; values fit dry pulse.
+  reader: ai

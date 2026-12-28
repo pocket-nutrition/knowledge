@@ -5,3 +5,8 @@ label: Black gram, urad gram, whole, dried, raw
 cooking_method: dry
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: black_gram
+  verdict: same_food
+  reason: Whole dried black gram, raw state; values fit.
+  reader: ai

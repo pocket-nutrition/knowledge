@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20812'
-canonical_ingredient_id: flour
+canonical_ingredient_id: null
 label: Farine de pulpe de patate douce, prélevée à la Martinique
 match_method: ai_review
 confidence: 0.9

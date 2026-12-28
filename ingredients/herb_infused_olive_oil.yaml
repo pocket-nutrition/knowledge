@@ -1,6 +1,9 @@
 id: herb_infused_olive_oil
-name_en: herb-infused olive oil
-name_fr: huile d'olive infusée aux herbes
+names:
+  en:
+    name: herb-infused olive oil
+  fr:
+    name: huile d’olive infusée aux herbes
 serving_mode: volume
 food_group: fat
 states:

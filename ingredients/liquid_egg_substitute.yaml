@@ -1,6 +1,9 @@
 id: liquid_egg_substitute
-name_en: liquid egg substitute
-name_fr: substitut d'oeuf liquide
+names:
+  en:
+    name: liquid egg substitute
+  fr:
+    name: substitut d’oeuf liquide
 serving_mode: volume
 food_group: egg
 states:

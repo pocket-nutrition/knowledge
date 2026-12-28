@@ -1,8 +1,12 @@
 id: tarama
-name_en: tarama
-name_fr: tarama
+names:
+  en:
+    name: tarama
+  fr:
+    name: tarama
 serving_mode: weight
 food_group: fish
+foodex2: A03XV
 states:
   raw:
     portion_g: 30.0

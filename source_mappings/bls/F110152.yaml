@@ -1,0 +1,10 @@
+source: bls
+source_id: F110152
+label: Apple stewed
+meta:
+  group: F
+  name_de: Apfel gedünstet
+canonical_ingredient_id: apple
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

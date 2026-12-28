@@ -1,6 +1,9 @@
 id: tomato_confit
-name_en: tomato confit
-name_fr: tomates confites
+names:
+  en:
+    name: tomato confit
+  fr:
+    name: tomates confites
 serving_mode: weight
 food_group: vegetable
 states:
@@ -11,7 +14,7 @@ states:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - tablespoon
 display_unit: g

@@ -1,8 +1,12 @@
 id: bread_flour
-name_en: bread flour
-name_fr: farine à pain
+names:
+  en:
+    name: bread flour
+  fr:
+    name: farine à pain
 serving_mode: weight
 food_group: cereal
+foodex2: A004B
 states:
   cooked: {}
   processed:

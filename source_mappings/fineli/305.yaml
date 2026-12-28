@@ -1,0 +1,9 @@
+source: fineli
+source_id: '305'
+label: BEETROOT, RED BEET
+meta:
+  foodex2: A00QG
+  name_original: PUNAJUURI
+canonical_ingredient_id: beetroot
+confidence: 0.8
+match_method: foodex2

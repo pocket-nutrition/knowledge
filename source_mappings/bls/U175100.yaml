@@ -1,0 +1,10 @@
+source: bls
+source_id: U175100
+label: Beef meat for roasting (sirloin) raw
+meta:
+  group: U
+  name_de: Rind Rostbraten, roh
+canonical_ingredient_id: beef_sirloin
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

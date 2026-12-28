@@ -1,9 +1,12 @@
 id: spinach_wrap
-name_en: spinach wrap
-name_fr: wrap aux épinards
+names:
+  en:
+    name: spinach wrap
+    unit_label: wrap
+  fr:
+    name: wrap aux épinards
+    unit_label: wrap
 serving_mode: item
-unit_label_en: wrap
-unit_label_fr: wrap
 food_group: baked_good
 states:
   raw:

@@ -1,8 +1,12 @@
 id: tomato_paste
-name_en: tomato paste
-name_fr: concentré de tomate
+names:
+  en:
+    name: tomato paste
+  fr:
+    name: concentré de tomate
 serving_mode: measure
 food_group: vegetable
+foodex2: A00ZF
 states:
   raw:
     portion_g: 16.0

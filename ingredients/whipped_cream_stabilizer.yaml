@@ -1,8 +1,12 @@
 id: whipped_cream_stabilizer
-name_en: whipped cream stabilizer
-name_fr: stabilisateur de crème fouettée
+names:
+  en:
+    name: whipped cream stabilizer
+  fr:
+    name: stabilisateur de crème fouettée
 serving_mode: measure
 food_group: other
+foodex2: A04QQ
 states:
   cooked:
     portion_g: 60.0

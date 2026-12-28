@@ -1,0 +1,10 @@
+source: bls
+source_id: G720232
+label: Wax bean deep-frozen, boiled
+meta:
+  group: G
+  name_de: Wachsbohne tiefgefroren, gekocht
+canonical_ingredient_id: wax_bean
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

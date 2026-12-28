@@ -1,6 +1,9 @@
 id: honey_roasted_almond
-name_en: honey-roasted almond
-name_fr: amande grillée au miel
+names:
+  en:
+    name: honey-roasted almond
+  fr:
+    name: amande grillée au miel
 serving_mode: weight
 food_group: nut_seed
 states:

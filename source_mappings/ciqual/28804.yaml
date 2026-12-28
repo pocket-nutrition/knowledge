@@ -3,5 +3,12 @@ source_id: '28804'
 canonical_ingredient_id: ham
 label: Jambon cru fumé, allégé en matière grasse
 cooking_method: cooked
-match_method: name_fr_partial
-confidence: 0.7
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: ham
+  verdict: prepared_form
+  reader: ai
+  reason: 'Dry-cured raw ham, fat reduced: not cooked ham.'
+  rechecked_by: ai
+ignored: 'Dry-cured raw ham, fat reduced: not cooked ham.'

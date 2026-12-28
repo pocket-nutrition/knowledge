@@ -1,0 +1,9 @@
+source: bls
+source_id: M182100
+label: Evaporated milk max. 1 % fat
+meta:
+  group: M
+  name_de: Kondensmagermilch max. 1 % Fett
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

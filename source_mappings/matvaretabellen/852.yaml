@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '852'
+label: Almonds
+meta:
+  foodex2: A014F
+  name_original: Mandler
+canonical_ingredient_id: almond
+confidence: 0.8
+match_method: name_en_exact

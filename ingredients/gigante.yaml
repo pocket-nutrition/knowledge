@@ -1,11 +1,15 @@
 id: gigante
-name_en: gigante
-name_fr: haricot géant
+names:
+  en:
+    name: gigante
+  fr:
+    name: haricot géant
 serving_mode: weight
 food_group: legume
+variant_of: white_bean
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 200.0
   raw:
     portion_g: 70.0
     density_g_ml: 0.8

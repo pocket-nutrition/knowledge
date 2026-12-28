@@ -1,8 +1,12 @@
 id: olive_oil
-name_en: olive oil
-name_fr: huile d'olive
+names:
+  en:
+    name: olive oil
+  fr:
+    name: huile d’olive
 serving_mode: volume
 food_group: fat
+foodex2: A036P
 states:
   raw:
     portion_g: 15.0

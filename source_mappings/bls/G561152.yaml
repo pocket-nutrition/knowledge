@@ -1,0 +1,10 @@
+source: bls
+source_id: G561152
+label: Tomato stewed
+meta:
+  group: G
+  name_de: Tomate gedünstet
+canonical_ingredient_id: tomato
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

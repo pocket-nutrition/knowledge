@@ -1,6 +1,9 @@
 id: lime_curd
-name_en: lime curd
-name_fr: crème au citron vert
+names:
+  en:
+    name: lime curd
+  fr:
+    name: crème au citron vert
 serving_mode: measure
 food_group: sweetener
 states:

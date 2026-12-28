@@ -1,8 +1,12 @@
 id: walnut_oil
-name_en: walnut oil
-name_fr: huile de noix
+names:
+  en:
+    name: walnut oil
+  fr:
+    name: huile de noix
 serving_mode: volume
 food_group: fat
+foodex2: A037K
 states:
   raw:
     portion_g: 15.0

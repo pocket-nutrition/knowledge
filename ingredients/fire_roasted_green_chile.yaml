@@ -1,6 +1,9 @@
 id: fire_roasted_green_chile
-name_en: fire-roasted green chile
-name_fr: piment vert grillé
+names:
+  en:
+    name: fire-roasted green chile
+  fr:
+    name: piment vert grillé
 serving_mode: weight
 food_group: vegetable
 states:

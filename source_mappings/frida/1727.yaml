@@ -1,0 +1,9 @@
+source: frida
+source_id: '1727'
+label: Rye flour, unspecified
+meta:
+  foodex2: A003J
+  name_original: Rugmel, uspec.
+canonical_ingredient_id: rye_flour
+confidence: 0.8
+match_method: name_en_exact

@@ -1,0 +1,18 @@
+confidence: 0.8
+cooking_method: boiled
+notes: 'USDA Agriculture Handbook 102 (1975), item 941: Cowpeas, Mature seeds, dry,
+  presoaked and boiled, yield 278 %'
+nutrient_retention:
+  calcium_mg: 0.9
+  iron_mg: 0.9
+  magnesium_mg: 0.75
+  niacin_mg: 0.75
+  phosphorus_mg: 0.75
+  potassium_mg: 0.7
+  sodium_mg: 0.75
+  vitamin_b6_mg: 0.65
+  vitamin_c_mg: 0.55
+  zinc_mg: 0.9
+raw_id: black_eyed_pea
+source: usda_ah102
+yield_factor: 2.78

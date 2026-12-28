@@ -1,0 +1,9 @@
+source: frida
+source_id: '845'
+label: Yam, raw
+meta:
+  foodex2: A010D
+  name_original: Yams, rå
+canonical_ingredient_id: yam
+confidence: 0.8
+match_method: foodex2

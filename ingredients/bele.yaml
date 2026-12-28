@@ -1,6 +1,9 @@
 id: bele
-name_en: bele
-name_fr: bele
+names:
+  en:
+    name: bele
+  fr:
+    name: bele
 serving_mode: weight
 food_group: fish
 states:

@@ -1,0 +1,9 @@
+source: fineli
+source_id: '864'
+label: SNAIL
+meta:
+  foodex2: A02LK
+  name_original: ETANA
+canonical_ingredient_id: snail
+confidence: 0.8
+match_method: foodex2

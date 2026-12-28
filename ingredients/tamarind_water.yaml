@@ -1,6 +1,9 @@
 id: tamarind_water
-name_en: tamarind water
-name_fr: eau de tamarin
+names:
+  en:
+    name: tamarind water
+  fr:
+    name: eau de tamarin
 serving_mode: volume
 food_group: beverage
 states:

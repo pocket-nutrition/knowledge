@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710126'
-canonical_ingredient_id: beetroot
+canonical_ingredient_id: null
 label: Baby Toddler beets
 cooking_method: cooked
 match_method: auto_ai

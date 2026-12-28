@@ -1,6 +1,9 @@
 id: monk_fruit_sweetener
-name_en: monk fruit sweetener
-name_fr: fruit de moine
+names:
+  en:
+    name: monk fruit sweetener
+  fr:
+    name: fruit de moine
 serving_mode: measure
 food_group: sweetener
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - pinch
 - teaspoon
 display_unit: g
+unavailable: 'No food table describes it: the one linked row was a sweetened flavoured water.'

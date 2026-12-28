@@ -1,8 +1,12 @@
 id: plum_juice
-name_en: plum juice
-name_fr: jus de prune
+names:
+  en:
+    name: plum juice
+  fr:
+    name: jus de prune
 serving_mode: volume
 food_group: beverage
+foodex2: A03AE
 states:
   raw:
     portion_g: 100.0

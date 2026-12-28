@@ -1,6 +1,9 @@
 id: lime_soda
-name_en: lime soda
-name_fr: soda au citron vert
+names:
+  en:
+    name: lime soda
+  fr:
+    name: soda au citron vert
 serving_mode: volume
 food_group: beverage
 states:

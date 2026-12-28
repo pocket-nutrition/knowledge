@@ -1,12 +1,16 @@
 id: green_olive
-name_en: green olive
-name_fr: olive verte
-name_en_plural: green olives
-name_fr_plural: olives vertes
+names:
+  en:
+    name: green olive
+    plural: green olives
+    unit_label: olive
+  fr:
+    name: olive verte
+    plural: olives vertes
+    unit_label: olive
 serving_mode: item
-unit_label_en: olive
-unit_label_fr: olive
 food_group: fruit
+foodex2: A01BQ
 states:
   raw:
     portion_g: 4.0

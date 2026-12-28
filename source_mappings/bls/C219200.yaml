@@ -1,0 +1,10 @@
+source: bls
+source_id: C219200
+label: Durum wheat whole grain, raw
+meta:
+  group: C
+  name_de: Hartweizen ganzes Korn, roh
+canonical_ingredient_id: durum_wheat
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

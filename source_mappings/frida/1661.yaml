@@ -1,0 +1,12 @@
+source: frida
+source_id: '1661'
+label: Blue mussel, boiled / Blåmusling, kogt
+canonical_ingredient_id: mussel
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: mussel
+  verdict: same_food
+  reason: Boiled blue mussel; values fit.
+  reader: ai

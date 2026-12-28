@@ -1,0 +1,9 @@
+source: crea
+source_id: '005740'
+label: Zucchini Squash (ligth green), raw
+meta:
+  foodex2: A00JR
+  name_original: Zucchine, chiare
+canonical_ingredient_id: zucchini
+confidence: 0.8
+match_method: foodex2

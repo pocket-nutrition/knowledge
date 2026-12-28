@@ -1,14 +1,18 @@
 id: straw_mushroom
-name_en: straw mushroom
-name_fr: volvaire volvacée
+names:
+  en:
+    name: straw mushroom
+  fr:
+    name: volvaire volvacée
+    aliases:
+    - champignon paille
 serving_mode: weight
 food_group: vegetable
+variant_of: mushroom
 states:
   cooked:
     portion_g: 80.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_fr:
-- champignon paille
+typical_state: fried
 display_unit: g

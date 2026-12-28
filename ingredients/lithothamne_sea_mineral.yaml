@@ -1,6 +1,9 @@
 id: lithothamne_sea_mineral
-name_en: lithothamnion sea mineral
-name_fr: lithothamne (minéral marin)
+names:
+  en:
+    name: lithothamnion sea mineral
+  fr:
+    name: lithothamne (minéral marin)
 serving_mode: measure
 food_group: other
 states:

@@ -1,6 +1,9 @@
 id: pickled_beet
-name_en: pickled beet
-name_fr: betterave marinée
+names:
+  en:
+    name: pickled beet
+  fr:
+    name: betterave marinée
 serving_mode: weight
 food_group: vegetable
 states:

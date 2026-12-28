@@ -1,6 +1,9 @@
 id: herb_butter
-name_en: herb butter
-name_fr: beurre aux herbes
+names:
+  en:
+    name: herb butter
+  fr:
+    name: beurre aux herbes
 serving_mode: measure
 food_group: fat
 states:

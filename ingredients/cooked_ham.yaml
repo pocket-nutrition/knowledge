@@ -1,7 +1,13 @@
 id: cooked_ham
-name_en: cooked ham
-name_fr: jambon cuit
+names:
+  en:
+    name: cooked ham
+    aliases:
+    - ham cooked
+  fr:
+    name: jambon cuit
 food_group: processed_meat
+foodex2: A023K
 states:
   raw:
     portion_g: 150.0

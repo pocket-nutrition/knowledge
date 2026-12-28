@@ -1,0 +1,10 @@
+source: bls
+source_id: U867132
+label: Lamb shoulder, boiled
+meta:
+  group: U
+  name_de: Lamm Bug/Schulter, gekocht
+canonical_ingredient_id: lamb_shoulder
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

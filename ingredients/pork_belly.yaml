@@ -1,8 +1,14 @@
 id: pork_belly
-name_en: pork belly
-name_fr: poitrine de porc
+names:
+  en:
+    name: pork belly
+    aliases:
+    - pork breast
+  fr:
+    name: poitrine de porc
 serving_mode: weight
 food_group: meat
+foodex2: A01RG
 states:
   raw:
     portion_g: 100.0

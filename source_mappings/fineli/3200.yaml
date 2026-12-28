@@ -1,0 +1,14 @@
+source: fineli
+source_id: '3200'
+label: CABBAGE, FRIED / KAALI, VALKOKAALI, PAISTETTU
+canonical_ingredient_id: white_cabbage
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+ignored: 'weight only: fried in oil, the fat of the row is not the food''s.'
+review:
+  ingredient: white_cabbage
+  verdict: added_fat
+  reason: Fried; fat 6.1 g against 0.1 raw shows added fat
+  reader: ai
+  rechecked_by: ai

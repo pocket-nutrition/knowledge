@@ -1,6 +1,9 @@
 id: chunky_peanut_butter
-name_en: chunky peanut butter
-name_fr: beurre de cacahuète croquant
+names:
+  en:
+    name: chunky peanut butter
+  fr:
+    name: beurre de cacahuète croquant
 serving_mode: measure
 food_group: nut_seed
 states:

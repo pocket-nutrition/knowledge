@@ -1,4 +1,4 @@
-canonical_ingredient_id: cocoa
+canonical_ingredient_id: cocoa_powder
 confidence: 0.8
 label: Cacao, sans sucres ajoutés, poudre soluble
 match_method: auto_before_comma

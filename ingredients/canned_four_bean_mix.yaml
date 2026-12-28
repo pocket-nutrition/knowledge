@@ -1,6 +1,9 @@
 id: canned_four_bean_mix
-name_en: canned four-bean mix
-name_fr: mélange de quatre haricots en conserve
+names:
+  en:
+    name: canned four-bean mix
+  fr:
+    name: mélange de quatre haricots en conserve
 serving_mode: weight
 food_group: legume
 states:

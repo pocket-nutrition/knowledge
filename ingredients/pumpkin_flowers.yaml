@@ -1,17 +1,23 @@
 id: pumpkin_flowers
-name_en: pumpkin flowers
-name_fr: fleurs de courge
+names:
+  en:
+    name: pumpkin flowers
+    aliases:
+    - squash blossom
+    - zucchini flower
+  fr:
+    name: fleurs de courge
+    aliases:
+    - fleurs de courgette
 serving_mode: weight
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.14
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- squash blossom
-- zucchini flower
-aliases_fr:
-- fleurs de courgette
 display_unit: g

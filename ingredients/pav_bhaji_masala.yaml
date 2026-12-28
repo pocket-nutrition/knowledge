@@ -1,6 +1,9 @@
 id: pav_bhaji_masala
-name_en: pav bhaji masala
-name_fr: pav bhaji masala
+names:
+  en:
+    name: pav bhaji masala
+  fr:
+    name: pav bhaji masala
 serving_mode: measure
 food_group: spice_herb
 states:

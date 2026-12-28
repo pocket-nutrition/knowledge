@@ -1,0 +1,12 @@
+source: crea
+source_id: 006591
+label: Potato gnocchi, cooked / Gnocchi di patate, cotti
+canonical_ingredient_id: gnocchi
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: gnocchi
+  verdict: same_food
+  reason: Cooked potato gnocchi; values match nevo cooked row.
+  reader: ai

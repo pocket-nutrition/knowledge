@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1376'
+label: Fish roe cod herring raw
+meta:
+  foodex2: A02EP
+  name_original: Fiskrom torsk sill rå
+canonical_ingredient_id: cod_roe
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '36304'
-canonical_ingredient_id: turkey_fillet
+canonical_ingredient_id: turkey_breast
 label: Dinde, escalope crue
 cooking_method: raw
 match_method: auto_ai

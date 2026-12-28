@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709881'
-canonical_ingredient_id: brussels_sprout
+canonical_ingredient_id: null
 label: Brussels sprouts, fresh, cooked, no added fat
 cooking_method: cooked
 match_method: auto_ai

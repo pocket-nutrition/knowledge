@@ -1,0 +1,9 @@
+source: bls
+source_id: N412900
+label: Cappuccino (infusion) made from sweetened instant powder
+meta:
+  group: N
+  name_de: Cappuccino (Getränk) aus gesüßtem Instantpulver
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

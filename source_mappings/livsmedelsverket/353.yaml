@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '353'
+label: Pumpkin
+meta:
+  foodex2: A00KH
+  name_original: Pumpa
+canonical_ingredient_id: pumpkin
+confidence: 0.8
+match_method: foodex2

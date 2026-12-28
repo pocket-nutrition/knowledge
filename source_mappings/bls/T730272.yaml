@@ -1,0 +1,10 @@
+source: bls
+source_id: T730272
+label: Lobster deep-frozen, grilled
+meta:
+  group: T
+  name_de: Hummer tiefgefroren, gegrillt
+canonical_ingredient_id: lobster
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

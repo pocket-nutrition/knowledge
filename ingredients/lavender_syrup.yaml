@@ -1,6 +1,9 @@
 id: lavender_syrup
-name_en: lavender syrup
-name_fr: sirop de lavande
+names:
+  en:
+    name: lavender syrup
+  fr:
+    name: sirop de lavande
 serving_mode: measure
 food_group: sweetener
 states:

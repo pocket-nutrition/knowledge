@@ -1,9 +1,14 @@
 id: finger_lime
-name_en: finger lime
-name_fr: citron caviar
+names:
+  en:
+    name: finger lime
+    aliases:
+    - caviar lime
+    unit_label: finger lime
+  fr:
+    name: citron caviar
+    unit_label: citron caviar
 serving_mode: item
-unit_label_en: finger lime
-unit_label_fr: citron caviar
 food_group: fruit
 states:
   raw:
@@ -11,6 +16,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- caviar lime
 display_unit: g

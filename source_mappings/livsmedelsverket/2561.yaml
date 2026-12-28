@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '2561'
+label: Arugula rocket salad
+meta:
+  foodex2: A00LN
+  name_original: Ruccolasallat
+canonical_ingredient_id: arugula
+confidence: 0.8
+match_method: foodex2

@@ -1,4 +1,4 @@
-canonical_ingredient_id: almond_milk
+canonical_ingredient_id: null
 confidence: 0.75
 label: Almond milk, NFS
 match_method: name_en_before_comma

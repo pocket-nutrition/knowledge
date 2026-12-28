@@ -1,6 +1,9 @@
 id: tomato_with_green_chiles
-name_en: tomato with green chiles
-name_fr: tomates aux piments verts
+names:
+  en:
+    name: tomato with green chiles
+  fr:
+    name: tomates aux piments verts
 serving_mode: weight
 food_group: vegetable
 states:

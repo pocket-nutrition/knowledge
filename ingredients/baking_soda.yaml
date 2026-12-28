@@ -1,8 +1,12 @@
 id: baking_soda
-name_en: baking soda
-name_fr: bicarbonate de soude
+names:
+  en:
+    name: baking soda
+  fr:
+    name: bicarbonate de soude
 serving_mode: measure
 food_group: other
+foodex2: A169T
 states:
   cooked:
     portion_g: 5.0

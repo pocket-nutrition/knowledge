@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '610'
+label: Raisins
+meta:
+  foodex2: A01ME
+  name_original: Russin
+canonical_ingredient_id: dried_raisin
+confidence: 0.8
+match_method: name_en_exact

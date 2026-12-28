@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1714'
+label: Coffee cream 12% fat
+meta:
+  foodex2: A02ML
+  name_original: Kaffegrädde fett 12%
+canonical_ingredient_id: light_cream
+confidence: 0.8
+match_method: manual

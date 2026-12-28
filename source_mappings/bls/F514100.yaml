@@ -1,0 +1,10 @@
+source: bls
+source_id: F514100
+label: Kiwi fruit raw
+meta:
+  group: F
+  name_de: Kiwi roh
+canonical_ingredient_id: kiwi
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: yuzu_kosho
-name_en: yuzu kosho
-name_fr: yuzu kosho
+names:
+  en:
+    name: yuzu kosho
+  fr:
+    name: yuzu kosho
 serving_mode: measure
 food_group: spice_herb
 states:

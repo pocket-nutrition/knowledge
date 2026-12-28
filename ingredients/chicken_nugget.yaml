@@ -1,6 +1,9 @@
 id: chicken_nugget
-name_en: chicken nugget
-name_fr: nugget de poulet
+names:
+  en:
+    name: chicken nugget
+  fr:
+    name: nugget de poulet
 serving_mode: weight
 food_group: processed_meat
 states:

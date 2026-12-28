@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709564'
-canonical_ingredient_id: cassava
+canonical_ingredient_id: null
 label: Cassava, cooked
 cooking_method: cooked
 match_method: auto_before_comma

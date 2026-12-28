@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '20063'
-canonical_ingredient_id: butter_bean
+canonical_ingredient_id: wax_bean
 label: Haricot beurre, appertisé, égoutté
 cooking_method: cooked
 match_method: auto_before_comma

@@ -1,11 +1,16 @@
 id: dove
-name_en: dove
-name_fr: pigeon
+names:
+  en:
+    name: dove
+  fr:
+    name: tourterelle
 food_group: meat
 states:
   raw:
     portion_g: 150.0
+  cooked:
+    density_g_ml: 0.59
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: roasted
 display_unit: g

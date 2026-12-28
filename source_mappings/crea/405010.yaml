@@ -1,0 +1,9 @@
+source: crea
+source_id: '405010'
+label: White Wine
+meta:
+  foodex2: A03MV
+  name_original: Vino da pasto bianco
+canonical_ingredient_id: white_wine
+confidence: 0.8
+match_method: foodex2

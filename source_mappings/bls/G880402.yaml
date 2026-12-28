@@ -1,0 +1,10 @@
+source: bls
+source_id: G880402
+label: Bean green, lactic acid fermented, drained
+meta:
+  group: G
+  name_de: Bohne grün, milchsauer fermentiert, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

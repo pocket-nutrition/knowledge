@@ -1,6 +1,9 @@
 id: duck_bacon
-name_en: duck bacon
-name_fr: lard de canard
+names:
+  en:
+    name: duck bacon
+  fr:
+    name: lard de canard
 serving_mode: weight
 food_group: processed_meat
 states:

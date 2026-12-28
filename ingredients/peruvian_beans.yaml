@@ -1,8 +1,12 @@
 id: peruvian_beans
-name_en: peruvian beans
-name_fr: haricots péruviens
+names:
+  en:
+    name: peruvian beans
+  fr:
+    name: haricots péruviens
 serving_mode: weight
 food_group: legume
+variant_of: white_bean
 states:
   raw:
     portion_g: 70.0

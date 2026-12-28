@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710570'
-canonical_ingredient_id: lemonade
+canonical_ingredient_id: null
 label: Lemonade, fruit juice drink
 cooking_method: raw
 match_method: name_en_before_comma

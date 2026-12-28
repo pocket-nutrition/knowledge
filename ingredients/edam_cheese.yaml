@@ -1,8 +1,12 @@
 id: edam_cheese
-name_en: edam cheese
-name_fr: fromage édam
+names:
+  en:
+    name: edam cheese
+  fr:
+    name: fromage édam
 serving_mode: weight
 food_group: dairy
+foodex2: A02TV
 states:
   raw:
     portion_g: 30.0

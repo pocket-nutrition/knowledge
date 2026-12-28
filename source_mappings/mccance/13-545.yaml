@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: DG
+review:
+  ingredient: button_mushroom
+  verdict: added_fat
+  reader: ai
+  reason: Fried in salted butter, same values as the oil-fried row 13-507.
+  rechecked_by: ai
+ignored: Fried in salted butter, same values as the oil-fried row 13-507.

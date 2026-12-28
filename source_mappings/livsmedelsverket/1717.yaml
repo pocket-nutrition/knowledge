@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1717'
+label: Cooking cream 15% fat
+meta:
+  foodex2: A02MM
+  name_original: Matlagningsgrädde fett 15%
+canonical_ingredient_id: light_cream
+confidence: 0.8
+match_method: manual

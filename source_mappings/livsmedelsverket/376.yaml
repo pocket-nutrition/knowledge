@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '376'
+label: Alfalfa sprouts
+meta:
+  foodex2: A00SH
+  name_original: Alfalfagroddar
+canonical_ingredient_id: alfalfa
+confidence: 0.8
+match_method: foodex2

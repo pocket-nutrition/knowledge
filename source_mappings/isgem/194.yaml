@@ -1,0 +1,9 @@
+source: isgem
+source_id: '194'
+label: Ice cream, from ice cream shops, Kjörís
+meta:
+  foodex2: A02QA
+  name_original: ÍS, úr ísbúðum, Kjörís
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

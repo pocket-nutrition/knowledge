@@ -1,0 +1,13 @@
+source: crea
+source_id: '104040'
+label: Lamb, cutlet, lean only, raw / Agnello, costoletta, crudo
+canonical_ingredient_id: lamb_chop
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lamb_chop
+  verdict: variety
+  reason: 'Raw lamb cutlet, lean only: a lower fat level.'
+  reader: ai
+  rechecked_by: ai

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709917'
-canonical_ingredient_id: corn
+canonical_ingredient_id: null
 label: Corn, fresh, cooked with oil
 cooking_method: cooked
 match_method: ai_review

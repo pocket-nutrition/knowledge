@@ -1,8 +1,13 @@
 source: usda_sr
 source_id: '172694'
-canonical_ingredient_id: _composite
+canonical_ingredient_id: angel_food_cake
 label: Cake, angelfood, commercially prepared
-match_method: auto_token
-confidence: 0.65
+match_method: ai_review
+confidence: 0.9
 meta:
   category: Baked Products
+review:
+  ingredient: angel_food_cake
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

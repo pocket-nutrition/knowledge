@@ -1,9 +1,12 @@
 id: egg_roll_wrapper
-name_en: egg roll wrapper
-name_fr: feuille pour rouleau de printemps
+names:
+  en:
+    name: egg roll wrapper
+    unit_label: wrapper
+  fr:
+    name: feuille pour rouleau de printemps
+    unit_label: feuille
 serving_mode: item
-unit_label_en: wrapper
-unit_label_fr: feuille
 food_group: baked_good
 states:
   raw:

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '278'
+label: Ling, raw
+meta:
+  foodex2: A02CC
+  name_original: Lange, rå
+canonical_ingredient_id: ling
+confidence: 0.8
+match_method: foodex2

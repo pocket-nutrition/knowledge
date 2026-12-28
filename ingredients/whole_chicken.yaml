@@ -1,7 +1,11 @@
 id: whole_chicken
-name_en: whole chicken
-name_fr: poulet entier
+names:
+  en:
+    name: whole chicken
+  fr:
+    name: poulet entier
 food_group: meat
+foodex2: A01SP
 states:
   cooked:
     portion_g: 88.0

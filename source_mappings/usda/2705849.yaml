@@ -1,6 +1,6 @@
 source: usda
 source_id: '2705849'
-canonical_ingredient_id: beef
+canonical_ingredient_id: null
 label: Beef, stew meat
 cooking_method: raw
 match_method: auto_ai

@@ -1,6 +1,9 @@
 id: udon_noodle
-name_en: udon noodle
-name_fr: nouilles udon
+names:
+  en:
+    name: udon noodle
+  fr:
+    name: nouilles udon
 serving_mode: weight
 food_group: cereal
 states:

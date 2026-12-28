@@ -1,0 +1,9 @@
+source: fineli
+source_id: '30430'
+label: CIDER, DRY, 5.5% VOLUME
+meta:
+  foodex2: A03ND
+  name_original: SIIDERI, KUIVA, 5,5 TIL% ALKOHOLIA
+canonical_ingredient_id: cider
+confidence: 0.8
+match_method: foodex2

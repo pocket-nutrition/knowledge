@@ -1,8 +1,12 @@
 id: carrot_juice
-name_en: carrot juice
-name_fr: jus de carotte
+names:
+  en:
+    name: carrot juice
+  fr:
+    name: jus de carotte
 serving_mode: volume
 food_group: beverage
+foodex2: A03CK
 states:
   raw:
     portion_g: 138.0

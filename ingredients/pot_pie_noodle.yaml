@@ -1,8 +1,12 @@
 id: pot_pie_noodle
-name_en: pot pie noodle
-name_fr: nouilles pot pie
+names:
+  en:
+    name: pot pie noodle
+  fr:
+    name: nouilles pot pie
 serving_mode: weight
 food_group: cereal
+variant_of: noodle
 states:
   raw: {}
 can_eat_raw: false

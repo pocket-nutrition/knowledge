@@ -1,6 +1,9 @@
 id: mixed_herb
-name_en: mixed herb
-name_fr: mélange d'herbes
+names:
+  en:
+    name: mixed herb
+  fr:
+    name: mélange d’herbes
 serving_mode: measure
 food_group: spice_herb
 states:

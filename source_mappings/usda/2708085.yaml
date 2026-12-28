@@ -1,6 +1,6 @@
 source: usda
 source_id: '2708085'
-canonical_ingredient_id: granola_bar
+canonical_ingredient_id: null
 label: Cereal or granola bar (Kellogg's Nutri-Grain Fruit and Nut Bar)
 match_method: ai_review
 confidence: 0.9

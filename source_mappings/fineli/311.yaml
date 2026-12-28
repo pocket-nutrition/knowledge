@@ -1,0 +1,9 @@
+source: fineli
+source_id: '311'
+label: CELERIAC, TURNIP-ROOTED CELERY, KNOB CELERY, CELERY ROOT
+meta:
+  foodex2: A00QJ
+  name_original: JUURISELLERI, MUKULASELLERI
+canonical_ingredient_id: celeriac
+confidence: 0.8
+match_method: foodex2

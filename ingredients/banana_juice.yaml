@@ -1,6 +1,9 @@
 id: banana_juice
-name_en: banana juice
-name_fr: jus de banane
+names:
+  en:
+    name: banana juice
+  fr:
+    name: jus de banane
 serving_mode: volume
 food_group: beverage
 states:

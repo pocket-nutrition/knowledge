@@ -1,8 +1,12 @@
 id: veal_tenderloin
-name_en: veal tenderloin
-name_fr: filet de veau
+names:
+  en:
+    name: veal tenderloin
+  fr:
+    name: filet de veau
 serving_mode: weight
 food_group: meat
+foodex2: A01QY
 states:
   raw:
     portion_g: 150.0

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '294'
+label: Beetroot
+meta:
+  foodex2: A00QG
+  name_original: Rödbeta
+canonical_ingredient_id: beetroot
+confidence: 0.8
+match_method: foodex2

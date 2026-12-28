@@ -1,6 +1,9 @@
 id: raccoon_meat
-name_en: raccoon meat
-name_fr: viande de raton laveur
+names:
+  en:
+    name: raccoon meat
+  fr:
+    name: viande de raton laveur
 serving_mode: weight
 food_group: meat
 states:

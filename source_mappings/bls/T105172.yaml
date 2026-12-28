@@ -1,0 +1,10 @@
+source: bls
+source_id: T105172
+label: Sardine grilled
+meta:
+  group: T
+  name_de: Sardine gegrillt
+canonical_ingredient_id: sardine
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

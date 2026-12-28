@@ -3,7 +3,14 @@ source_id: '26056'
 canonical_ingredient_id: cod_roe
 label: Oeufs de cabillaud, fumés, semi-conserve
 cooking_method: cooked
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: cod_roe
+  verdict: prepared_form
+  reader: ai
+  reason: Smoked cod roe, not a cooked one.
+  rechecked_by: ai
+ignored: Smoked cod roe, not a cooked one.

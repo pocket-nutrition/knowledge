@@ -1,0 +1,10 @@
+source: bls
+source_id: G261100
+label: Stinging nettle raw
+meta:
+  group: G
+  name_de: Brennnessel roh
+canonical_ingredient_id: stinging_nettle
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

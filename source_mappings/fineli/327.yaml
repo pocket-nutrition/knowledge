@@ -1,0 +1,9 @@
+source: fineli
+source_id: '327'
+label: BRUSSELS SPROUT
+meta:
+  foodex2: A00FV
+  name_original: RUUSUKAALI
+canonical_ingredient_id: brussels_sprout
+confidence: 0.8
+match_method: foodex2

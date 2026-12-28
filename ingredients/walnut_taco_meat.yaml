@@ -1,6 +1,9 @@
 id: walnut_taco_meat
-name_en: walnut taco meat
-name_fr: garniture de tacos aux noix
+names:
+  en:
+    name: walnut taco meat
+  fr:
+    name: garniture de tacos aux noix
 serving_mode: weight
 food_group: other
 states:

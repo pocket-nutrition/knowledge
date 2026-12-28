@@ -1,0 +1,9 @@
+source: crea
+source_id: '193010'
+label: Lard, swine fat only
+meta:
+  foodex2: A037V
+  name_original: Strutto o sugna
+canonical_ingredient_id: lard
+confidence: 0.8
+match_method: foodex2

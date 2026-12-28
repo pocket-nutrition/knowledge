@@ -1,0 +1,10 @@
+source: bls
+source_id: K750162
+label: Mixed mushrooms baked
+meta:
+  group: K
+  name_de: Mischpilze gebacken
+canonical_ingredient_id: mixed_mushroom
+confidence: 0.85
+match_method: ai_review
+cooking_method: roasted

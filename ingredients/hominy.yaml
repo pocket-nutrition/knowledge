@@ -1,6 +1,9 @@
 id: hominy
-name_en: hominy
-name_fr: maïs nixtamalisé
+names:
+  en:
+    name: hominy
+  fr:
+    name: maïs nixtamalisé
 serving_mode: weight
 food_group: cereal
 states:

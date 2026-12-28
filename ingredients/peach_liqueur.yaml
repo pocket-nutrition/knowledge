@@ -1,6 +1,9 @@
 id: peach_liqueur
-name_en: peach liqueur
-name_fr: liqueur de pêche
+names:
+  en:
+    name: peach liqueur
+  fr:
+    name: liqueur de pêche
 serving_mode: volume
 food_group: alcohol
 states:

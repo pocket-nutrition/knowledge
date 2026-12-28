@@ -1,0 +1,10 @@
+source: bls
+source_id: G482142
+label: Spring onion braised without fat
+meta:
+  group: G
+  name_de: Frühlingszwiebel/Lauchzwiebel, geschmort ohne Fett
+canonical_ingredient_id: spring_onion
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

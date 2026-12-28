@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '5870'
+label: Apple red e.g. Ingrid Marie
+meta:
+  foodex2: A01DJ
+  name_original: Äpple Ingrid Marie rött
+canonical_ingredient_id: apple
+confidence: 0.8
+match_method: foodex2

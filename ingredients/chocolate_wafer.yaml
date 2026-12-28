@@ -1,9 +1,12 @@
 id: chocolate_wafer
-name_en: chocolate wafer
-name_fr: gaufrette au chocolat
+names:
+  en:
+    name: chocolate wafer
+    unit_label: wafer
+  fr:
+    name: gaufrette au chocolat
+    unit_label: gaufrette
 serving_mode: item
-unit_label_en: wafer
-unit_label_fr: gaufrette
 food_group: baked_good
 states:
   raw:

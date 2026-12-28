@@ -1,0 +1,10 @@
+source: bls
+source_id: C333132
+label: Millet wholegrain flakes, boiled
+meta:
+  group: C
+  name_de: Hirse Flocken, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

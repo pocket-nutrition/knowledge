@@ -1,8 +1,12 @@
 id: madeira_wine
-name_en: madeira wine
-name_fr: vin de Madère
+names:
+  en:
+    name: madeira wine
+  fr:
+    name: vin de Madère
 serving_mode: volume
 food_group: alcohol
+foodex2: A03NK
 states:
   raw:
     portion_g: 100.0

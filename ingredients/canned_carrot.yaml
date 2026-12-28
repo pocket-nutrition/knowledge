@@ -1,6 +1,9 @@
 id: canned_carrot
-name_en: canned carrot
-name_fr: carotte en conserve
+names:
+  en:
+    name: canned carrot
+  fr:
+    name: carotte en conserve
 serving_mode: weight
 food_group: vegetable
 states:

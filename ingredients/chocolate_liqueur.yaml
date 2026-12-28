@@ -1,6 +1,9 @@
 id: chocolate_liqueur
-name_en: chocolate liqueur
-name_fr: liqueur de chocolat
+names:
+  en:
+    name: chocolate liqueur
+  fr:
+    name: liqueur de chocolat
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,0 +1,9 @@
+source: crea
+source_id: '005110'
+label: Broccoli, head, fresh, raw
+meta:
+  foodex2: A00FN
+  name_original: Broccolo a testa, crudo
+canonical_ingredient_id: broccoli
+confidence: 0.8
+match_method: foodex2

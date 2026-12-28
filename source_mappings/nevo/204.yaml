@@ -1,0 +1,9 @@
+source: nevo
+source_id: '204'
+label: Peanuts unsalted
+meta:
+  foodex2: A015H
+  name_original: Pindas ongezouten
+canonical_ingredient_id: peanut
+confidence: 0.8
+match_method: foodex2

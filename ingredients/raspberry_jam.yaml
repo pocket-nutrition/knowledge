@@ -1,6 +1,9 @@
 id: raspberry_jam
-name_en: raspberry jam
-name_fr: confiture de framboises
+names:
+  en:
+    name: raspberry jam
+  fr:
+    name: confiture de framboises
 serving_mode: measure
 food_group: sweetener
 states:

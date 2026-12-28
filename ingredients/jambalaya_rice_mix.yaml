@@ -1,6 +1,9 @@
 id: jambalaya_rice_mix
-name_en: jambalaya rice mix
-name_fr: préparation pour riz jambalaya
+names:
+  en:
+    name: jambalaya rice mix
+  fr:
+    name: préparation pour riz jambalaya
 serving_mode: weight
 food_group: cereal
 states:

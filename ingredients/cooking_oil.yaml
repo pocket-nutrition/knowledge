@@ -1,6 +1,9 @@
 id: cooking_oil
-name_en: cooking oil
-name_fr: huile de cuisson
+names:
+  en:
+    name: cooking oil
+  fr:
+    name: huile de cuisson
 serving_mode: volume
 food_group: fat
 states:

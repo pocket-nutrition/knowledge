@@ -1,6 +1,9 @@
 id: cannabi
-name_en: cannabis
-name_fr: cannabis
+names:
+  en:
+    name: cannabis
+  fr:
+    name: cannabis
 serving_mode: weight
 food_group: other
 states:

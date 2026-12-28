@@ -1,4 +1,4 @@
-canonical_ingredient_id: caribou
+canonical_ingredient_id: null
 confidence: 0.9
 label: Caribou
 match_method: auto_ai

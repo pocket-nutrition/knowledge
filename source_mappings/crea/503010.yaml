@@ -1,0 +1,9 @@
+source: crea
+source_id: '503010'
+label: Stock Cubes
+meta:
+  foodex2: A043F
+  name_original: Dadi da brodo
+canonical_ingredient_id: bouillon_cube
+confidence: 0.8
+match_method: manual

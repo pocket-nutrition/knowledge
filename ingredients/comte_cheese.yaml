@@ -1,8 +1,12 @@
 id: comte_cheese
-name_en: comté cheese
-name_fr: fromage comté
+names:
+  en:
+    name: comté cheese
+  fr:
+    name: fromage comté
 serving_mode: weight
 food_group: dairy
+foodex2: A02ZM
 states:
   raw:
     portion_g: 30.0

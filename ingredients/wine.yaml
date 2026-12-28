@@ -1,6 +1,9 @@
 id: wine
-name_en: wine
-name_fr: vin
+names:
+  en:
+    name: wine
+  fr:
+    name: vin
 serving_mode: volume
 food_group: alcohol
 states:

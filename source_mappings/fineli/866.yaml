@@ -1,0 +1,9 @@
+source: fineli
+source_id: '866'
+label: LOBSTER
+meta:
+  foodex2: A02FP
+  name_original: HUMMERI
+canonical_ingredient_id: lobster
+confidence: 0.8
+match_method: foodex2

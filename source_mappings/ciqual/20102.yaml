@@ -3,7 +3,13 @@ source_id: '20102'
 canonical_ingredient_id: button_mushroom
 label: Champignon de Paris ou champignon de couche, bouilli/cuit à l'eau
 cooking_method: boiled
-match_method: manual
-confidence: 1.0
+match_method: ai_review
+confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reader: ai
+  reason: Button mushroom, boiled.
+  rechecked_by: ai

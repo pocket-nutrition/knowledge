@@ -1,6 +1,9 @@
 id: strawberry_puree
-name_en: strawberry purée
-name_fr: purée de fraise
+names:
+  en:
+    name: strawberry purée
+  fr:
+    name: purée de fraise
 serving_mode: measure
 food_group: fruit
 states:

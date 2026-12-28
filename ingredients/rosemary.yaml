@@ -1,8 +1,12 @@
 id: rosemary
-name_en: rosemary
-name_fr: romarin
+names:
+  en:
+    name: rosemary
+  fr:
+    name: romarin
 serving_mode: measure
 food_group: spice_herb
+foodex2: A00YF
 states:
   raw:
     portion_g: 1.0

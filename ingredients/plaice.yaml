@@ -1,14 +1,18 @@
 id: plaice
-name_en: plaice
-name_fr: plie
+names:
+  en:
+    name: plaice
+  fr:
+    name: plie
+    aliases:
+    - carrelet
 serving_mode: weight
 food_group: fish
+foodex2: A02BC
 states:
   cooked:
     portion_g: 130.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: steamed
-aliases_fr:
-- carrelet
 display_unit: g

@@ -1,8 +1,12 @@
 id: evaporated_milk
-name_en: evaporated milk
-name_fr: lait évaporé
+names:
+  en:
+    name: evaporated milk
+  fr:
+    name: lait évaporé
 serving_mode: volume
 food_group: dairy
+foodex2: A02PG
 states:
   raw:
     portion_g: 30.0

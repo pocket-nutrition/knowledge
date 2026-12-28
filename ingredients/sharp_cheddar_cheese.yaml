@@ -1,6 +1,9 @@
 id: sharp_cheddar_cheese
-name_en: sharp cheddar cheese
-name_fr: cheddar vieux
+names:
+  en:
+    name: sharp cheddar cheese
+  fr:
+    name: cheddar vieux
 serving_mode: weight
 food_group: dairy
 states:

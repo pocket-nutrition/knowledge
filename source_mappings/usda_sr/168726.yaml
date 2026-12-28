@@ -1,9 +1,14 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: beef_steak_raw
+confidence: 0.9
 label: Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8" fat, all
   grades, raw
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Beef Products
 source: usda_sr
 source_id: '168726'
+review:
+  ingredient: beef_steak_raw
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

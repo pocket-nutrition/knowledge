@@ -1,6 +1,9 @@
 id: turkey_stock
-name_en: turkey stock
-name_fr: fond de dinde
+names:
+  en:
+    name: turkey stock
+  fr:
+    name: fond de dinde
 serving_mode: volume
 food_group: sauce
 states:
@@ -11,7 +14,7 @@ states:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

@@ -1,8 +1,17 @@
 id: porcini
-name_en: porcini
-name_fr: cèpe
+names:
+  en:
+    name: porcini
+    aliases:
+    - cep
+    - porcini mushroom
+  fr:
+    name: cèpe
+    aliases:
+    - bolet
 serving_mode: weight
 food_group: vegetable
+foodex2: A00TG
 states:
   cooked: {}
   raw:
@@ -10,8 +19,3 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- cep
-- porcini mushroom
-aliases_fr:
-- bolet

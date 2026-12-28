@@ -1,0 +1,10 @@
+source: bls
+source_id: G341152
+label: Red cabbage stewed
+meta:
+  group: G
+  name_de: Rotkohl gedünstet
+canonical_ingredient_id: red_cabbage
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed

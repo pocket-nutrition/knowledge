@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2533'
+label: Mushroom, common, pan-fried / Sjampinjong, champignon, stekt
+canonical_ingredient_id: button_mushroom
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Common mushroom pan-fried, almost no fat; fits fried mushroom.
+  reader: ai

@@ -1,8 +1,14 @@
 id: pont_leveque
-name_en: Pont l'Évêque
-name_fr: Pont l'Évêque
+names:
+  en:
+    name: Pont l'Évêque
+  fr:
+    name: Pont l’Évêque
+    aliases:
+    - fromage Pont-l’Évêque
 serving_mode: weight
 food_group: dairy
+foodex2: A030X
 states:
   raw:
     portion_g: 30.0
@@ -10,6 +16,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_fr:
-- fromage Pont-l'Évêque
 display_unit: g

@@ -1,0 +1,10 @@
+source: bls
+source_id: U211162
+label: Beef fillet (tenderloin) fried in the oven without fat
+meta:
+  group: U
+  name_de: Rind Filet/Lende, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

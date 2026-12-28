@@ -1,6 +1,9 @@
 id: vegan_ranch
-name_en: vegan ranch
-name_fr: sauce ranch végan
+names:
+  en:
+    name: vegan ranch
+  fr:
+    name: sauce ranch végan
 serving_mode: measure
 food_group: sauce
 states:

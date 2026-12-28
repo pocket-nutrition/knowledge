@@ -1,4 +1,4 @@
-canonical_ingredient_id: beef_sausage
+canonical_ingredient_id: null
 confidence: 0.9
 label: Beef sausage
 match_method: name_en_exact

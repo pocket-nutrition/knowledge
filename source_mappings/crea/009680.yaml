@@ -1,0 +1,9 @@
+source: crea
+source_id: 009680
+label: Palm Oil
+meta:
+  foodex2: A037N
+  name_original: Olio di palma
+canonical_ingredient_id: palm_oil
+confidence: 0.8
+match_method: name_en_exact

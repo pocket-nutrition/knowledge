@@ -1,8 +1,12 @@
 id: somen_noodle
-name_en: somen noodle
-name_fr: nouille somen
+names:
+  en:
+    name: somen noodle
+  fr:
+    name: nouille somen
 serving_mode: weight
 food_group: cereal
+variant_of: noodle
 states:
   raw:
     portion_g: 80.0

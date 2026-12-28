@@ -1,6 +1,9 @@
 id: seasoned_pepper
-name_en: seasoned pepper
-name_fr: poivre assaisonné
+names:
+  en:
+    name: seasoned pepper
+  fr:
+    name: poivre assaisonné
 serving_mode: measure
 food_group: spice_herb
 states:

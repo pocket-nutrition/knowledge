@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '327'
+label: Brussels sprouts
+meta:
+  foodex2: A00FV
+  name_original: Brysselkål
+canonical_ingredient_id: brussels_sprout
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '810'
+label: Rice flour white
+meta:
+  foodex2: A003F
+  name_original: Rismjöl vitt
+canonical_ingredient_id: rice_flour
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '296'
+label: Redfish, raw
+meta:
+  foodex2: A02AM
+  name_original: Uer, rå
+canonical_ingredient_id: redfish
+confidence: 0.8
+match_method: foodex2

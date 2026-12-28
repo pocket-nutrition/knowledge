@@ -1,0 +1,12 @@
+source: fineli
+source_id: '31179'
+label: QUINOA, COOKED WITHOUT SALT / KVINOA, KEITETTY, SUOLATON
+canonical_ingredient_id: quinoa
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: quinoa
+  verdict: same_food
+  reason: Cooked without salt; values fit.
+  reader: ai

@@ -1,0 +1,9 @@
+source: frida
+source_id: '872'
+label: Dock (US), sorrel (UK), raw
+meta:
+  foodex2: A00YL
+  name_original: Syre (krydderplante), rå
+canonical_ingredient_id: sorrel
+confidence: 0.8
+match_method: foodex2

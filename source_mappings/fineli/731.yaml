@@ -1,0 +1,9 @@
+source: fineli
+source_id: '731'
+label: LAMB
+meta:
+  foodex2: A01RK
+  name_original: LAMPAANLIHA, RASVAINEN
+canonical_ingredient_id: lamb
+confidence: 0.8
+match_method: name_en_exact

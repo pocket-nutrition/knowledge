@@ -1,8 +1,14 @@
 id: pork_kidney
-name_en: pork kidney
-name_fr: rognon de porc
+names:
+  en:
+    name: pork kidney
+    aliases:
+    - pig kidney
+  fr:
+    name: rognon de porc
 serving_mode: weight
 food_group: meat
+foodex2: A01YM
 states:
   raw:
     portion_g: 150.0

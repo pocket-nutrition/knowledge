@@ -1,8 +1,16 @@
 id: saint_marcellin
-name_en: Saint-Marcellin
-name_fr: Saint-Marcellin
+names:
+  en:
+    name: Saint-Marcellin
+    aliases:
+    - Saint Marcellin cheese
+  fr:
+    name: Saint-Marcellin
+    aliases:
+    - fromage Saint-Marcellin
 serving_mode: weight
 food_group: dairy
+foodex2: A02SF
 states:
   processed:
     portion_g: 30.0
@@ -11,8 +19,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- Saint Marcellin cheese
-aliases_fr:
-- fromage Saint-Marcellin
 display_unit: g

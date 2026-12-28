@@ -1,0 +1,10 @@
+source: bls
+source_id: G760100
+label: Pea green, raw
+meta:
+  group: G
+  name_de: Erbse grün, roh
+canonical_ingredient_id: green_peas
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

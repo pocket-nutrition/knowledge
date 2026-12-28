@@ -1,6 +1,9 @@
 id: yaki_nori
-name_en: yaki-nori
-name_fr: yaki-nori
+names:
+  en:
+    name: yaki-nori
+  fr:
+    name: yaki-nori
 serving_mode: weight
 food_group: seaweed
 states:

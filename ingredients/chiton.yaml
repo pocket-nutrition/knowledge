@@ -1,6 +1,9 @@
 id: chiton
-name_en: chiton
-name_fr: chiton
+names:
+  en:
+    name: chiton
+  fr:
+    name: chiton
 serving_mode: weight
 food_group: shellfish
 states:

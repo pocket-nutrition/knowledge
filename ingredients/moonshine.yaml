@@ -1,6 +1,9 @@
 id: moonshine
-name_en: moonshine
-name_fr: alcool de contrebande
+names:
+  en:
+    name: moonshine
+  fr:
+    name: alcool de contrebande
 serving_mode: measure
 food_group: alcohol
 states:

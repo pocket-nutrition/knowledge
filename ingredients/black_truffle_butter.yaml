@@ -1,6 +1,9 @@
 id: black_truffle_butter
-name_en: black truffle butter
-name_fr: beurre de truffe noire
+names:
+  en:
+    name: black truffle butter
+  fr:
+    name: beurre de truffe noire
 serving_mode: measure
 food_group: fat
 states:

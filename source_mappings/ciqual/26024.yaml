@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '26024'
-canonical_ingredient_id: cod
+canonical_ingredient_id: salt_cod
 label: Morue, salée, bouillie/cuite à l'eau
 cooking_method: boiled
-match_method: auto_before_comma
-confidence: 0.8
+match_method: ai_review
+confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: salt_cod
+  verdict: same_food
+  reader: ai
+  reason: Salted cod, boiled.
+  rechecked_by: ai

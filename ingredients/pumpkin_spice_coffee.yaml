@@ -1,6 +1,9 @@
 id: pumpkin_spice_coffee
-name_en: pumpkin spice coffee
-name_fr: café aux épices de citrouille
+names:
+  en:
+    name: pumpkin spice coffee
+  fr:
+    name: café aux épices de citrouille
 serving_mode: volume
 food_group: beverage
 states:

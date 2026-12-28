@@ -1,0 +1,15 @@
+source: bls
+source_id: E105182
+label: Quail egg fried without fat (pan)
+meta:
+  group: E
+  name_de: Wachtelei gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: quail_egg
+confidence: 0.95
+match_method: auto_precise
+cooking_method: fried
+review:
+  ingredient: quail_egg
+  verdict: same_food
+  reason: Quail egg pan-fried without added fat.
+  reader: ai

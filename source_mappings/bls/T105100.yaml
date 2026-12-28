@@ -1,0 +1,10 @@
+source: bls
+source_id: T105100
+label: Sardine raw
+meta:
+  group: T
+  name_de: Sardine roh
+canonical_ingredient_id: sardine
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

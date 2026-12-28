@@ -1,6 +1,9 @@
 id: vegetable_soup_mix
-name_en: vegetable soup mix
-name_fr: préparation pour soupe de légumes
+names:
+  en:
+    name: vegetable soup mix
+  fr:
+    name: préparation pour soupe de légumes
 serving_mode: measure
 food_group: prepared_dish
 states:

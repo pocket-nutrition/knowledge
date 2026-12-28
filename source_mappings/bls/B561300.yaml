@@ -1,0 +1,10 @@
+source: bls
+source_id: B561300
+label: Spelt roll with oilseeds
+meta:
+  group: B
+  name_de: Dinkelbrötchen mit Ölsamen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: clamato
-name_en: clamato
-name_fr: clamato
+names:
+  en:
+    name: clamato
+  fr:
+    name: clamato
 serving_mode: volume
 food_group: beverage
 states:

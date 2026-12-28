@@ -1,0 +1,10 @@
+source: bls
+source_id: C332000
+label: Millet raw
+meta:
+  group: C
+  name_de: Hirse roh
+canonical_ingredient_id: millet
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

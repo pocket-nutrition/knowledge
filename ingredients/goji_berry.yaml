@@ -1,7 +1,10 @@
 id: goji_berry
-name_en: goji berry
-name_fr: baie de goji
-name_en_plural: Goji berries
+names:
+  en:
+    name: goji berry
+    plural: Goji berries
+  fr:
+    name: baie de goji
 food_group: fruit
 states:
   raw:

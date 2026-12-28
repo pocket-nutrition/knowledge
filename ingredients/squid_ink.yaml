@@ -1,6 +1,9 @@
 id: squid_ink
-name_en: squid ink
-name_fr: encre de seiche
+names:
+  en:
+    name: squid ink
+  fr:
+    name: encre de seiche
 serving_mode: measure
 food_group: other
 states:

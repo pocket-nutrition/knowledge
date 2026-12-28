@@ -1,6 +1,9 @@
 id: cinnamon_candy
-name_en: cinnamon candy
-name_fr: bonbon à la cannelle
+names:
+  en:
+    name: cinnamon candy
+  fr:
+    name: bonbon à la cannelle
 serving_mode: weight
 food_group: sweetener
 states:

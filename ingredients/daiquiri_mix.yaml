@@ -1,6 +1,9 @@
 id: daiquiri_mix
-name_en: daiquiri mix
-name_fr: préparation pour daiquiri
+names:
+  en:
+    name: daiquiri mix
+  fr:
+    name: préparation pour daiquiri
 serving_mode: volume
 food_group: beverage
 states:

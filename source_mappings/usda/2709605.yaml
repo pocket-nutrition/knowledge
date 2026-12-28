@@ -1,4 +1,4 @@
-canonical_ingredient_id: lamb_quarter
+canonical_ingredient_id: null
 confidence: 0.9
 label: Lambsquarter, cooked
 match_method: auto_ai

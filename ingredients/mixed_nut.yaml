@@ -1,6 +1,9 @@
 id: mixed_nut
-name_en: mixed nut
-name_fr: noix (mélange)
+names:
+  en:
+    name: mixed nut
+  fr:
+    name: noix (mélange)
 serving_mode: weight
 food_group: nut_seed
 states:

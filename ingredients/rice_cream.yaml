@@ -1,6 +1,9 @@
 id: rice_cream
-name_en: rice cream
-name_fr: crème de riz
+names:
+  en:
+    name: rice cream
+  fr:
+    name: crème de riz
 serving_mode: weight
 food_group: cereal
 states:

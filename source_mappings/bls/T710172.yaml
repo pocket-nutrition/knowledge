@@ -1,0 +1,10 @@
+source: bls
+source_id: T710172
+label: Crayfish boiled, grilled
+meta:
+  group: T
+  name_de: Edelkrebs/Flusskrebs, gekocht, gegrillt
+canonical_ingredient_id: crayfish
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

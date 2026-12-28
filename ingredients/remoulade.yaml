@@ -1,8 +1,12 @@
 id: remoulade
-name_en: remoulade
-name_fr: remoulade
+names:
+  en:
+    name: remoulade
+  fr:
+    name: remoulade
 serving_mode: measure
 food_group: sauce
+foodex2: A0F1M
 states:
   raw:
     portion_g: 15.0

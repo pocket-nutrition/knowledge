@@ -1,0 +1,10 @@
+source: bls
+source_id: T207162
+label: Saithe/pollack, fried without fat (oven)
+meta:
+  group: T
+  name_de: Köhler/Seelachs, gebraten ohne Fett (Ofen)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: roasted

@@ -1,8 +1,12 @@
 id: duck_breast
-name_en: duck breast
-name_fr: magret de canard
+names:
+  en:
+    name: duck breast
+  fr:
+    name: magret de canard
 serving_mode: weight
 food_group: meat
+foodex2: A01SR
 states:
   cooked:
     portion_g: 150.0

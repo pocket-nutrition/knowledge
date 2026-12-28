@@ -1,6 +1,9 @@
 id: blueberry_syrup
-name_en: blueberry syrup
-name_fr: sirop de myrtille
+names:
+  en:
+    name: blueberry syrup
+  fr:
+    name: sirop de myrtille
 serving_mode: volume
 food_group: sweetener
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: ml
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

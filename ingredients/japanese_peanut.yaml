@@ -1,6 +1,9 @@
 id: japanese_peanut
-name_en: japanese peanut
-name_fr: cacahuète japonaise (enrobée)
+names:
+  en:
+    name: japanese peanut
+  fr:
+    name: cacahuète japonaise (enrobée)
 serving_mode: weight
 food_group: nut_seed
 states:

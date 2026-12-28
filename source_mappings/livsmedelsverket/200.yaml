@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '200'
+label: Bread white wheat app. 2.5% fibre e.g.baguette
+meta:
+  foodex2: A004X
+  name_original: Bröd vitt vete fibrer ca 2,5% typ baguette
+canonical_ingredient_id: wheat_bread
+confidence: 0.8
+match_method: foodex2

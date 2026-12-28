@@ -1,10 +1,16 @@
 id: portobello_mushroom
-name_en: portobello mushroom
-name_fr: champignon portobello
+names:
+  en:
+    name: portobello mushroom
+  fr:
+    name: champignon portobello
 food_group: vegetable
 states:
   cooked:
     portion_g: 80.0
+    density_g_ml: 0.51
+  raw:
+    density_g_ml: 0.36
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: grilled

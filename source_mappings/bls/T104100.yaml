@@ -1,0 +1,10 @@
+source: bls
+source_id: T104100
+label: Anchovy raw
+meta:
+  group: T
+  name_de: Sardelle roh
+canonical_ingredient_id: anchovy_raw
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

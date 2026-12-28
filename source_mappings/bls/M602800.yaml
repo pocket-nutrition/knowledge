@@ -1,0 +1,9 @@
+source: bls
+source_id: M602800
+label: Camembert cheese min. 60 % fat in dry matter
+meta:
+  group: M
+  name_de: Camembert mind. 60 % Fett i. Tr.
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

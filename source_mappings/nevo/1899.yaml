@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1899'
+label: Coquilles scallop shell St. Jacques raw
+meta:
+  foodex2: A02HN
+  name_original: Jacobsschelpen rauw
+canonical_ingredient_id: scallop
+confidence: 0.8
+match_method: foodex2

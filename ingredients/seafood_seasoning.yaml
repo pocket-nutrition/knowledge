@@ -1,6 +1,9 @@
 id: seafood_seasoning
-name_en: seafood seasoning
-name_fr: assaisonnement pour fruits de mer
+names:
+  en:
+    name: seafood seasoning
+  fr:
+    name: assaisonnement pour fruits de mer
 serving_mode: measure
 food_group: spice_herb
 states:

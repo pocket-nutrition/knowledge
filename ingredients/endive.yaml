@@ -1,10 +1,19 @@
 id: endive
-name_en: endive
-name_fr: endive
+names:
+  en:
+    name: curly endive
+    aliases:
+    - frisée
+    - frisee
+  fr:
+    name: chicorée frisée
+    aliases:
+    - frisée
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.21
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

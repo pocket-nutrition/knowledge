@@ -1,6 +1,9 @@
 id: young_coconut
-name_en: young coconut
-name_fr: noix de coco jeune
+names:
+  en:
+    name: young coconut
+  fr:
+    name: noix de coco jeune
 serving_mode: weight
 food_group: fruit
 states:

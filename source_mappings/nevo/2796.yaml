@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2796'
+label: Wheat bread roll brown hard
+meta:
+  foodex2: A005E
+  name_original: Tarwebroodje bruin hard
+canonical_ingredient_id: whole_wheat_bread
+confidence: 0.8
+match_method: foodex2

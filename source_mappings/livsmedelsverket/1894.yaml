@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1894'
+label: Golden syrup
+meta:
+  foodex2: A034D
+  name_original: Ljus sirap
+canonical_ingredient_id: golden_syrup
+confidence: 0.8
+match_method: foodex2

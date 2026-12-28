@@ -1,6 +1,9 @@
 id: malt_sugar
-name_en: malt sugar
-name_fr: sucre de malt
+names:
+  en:
+    name: malt sugar
+  fr:
+    name: sucre de malt
 serving_mode: weight
 food_group: sweetener
 states:

@@ -1,6 +1,9 @@
 id: karashi
-name_en: karashi
-name_fr: moutarde japonaise
+names:
+  en:
+    name: karashi
+  fr:
+    name: moutarde japonaise
 serving_mode: measure
 food_group: spice_herb
 states:

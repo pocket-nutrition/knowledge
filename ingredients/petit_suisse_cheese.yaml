@@ -1,9 +1,12 @@
 id: petit_suisse_cheese
-name_en: petit-suisse cheese
-name_fr: fromage petit-suisse
+names:
+  en:
+    name: petit-suisse cheese
+    unit_label: pot
+  fr:
+    name: fromage petit-suisse
+    unit_label: pot
 serving_mode: item
-unit_label_en: pot
-unit_label_fr: pot
 food_group: dairy
 states:
   raw:

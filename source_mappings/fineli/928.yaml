@@ -1,0 +1,9 @@
+source: fineli
+source_id: '928'
+label: SOFT DRINK, COLA, AVERAGE
+meta:
+  foodex2: A03FR
+  name_original: VIRVOITUSJUOMA, KOLAJUOMA, KESKIARVO
+canonical_ingredient_id: coke
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '5581'
+label: Flour oat wholemeal
+meta:
+  foodex2: A002Y
+  name_original: Meel haver- volkoren
+canonical_ingredient_id: oat_flour
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709576'
-canonical_ingredient_id: collard_greens
+canonical_ingredient_id: null
 label: Collards, raw
 cooking_method: raw
 match_method: auto_ai

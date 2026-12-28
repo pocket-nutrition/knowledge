@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709483'
-canonical_ingredient_id: potato
+canonical_ingredient_id: null
 label: Potato, hash brown, from fresh
 cooking_method: fried
 match_method: name_en_before_comma

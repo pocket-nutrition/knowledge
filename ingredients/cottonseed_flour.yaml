@@ -1,6 +1,9 @@
 id: cottonseed_flour
-name_en: cottonseed flour
-name_fr: farine de graines de coton
+names:
+  en:
+    name: cottonseed flour
+  fr:
+    name: farine de graines de coton
 serving_mode: weight
 food_group: cereal
 states:

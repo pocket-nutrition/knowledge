@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1690'
+label: Ice cream vanilla flavour app. 8% fat
+meta:
+  foodex2: A02QA
+  name_original: Glass vaniljsmak fett ca 8%
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

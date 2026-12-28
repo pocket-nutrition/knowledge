@@ -1,6 +1,9 @@
 id: butternut_squash_soup
-name_en: butternut squash soup
-name_fr: soupe de courge butternut
+names:
+  en:
+    name: butternut squash soup
+  fr:
+    name: soupe de courge butternut
 serving_mode: volume
 food_group: prepared_dish
 states:
@@ -10,7 +13,7 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - bowl
 - cup

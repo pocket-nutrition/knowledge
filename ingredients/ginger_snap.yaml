@@ -1,9 +1,12 @@
 id: ginger_snap
-name_en: ginger snap
-name_fr: biscuit au gingembre
+names:
+  en:
+    name: ginger snap
+    unit_label: cookie
+  fr:
+    name: biscuit au gingembre
+    unit_label: biscuit
 serving_mode: item
-unit_label_en: cookie
-unit_label_fr: biscuit
 food_group: baked_good
 states:
   raw:

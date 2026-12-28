@@ -1,0 +1,10 @@
+source: bls
+source_id: F331100
+label: Mulberry raw
+meta:
+  group: F
+  name_de: Maulbeere roh
+canonical_ingredient_id: mulberry
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,22 +1,29 @@
 id: chili_pepper
-name_en: chili pepper
-name_fr: piment
+names:
+  en:
+    name: chili pepper
+    aliases:
+    - chilli
+    - hot pepper
+    - chili
+    - chile pepper
+    unit_label: chili
+  fr:
+    name: piment
+    aliases:
+    - piment fort
+    - piment rouge
+    unit_label: piment
 serving_mode: item
-unit_label_en: chili
-unit_label_fr: piment
 food_group: vegetable
+foodex2: A00JB
 states:
   raw:
     portion_g: 20.0
     density_g_ml: 1.014
+  cooked:
+    density_g_ml: 0.63
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- chilli
-- hot pepper
-- chili
-aliases_fr:
-- piment fort
-- piment rouge
 display_unit: g

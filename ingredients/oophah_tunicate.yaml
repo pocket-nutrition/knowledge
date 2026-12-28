@@ -1,6 +1,13 @@
 id: oophah_tunicate
-name_en: Oopah Tunicate
-name_fr: Oopah (Tunicate)
+names:
+  en:
+    name: Oopah Tunicate
+    aliases:
+    - oopah
+  fr:
+    name: Oopah (Tunicate)
+    aliases:
+    - oopah
 food_group: shellfish
 states:
   raw:

@@ -1,8 +1,12 @@
 id: tete_de_moine
-name_en: Tête de Moine cheese
-name_fr: Tête de moine
+names:
+  en:
+    name: Tête de Moine cheese
+  fr:
+    name: Tête de moine
 serving_mode: weight
 food_group: dairy
+foodex2: A02XN
 states:
   raw:
     portion_g: 30.0

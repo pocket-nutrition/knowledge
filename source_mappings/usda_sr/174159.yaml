@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.65
+canonical_ingredient_id: chocolate_milk_powder
+confidence: 0.9
 label: Beverages, chocolate-flavor beverage mix for milk, powder, with added nutrients
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Beverages
 source: usda_sr
 source_id: '174159'
+review:
+  ingredient: chocolate_milk_powder
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

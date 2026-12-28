@@ -1,16 +1,20 @@
 id: kumquat
-name_en: kumquat
-name_fr: kumquat
-name_en_plural: kumquats
-name_fr_plural: kumquats
+names:
+  en:
+    name: kumquat
+    plural: kumquats
+    unit_label: kumquat
+  fr:
+    name: kumquat
+    plural: kumquats
+    unit_label: kumquat
 serving_mode: item
-unit_label_en: kumquat
-unit_label_fr: kumquat
 food_group: fruit
+foodex2: A0DRT
 states:
   raw:
     portion_g: 19.0
-    density_g_ml: 1.059
+    density_g_ml: 0.78
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

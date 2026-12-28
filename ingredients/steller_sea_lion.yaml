@@ -1,6 +1,9 @@
 id: steller_sea_lion
-name_en: Steller sea lion
-name_fr: Lion de mer Steller
+names:
+  en:
+    name: Steller sea lion
+  fr:
+    name: Lion de mer Steller
 serving_mode: weight
 food_group: meat
 states:

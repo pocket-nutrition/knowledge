@@ -1,0 +1,12 @@
+source: crea
+source_id: '005752'
+label: Zucchini Squash (dark green), in pain grilled, no salt / Zucchine, scure, cotte, in padella grigliate
+canonical_ingredient_id: zucchini
+cooking_method: grilled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: zucchini
+  verdict: same_food
+  reason: Pan-grilled, no added fat; values fit grilled.
+  reader: ai

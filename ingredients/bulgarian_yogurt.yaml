@@ -1,6 +1,9 @@
 id: bulgarian_yogurt
-name_en: bulgarian yogurt
-name_fr: yaourt bulgare
+names:
+  en:
+    name: bulgarian yogurt
+  fr:
+    name: yaourt bulgare
 serving_mode: weight
 food_group: dairy
 states:

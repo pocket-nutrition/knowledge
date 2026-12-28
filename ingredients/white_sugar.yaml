@@ -1,20 +1,27 @@
 id: white_sugar
-name_en: white sugar
-name_fr: sucre blanc
-serving_mode: weight
+names:
+  en:
+    name: white sugar
+    aliases:
+    - sugar
+    - granulated sugar
+  fr:
+    name: sucre blanc
+    aliases:
+    - sucre
+    - sucre en poudre
+    - sucre semoule
+    - sucre granulé
+serving_mode: measure
 food_group: sweetener
+foodex2: A032J
 states:
   raw:
-    portion_g: 10.0
+    portion_g: 5.0
     density_g_ml: 0.85
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- granulated sugar
-aliases_fr:
-- sucre en poudre
-- sucre semoule
 serving_unit_types:
 - teaspoon
 - tablespoon

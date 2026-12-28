@@ -1,6 +1,9 @@
 id: cambozola_cheese
-name_en: cambozola cheese
-name_fr: fromage cambozola
+names:
+  en:
+    name: cambozola cheese
+  fr:
+    name: fromage cambozola
 serving_mode: weight
 food_group: dairy
 states:

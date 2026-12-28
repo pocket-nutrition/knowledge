@@ -1,0 +1,10 @@
+source: bls
+source_id: G890902
+label: Cornichons pickled, canned, drained
+meta:
+  group: G
+  name_de: Cornichons gesäuert, abgetropft
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

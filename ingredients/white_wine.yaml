@@ -1,8 +1,12 @@
 id: white_wine
-name_en: white wine
-name_fr: vin blanc
+names:
+  en:
+    name: white wine
+  fr:
+    name: vin blanc
 serving_mode: volume
 food_group: alcohol
+foodex2: A03MV
 states:
   raw:
     portion_g: 100.0

@@ -1,16 +1,20 @@
 id: whelk
-name_en: whelk
-name_fr: bulot
+names:
+  en:
+    name: whelk
+    aliases:
+    - sea snail
+  fr:
+    name: bulot
+    aliases:
+    - buccin
 serving_mode: weight
 food_group: shellfish
+foodex2: A02GX
 states:
   raw:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: steamed
-aliases_en:
-- sea snail
-aliases_fr:
-- buccin
 display_unit: g

@@ -1,6 +1,9 @@
 id: bearded_seal_oil
-name_en: bearded seal oil
-name_fr: huile de phoque barbu
+names:
+  en:
+    name: bearded seal oil
+  fr:
+    name: huile de phoque barbu
 serving_mode: measure
 food_group: fat
 states:

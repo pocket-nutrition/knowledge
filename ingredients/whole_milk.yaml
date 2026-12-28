@@ -1,8 +1,15 @@
 id: whole_milk
-name_en: whole milk
-name_fr: lait entier
+names:
+  en:
+    name: whole milk
+    aliases:
+    - full-fat milk
+    - full cream milk
+  fr:
+    name: lait entier
 serving_mode: volume
 food_group: dairy
+foodex2: A02LY
 states:
   raw:
     portion_g: 200.0
@@ -10,9 +17,6 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- full-fat milk
-- full cream milk
 serving_unit_types:
 - glass
 - cup

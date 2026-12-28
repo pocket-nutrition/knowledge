@@ -1,6 +1,9 @@
 id: pistachio_oil
-name_en: pistachio oil
-name_fr: huile de pistache
+names:
+  en:
+    name: pistachio oil
+  fr:
+    name: huile de pistache
 serving_mode: measure
 food_group: fat
 states:

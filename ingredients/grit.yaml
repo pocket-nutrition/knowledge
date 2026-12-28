@@ -1,13 +1,18 @@
 id: grit
-name_en: grit
-name_fr: gruau de maïs
-name_en_plural: grits
+names:
+  en:
+    name: grit
+    plural: grits
+  fr:
+    name: gruau de maïs
 serving_mode: weight
 food_group: cereal
 states:
   raw:
     portion_g: 45.0
     density_g_ml: 0.6
+  cooked:
+    density_g_ml: 1.01
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled

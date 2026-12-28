@@ -1,4 +1,4 @@
-canonical_ingredient_id: popcorn
+canonical_ingredient_id: null
 confidence: 0.75
 label: Popcorn, ready-to-eat, cheese flavored
 match_method: name_en_before_comma

@@ -1,6 +1,9 @@
 id: hilsa
-name_en: hilsa
-name_fr: alose hilsa
+names:
+  en:
+    name: hilsa
+  fr:
+    name: alose hilsa
 food_group: fish
 states:
   raw:

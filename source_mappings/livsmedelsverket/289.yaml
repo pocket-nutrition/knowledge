@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '289'
+label: Carrot
+meta:
+  foodex2: A00QH
+  name_original: Morot
+canonical_ingredient_id: carrot
+confidence: 0.8
+match_method: foodex2

@@ -1,15 +1,29 @@
 id: black_eyed_pea
-name_en: black-eyed pea
-name_fr: cornille
+names:
+  en:
+    name: black-eyed pea
+    aliases:
+    - blackeyed peas
+    - black eye beans
+    - cowpea
+  fr:
+    name: cornille
+    aliases:
+    - haricot à œil noir
+    - doliques à œil noir
+    - pois à œil noir
+    - dolique à œil noir
+    - haricots noirs à œil de chat
 serving_mode: weight
 food_group: legume
+foodex2: A012T
 states:
   cooked:
+    portion_g: 165.0
+    density_g_ml: 0.78
+  raw:
     portion_g: 60.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_fr:
-- haricot à œil noir
-- doliques à œil noir
+typical_state: boiled
 display_unit: g

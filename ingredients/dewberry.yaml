@@ -1,6 +1,9 @@
 id: dewberry
-name_en: dewberry
-name_fr: mûre
+names:
+  en:
+    name: dewberry
+  fr:
+    name: mûre
 serving_mode: weight
 food_group: fruit
 states:

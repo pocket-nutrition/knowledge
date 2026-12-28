@@ -1,6 +1,9 @@
 id: vegan_mayonnaise
-name_en: vegan mayonnaise
-name_fr: mayonnaise végétalienne
+names:
+  en:
+    name: vegan mayonnaise
+  fr:
+    name: mayonnaise végétalienne
 serving_mode: measure
 food_group: sauce
 states:

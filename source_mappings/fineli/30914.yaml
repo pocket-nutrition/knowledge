@@ -1,0 +1,9 @@
+source: fineli
+source_id: '30914'
+label: FLORENCE FENNEL
+meta:
+  foodex2: A00SA
+  name_original: FENKOLI, SALAATTIFENKOLI
+canonical_ingredient_id: fennel
+confidence: 0.8
+match_method: foodex2

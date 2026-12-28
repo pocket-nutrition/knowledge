@@ -1,0 +1,14 @@
+source: frida
+source_id: '3'
+label: Banana, raw
+meta:
+  foodex2: A0DQM
+  name_original: Banan, rå
+canonical_ingredient_id: banana
+confidence: 0.8
+match_method: name_en_exact
+review:
+  ingredient: banana
+  verdict: same_food
+  reason: Raw banana, values fit.
+  reader: ai

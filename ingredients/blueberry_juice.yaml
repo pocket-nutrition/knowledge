@@ -1,8 +1,12 @@
 id: blueberry_juice
-name_en: blueberry juice
-name_fr: jus de myrtille
+names:
+  en:
+    name: blueberry juice
+  fr:
+    name: jus de myrtille
 serving_mode: volume
 food_group: beverage
+foodex2: A0BY4
 states:
   raw:
     portion_g: 200.0

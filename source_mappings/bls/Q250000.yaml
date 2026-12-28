@@ -1,0 +1,10 @@
+source: bls
+source_id: Q250000
+label: Pumpkin seed oil
+meta:
+  group: Q
+  name_de: Kürbiskernöl
+canonical_ingredient_id: pumpkin_seed_oil
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

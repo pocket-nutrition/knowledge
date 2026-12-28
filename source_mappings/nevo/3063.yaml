@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3063'
+label: Syrup maple
+meta:
+  foodex2: A033Z
+  name_original: Siroop ahorn-
+canonical_ingredient_id: maple_syrup
+confidence: 0.8
+match_method: foodex2

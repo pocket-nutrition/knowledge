@@ -1,0 +1,9 @@
+source: bls
+source_id: R211200
+label: Ginger root raw
+meta:
+  group: R
+  name_de: Ingwer/Ingwerwurzel, roh
+canonical_ingredient_id: ginger_root
+confidence: 0.95
+match_method: auto_precise

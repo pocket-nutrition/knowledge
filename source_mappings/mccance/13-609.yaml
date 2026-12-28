@@ -1,6 +1,6 @@
 source: mccance
 source_id: 13-609
-canonical_ingredient_id: sweetcorn
+canonical_ingredient_id: sweet_corn
 label: Sweetcorn, dried
 cooking_method: dry
 match_method: auto_ai

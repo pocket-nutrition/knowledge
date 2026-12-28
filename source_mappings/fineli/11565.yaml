@@ -1,0 +1,12 @@
+source: fineli
+source_id: '11565'
+label: CHICKEN BREAST STRIPS WITHOUT SKIN / BROILERI, RINTAFILEE, NAHATON, SUIKALE, LEIKE
+canonical_ingredient_id: chicken_breast
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_breast
+  verdict: variety
+  reason: Breast strips without skin; a cut of the same meat.
+  reader: ai

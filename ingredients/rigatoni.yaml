@@ -1,6 +1,9 @@
 id: rigatoni
-name_en: rigatoni
-name_fr: rigatoni
+names:
+  en:
+    name: rigatoni
+  fr:
+    name: rigatoni
 serving_mode: weight
 food_group: cereal
 states:
@@ -11,3 +14,4 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
 display_unit: g
+extends: pasta

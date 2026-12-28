@@ -1,6 +1,9 @@
 id: freeze_dried_strawberry
-name_en: freeze-dried strawberry
-name_fr: fraise lyophilisée
+names:
+  en:
+    name: freeze-dried strawberry
+  fr:
+    name: fraise lyophilisée
 serving_mode: weight
 food_group: fruit
 states:

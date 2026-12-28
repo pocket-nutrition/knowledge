@@ -1,0 +1,9 @@
+source: fineli
+source_id: '34535'
+label: CHANTERELLE, KOKT
+meta:
+  foodex2: A00TE
+  name_original: KANTARELLI, KOKOON KEITETTY
+canonical_ingredient_id: chanterelle
+confidence: 0.8
+match_method: foodex2

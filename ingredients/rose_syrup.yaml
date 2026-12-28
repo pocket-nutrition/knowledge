@@ -1,6 +1,9 @@
 id: rose_syrup
-name_en: rose syrup
-name_fr: sirop de rose
+names:
+  en:
+    name: rose syrup
+  fr:
+    name: sirop de rose
 serving_mode: measure
 food_group: sweetener
 states:

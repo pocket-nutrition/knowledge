@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1532'
+label: Mustard
+meta:
+  foodex2: A044G
+  name_original: Sennep
+canonical_ingredient_id: mustard
+confidence: 0.8
+match_method: name_en_exact

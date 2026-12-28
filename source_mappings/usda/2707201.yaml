@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707201'
-canonical_ingredient_id: egg
+canonical_ingredient_id: null
 label: Egg omelet or scrambled egg, made with butter
 cooking_method: fried
 match_method: name_en_partial

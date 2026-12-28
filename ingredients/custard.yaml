@@ -1,6 +1,9 @@
 id: custard
-name_en: custard
-name_fr: crème anglaise
+names:
+  en:
+    name: custard
+  fr:
+    name: crème anglaise
 serving_mode: volume
 food_group: dairy
 states:

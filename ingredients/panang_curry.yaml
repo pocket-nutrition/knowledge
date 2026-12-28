@@ -1,6 +1,9 @@
 id: panang_curry
-name_en: panang curry
-name_fr: curry panang
+names:
+  en:
+    name: panang curry
+  fr:
+    name: curry panang
 serving_mode: measure
 food_group: prepared_dish
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 1.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

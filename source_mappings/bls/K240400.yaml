@@ -1,0 +1,10 @@
+source: bls
+source_id: K240400
+label: Potato dumpling (from raw potatoes) dehydrated product
+meta:
+  group: K
+  name_de: Kartoffelkloß (aus rohen Kartoffeln) Trockenprodukt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

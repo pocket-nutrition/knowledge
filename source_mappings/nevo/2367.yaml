@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2367'
+label: Peanut butter light
+meta:
+  foodex2: A01BN
+  name_original: Pindakaas light
+canonical_ingredient_id: peanut_butter
+confidence: 0.8
+match_method: foodex2

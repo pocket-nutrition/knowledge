@@ -1,0 +1,9 @@
+source: bls
+source_id: P285100
+label: White wine spritzer with carbonated lemonade
+meta:
+  group: P
+  name_de: Weißwein-Schorle, süß, mit Zitronenlimonade
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

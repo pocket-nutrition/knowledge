@@ -1,17 +1,18 @@
 id: tongue
-name_en: tongue
-name_fr: langue
+names:
+  en:
+    name: tongue
+  fr:
+    name: langue
 serving_mode: weight
 food_group: meat
+foodex2: A020S
 states:
   raw:
     portion_g: 150.0
     density_g_ml: 1.038
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- beef tongue
-aliases_fr:
-- langue de bœuf
+typical_state: boiled
 display_unit: g
+extends: beef_tongue

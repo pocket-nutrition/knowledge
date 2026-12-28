@@ -1,6 +1,9 @@
 id: short_cut_pasta
-name_en: short-cut pasta
-name_fr: pâtes courtes
+names:
+  en:
+    name: short-cut pasta
+  fr:
+    name: pâtes courtes
 serving_mode: weight
 food_group: cereal
 states:
@@ -11,3 +14,4 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
 display_unit: g
+extends: pasta

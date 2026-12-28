@@ -1,5 +1,5 @@
-canonical_ingredient_id: null
-confidence: 0.0
+canonical_ingredient_id: instant_coffee
+confidence: 0.9
 label: Beverages, coffee, instant, regular, powder
 match_method: auto_name
 meta:

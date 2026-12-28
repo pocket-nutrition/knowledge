@@ -1,0 +1,10 @@
+source: bls
+source_id: U821172
+label: Sheep loin (chop) grilled
+meta:
+  group: U
+  name_de: Schaf Rücken, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

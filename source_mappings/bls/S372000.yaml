@@ -1,0 +1,10 @@
+source: bls
+source_id: S372000
+label: Marshmallow
+meta:
+  group: S
+  name_de: Marshmallow (Schaumzuckerware)
+canonical_ingredient_id: marshmallow
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,12 @@
+source: crea
+source_id: '000046'
+label: Couscous, cooked / Couscous, cotto
+canonical_ingredient_id: couscous
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: couscous
+  verdict: same_food
+  reason: Cooked couscous; values fit.
+  reader: ai

@@ -1,6 +1,9 @@
 id: chopped_nut
-name_en: chopped nut
-name_fr: noix hachées
+names:
+  en:
+    name: chopped nut
+  fr:
+    name: noix hachées
 serving_mode: weight
 food_group: nut_seed
 states:

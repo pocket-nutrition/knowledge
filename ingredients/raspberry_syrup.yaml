@@ -1,6 +1,9 @@
 id: raspberry_syrup
-name_en: raspberry syrup
-name_fr: sirop de framboise
+names:
+  en:
+    name: raspberry syrup
+  fr:
+    name: sirop de framboise
 serving_mode: measure
 food_group: sweetener
 states:

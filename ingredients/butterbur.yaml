@@ -1,15 +1,21 @@
 id: butterbur
-name_en: Butterbur
-name_fr: pétasite
+names:
+  en:
+    name: Butterbur
+    aliases:
+    - fuki
+  fr:
+    name: pétasite
+    aliases:
+    - fuki
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.4
+  cooked:
+    density_g_ml: 0.52
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- fuki
-aliases_fr:
-- fuki
 display_unit: g

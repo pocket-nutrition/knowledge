@@ -1,0 +1,10 @@
+source: bls
+source_id: D4A3000
+label: Cheesecake (without cake base)
+meta:
+  group: D
+  name_de: Käsekuchen ohne Boden
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

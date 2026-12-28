@@ -1,0 +1,9 @@
+source: frida
+source_id: '952'
+label: Liqueur, coffee
+meta:
+  foodex2: A03NY
+  name_original: Likør, kaffe
+canonical_ingredient_id: coffee_liqueur
+confidence: 0.8
+match_method: foodex2

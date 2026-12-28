@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: lemonade_concentrate
+confidence: 0.9
 label: Lemonade, frozen concentrate, pink
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Beverages
 source: usda_sr
 source_id: '173666'
+review:
+  ingredient: lemonade_concentrate
+  verdict: same_food
+  reader: ai
+  reason: undiluted frozen lemonade concentrate

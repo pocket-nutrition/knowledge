@@ -1,6 +1,9 @@
 id: twiglets
-name_en: twiglets
-name_fr: twiglets
+names:
+  en:
+    name: twiglets
+  fr:
+    name: twiglets
 serving_mode: weight
 food_group: baked_good
 states:

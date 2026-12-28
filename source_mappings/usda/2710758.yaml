@@ -1,4 +1,4 @@
-canonical_ingredient_id: energy_drink
+canonical_ingredient_id: null
 confidence: 0.75
 label: Energy drink, sugar free (Monster)
 match_method: name_en_before_comma

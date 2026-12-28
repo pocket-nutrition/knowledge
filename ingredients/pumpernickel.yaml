@@ -1,10 +1,14 @@
 id: pumpernickel
-name_en: pumpernickel
-name_fr: pumpernickel
+names:
+  en:
+    name: pumpernickel
+    unit_label: slice
+  fr:
+    name: pumpernickel
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: baked_good
+foodex2: A005J
 states:
   raw:
     portion_g: 32.0

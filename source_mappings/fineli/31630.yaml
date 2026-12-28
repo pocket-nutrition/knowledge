@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31630'
+label: CHOCOLATE SANDWICH COOKIE, NATURALLY GLUTEN-FREE
+meta:
+  foodex2: A00AE
+  name_original: KEKSI, TUMMA TÄYTEKEKSI, LUONTAISESTI GLUTEENITON
+canonical_ingredient_id: chocolate_cookie
+confidence: 0.8
+match_method: foodex2

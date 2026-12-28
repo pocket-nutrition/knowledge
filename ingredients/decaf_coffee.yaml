@@ -1,6 +1,9 @@
 id: decaf_coffee
-name_en: decaf coffee
-name_fr: café décaféiné
+names:
+  en:
+    name: decaf coffee
+  fr:
+    name: café décaféiné
 serving_mode: volume
 food_group: beverage
 states:

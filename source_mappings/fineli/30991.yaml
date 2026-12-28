@@ -1,0 +1,9 @@
+source: fineli
+source_id: '30991'
+label: LINSEED, WHOLE
+meta:
+  foodex2: A015G
+  name_original: PELLAVANSIEMEN, KOKONAINEN
+canonical_ingredient_id: flax
+confidence: 0.8
+match_method: foodex2

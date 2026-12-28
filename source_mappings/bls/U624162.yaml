@@ -1,0 +1,10 @@
+source: bls
+source_id: U624162
+label: Pork loin (caudal part) fried without fat (oven)
+meta:
+  group: U
+  name_de: Schwein Kotelett (Rücken/caudal) gebraten ohne Fett (Ofen)
+canonical_ingredient_id: pork_loin
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

@@ -1,8 +1,12 @@
 id: andouillette
-name_en: andouillette
-name_fr: Andouillette
+names:
+  en:
+    name: andouillette
+  fr:
+    name: Andouillette
 serving_mode: weight
 food_group: processed_meat
+foodex2: A024F
 states:
   raw:
     portion_g: 150.0

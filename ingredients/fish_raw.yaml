@@ -1,12 +1,17 @@
 id: fish_raw
-name_en: Fish
-name_fr: poisson
+names:
+  en:
+    name: Fish
+  fr:
+    name: poisson
 serving_mode: weight
 food_group: fish
 states:
   raw:
     portion_g: 60.0
-    density_g_ml: 0.575
+    density_g_ml: 0.57
+  cooked:
+    density_g_ml: 0.57
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

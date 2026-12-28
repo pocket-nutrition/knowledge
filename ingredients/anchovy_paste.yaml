@@ -1,8 +1,12 @@
 id: anchovy_paste
-name_en: anchovy paste
-name_fr: pâte d'anchois
+names:
+  en:
+    name: anchovy paste
+  fr:
+    name: pâte d’anchois
 serving_mode: measure
 food_group: fish
+foodex2: A02KE
 states:
   raw:
     portion_g: 10.0

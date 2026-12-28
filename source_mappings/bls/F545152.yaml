@@ -1,0 +1,15 @@
+source: bls
+source_id: F545152
+label: Plantain stewed
+meta:
+  group: F
+  name_de: Kochbanane gedünstet
+canonical_ingredient_id: plantain
+confidence: 0.95
+match_method: auto_precise
+cooking_method: steamed
+review:
+  ingredient: plantain
+  verdict: same_food
+  reason: Stewed plantain, counted steamed; values plausible.
+  reader: ai

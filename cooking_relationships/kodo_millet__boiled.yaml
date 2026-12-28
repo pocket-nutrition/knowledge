@@ -1,0 +1,13 @@
+confidence: 0.72
+cooking_method: boiled
+notes: 'Inherited from millet (fsanz_npc, livsmedelsverket_yield): variant_of in ingredients/kodo_millet.yaml'
+nutrient_retention:
+  magnesium_mg: 0.78
+  niacin_mg: 0.78
+  phosphorus_mg: 0.78
+  potassium_mg: 0.75
+  vitamin_b6_mg: 0.68
+  vitamin_c_mg: 0.6
+raw_id: kodo_millet
+source: variant
+yield_factor: 3.002

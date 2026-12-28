@@ -1,6 +1,12 @@
 id: pandan_leaf
-name_en: pandan leaf
-name_fr: feuille de pandan
+names:
+  en:
+    name: pandan leaf
+    aliases:
+    - pandanus leaf
+    - screwpine leaf
+  fr:
+    name: feuille de pandan
 serving_mode: weight
 food_group: spice_herb
 states:
@@ -9,7 +15,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- pandanus leaf
-- screwpine leaf
 display_unit: g

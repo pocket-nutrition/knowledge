@@ -1,0 +1,10 @@
+source: bls
+source_id: U651100
+label: Pork breast tip, raw
+meta:
+  group: U
+  name_de: Schwein Brustspitze, roh
+canonical_ingredient_id: pork_belly
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

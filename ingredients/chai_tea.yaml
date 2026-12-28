@@ -1,6 +1,9 @@
 id: chai_tea
-name_en: chai tea
-name_fr: thé chaï
+names:
+  en:
+    name: chai tea
+  fr:
+    name: thé chaï
 serving_mode: volume
 food_group: beverage
 states:

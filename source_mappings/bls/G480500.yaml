@@ -1,0 +1,10 @@
+source: bls
+source_id: G480500
+label: Onion powder
+meta:
+  group: G
+  name_de: Speisezwiebel Pulver
+canonical_ingredient_id: onion_powder
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

@@ -1,0 +1,12 @@
+source: crea
+source_id: '004406'
+label: Broad beans, pan-fried without fat and salt / Fave, fresche, cotte, in padella
+canonical_ingredient_id: broad_bean
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: broad_bean
+  verdict: same_food
+  reason: Pan-fried without fat or salt; values fit, no added fat.
+  reader: ai

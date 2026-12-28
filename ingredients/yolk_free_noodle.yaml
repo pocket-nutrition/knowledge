@@ -1,8 +1,12 @@
 id: yolk_free_noodle
-name_en: yolk-free noodle
-name_fr: nouilles sans jaune d'œuf
+names:
+  en:
+    name: yolk-free noodle
+  fr:
+    name: nouilles sans jaune d’œuf
 serving_mode: weight
 food_group: cereal
+variant_of: noodle
 states:
   raw:
     portion_g: 80.0

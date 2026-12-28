@@ -1,0 +1,9 @@
+source: fineli
+source_id: '691'
+label: CHEESE, EMMENTAL, 27-30% FAT, BLUE-LABEL
+meta:
+  foodex2: A02YM
+  name_original: JUUSTO, EMMENTALJUUSTO, RASVAA 27-30 %, SUURIKOLOINEN, SINILEIMA/GRUYERE
+canonical_ingredient_id: swiss_cheese
+confidence: 0.8
+match_method: foodex2

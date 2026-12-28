@@ -1,6 +1,9 @@
 id: all_purpose_seasoning
-name_en: all-purpose seasoning
-name_fr: mélange d'épices tout usage
+names:
+  en:
+    name: all-purpose seasoning
+  fr:
+    name: mélange d’épices tout usage
 serving_mode: measure
 food_group: spice_herb
 states:

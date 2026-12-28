@@ -1,6 +1,9 @@
 id: schmaltz
-name_en: schmaltz
-name_fr: graisse de volaille (schmaltz)
+names:
+  en:
+    name: schmaltz
+  fr:
+    name: graisse de volaille (schmaltz)
 serving_mode: measure
 food_group: fat
 states:

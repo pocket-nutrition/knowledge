@@ -1,6 +1,9 @@
 id: brown_mustard
-name_en: brown mustard
-name_fr: moutarde brune
+names:
+  en:
+    name: brown mustard
+  fr:
+    name: moutarde brune
 serving_mode: measure
 food_group: sauce
 states:

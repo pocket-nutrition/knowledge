@@ -1,6 +1,9 @@
 id: tortilla_dough
-name_en: tortilla dough
-name_fr: pâte à tortilla
+names:
+  en:
+    name: tortilla dough
+  fr:
+    name: pâte à tortilla
 serving_mode: weight
 food_group: baked_good
 states:

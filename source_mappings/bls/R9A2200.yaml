@@ -1,0 +1,9 @@
+source: bls
+source_id: R9A2200
+label: Chocolate cream for pastry/tortes
+meta:
+  group: R
+  name_de: Schokoladensahne für Gebäck/Torten
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

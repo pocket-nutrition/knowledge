@@ -1,8 +1,12 @@
 id: lingonberry
-name_en: lingonberry
-name_fr: airelle rouge
+names:
+  en:
+    name: lingonberry
+  fr:
+    name: airelle rouge
 serving_mode: weight
 food_group: fruit
+foodex2: A01FL
 states:
   raw:
     portion_g: 80.0

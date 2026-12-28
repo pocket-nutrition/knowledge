@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1908'
+label: Wine white vol. % 12
+meta:
+  foodex2: A03MV
+  name_original: Vin vitt vol. % 12
+canonical_ingredient_id: white_wine
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,12 @@
+source: nevo
+source_id: '667'
+label: Cassava raw / Cassave rauw
+canonical_ingredient_id: cassava
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cassava
+  verdict: same_food
+  reason: Raw cassava; values match the other raw cassava rows.
+  reader: ai

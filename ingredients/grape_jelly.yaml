@@ -1,6 +1,9 @@
 id: grape_jelly
-name_en: Grape jelly
-name_fr: gelée de raisins
+names:
+  en:
+    name: Grape jelly
+  fr:
+    name: gelée de raisins
 serving_mode: measure
 food_group: sweetener
 states:

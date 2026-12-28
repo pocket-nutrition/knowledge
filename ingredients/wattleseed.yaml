@@ -1,6 +1,9 @@
 id: wattleseed
-name_en: wattleseed
-name_fr: graine d'acacia
+names:
+  en:
+    name: wattleseed
+  fr:
+    name: graine d’acacia
 serving_mode: measure
 food_group: spice_herb
 states:

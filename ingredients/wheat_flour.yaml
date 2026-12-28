@@ -1,6 +1,9 @@
 id: wheat_flour
-name_en: wheat flour
-name_fr: farine de blé tendre
+names:
+  en:
+    name: wheat flour
+  fr:
+    name: farine de blé tendre
 serving_mode: weight
 food_group: cereal
 states:

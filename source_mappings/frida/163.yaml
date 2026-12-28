@@ -1,0 +1,9 @@
+source: frida
+source_id: '163'
+label: Oyster, raw
+meta:
+  foodex2: A02HJ
+  name_original: Østers, rå
+canonical_ingredient_id: oyster
+confidence: 0.8
+match_method: foodex2

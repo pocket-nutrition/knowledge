@@ -1,6 +1,9 @@
 id: manicotti
-name_en: manicotti
-name_fr: manicotti
+names:
+  en:
+    name: manicotti
+  fr:
+    name: manicotti
 serving_mode: weight
 food_group: cereal
 states:

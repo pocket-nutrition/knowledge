@@ -1,9 +1,12 @@
 id: sugar_cookie
-name_en: sugar cookie
-name_fr: biscuit au sucre
+names:
+  en:
+    name: sugar cookie
+    unit_label: cookie
+  fr:
+    name: biscuit au sucre
+    unit_label: biscuit
 serving_mode: item
-unit_label_en: cookie
-unit_label_fr: biscuit
 food_group: baked_good
 states:
   raw:

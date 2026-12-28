@@ -1,0 +1,10 @@
+source: bls
+source_id: F535100
+label: Watermelon raw
+meta:
+  group: F
+  name_de: Wassermelone roh
+canonical_ingredient_id: watermelon
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

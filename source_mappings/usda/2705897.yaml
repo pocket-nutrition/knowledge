@@ -1,4 +1,4 @@
-canonical_ingredient_id: pork
+canonical_ingredient_id: null
 confidence: 0.9
 label: Pork, bones
 match_method: auto_ai

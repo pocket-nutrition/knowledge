@@ -1,6 +1,9 @@
 id: black_bean_pasta
-name_en: black bean pasta
-name_fr: pâtes de haricots noirs
+names:
+  en:
+    name: black bean pasta
+  fr:
+    name: pâtes de haricots noirs
 serving_mode: weight
 food_group: legume
 states:

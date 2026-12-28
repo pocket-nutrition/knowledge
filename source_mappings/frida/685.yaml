@@ -1,0 +1,9 @@
+source: frida
+source_id: '685'
+label: Watercress, raw
+meta:
+  foodex2: A00ND
+  name_original: Brøndkarse, rå
+canonical_ingredient_id: watercress
+confidence: 0.8
+match_method: foodex2

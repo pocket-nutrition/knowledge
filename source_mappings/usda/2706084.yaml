@@ -1,4 +1,4 @@
-canonical_ingredient_id: chicken_skin
+canonical_ingredient_id: null
 confidence: 0.9
 label: Chicken skin
 match_method: auto_ai

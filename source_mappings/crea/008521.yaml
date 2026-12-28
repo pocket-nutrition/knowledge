@@ -1,0 +1,12 @@
+source: crea
+source_id: 008521
+label: Chestnuts, roasted / Castagne, arrostite
+canonical_ingredient_id: chestnut
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chestnut
+  verdict: same_food
+  reason: Roasted chestnuts; values fit.
+  reader: ai

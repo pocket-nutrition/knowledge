@@ -1,0 +1,10 @@
+source: bls
+source_id: T720100
+label: Spiny lobster/rock lobster/crawfish, raw
+meta:
+  group: T
+  name_de: Languste roh
+canonical_ingredient_id: spiny_lobster
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

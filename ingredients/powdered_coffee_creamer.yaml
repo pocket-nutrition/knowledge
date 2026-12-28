@@ -1,6 +1,13 @@
 id: powdered_coffee_creamer
-name_en: powdered coffee creamer
-name_fr: crème à café en poudre
+names:
+  en:
+    name: powdered coffee creamer
+    aliases:
+    - non-dairy creamer
+  fr:
+    name: crème à café en poudre
+    aliases:
+    - crème végétale en poudre
 serving_mode: measure
 food_group: dairy
 states:

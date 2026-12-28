@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '4042'
+label: Water chestnut
+meta:
+  foodex2: A16FL
+  name_original: Vattenkastanj rå
+canonical_ingredient_id: water_chestnut
+confidence: 0.8
+match_method: foodex2

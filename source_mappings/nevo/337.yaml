@@ -1,0 +1,9 @@
+source: nevo
+source_id: '337'
+label: Partridge raw
+meta:
+  foodex2: A01SY
+  name_original: Patrijs rauw
+canonical_ingredient_id: partridge
+confidence: 0.8
+match_method: foodex2

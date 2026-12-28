@@ -1,9 +1,14 @@
-canonical_ingredient_id: null
+canonical_ingredient_id: dried_cherry
 confidence: 0.9
 label: Cherries, tart, dried, sweetened (Includes foods for USDA's Food Distribution
   Program)
-match_method: auto_ai
+match_method: ai_review
 meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '171708'
+review:
+  ingredient: dried_cherry
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

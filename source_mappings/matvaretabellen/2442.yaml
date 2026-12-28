@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '2442'
+label: Leek, frozen
+meta:
+  foodex2: A00SB
+  name_original: Purre, fryst
+canonical_ingredient_id: leek
+confidence: 0.8
+match_method: foodex2

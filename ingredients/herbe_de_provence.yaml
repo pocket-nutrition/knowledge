@@ -1,6 +1,9 @@
 id: herbe_de_provence
-name_en: herbes de Provence
-name_fr: herbes de Provence
+names:
+  en:
+    name: herbes de Provence
+  fr:
+    name: herbes de Provence
 serving_mode: measure
 food_group: spice_herb
 states:

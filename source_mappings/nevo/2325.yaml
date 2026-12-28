@@ -1,0 +1,12 @@
+source: nevo
+source_id: '2325'
+label: Potatoes boiled w skin av / Aardappelen m schil gekookt gem
+canonical_ingredient_id: potato
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: potato
+  verdict: same_food
+  reason: Boiled potato with skin; values fit
+  reader: ai

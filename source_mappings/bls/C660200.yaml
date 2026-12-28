@@ -1,0 +1,10 @@
+source: bls
+source_id: C660200
+label: Oat drink unsweetened, fortified with vitamins, calcium and iodine
+meta:
+  group: C
+  name_de: Haferdrink ungesüßt, angereichert mit Vitaminen, Calcium und Jod
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

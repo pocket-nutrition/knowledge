@@ -1,0 +1,9 @@
+source: crea
+source_id: 006840
+label: Parsley, fresh
+meta:
+  foodex2: A00YE
+  name_original: Prezzemolo, fresco
+canonical_ingredient_id: parsley
+confidence: 0.8
+match_method: foodex2

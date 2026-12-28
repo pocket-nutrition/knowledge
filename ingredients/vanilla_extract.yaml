@@ -1,8 +1,12 @@
 id: vanilla_extract
-name_en: vanilla extract
-name_fr: extrait de vanille
+names:
+  en:
+    name: vanilla extract
+  fr:
+    name: extrait de vanille
 serving_mode: measure
 food_group: spice_herb
+foodex2: A047E
 states:
   cooked:
     portion_g: 5.0

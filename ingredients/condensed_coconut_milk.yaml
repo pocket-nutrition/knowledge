@@ -1,6 +1,9 @@
 id: condensed_coconut_milk
-name_en: condensed coconut milk
-name_fr: lait de coco concentré
+names:
+  en:
+    name: condensed coconut milk
+  fr:
+    name: lait de coco concentré
 serving_mode: measure
 food_group: other
 states:

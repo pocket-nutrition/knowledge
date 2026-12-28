@@ -1,0 +1,10 @@
+source: bls
+source_id: T307182
+label: Greenland halibut fried without fat (pan)
+meta:
+  group: T
+  name_de: Schwarzer Heilbutt gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

@@ -1,19 +1,24 @@
 id: stinging_nettle
-name_en: stinging nettle
-name_fr: ortie
+names:
+  en:
+    name: stinging nettle
+    aliases:
+    - nettle
+    - nettles
+  fr:
+    name: ortie
+    aliases:
+    - ortie piquante
 serving_mode: weight
 food_group: vegetable
+foodex2: A00PA
 states:
   cooked:
     portion_g: 80.0
+    density_g_ml: 0.38
   raw:
     portion_g: 80.0
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
-aliases_en:
-- nettle
-- nettles
-aliases_fr:
-- ortie piquante
 display_unit: g

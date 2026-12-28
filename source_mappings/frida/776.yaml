@@ -1,0 +1,9 @@
+source: frida
+source_id: '776'
+label: Heart, chicken, raw
+meta:
+  foodex2: A020F
+  name_original: Hjerte, høne (kylling), råt
+canonical_ingredient_id: chicken_heart
+confidence: 0.8
+match_method: name_en_exact

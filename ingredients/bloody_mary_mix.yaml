@@ -1,6 +1,9 @@
 id: bloody_mary_mix
-name_en: bloody mary mix
-name_fr: préparation pour bloody mary
+names:
+  en:
+    name: bloody mary mix
+  fr:
+    name: préparation pour bloody mary
 serving_mode: volume
 food_group: beverage
 states:

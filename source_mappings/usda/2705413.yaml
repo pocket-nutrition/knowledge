@@ -1,4 +1,4 @@
-canonical_ingredient_id: coconut_milk
+canonical_ingredient_id: null
 confidence: 0.9
 label: Coconut milk
 match_method: name_en_exact

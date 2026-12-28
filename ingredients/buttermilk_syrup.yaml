@@ -1,6 +1,9 @@
 id: buttermilk_syrup
-name_en: buttermilk syrup
-name_fr: sirop de babeurre
+names:
+  en:
+    name: buttermilk syrup
+  fr:
+    name: sirop de babeurre
 serving_mode: measure
 food_group: sweetener
 states:

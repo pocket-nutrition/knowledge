@@ -1,0 +1,9 @@
+source: frida
+source_id: '922'
+label: Tomato ketchup, hot, bottled
+meta:
+  foodex2: A044P
+  name_original: Tomatketchup, stærk
+canonical_ingredient_id: ketchup
+confidence: 0.8
+match_method: foodex2

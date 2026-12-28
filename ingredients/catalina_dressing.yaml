@@ -1,6 +1,9 @@
 id: catalina_dressing
-name_en: catalina dressing
-name_fr: sauce Catalina
+names:
+  en:
+    name: catalina dressing
+  fr:
+    name: sauce Catalina
 serving_mode: measure
 food_group: sauce
 states:
@@ -14,3 +17,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: ml
+extends: french_dressing

@@ -1,6 +1,9 @@
 id: peanut_butter_chip
-name_en: peanut butter chip
-name_fr: pépites de beurre de cacahuète
+names:
+  en:
+    name: peanut butter chip
+  fr:
+    name: pépites de beurre de cacahuète
 serving_mode: weight
 food_group: sweetener
 states:

@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.65
+canonical_ingredient_id: canned_peas_and_carrot
+confidence: 0.9
 label: Peas and carrots, canned, regular pack, solids and liquids
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170424'
+review:
+  ingredient: canned_peas_and_carrot
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

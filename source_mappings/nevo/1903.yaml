@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1903'
+label: Kidney lamb raw
+meta:
+  foodex2: A01YN
+  name_original: Nier lams- rauw
+canonical_ingredient_id: lamb_kidney
+confidence: 0.8
+match_method: foodex2

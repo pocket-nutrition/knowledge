@@ -1,6 +1,9 @@
 id: advocaat
-name_en: advocaat
-name_fr: advocaat
+names:
+  en:
+    name: advocaat
+  fr:
+    name: advocaat
 serving_mode: volume
 food_group: alcohol
 states:

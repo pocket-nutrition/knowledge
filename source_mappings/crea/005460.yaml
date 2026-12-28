@@ -1,0 +1,9 @@
+source: crea
+source_id: '005460'
+label: Rocket, leaves, fresh
+meta:
+  foodex2: A00LN
+  name_original: Rucola o ruchetta, fresca
+canonical_ingredient_id: arugula
+confidence: 0.8
+match_method: foodex2

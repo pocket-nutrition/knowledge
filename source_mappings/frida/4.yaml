@@ -1,0 +1,9 @@
+source: frida
+source_id: '4'
+label: Potato, raw
+meta:
+  foodex2: A00ZT
+  name_original: Kartoffel, uspec., rå
+canonical_ingredient_id: potato
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: W231882
+label: Veal fleischkaese sausage with pork, fried without fat (pan)
+meta:
+  group: W
+  name_de: Kalbfleischkäse mit Schweinefleisch, gebraten ohne Fett (Pfanne)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: fried

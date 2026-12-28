@@ -1,6 +1,9 @@
 id: jasmine_tea
-name_en: jasmine tea
-name_fr: thé au jasmin
+names:
+  en:
+    name: jasmine tea
+  fr:
+    name: thé au jasmin
 serving_mode: volume
 food_group: beverage
 states:

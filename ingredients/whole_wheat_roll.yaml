@@ -1,9 +1,12 @@
 id: whole_wheat_roll
-name_en: Whole Wheat Roll
-name_fr: Pain à base de blé entier
+names:
+  en:
+    name: Whole Wheat Roll
+    unit_label: roll
+  fr:
+    name: Pain à base de blé entier
+    unit_label: petit pain
 serving_mode: item
-unit_label_en: roll
-unit_label_fr: petit pain
 food_group: baked_good
 states:
   raw:

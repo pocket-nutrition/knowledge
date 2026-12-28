@@ -1,12 +1,15 @@
 id: malted_milk_powder
-name_en: malted milk powder
-name_fr: poudre de lait malté
+names:
+  en:
+    name: malted milk powder
+  fr:
+    name: poudre de lait malté
 serving_mode: measure
 food_group: beverage
 states:
   raw:
     portion_g: 25.0
-    density_g_ml: 0.45
+    density_g_ml: 0.37
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: processed

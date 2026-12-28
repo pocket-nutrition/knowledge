@@ -1,6 +1,9 @@
 id: fennel_pollen
-name_en: fennel pollen
-name_fr: pollen de fenouil
+names:
+  en:
+    name: fennel pollen
+  fr:
+    name: pollen de fenouil
 serving_mode: measure
 food_group: spice_herb
 states:

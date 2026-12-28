@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '1863'
+label: Quinoa, white, cooked / Quinoa, hvit, kokt
+canonical_ingredient_id: quinoa
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: quinoa
+  verdict: same_food
+  reason: Cooked white quinoa; values fit.
+  reader: ai

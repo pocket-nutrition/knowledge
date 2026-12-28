@@ -1,0 +1,10 @@
+source: bls
+source_id: U950100
+label: Pork in its own juice, with rind, canned
+meta:
+  group: U
+  name_de: Schweinefleisch im eigenen Saft, mit Schwarten Konserve
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

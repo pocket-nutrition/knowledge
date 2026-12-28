@@ -1,8 +1,12 @@
 id: kefir_milk
-name_en: milk kefir
-name_fr: kéfir de lait
+names:
+  en:
+    name: milk kefir
+  fr:
+    name: kéfir de lait
 serving_mode: volume
 food_group: dairy
+foodex2: A02NV
 states:
   raw:
     portion_g: 200.0

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '394'
+label: Cognac
+meta:
+  foodex2: A03PE
+  name_original: Cognac
+canonical_ingredient_id: cognac
+confidence: 0.8
+match_method: foodex2

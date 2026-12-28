@@ -1,0 +1,9 @@
+source: nevo
+source_id: '693'
+label: Papaya
+meta:
+  foodex2: A01LG
+  name_original: Papaja
+canonical_ingredient_id: papaya
+confidence: 0.8
+match_method: name_en_exact

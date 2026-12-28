@@ -1,0 +1,9 @@
+source: nevo
+source_id: '608'
+label: Oil corn
+meta:
+  foodex2: A036Y
+  name_original: Olie mais/maiskiem-
+canonical_ingredient_id: corn_oil
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: chicken_curry_cut
-name_en: chicken curry-cut
-name_fr: poulet coupé pour curry
+names:
+  en:
+    name: chicken curry-cut
+  fr:
+    name: poulet coupé pour curry
 serving_mode: weight
 food_group: meat
 states:

@@ -1,0 +1,14 @@
+source: nevo
+source_id: '1577'
+label: Lamb chop prepared / Lamskarbonade bereid
+canonical_ingredient_id: lamb_chop
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: lamb_chop
+  verdict: added_fat
+  reason: Fat 27.5 g exceeds water-loss concentration of raw chop; likely cooking fat.
+  reader: ai
+  rechecked_by: ai
+ignored: Fat 27.5 g exceeds water-loss concentration of raw chop; likely cooking fat.

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710805'
-canonical_ingredient_id: celery
+canonical_ingredient_id: null
 label: Celery, cooked, as ingredient
 cooking_method: cooked
 match_method: auto_before_comma

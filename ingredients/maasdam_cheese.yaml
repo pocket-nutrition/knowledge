@@ -1,8 +1,12 @@
 id: maasdam_cheese
-name_en: maasdam cheese
-name_fr: fromage maasdam
+names:
+  en:
+    name: maasdam cheese
+  fr:
+    name: fromage maasdam
 serving_mode: weight
 food_group: dairy
+foodex2: A02ST
 states:
   raw:
     portion_g: 30.0

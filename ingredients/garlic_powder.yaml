@@ -1,8 +1,12 @@
 id: garlic_powder
-name_en: garlic powder
-name_fr: ail en poudre
+names:
+  en:
+    name: garlic powder
+  fr:
+    name: ail en poudre
 serving_mode: measure
 food_group: spice_herb
+foodex2: A00ZQ
 states:
   raw:
     portion_g: 2.0

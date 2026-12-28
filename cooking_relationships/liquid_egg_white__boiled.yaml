@@ -1,5 +1,8 @@
 confidence: 0.85
 cooking_method: boiled
+nutrient_retention:
+  niacin_mg: 0.78
+  vitamin_b12_ug: 0.82
+  vitamin_b6_mg: 0.72
 raw_id: liquid_egg_white
 source: mccance_pair
-yield_factor: 0.8269

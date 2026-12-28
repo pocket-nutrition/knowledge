@@ -1,8 +1,15 @@
 id: caimite
-name_en: star apple
-name_fr: caïmite
+names:
+  en:
+    name: star apple
+  fr:
+    name: caïmite
+    aliases:
+    - pomme étoile
+    - pomme de lait
 serving_mode: weight
 food_group: fruit
+foodex2: A01KE
 states:
   raw:
     portion_g: 130.0
@@ -10,7 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: false
 typical_state: raw
-aliases_fr:
-- pomme étoile
-- pomme de lait
 display_unit: g

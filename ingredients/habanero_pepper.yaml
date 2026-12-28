@@ -1,9 +1,12 @@
 id: habanero_pepper
-name_en: habanero pepper
-name_fr: piment habanero
+names:
+  en:
+    name: habanero pepper
+    unit_label: pepper
+  fr:
+    name: piment habanero
+    unit_label: piment
 serving_mode: item
-unit_label_en: pepper
-unit_label_fr: piment
 food_group: vegetable
 states:
   raw:

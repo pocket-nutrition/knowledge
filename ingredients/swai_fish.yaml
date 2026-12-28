@@ -1,6 +1,9 @@
 id: swai_fish
-name_en: swai fish
-name_fr: pangasius (swai)
+names:
+  en:
+    name: swai fish
+  fr:
+    name: pangasius (swai)
 serving_mode: weight
 food_group: fish
 states:

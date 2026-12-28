@@ -1,10 +1,14 @@
 id: jicama
-name_en: jicama
-name_fr: jicama
+names:
+  en:
+    name: jicama
+  fr:
+    name: jicama
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.55
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

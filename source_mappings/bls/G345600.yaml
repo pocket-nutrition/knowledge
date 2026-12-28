@@ -1,0 +1,10 @@
+source: bls
+source_id: G345600
+label: Sauerkraut juice
+meta:
+  group: G
+  name_de: Gemüsesaft aus Sauerkraut
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

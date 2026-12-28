@@ -7,3 +7,10 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '173423'
+review:
+  ingredient: egg
+  verdict: added_fat
+  reason: 'Fat rises far more than protein: fried with added fat.'
+  reader: ai
+  rechecked_by: ai
+ignored: 'Fat rises far more than protein: fried with added fat.'

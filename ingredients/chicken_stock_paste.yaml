@@ -1,6 +1,9 @@
 id: chicken_stock_paste
-name_en: chicken stock paste
-name_fr: pâte de fond de volaille
+names:
+  en:
+    name: chicken stock paste
+  fr:
+    name: pâte de fond de volaille
 serving_mode: measure
 food_group: sauce
 states:

@@ -1,9 +1,12 @@
 id: corn_muffin
-name_en: corn muffin
-name_fr: muffin au maïs
+names:
+  en:
+    name: corn muffin
+    unit_label: muffin
+  fr:
+    name: muffin au maïs
+    unit_label: muffin
 serving_mode: item
-unit_label_en: muffin
-unit_label_fr: muffin
 food_group: baked_good
 states:
   processed:

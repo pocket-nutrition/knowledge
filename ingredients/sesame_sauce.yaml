@@ -1,6 +1,9 @@
 id: sesame_sauce
-name_en: sesame sauce
-name_fr: sauce au sésame
+names:
+  en:
+    name: sesame sauce
+  fr:
+    name: sauce au sésame
 serving_mode: measure
 food_group: sauce
 states:

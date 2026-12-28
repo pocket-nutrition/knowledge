@@ -1,0 +1,9 @@
+source: isgem
+source_id: '648'
+label: Beef suet
+meta:
+  foodex2: A037X
+  name_original: NAUTAMÖR
+canonical_ingredient_id: beef_suet
+confidence: 0.8
+match_method: foodex2

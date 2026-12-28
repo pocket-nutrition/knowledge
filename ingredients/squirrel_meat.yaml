@@ -1,6 +1,9 @@
 id: squirrel_meat
-name_en: squirrel meat
-name_fr: viande d'écureuil
+names:
+  en:
+    name: squirrel meat
+  fr:
+    name: viande d’écureuil
 serving_mode: weight
 food_group: meat
 states:

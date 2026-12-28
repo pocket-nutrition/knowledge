@@ -1,0 +1,10 @@
+source: bls
+source_id: W441032
+label: Parma ham boiled
+meta:
+  group: W
+  name_de: Parmaschinken gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

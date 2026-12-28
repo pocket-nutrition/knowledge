@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710012'
-canonical_ingredient_id: mixed_vegetables
+canonical_ingredient_id: null
 label: Classic mixed vegetables, cooked, from restaurant
 cooking_method: cooked
 match_method: auto_token

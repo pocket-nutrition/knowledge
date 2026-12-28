@@ -1,6 +1,9 @@
 id: stir_fry_sauce
-name_en: stir-fry sauce
-name_fr: sauce pour wok
+names:
+  en:
+    name: stir-fry sauce
+  fr:
+    name: sauce pour wok
 serving_mode: measure
 food_group: sauce
 states:

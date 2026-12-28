@@ -1,0 +1,17 @@
+confidence: 0.85
+cooking_method: grilled
+nutrient_retention:
+  calcium_mg: 0.97
+  iron_mg: 0.92
+  magnesium_mg: 0.88
+  niacin_mg: 0.8
+  phosphorus_mg: 0.82
+  potassium_mg: 0.8
+  sodium_mg: 0.9
+  vitamin_b12_ug: 0.74
+  vitamin_b6_mg: 0.67
+  vitamin_c_mg: 0.9
+  vitamin_d_ug: 0.88
+  zinc_mg: 0.97
+raw_id: chicken_wing
+source: bls_pair

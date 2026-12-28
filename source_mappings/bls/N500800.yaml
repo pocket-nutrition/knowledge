@@ -1,0 +1,9 @@
+source: bls
+source_id: N500800
+label: Coffee substitute (infusion) with alcohol
+meta:
+  group: N
+  name_de: Kaffeeersatz (Getränk) mit Alkohol
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

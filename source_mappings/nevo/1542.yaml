@@ -1,0 +1,13 @@
+source: nevo
+source_id: '1542'
+label: Liver ox prepared / Lever runder- bereid
+canonical_ingredient_id: beef_liver
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: beef_liver
+  verdict: same_food
+  reason: Cooked ox liver; protein and fat fit water loss from raw
+  reader: ai
+  rechecked_by: ai

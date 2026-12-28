@@ -1,9 +1,14 @@
 source: ciqual
 source_id: '26023'
-canonical_ingredient_id: cod_fillet
+canonical_ingredient_id: cod
 label: Cabillaud, rôti/cuit au four
 cooking_method: roasted
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Cod roasted or baked; values fit.
+  reader: ai

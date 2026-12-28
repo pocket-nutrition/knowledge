@@ -1,0 +1,9 @@
+source: fineli
+source_id: '542'
+label: SOYBEAN OIL
+meta:
+  foodex2: A036X
+  name_original: SOIJAÖLJY
+canonical_ingredient_id: soybean_oil
+confidence: 0.8
+match_method: foodex2

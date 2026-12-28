@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707627'
-canonical_ingredient_id: garlic_bread
+canonical_ingredient_id: null
 label: Garlic bread, from fast food / restaurant
 cooking_method: roasted
 match_method: name_en_before_comma

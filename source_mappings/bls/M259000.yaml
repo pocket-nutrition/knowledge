@@ -1,0 +1,9 @@
+source: bls
+source_id: M259000
+label: Buttermilk drink with fruit preparation, sweetened, fortified with vitamins
+meta:
+  group: M
+  name_de: Buttermilchdrink mit Fruchtzubereitung, gesüßt, angereichert mit Vitaminen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

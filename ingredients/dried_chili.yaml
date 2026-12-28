@@ -1,6 +1,9 @@
 id: dried_chili
-name_en: dried chili
-name_fr: piment séché
+names:
+  en:
+    name: dried chili
+  fr:
+    name: piment séché
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,6 +1,6 @@
 source: usda
 source_id: '2709206'
-canonical_ingredient_id: papaya
+canonical_ingredient_id: null
 label: Papaya, dried
 cooking_method: dry
 match_method: name_en_before_comma

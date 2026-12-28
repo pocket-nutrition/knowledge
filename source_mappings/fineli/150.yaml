@@ -1,0 +1,9 @@
+source: fineli
+source_id: '150'
+label: FLOUR, BARLEY FLOUR
+meta:
+  foodex2: A002L
+  name_original: JAUHO, OHRAJAUHO
+canonical_ingredient_id: barley_flour
+confidence: 0.8
+match_method: foodex2

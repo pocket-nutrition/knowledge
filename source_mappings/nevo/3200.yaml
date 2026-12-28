@@ -1,0 +1,14 @@
+source: nevo
+source_id: '3200'
+label: Bulgur wheat cooked / Tarwe gebroken bulgur gekookt
+canonical_ingredient_id: bulgur
+cooking_method: cooked
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: bulgur
+  verdict: same_food
+  reader: ai
+  reason: 'Copy of the cooked bulgur of USDA SR: most values are identical, it is not a second measurement.'
+  rechecked_by: ai
+ignored: 'Copy of the cooked bulgur of USDA SR: most values are identical, it is not a second measurement.'

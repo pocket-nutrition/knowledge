@@ -1,0 +1,10 @@
+source: bls
+source_id: G620100
+label: Carrot raw
+meta:
+  group: G
+  name_de: Karotte/Möhre, roh
+canonical_ingredient_id: carrot
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

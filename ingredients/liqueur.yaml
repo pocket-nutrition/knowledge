@@ -1,8 +1,12 @@
 id: liqueur
-name_en: liqueur
-name_fr: liqueur
+names:
+  en:
+    name: liqueur
+  fr:
+    name: liqueur
 serving_mode: volume
 food_group: alcohol
+foodex2: A03NS
 states:
   raw:
     portion_g: 100.0

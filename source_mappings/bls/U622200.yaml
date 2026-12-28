@@ -1,0 +1,10 @@
+source: bls
+source_id: U622200
+label: Pork loin (cranial part) deep-frozen
+meta:
+  group: U
+  name_de: Schwein Kotelett (Rücken/cranial) tiefgefroren
+canonical_ingredient_id: pork_loin
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

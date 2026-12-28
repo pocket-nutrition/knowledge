@@ -1,9 +1,17 @@
 id: papad
-name_en: papad
-name_fr: papad
+names:
+  en:
+    name: papad
+    aliases:
+    - papadum
+    - papadam
+    unit_label: papad
+  fr:
+    name: papad
+    aliases:
+    - papadum
+    unit_label: papad
 serving_mode: item
-unit_label_en: papad
-unit_label_fr: papad
 food_group: baked_good
 states:
   cooked:
@@ -11,10 +19,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- papadum
-- papadam
-aliases_fr:
-- papadum
+typical_state: processed
 display_unit: g

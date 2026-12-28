@@ -1,6 +1,9 @@
 id: sambal
-name_en: sambal
-name_fr: sambal
+names:
+  en:
+    name: sambal
+  fr:
+    name: sambal
 serving_mode: measure
 food_group: sauce
 states:

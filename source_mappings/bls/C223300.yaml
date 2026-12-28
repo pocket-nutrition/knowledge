@@ -1,0 +1,10 @@
+source: bls
+source_id: C223300
+label: Rye flour, Type 1150
+meta:
+  group: C
+  name_de: Roggen Mehl, Type 1150
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

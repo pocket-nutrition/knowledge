@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: pasta
+  verdict: same_food
+  reason: Standard dry pasta, uncooked, values fit.
+  reader: ai

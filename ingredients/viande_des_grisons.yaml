@@ -1,7 +1,11 @@
 id: viande_des_grisons
-name_en: Grisons cured beef
-name_fr: Viande des Grisons
+names:
+  en:
+    name: Grisons cured beef
+  fr:
+    name: Viande des Grisons
 food_group: processed_meat
+foodex2: A022M
 states:
   raw:
     portion_g: 150.0

@@ -1,0 +1,13 @@
+source: isgem
+source_id: '777'
+label: Macaroni, boiled / MAKKARÓNUR, soðnar
+canonical_ingredient_id: macaroni
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: macaroni
+  verdict: same_food
+  reason: Plain boiled macaroni, well hydrated; values match diluted raw row.
+  reader: ai
+  rechecked_by: ai

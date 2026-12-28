@@ -1,0 +1,10 @@
+source: bls
+source_id: U672232
+label: Pork foreshank (hock) deep-frozen, boiled
+meta:
+  group: U
+  name_de: Schwein Vordereisbein/Vorderhaxe, tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

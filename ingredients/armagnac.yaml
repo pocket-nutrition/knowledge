@@ -1,6 +1,9 @@
 id: armagnac
-name_en: armagnac
-name_fr: armagnac
+names:
+  en:
+    name: armagnac
+  fr:
+    name: armagnac
 serving_mode: volume
 food_group: alcohol
 states:

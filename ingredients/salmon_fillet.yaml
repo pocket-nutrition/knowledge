@@ -1,12 +1,16 @@
 id: salmon_fillet
-name_en: salmon fillet
-name_fr: filet de saumon
+names:
+  en:
+    name: salmon fillet
+  fr:
+    name: filet de saumon
 serving_mode: weight
 food_group: fish
+foodex2: A028P
 states:
   raw:
     portion_g: 130.0
-    density_g_ml: 1.066
+    density_g_ml: 0.57
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

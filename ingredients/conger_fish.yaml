@@ -1,8 +1,13 @@
 id: conger_fish
-name_en: conger eel
-name_fr: congre
+names:
+  en:
+    name: conger eel
+  fr:
+    name: congre
 serving_mode: weight
 food_group: fish
+foodex2: A02AK
+variant_of: eel
 states:
   raw:
     portion_g: 130.0

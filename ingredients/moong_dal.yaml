@@ -1,6 +1,9 @@
 id: moong_dal
-name_en: moong dal
-name_fr: moong dal
+names:
+  en:
+    name: moong dal
+  fr:
+    name: moong dal
 serving_mode: weight
 food_group: legume
 states:

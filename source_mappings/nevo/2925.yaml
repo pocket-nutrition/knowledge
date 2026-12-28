@@ -1,0 +1,9 @@
+source: nevo
+source_id: '2925'
+label: Mascarpone cheese
+meta:
+  foodex2: A02QH
+  name_original: Kaas Mascarpone
+canonical_ingredient_id: mascarpone_cheese
+confidence: 0.8
+match_method: foodex2

@@ -1,6 +1,9 @@
 id: barbecue_seasoning
-name_en: barbecue seasoning
-name_fr: assaisonnement à barbecue
+names:
+  en:
+    name: barbecue seasoning
+  fr:
+    name: assaisonnement à barbecue
 serving_mode: measure
 food_group: spice_herb
 states:

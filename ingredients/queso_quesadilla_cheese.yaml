@@ -1,6 +1,14 @@
 id: queso_quesadilla_cheese
-name_en: queso quesadilla cheese
-name_fr: queso quesadilla
+names:
+  en:
+    name: queso quesadilla cheese
+    aliases:
+    - queso asadero
+    - quesadilla cheese
+  fr:
+    name: queso quesadilla
+    aliases:
+    - fromage à quesadilla
 serving_mode: weight
 food_group: dairy
 states:
@@ -9,9 +17,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- queso asadero
-- quesadilla cheese
-aliases_fr:
-- fromage à quesadilla
 display_unit: g

@@ -1,6 +1,6 @@
 source: mccance
 source_id: 18-064
-canonical_ingredient_id: sirloin_steak
+canonical_ingredient_id: beef_sirloin
 label: Beef, sirloin steak, raw, lean
 cooking_method: raw
 match_method: auto_ai

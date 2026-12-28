@@ -1,6 +1,9 @@
 id: seaweed_salad
-name_en: seaweed salad
-name_fr: salade d'algues
+names:
+  en:
+    name: seaweed salad
+  fr:
+    name: salade d’algues
 serving_mode: weight
 food_group: seaweed
 states:

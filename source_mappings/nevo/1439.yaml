@@ -1,0 +1,9 @@
+source: nevo
+source_id: '1439'
+label: Liver calfs raw
+meta:
+  foodex2: A01XH
+  name_original: Lever kalfs- rauw
+canonical_ingredient_id: veal_liver
+confidence: 0.8
+match_method: foodex2

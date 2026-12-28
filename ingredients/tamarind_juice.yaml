@@ -1,6 +1,9 @@
 id: tamarind_juice
-name_en: tamarind juice
-name_fr: jus de tamarin
+names:
+  en:
+    name: tamarind juice
+  fr:
+    name: jus de tamarin
 serving_mode: volume
 food_group: beverage
 states:

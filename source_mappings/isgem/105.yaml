@@ -1,0 +1,9 @@
+source: isgem
+source_id: '105'
+label: Lamb heart, raw
+meta:
+  foodex2: A021H
+  name_original: LAMBAHJÖRTU, fitusnyrt, hrá
+canonical_ingredient_id: lamb_heart
+confidence: 0.8
+match_method: name_en_exact

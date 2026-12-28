@@ -1,6 +1,6 @@
 source: usda
 source_id: '2707529'
-canonical_ingredient_id: pistachio
+canonical_ingredient_id: null
 label: Pistachio nuts, lightly salted
 cooking_method: roasted
 match_method: ai_review

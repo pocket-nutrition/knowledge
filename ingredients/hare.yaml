@@ -1,7 +1,11 @@
 id: hare
-name_en: hare
-name_fr: lièvre
+names:
+  en:
+    name: hare
+  fr:
+    name: lièvre
 food_group: meat
+foodex2: A01SJ
 states:
   raw:
     portion_g: 150.0

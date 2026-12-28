@@ -1,6 +1,9 @@
 id: achiote_paste
-name_en: achiote paste
-name_fr: pâte de rocou
+names:
+  en:
+    name: achiote paste
+  fr:
+    name: pâte de rocou
 serving_mode: measure
 food_group: spice_herb
 states:

@@ -1,7 +1,11 @@
 id: chicken_liver
-name_en: chicken liver
-name_fr: foie de volaille
+names:
+  en:
+    name: chicken liver
+  fr:
+    name: foie de volaille
 food_group: meat
+foodex2: A01XZ
 states:
   cooked:
     portion_g: 150.0

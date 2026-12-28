@@ -1,0 +1,10 @@
+source: bls
+source_id: V485142
+label: Turkey leg, without skin, braised without fat
+meta:
+  group: V
+  name_de: Pute Keule, ohne Haut, geschmort ohne Fett
+canonical_ingredient_id: turkey_leg
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

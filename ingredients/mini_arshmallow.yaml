@@ -1,6 +1,9 @@
 id: mini_arshmallow
-name_en: mini marshmallow
-name_fr: mini guimauve
+names:
+  en:
+    name: mini marshmallow
+  fr:
+    name: mini guimauve
 serving_mode: weight
 food_group: sweetener
 states:

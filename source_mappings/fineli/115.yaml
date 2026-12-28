@@ -1,0 +1,9 @@
+source: fineli
+source_id: '115'
+label: WHEAT GERM
+meta:
+  foodex2: A004Q
+  name_original: VEHNÄNALKIO
+canonical_ingredient_id: wheat_germ
+confidence: 0.8
+match_method: foodex2

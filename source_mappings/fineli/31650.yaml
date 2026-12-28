@@ -1,0 +1,9 @@
+source: fineli
+source_id: '31650'
+label: CHOCOLATE SANDWICH COOKIE, AVERAGE
+meta:
+  foodex2: A00AE
+  name_original: KEKSI, TUMMA TÄYTEKEKSI, KESKIARVO
+canonical_ingredient_id: chocolate_cookie
+confidence: 0.8
+match_method: foodex2

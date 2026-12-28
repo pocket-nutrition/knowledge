@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '711'
+label: Wheat bran coarse wheat bran
+meta:
+  foodex2: A004P
+  name_original: Kruskakli grovt vetekli
+canonical_ingredient_id: wheat_bran
+confidence: 0.8
+match_method: foodex2

@@ -1,12 +1,16 @@
 id: lychee
-name_en: lychee
-name_fr: litchi
+names:
+  en:
+    name: lychee
+  fr:
+    name: litchi
 serving_mode: weight
 food_group: fruit
+foodex2: A01JV
 states:
   raw:
     portion_g: 120.0
-    density_g_ml: 1.071
+    density_g_ml: 0.8
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw

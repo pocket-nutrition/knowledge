@@ -1,8 +1,16 @@
 id: sauerkraut
-name_en: sauerkraut
-name_fr: choucroute
+names:
+  en:
+    name: sauerkraut
+    aliases:
+    - fermented cabbage
+  fr:
+    name: choucroute
+    aliases:
+    - chou fermenté
 serving_mode: weight
 food_group: vegetable
+foodex2: A00ZK
 states:
   processed:
     portion_g: 189.0
@@ -11,8 +19,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- fermented cabbage
-aliases_fr:
-- chou fermenté
 display_unit: g

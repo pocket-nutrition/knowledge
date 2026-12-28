@@ -1,11 +1,15 @@
 id: breadnut_seed
-name_en: breadnut seed
-name_fr: graines d'arbre à pain
+names:
+  en:
+    name: breadnut seed
+  fr:
+    name: graines d’arbre à pain
 serving_mode: weight
 food_group: nut_seed
 states:
   raw:
     portion_g: 100.0
+    density_g_ml: 0.68
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: raw

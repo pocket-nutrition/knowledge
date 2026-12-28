@@ -1,0 +1,9 @@
+source: nevo
+source_id: '630'
+label: Popcorn plain popped wo oil
+meta:
+  foodex2: A00DC
+  name_original: Popcorn naturel gepoft z olie
+canonical_ingredient_id: popcorn
+confidence: 0.8
+match_method: foodex2

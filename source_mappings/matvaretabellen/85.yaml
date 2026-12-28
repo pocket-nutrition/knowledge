@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '85'
+label: Rabbit, raw
+meta:
+  foodex2: A01RQ
+  name_original: Kanin, kjøtt, rå
+canonical_ingredient_id: rabbit
+confidence: 0.8
+match_method: foodex2

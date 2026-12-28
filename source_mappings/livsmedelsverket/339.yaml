@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '339'
+label: Cucumber
+meta:
+  foodex2: A00JM
+  name_original: Gurka
+canonical_ingredient_id: cucumber
+confidence: 0.8
+match_method: foodex2

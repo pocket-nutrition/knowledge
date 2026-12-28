@@ -1,0 +1,10 @@
+source: bls
+source_id: G720100
+label: Wax bean raw
+meta:
+  group: G
+  name_de: Wachsbohne roh
+canonical_ingredient_id: wax_bean
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

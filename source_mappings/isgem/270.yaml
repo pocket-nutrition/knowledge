@@ -1,0 +1,9 @@
+source: isgem
+source_id: '270'
+label: Tomato ketchup, bottled
+meta:
+  foodex2: A044P
+  name_original: SÓSA, TÓMAT-, tómatsósa
+canonical_ingredient_id: ketchup
+confidence: 0.8
+match_method: foodex2

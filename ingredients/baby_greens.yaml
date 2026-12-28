@@ -1,6 +1,15 @@
 id: baby_greens
-name_en: baby greens
-name_fr: pousses de légumes verts
+names:
+  en:
+    name: baby greens
+    aliases:
+    - mesclun
+    - baby leaf salad
+  fr:
+    name: pousses de légumes verts
+    aliases:
+    - mesclun
+    - jeunes pousses
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,10 +18,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- mesclun
-- baby leaf salad
-aliases_fr:
-- mesclun
-- jeunes pousses
 display_unit: g

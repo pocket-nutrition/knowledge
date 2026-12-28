@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '170517'
-canonical_ingredient_id: pigeonpea
+canonical_ingredient_id: pigeon_pea
 label: Pigeonpeas, immature seeds, cooked, boiled, drained, with salt
 cooking_method: boiled
 match_method: auto_ai

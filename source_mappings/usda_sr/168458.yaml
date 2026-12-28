@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: seaweed
+confidence: 0.9
 label: Seaweed, laver, raw
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168458'
+review:
+  ingredient: seaweed
+  verdict: variety
+  reader: ai
+  reason: a usual kind of this generic food

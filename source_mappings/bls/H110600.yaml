@@ -1,0 +1,10 @@
+source: bls
+source_id: H110600
+label: Peanut roasted
+meta:
+  group: H
+  name_de: Erdnuss geröstet
+canonical_ingredient_id: peanut
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

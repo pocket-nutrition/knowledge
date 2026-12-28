@@ -1,0 +1,9 @@
+source: crea
+source_id: '127100'
+label: Squid, fresh
+meta:
+  foodex2: A02JJ
+  name_original: Calamaro
+canonical_ingredient_id: squid
+confidence: 0.8
+match_method: name_en_exact

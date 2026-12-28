@@ -1,8 +1,12 @@
 id: potato_starch
-name_en: potato starch
-name_fr: fécule de pomme de terre
+names:
+  en:
+    name: potato starch
+  fr:
+    name: fécule de pomme de terre
 serving_mode: weight
 food_group: cereal
+foodex2: A011F
 states:
   cooked: {}
   processed:

@@ -1,0 +1,10 @@
+source: bls
+source_id: V464232
+label: Duck meat, with skin, deep-frozen, boiled
+meta:
+  group: V
+  name_de: Ente Fleisch, mit Haut, tiefgefroren, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

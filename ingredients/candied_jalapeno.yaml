@@ -1,6 +1,9 @@
 id: candied_jalapeno
-name_en: candied jalapeño
-name_fr: jalapeño confit
+names:
+  en:
+    name: candied jalapeño
+  fr:
+    name: jalapeño confit
 serving_mode: weight
 food_group: sweetener
 states:

@@ -1,6 +1,9 @@
 id: cookie_butter_syrup
-name_en: cookie butter syrup
-name_fr: sirop de spéculoos
+names:
+  en:
+    name: cookie butter syrup
+  fr:
+    name: sirop de spéculoos
 serving_mode: measure
 food_group: sweetener
 states:

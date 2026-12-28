@@ -1,0 +1,12 @@
+source: nevo
+source_id: '37'
+label: Leek boiled / Prei gekookt
+canonical_ingredient_id: leek
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: leek
+  verdict: same_food
+  reason: Boiled leek; values fit boiled leek rows.
+  reader: ai

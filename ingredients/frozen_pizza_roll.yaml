@@ -1,6 +1,9 @@
 id: frozen_pizza_roll
-name_en: frozen pizza roll
-name_fr: pizza surgelée
+names:
+  en:
+    name: frozen pizza roll
+  fr:
+    name: pizza surgelée
 serving_mode: weight
 food_group: baked_good
 states:

@@ -1,0 +1,9 @@
+source: frida
+source_id: '266'
+label: Ice cream, dairy, popsickle, strawberry
+meta:
+  foodex2: A02QA
+  name_original: Ispind, jordbær
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

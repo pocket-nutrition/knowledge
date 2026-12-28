@@ -1,6 +1,9 @@
 id: non_dairy_frozen_dessert
-name_en: non-dairy frozen dessert
-name_fr: dessert glacé sans lactose
+names:
+  en:
+    name: non-dairy frozen dessert
+  fr:
+    name: dessert glacé sans lactose
 serving_mode: weight
 food_group: other
 states:

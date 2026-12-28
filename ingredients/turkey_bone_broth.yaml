@@ -1,6 +1,9 @@
 id: turkey_bone_broth
-name_en: turkey bone broth
-name_fr: bouillon d'os de dinde
+names:
+  en:
+    name: turkey bone broth
+  fr:
+    name: bouillon d’os de dinde
 serving_mode: volume
 food_group: sauce
 states:
@@ -10,7 +13,7 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

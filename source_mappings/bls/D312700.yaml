@@ -1,0 +1,10 @@
+source: bls
+source_id: D312700
+label: Carrot nut cake (sponge cake)
+meta:
+  group: D
+  name_de: Möhren-Nusstorte/Rüblitorte (Biskuit)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

@@ -1,6 +1,9 @@
 id: honey_roasted_peanut
-name_en: honey-roasted peanut
-name_fr: cacahuète grillée au miel
+names:
+  en:
+    name: honey-roasted peanut
+  fr:
+    name: cacahuète grillée au miel
 serving_mode: weight
 food_group: nut_seed
 states:

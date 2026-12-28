@@ -1,8 +1,12 @@
 id: grey_sea_salt
-name_en: grey sea salt
-name_fr: sel de mer gris
+names:
+  en:
+    name: grey sea salt
+  fr:
+    name: sel de mer gris
 serving_mode: measure
 food_group: other
+foodex2: A042X
 states:
   raw:
     portion_g: 1.0

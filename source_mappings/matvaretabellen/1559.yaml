@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1559'
+label: Sprat, raw
+meta:
+  foodex2: A02DH
+  name_original: Brisling, rå
+canonical_ingredient_id: sprat
+confidence: 0.8
+match_method: foodex2

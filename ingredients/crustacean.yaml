@@ -1,6 +1,9 @@
 id: crustacean
-name_en: crustaceans
-name_fr: crustacés
+names:
+  en:
+    name: crustaceans
+  fr:
+    name: crustacés
 serving_mode: weight
 food_group: shellfish
 states:

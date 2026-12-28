@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '816'
+label: Tomato, Norwegian, raw
+meta:
+  foodex2: A0DMX
+  name_original: Tomat, norsk, rå
+canonical_ingredient_id: tomato
+confidence: 0.8
+match_method: foodex2

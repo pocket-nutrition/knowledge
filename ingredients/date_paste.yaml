@@ -1,6 +1,9 @@
 id: date_paste
-name_en: date paste
-name_fr: pâte de dattes
+names:
+  en:
+    name: date paste
+  fr:
+    name: pâte de dattes
 serving_mode: measure
 food_group: sweetener
 states:

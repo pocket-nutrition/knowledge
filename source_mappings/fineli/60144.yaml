@@ -1,0 +1,9 @@
+source: fineli
+source_id: '60144'
+label: CHICKPEA FLOUR, GRAM
+meta:
+  foodex2: A01BH
+  name_original: KIKHERNEJAUHO, GRAMJAUHO
+canonical_ingredient_id: chickpea_flour
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,15 @@
+source: bls
+source_id: E113100
+label: Chicken egg white, raw
+meta:
+  group: E
+  name_de: Hühnerei Eiklar, roh
+canonical_ingredient_id: egg_white
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw
+review:
+  ingredient: egg_white
+  verdict: same_food
+  reason: Raw chicken egg white; values match.
+  reader: ai

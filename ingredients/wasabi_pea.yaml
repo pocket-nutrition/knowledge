@@ -1,6 +1,9 @@
 id: wasabi_pea
-name_en: wasabi pea
-name_fr: pois wasabi
+names:
+  en:
+    name: wasabi pea
+  fr:
+    name: pois wasabi
 serving_mode: weight
 food_group: legume
 states:

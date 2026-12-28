@@ -1,0 +1,9 @@
+source: fineli
+source_id: '792'
+label: HEART, BEEF
+meta:
+  foodex2: A020T
+  name_original: SYDÄN, NAUDAN
+canonical_ingredient_id: beef_heart
+confidence: 0.8
+match_method: name_en_exact

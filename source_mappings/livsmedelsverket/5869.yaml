@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '5869'
+label: Apple red e.g. Aroma
+meta:
+  foodex2: A01DJ
+  name_original: Äpple Aroma rött
+canonical_ingredient_id: apple
+confidence: 0.8
+match_method: foodex2

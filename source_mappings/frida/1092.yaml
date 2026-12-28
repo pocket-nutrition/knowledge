@@ -1,0 +1,9 @@
+source: frida
+source_id: '1092'
+label: Chocolate, plain, couverture
+meta:
+  foodex2: A0EQD
+  name_original: Chokolade, koge-
+canonical_ingredient_id: chocolate
+confidence: 0.8
+match_method: foodex2

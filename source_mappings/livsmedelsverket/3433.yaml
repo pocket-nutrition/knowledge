@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '3433'
+label: Flaxseed oil
+meta:
+  foodex2: A037G
+  name_original: Linfröolja
+canonical_ingredient_id: flaxseed_oil
+confidence: 0.8
+match_method: foodex2

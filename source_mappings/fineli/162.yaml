@@ -1,0 +1,9 @@
+source: fineli
+source_id: '162'
+label: FLOUR, POTATO STARCH, POTATO FLOUR
+meta:
+  foodex2: A011F
+  name_original: JAUHO, PERUNAJAUHO TAI -SUURIMO, PERUNATÄRKKELYS
+canonical_ingredient_id: potato_starch
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1138'
+label: Oil, palm
+meta:
+  foodex2: A037N
+  name_original: Palmeolje
+canonical_ingredient_id: palm_oil
+confidence: 0.8
+match_method: name_en_exact

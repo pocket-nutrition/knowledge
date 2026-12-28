@@ -1,0 +1,10 @@
+source: bls
+source_id: F504100
+label: Date raw
+meta:
+  group: F
+  name_de: Dattel roh
+canonical_ingredient_id: date
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

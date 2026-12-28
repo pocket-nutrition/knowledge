@@ -1,4 +1,4 @@
-canonical_ingredient_id: liqueur
+canonical_ingredient_id: null
 confidence: 0.75
 label: Liqueur, coffee flavored
 match_method: name_en_before_comma

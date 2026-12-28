@@ -1,0 +1,10 @@
+source: bls
+source_id: T406100
+label: Whitefishes raw
+meta:
+  group: T
+  name_de: Felchen/Maräne/Renke/Schnäpel, roh
+canonical_ingredient_id: whitefish
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

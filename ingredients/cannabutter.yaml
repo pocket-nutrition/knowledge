@@ -1,6 +1,9 @@
 id: cannabutter
-name_en: cannabutter
-name_fr: beurre de cannabis
+names:
+  en:
+    name: cannabutter
+  fr:
+    name: beurre de cannabis
 serving_mode: measure
 food_group: other
 states:

@@ -1,6 +1,9 @@
 id: mango_syrup
-name_en: mango syrup
-name_fr: sirop de mangue
+names:
+  en:
+    name: mango syrup
+  fr:
+    name: sirop de mangue
 serving_mode: measure
 food_group: sweetener
 states:

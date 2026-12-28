@@ -1,6 +1,9 @@
 id: vegan_pesto
-name_en: vegan pesto
-name_fr: pesto végétalien
+names:
+  en:
+    name: vegan pesto
+  fr:
+    name: pesto végétalien
 serving_mode: measure
 food_group: sauce
 states:

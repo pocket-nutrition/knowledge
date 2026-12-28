@@ -1,8 +1,12 @@
 id: bogue
-name_en: bogue
-name_fr: bogue
+names:
+  en:
+    name: bogue
+  fr:
+    name: bogue
 serving_mode: weight
 food_group: fish
+foodex2: A029X
 states:
   raw:
     portion_g: 130.0

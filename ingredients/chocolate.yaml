@@ -1,8 +1,12 @@
 id: chocolate
-name_en: chocolate
-name_fr: chocolat
+names:
+  en:
+    name: chocolate
+  fr:
+    name: chocolat
 serving_mode: weight
 food_group: sweetener
+foodex2: A0EQD
 states:
   raw:
     portion_g: 65.0

@@ -1,6 +1,9 @@
 id: goat_butter
-name_en: goat butter
-name_fr: beurre de chèvre
+names:
+  en:
+    name: goat butter
+  fr:
+    name: beurre de chèvre
 serving_mode: weight
 food_group: dairy
 states:

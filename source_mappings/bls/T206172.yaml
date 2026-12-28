@@ -1,0 +1,10 @@
+source: bls
+source_id: T206172
+label: Haddock grilled
+meta:
+  group: T
+  name_de: Schellfisch gegrillt
+canonical_ingredient_id: haddock
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

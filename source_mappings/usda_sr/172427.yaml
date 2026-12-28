@@ -1,9 +1,14 @@
 source: usda_sr
 source_id: '172427'
-canonical_ingredient_id: mungo_beans
+canonical_ingredient_id: black_gram
 label: Mungo beans, mature seeds, cooked, boiled, without salt
 cooking_method: boiled
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: black_gram
+  verdict: same_food
+  reason: Mungo beans boiled without salt; values fit.
+  reader: ai

@@ -1,8 +1,12 @@
 id: halloumi_cheese
-name_en: halloumi cheese
-name_fr: fromage halloumi
+names:
+  en:
+    name: halloumi cheese
+  fr:
+    name: fromage halloumi
 serving_mode: weight
 food_group: dairy
+foodex2: A065R
 states:
   raw:
     portion_g: 30.0

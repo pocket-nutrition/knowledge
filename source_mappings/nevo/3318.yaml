@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3318'
+label: Pollock (Alaska) raw
+meta:
+  foodex2: A0FAP
+  name_original: Koolvis (Alaska) rauw
+canonical_ingredient_id: alaska_fish_fillet
+confidence: 0.8
+match_method: manual

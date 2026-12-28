@@ -1,0 +1,12 @@
+source: fineli
+source_id: '30600'
+label: SWEET POTATO, BAKED / BATAATTI, UUNISSA
+canonical_ingredient_id: sweet_potato
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: sweet_potato
+  verdict: same_food
+  reason: Baked sweet potato; values fit baked range.
+  reader: ai

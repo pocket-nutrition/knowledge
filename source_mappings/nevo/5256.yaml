@@ -1,0 +1,9 @@
+source: nevo
+source_id: '5256'
+label: Bread crumbs w herbs
+meta:
+  foodex2: A007A
+  name_original: Paneermeel kruiden-
+canonical_ingredient_id: bread_crumb
+confidence: 0.8
+match_method: foodex2

@@ -1,9 +1,16 @@
 id: tamarillo
-name_en: tamarillo
-name_fr: tamarillo
+names:
+  en:
+    name: tamarillo
+    aliases:
+    - tree tomato
+    unit_label: tamarillo
+  fr:
+    name: tamarillo
+    aliases:
+    - tomate en arbre
+    unit_label: tamarillo
 serving_mode: item
-unit_label_en: tamarillo
-unit_label_fr: tamarillo
 food_group: fruit
 states:
   raw:
@@ -11,8 +18,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- tree tomato
-aliases_fr:
-- tomate en arbre
 display_unit: g

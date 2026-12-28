@@ -1,6 +1,9 @@
 id: bottarga
-name_en: bottarga
-name_fr: poutargue
+names:
+  en:
+    name: bottarga
+  fr:
+    name: poutargue
 serving_mode: measure
 food_group: fish
 states:

@@ -1,6 +1,9 @@
 id: garlic_oil
-name_en: garlic oil
-name_fr: huile d'ail
+names:
+  en:
+    name: garlic oil
+  fr:
+    name: huile d’ail
 serving_mode: measure
 food_group: fat
 states:

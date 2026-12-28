@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11063'
+label: PRUNE, WITHOUT STONE
+meta:
+  foodex2: A01MB
+  name_original: LUUMU, KIVETÖN, KUIVATTU
+canonical_ingredient_id: prune
+confidence: 0.8
+match_method: foodex2

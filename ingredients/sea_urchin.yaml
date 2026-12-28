@@ -1,6 +1,9 @@
 id: sea_urchin
-name_en: sea urchin
-name_fr: oursin
+names:
+  en:
+    name: sea urchin
+  fr:
+    name: oursin
 serving_mode: weight
 food_group: shellfish
 states:

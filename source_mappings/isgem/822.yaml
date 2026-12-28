@@ -1,0 +1,9 @@
+source: isgem
+source_id: '822'
+label: Lamb, cutlets
+meta:
+  foodex2: A01RK
+  name_original: LAMBAKÓTILETTUR, hráar
+canonical_ingredient_id: lamb_chop
+confidence: 0.8
+match_method: name_en_exact

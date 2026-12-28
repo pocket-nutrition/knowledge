@@ -1,0 +1,9 @@
+source: fineli
+source_id: '714'
+label: BEEF, AVERAGE
+meta:
+  foodex2: A01QX
+  name_original: NAUDANLIHA, RASVAINEN, KESKIARVO
+canonical_ingredient_id: beef
+confidence: 0.8
+match_method: name_en_exact

@@ -1,0 +1,14 @@
+source: nevo
+source_id: '2769'
+label: Egg whole chicken free-range raw
+meta:
+  foodex2: A031G
+  name_original: Ei kippen- scharrel rauw
+canonical_ingredient_id: egg
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg
+  verdict: variety
+  reason: Free-range chicken egg, a rearing variety.
+  reader: ai

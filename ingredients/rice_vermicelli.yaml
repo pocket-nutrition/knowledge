@@ -1,8 +1,12 @@
 id: rice_vermicelli
-name_en: rice vermicelli
-name_fr: vermicelle de riz
+names:
+  en:
+    name: rice vermicelli
+  fr:
+    name: vermicelle de riz
 serving_mode: weight
 food_group: cereal
+foodex2: A008F
 states:
   raw:
     portion_g: 75.0

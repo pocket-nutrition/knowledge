@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: yellow_beans
+  verdict: same_food
+  reason: Raw dry yellow beans; values fit.
+  reader: ai

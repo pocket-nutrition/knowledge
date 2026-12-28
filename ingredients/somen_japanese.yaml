@@ -1,12 +1,16 @@
 id: somen_japanese
-name_en: Japanese somen noodles
-name_fr: Somen japonais
+names:
+  en:
+    name: Japanese somen noodles
+  fr:
+    name: Somen japonais
 serving_mode: weight
 food_group: cereal
 states:
   cooked:
     portion_g: 180.0
+    density_g_ml: 0.74
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled
 display_unit: g

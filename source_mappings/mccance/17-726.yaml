@@ -1,8 +1,13 @@
-canonical_ingredient_id: chicken_stock
-confidence: 0.65
+canonical_ingredient_id: bouillon_cube
+confidence: 0.9
 label: Stock cubes, chicken
-match_method: auto_token
+match_method: ai_review
 meta:
   group: WY
 source: mccance
 source_id: 17-726
+review:
+  ingredient: bouillon_cube
+  verdict: variety
+  reader: ai
+  reason: chicken stock cubes

@@ -1,0 +1,9 @@
+source: nevo
+source_id: '299'
+label: Cream whipping unprepared
+meta:
+  foodex2: A02ML
+  name_original: Room slag- onbereid
+canonical_ingredient_id: heavy_cream
+confidence: 0.8
+match_method: manual

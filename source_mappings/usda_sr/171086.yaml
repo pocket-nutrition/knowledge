@@ -1,8 +1,13 @@
-canonical_ingredient_id: null
-confidence: 0.8
+canonical_ingredient_id: turkey_neck
+confidence: 0.9
 label: Turkey, whole, neck, meat only, raw
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Poultry Products
 source: usda_sr
 source_id: '171086'
+review:
+  ingredient: turkey_neck
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

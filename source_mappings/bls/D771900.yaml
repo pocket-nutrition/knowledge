@@ -1,0 +1,10 @@
+source: bls
+source_id: D771900
+label: Puff pastry roll
+meta:
+  group: D
+  name_de: Brötchen (Blätterteig)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

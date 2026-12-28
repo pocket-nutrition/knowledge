@@ -1,0 +1,9 @@
+source: nevo
+source_id: '3051'
+label: Oil linseed
+meta:
+  foodex2: A037G
+  name_original: Olie lijnzaad-
+canonical_ingredient_id: flaxseed_oil
+confidence: 0.8
+match_method: foodex2

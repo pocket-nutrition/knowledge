@@ -1,6 +1,9 @@
 id: garlic_spread
-name_en: garlic spread
-name_fr: tartinade à l'ail
+names:
+  en:
+    name: garlic spread
+  fr:
+    name: tartinade à l’ail
 serving_mode: measure
 food_group: fat
 states:

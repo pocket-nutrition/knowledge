@@ -1,4 +1,4 @@
-canonical_ingredient_id: swis_cheese
+canonical_ingredient_id: swiss_cheese
 confidence: 0.9
 label: Emmental ou emmenthal
 match_method: auto_ai

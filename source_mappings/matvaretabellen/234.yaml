@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '234'
+label: Chicken, thigh (leg without drumstick), without skin, raw / Kylling, overlår (lår uten lårklubbe), uten skinn, rå
+canonical_ingredient_id: chicken_thigh
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_thigh
+  verdict: variety
+  reason: Thigh without skin, raw; skin removed, fat lower.
+  reader: ai

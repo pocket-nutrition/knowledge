@@ -1,0 +1,14 @@
+source: frida
+source_id: '305'
+label: Pasta, raw
+meta:
+  foodex2: A007L
+  name_original: Pasta, rå
+canonical_ingredient_id: pasta
+confidence: 0.8
+match_method: name_en_exact
+review:
+  ingredient: pasta
+  verdict: same_food
+  reason: Raw pasta, values fit.
+  reader: ai

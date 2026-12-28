@@ -1,0 +1,10 @@
+source: bls
+source_id: U867142
+label: Lamb shoulder, braised without fat
+meta:
+  group: U
+  name_de: Lamm Bug/Schulter, geschmort ohne Fett
+canonical_ingredient_id: lamb_shoulder
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

@@ -1,0 +1,7 @@
+confidence: 0.8
+cooking_method: grilled
+notes: FSANZ NPC 2026 weight change factor -33 % for "Mushrooms, fresh, frozen or
+  canned" (Boiled, Pan-fried, Grilled)
+raw_id: button_mushroom
+source: fsanz_npc
+yield_factor: 0.67

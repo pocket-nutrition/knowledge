@@ -1,0 +1,9 @@
+source: frida
+source_id: '428'
+label: Chayote fruit, raw
+meta:
+  foodex2: A00JZ
+  name_original: Cayote, Kayote, rå
+canonical_ingredient_id: chayote
+confidence: 0.8
+match_method: foodex2

@@ -1,8 +1,12 @@
 id: baby_squid
-name_en: baby squid
-name_fr: jeune calamar
+names:
+  en:
+    name: baby squid
+  fr:
+    name: jeune calamar
 serving_mode: weight
 food_group: fish
+variant_of: squid
 states:
   raw:
     portion_g: 100.0

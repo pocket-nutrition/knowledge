@@ -1,0 +1,10 @@
+source: bls
+source_id: V463132
+label: Duck meat, without skin, boiled
+meta:
+  group: V
+  name_de: Ente Fleisch, ohne Haut, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

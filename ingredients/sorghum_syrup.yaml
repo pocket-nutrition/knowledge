@@ -1,6 +1,9 @@
 id: sorghum_syrup
-name_en: sorghum syrup
-name_fr: sirop de sorgho
+names:
+  en:
+    name: sorghum syrup
+  fr:
+    name: sirop de sorgho
 serving_mode: measure
 food_group: sweetener
 states:

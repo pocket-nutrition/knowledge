@@ -1,4 +1,4 @@
-canonical_ingredient_id: potato
+canonical_ingredient_id: _composite
 confidence: 0.8
 label: Potato, canned, fat added, NS as to fat type
 match_method: auto_before_comma

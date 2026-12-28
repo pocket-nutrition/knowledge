@@ -1,8 +1,12 @@
 id: marsala_wine
-name_en: marsala wine
-name_fr: Marsala
+names:
+  en:
+    name: marsala wine
+  fr:
+    name: Marsala
 serving_mode: volume
 food_group: alcohol
+foodex2: A03NM
 states:
   raw:
     portion_g: 100.0

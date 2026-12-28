@@ -1,0 +1,10 @@
+source: bls
+source_id: V417272
+label: Chicken wings, with skin, deep-frozen, grilled
+meta:
+  group: V
+  name_de: Hähnchen Flügel, mit Haut, tiefgefroren, gegrillt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: grilled

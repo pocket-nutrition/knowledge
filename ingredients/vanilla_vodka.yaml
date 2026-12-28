@@ -1,6 +1,9 @@
 id: vanilla_vodka
-name_en: vanilla vodka
-name_fr: vodka vanille
+names:
+  en:
+    name: vanilla vodka
+  fr:
+    name: vodka vanille
 serving_mode: volume
 food_group: alcohol
 states:

@@ -1,6 +1,9 @@
 id: onion_marmalade
-name_en: onion marmalade
-name_fr: marmelade d'oignon
+names:
+  en:
+    name: onion marmalade
+  fr:
+    name: marmelade d’oignon
 serving_mode: measure
 food_group: sauce
 states:

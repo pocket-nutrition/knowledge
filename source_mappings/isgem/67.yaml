@@ -1,0 +1,12 @@
+source: isgem
+source_id: '67'
+label: Cod, fillet, boiled / ÞORSKUR, soðinn
+canonical_ingredient_id: cod
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Boiled cod fillet; values fit
+  reader: ai

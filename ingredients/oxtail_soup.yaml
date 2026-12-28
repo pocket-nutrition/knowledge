@@ -1,10 +1,13 @@
 id: oxtail_soup
-name_en: oxtail soup
-name_fr: soupe de queue de bœuf
+names:
+  en:
+    name: oxtail soup
+  fr:
+    name: soupe de queue de bœuf
 food_group: prepared_dish
 states:
   raw:
     portion_g: 100.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed

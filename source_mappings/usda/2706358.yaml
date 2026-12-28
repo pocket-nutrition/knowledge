@@ -1,6 +1,6 @@
 source: usda
 source_id: '2706358'
-canonical_ingredient_id: scallop
+canonical_ingredient_id: null
 label: Scallops, steamed or boiled
 cooking_method: steamed
 match_method: auto_ai

@@ -1,7 +1,13 @@
 id: bologna
-name_en: bologna
-name_fr: mortadelle
+names:
+  en:
+    name: bologna
+    aliases:
+    - mortadella
+  fr:
+    name: mortadelle
 food_group: processed_meat
+foodex2: A025R
 states:
   raw:
     portion_g: 28.0

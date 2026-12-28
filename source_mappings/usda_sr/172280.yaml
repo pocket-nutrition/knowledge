@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '172280'
-canonical_ingredient_id: creamed_corn
+canonical_ingredient_id: null
 label: Babyfood, vegetables, corn, creamed, strained
 cooking_method: cooked
 match_method: auto_token

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '374'
+label: Green peas frozen product
+meta:
+  foodex2: A012J
+  name_original: Gröna ärtor frysvara
+canonical_ingredient_id: green_peas
+confidence: 0.8
+match_method: foodex2

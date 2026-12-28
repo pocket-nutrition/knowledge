@@ -1,0 +1,10 @@
+source: bls
+source_id: V614242
+label: Chicken heart, deep-frozen, braised without fat
+meta:
+  group: V
+  name_de: Hähnchen Herz, tiefgefroren, geschmort ohne Fett
+canonical_ingredient_id: chicken_heart
+confidence: 0.95
+match_method: auto_precise
+cooking_method: boiled

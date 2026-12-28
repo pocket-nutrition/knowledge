@@ -1,8 +1,17 @@
 id: whole_wheat_flour
-name_en: whole-wheat flour
-name_fr: farine de blé entier
+names:
+  en:
+    name: whole-wheat flour
+    aliases:
+    - wholemeal flour
+  fr:
+    name: farine de blé entier
+    aliases:
+    - farine complète
+    - farine de blé complet
 serving_mode: weight
 food_group: cereal
+foodex2: A004C
 states:
   cooked: {}
   processed:
@@ -11,11 +20,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- wholemeal flour
-aliases_fr:
-- farine complète
-- farine de blé complet
 serving_unit_types:
 - tablespoon
 - cup

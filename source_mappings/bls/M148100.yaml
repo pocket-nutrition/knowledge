@@ -1,0 +1,9 @@
+source: bls
+source_id: M148100
+label: Yogurt from skimmed milk, max. 0.5 % fat, fortified with skimmed milk powder
+meta:
+  group: M
+  name_de: Joghurt aus entrahmter Milch, max. 0,5 % Fett, mit Magermilchpulverzusatz
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

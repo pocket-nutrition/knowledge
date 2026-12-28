@@ -1,6 +1,9 @@
 id: lemon_verbena
-name_en: lemon verbena
-name_fr: verveine citronnelle
+names:
+  en:
+    name: lemon verbena
+  fr:
+    name: verveine citronnelle
 serving_mode: weight
 food_group: spice_herb
 states:

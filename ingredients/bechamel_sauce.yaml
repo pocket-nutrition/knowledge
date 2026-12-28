@@ -1,15 +1,19 @@
 id: bechamel_sauce
-name_en: béchamel sauce
-name_fr: sauce béchamel
+names:
+  en:
+    name: béchamel sauce
+  fr:
+    name: sauce béchamel
 serving_mode: volume
 food_group: sauce
+foodex2: A043X
 states:
   raw:
     portion_g: 100.0
     density_g_ml: 1.045
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - tablespoon
 - cup

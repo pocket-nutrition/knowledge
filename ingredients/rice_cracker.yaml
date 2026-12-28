@@ -1,6 +1,9 @@
 id: rice_cracker
-name_en: rice cracker
-name_fr: cracker de riz
+names:
+  en:
+    name: rice cracker
+  fr:
+    name: cracker de riz
 serving_mode: weight
 food_group: baked_good
 states:

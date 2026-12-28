@@ -1,6 +1,9 @@
 id: italian_dressing
-name_en: italian dressing
-name_fr: vinaigrette italienne
+names:
+  en:
+    name: italian dressing
+  fr:
+    name: vinaigrette italienne
 serving_mode: measure
 food_group: sauce
 states:

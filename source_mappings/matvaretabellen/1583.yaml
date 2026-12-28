@@ -1,0 +1,9 @@
+source: matvaretabellen
+source_id: '1583'
+label: Potato starch
+meta:
+  foodex2: A011F
+  name_original: Potetmel, potetstivelse
+canonical_ingredient_id: potato_starch
+confidence: 0.8
+match_method: foodex2

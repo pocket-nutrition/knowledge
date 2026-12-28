@@ -1,9 +1,12 @@
 id: ready_made_arepa
-name_en: ready-made arepa
-name_fr: arepa prête à l'emploi
+names:
+  en:
+    name: ready-made arepa
+    unit_label: arepa
+  fr:
+    name: arepa prête à l’emploi
+    unit_label: arepa
 serving_mode: item
-unit_label_en: arepa
-unit_label_fr: arepa
 food_group: other
 states:
   raw:

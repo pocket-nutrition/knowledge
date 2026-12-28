@@ -1,0 +1,13 @@
+source: nevo
+source_id: '963'
+label: Peas fresh boiled / Doperwten gekookt
+canonical_ingredient_id: green_peas
+cooking_method: boiled
+match_method: ai_review
+confidence: 0.9
+ignored: 'Copy of the raw row nevo/23 of its table: no cooking was measured.'
+review:
+  ingredient: green_peas
+  verdict: same_food
+  reason: Boiled fresh peas; values fit.
+  reader: ai

@@ -1,6 +1,6 @@
 source: usda_sr
 source_id: '169016'
-canonical_ingredient_id: sirloin_steak
+canonical_ingredient_id: beef_sirloin
 label: Restaurant, family style, sirloin steak
 cooking_method: grilled
 match_method: auto_token

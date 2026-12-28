@@ -1,11 +1,16 @@
 id: frozen_onion_ring
-name_en: frozen onion ring
-name_fr: rondelles d'oignon panées
+names:
+  en:
+    name: frozen onion ring
+  fr:
+    name: rondelles d’oignon panées
 serving_mode: weight
 food_group: other
 states:
   raw:
     portion_g: 85.0
+  cooked:
+    density_g_ml: 0.21
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried

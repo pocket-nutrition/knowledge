@@ -1,6 +1,9 @@
 id: chironji
-name_en: chironji
-name_fr: chironji
+names:
+  en:
+    name: chironji
+  fr:
+    name: chironji
 serving_mode: weight
 food_group: nut_seed
 states:

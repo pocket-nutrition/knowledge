@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '827'
+label: Millet grains or coarsely-ground grains wholegrain
+meta:
+  foodex2: A001B
+  name_original: Hirs hela el. krossade korn fullkorn
+canonical_ingredient_id: millet
+confidence: 0.8
+match_method: foodex2

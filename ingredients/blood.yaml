@@ -1,8 +1,12 @@
 id: blood
-name_en: blood
-name_fr: sang
+names:
+  en:
+    name: blood
+  fr:
+    name: sang
 serving_mode: volume
 food_group: other
+foodex2: A0F1T
 states:
   raw:
     portion_g: 100.0

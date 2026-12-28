@@ -1,8 +1,12 @@
 id: calvados
-name_en: calvados
-name_fr: Eau de vie type calvados
+names:
+  en:
+    name: calvados
+  fr:
+    name: Eau de vie type calvados
 serving_mode: volume
 food_group: alcohol
+foodex2: A0CSB
 states:
   raw:
     portion_g: 40.0

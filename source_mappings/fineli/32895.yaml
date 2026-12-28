@@ -1,0 +1,9 @@
+source: fineli
+source_id: '32895'
+label: NUT, MACADAMIA NUT
+meta:
+  foodex2: A014M
+  name_original: PÄHKINÄ, AUSTRALIANPÄHKINÄ, MACADAMIAPÄHKINÄ
+canonical_ingredient_id: macadamia_nut
+confidence: 0.8
+match_method: foodex2

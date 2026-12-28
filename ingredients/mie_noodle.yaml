@@ -1,8 +1,12 @@
 id: mie_noodle
-name_en: mie noodle
-name_fr: nouilles mie
+names:
+  en:
+    name: mie noodle
+  fr:
+    name: nouilles mie
 serving_mode: weight
 food_group: cereal
+variant_of: noodle
 states:
   raw:
     portion_g: 80.0

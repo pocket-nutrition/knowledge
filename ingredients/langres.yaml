@@ -1,8 +1,12 @@
 id: langres
-name_en: Langres cheese
-name_fr: Langres
+names:
+  en:
+    name: Langres cheese
+  fr:
+    name: Langres
 serving_mode: weight
 food_group: dairy
+foodex2: A02RL
 states:
   raw:
     portion_g: 30.0

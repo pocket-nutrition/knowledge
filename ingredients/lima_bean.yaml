@@ -1,15 +1,19 @@
 id: lima_bean
-name_en: lima bean
-name_fr: haricot de Lima
-name_en_plural: lima beans
+names:
+  en:
+    name: lima bean
+    plural: lima beans
+  fr:
+    name: haricot de Lima
 food_group: legume
+foodex2: A012D
 states:
   cooked:
     portion_g: 60.0
-    density_g_ml: 1.105
+    density_g_ml: 0.78
   raw:
     portion_g: 240.0
     density_g_ml: 0.659
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: boiled

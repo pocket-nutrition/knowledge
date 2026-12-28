@@ -1,0 +1,9 @@
+source: frida
+source_id: '213'
+label: Wine, red
+meta:
+  foodex2: A03MX
+  name_original: Rødvin, uspec.
+canonical_ingredient_id: red_wine
+confidence: 0.8
+match_method: foodex2

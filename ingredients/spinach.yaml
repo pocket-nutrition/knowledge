@@ -1,11 +1,19 @@
 can_eat_cooked: true
 can_eat_raw: true
 food_group: vegetable
+foodex2: A00MJ
 id: spinach
-name_en: spinach
-name_fr: épinard
+names:
+  en:
+    name: spinach
+  fr:
+    name: épinard
 states:
   raw:
-    density_g_ml: 1.019
+    density_g_ml: 0.12
     portion_g: 214
+  cooked:
+    density_g_ml: 0.91
 typical_state: raw
+serving_unit_types:
+- leaf_handful

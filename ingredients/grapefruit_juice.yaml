@@ -1,8 +1,12 @@
 id: grapefruit_juice
-name_en: grapefruit juice
-name_fr: jus de pamplemousse
+names:
+  en:
+    name: grapefruit juice
+  fr:
+    name: jus de pamplemousse
 serving_mode: volume
 food_group: beverage
+foodex2: A03AL
 states:
   raw:
     portion_g: 251.0

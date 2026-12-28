@@ -1,0 +1,10 @@
+source: bls
+source_id: U284100
+label: Beef rump, raw
+meta:
+  group: U
+  name_de: Rind Hüfte, roh
+canonical_ingredient_id: rump_steak
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

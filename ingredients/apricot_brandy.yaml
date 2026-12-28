@@ -1,6 +1,9 @@
 id: apricot_brandy
-name_en: apricot brandy
-name_fr: brandy d'abricot
+names:
+  en:
+    name: apricot brandy
+  fr:
+    name: brandy d’abricot
 serving_mode: volume
 food_group: alcohol
 states:

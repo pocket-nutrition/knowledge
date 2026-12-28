@@ -1,6 +1,9 @@
 id: derby_cheese
-name_en: derby cheese
-name_fr: fromage derby
+names:
+  en:
+    name: derby cheese
+  fr:
+    name: fromage derby
 serving_mode: weight
 food_group: dairy
 states:

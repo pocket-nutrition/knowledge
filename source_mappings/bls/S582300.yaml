@@ -1,0 +1,10 @@
+source: bls
+source_id: S582300
+label: Milk chocolate with almond-nougat
+meta:
+  group: S
+  name_de: Milchschokolade mit Mandel-Nougat
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

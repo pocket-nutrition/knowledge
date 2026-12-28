@@ -1,0 +1,10 @@
+source: bls
+source_id: B256000
+label: Wheat-rye bread (> 50 % and < 90 % wheat) with oilseeds
+meta:
+  group: B
+  name_de: Weizenmischbrot mit Ölsamen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

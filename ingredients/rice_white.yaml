@@ -1,11 +1,22 @@
 id: rice_white
-name_en: white rice
-name_fr: riz blanc
+names:
+  de:
+    name: Reis
+  en:
+    name: white rice
+    aliases:
+    - rice
+  fr:
+    name: riz blanc
+    aliases:
+    - riz
 serving_mode: weight
 food_group: cereal
+foodex2: A003D
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 225.0
+    density_g_ml: 0.7
   raw:
     portion_g: 75.0
     density_g_ml: 0.85

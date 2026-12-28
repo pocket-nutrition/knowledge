@@ -1,0 +1,10 @@
+source: bls
+source_id: U892100
+label: Sheep hindshank, medium fat, raw
+meta:
+  group: U
+  name_de: Schaf Hinterhaxe, mittelfett, roh
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

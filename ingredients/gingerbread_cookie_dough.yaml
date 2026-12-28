@@ -1,6 +1,9 @@
 id: gingerbread_cookie_dough
-name_en: gingerbread cookie dough
-name_fr: pâte à biscuits de pain d'épice
+names:
+  en:
+    name: gingerbread cookie dough
+  fr:
+    name: pâte à biscuits de pain d’épice
 serving_mode: weight
 food_group: baked_good
 states:

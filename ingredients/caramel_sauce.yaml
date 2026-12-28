@@ -1,6 +1,9 @@
 id: caramel_sauce
-name_en: caramel sauce
-name_fr: coulis de caramel
+names:
+  en:
+    name: caramel sauce
+  fr:
+    name: coulis de caramel
 serving_mode: measure
 food_group: sauce
 states:

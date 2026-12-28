@@ -1,0 +1,9 @@
+source: isgem
+source_id: '27'
+label: Red-fish / ocean perch
+meta:
+  foodex2: A02AM
+  name_original: KARFI, hrár
+canonical_ingredient_id: redfish
+confidence: 0.8
+match_method: foodex2

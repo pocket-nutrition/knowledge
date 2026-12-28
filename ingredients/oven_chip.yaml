@@ -1,6 +1,12 @@
 id: oven_chip
-name_en: oven chip
-name_fr: frites au four
+names:
+  en:
+    name: oven chip
+    aliases:
+    - oven fries
+    - oven baked fries
+  fr:
+    name: frites au four
 serving_mode: weight
 food_group: vegetable
 states:
@@ -9,7 +15,4 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
-aliases_en:
-- oven fries
-- oven baked fries
 display_unit: g

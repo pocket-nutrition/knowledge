@@ -1,6 +1,9 @@
 id: mushroom_seasoning
-name_en: mushroom seasoning
-name_fr: assaisonnement aux champignons
+names:
+  en:
+    name: mushroom seasoning
+  fr:
+    name: assaisonnement aux champignons
 serving_mode: measure
 food_group: spice_herb
 states:

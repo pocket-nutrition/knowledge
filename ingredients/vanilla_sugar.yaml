@@ -1,8 +1,12 @@
 id: vanilla_sugar
-name_en: vanilla sugar
-name_fr: sucre vanillé
+names:
+  en:
+    name: vanilla sugar
+  fr:
+    name: sucre vanillé
 serving_mode: measure
 food_group: sweetener
+foodex2: A032Q
 states:
   processed:
     portion_g: 7.5

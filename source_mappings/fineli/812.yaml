@@ -1,0 +1,9 @@
+source: fineli
+source_id: '812'
+label: PERCH
+meta:
+  foodex2: A027Q
+  name_original: AHVEN
+canonical_ingredient_id: perch
+confidence: 0.8
+match_method: foodex2

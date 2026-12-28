@@ -1,0 +1,14 @@
+source: crea
+source_id: '004310'
+label: Green beans, fresh, raw
+meta:
+  foodex2: A00PG
+  name_original: Fagiolini, freschi
+canonical_ingredient_id: green_bean
+confidence: 0.8
+match_method: name_en_exact
+review:
+  ingredient: green_bean
+  verdict: same_food
+  reason: Fagiolini are fresh green beans, raw.
+  reader: ai

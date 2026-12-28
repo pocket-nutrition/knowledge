@@ -1,0 +1,10 @@
+source: bls
+source_id: V212132
+label: Venison meat, boiled
+meta:
+  group: V
+  name_de: Hirsch Fleisch, gekocht
+canonical_ingredient_id: deer_meat
+confidence: 0.85
+match_method: ai_review
+cooking_method: boiled

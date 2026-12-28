@@ -1,6 +1,9 @@
 id: coconut_extract
-name_en: coconut extract
-name_fr: extrait de noix de coco
+names:
+  en:
+    name: coconut extract
+  fr:
+    name: extrait de noix de coco
 serving_mode: measure
 food_group: spice_herb
 states:

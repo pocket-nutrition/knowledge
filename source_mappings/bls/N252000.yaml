@@ -1,0 +1,9 @@
+source: bls
+source_id: N252000
+label: Fruit juice beverage fortified with vitamins
+meta:
+  group: N
+  name_de: Fruchtsaftgetränk angereichert mit Vitaminen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

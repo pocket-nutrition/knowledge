@@ -1,6 +1,9 @@
 id: mineral_water
-name_en: mineral water
-name_fr: eau minérale
+names:
+  en:
+    name: mineral water
+  fr:
+    name: eau minérale
 serving_mode: volume
 food_group: beverage
 states:

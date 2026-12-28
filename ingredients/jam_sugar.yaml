@@ -1,6 +1,9 @@
 id: jam_sugar
-name_en: jam sugar
-name_fr: sucre à confiture
+names:
+  en:
+    name: jam sugar
+  fr:
+    name: sucre à confiture
 serving_mode: weight
 food_group: sweetener
 states:

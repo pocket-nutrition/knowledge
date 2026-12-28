@@ -1,6 +1,9 @@
 id: doubanjiang
-name_en: doubanjiang
-name_fr: doubanjiang
+names:
+  en:
+    name: doubanjiang
+  fr:
+    name: doubanjiang
 serving_mode: measure
 food_group: other
 states:

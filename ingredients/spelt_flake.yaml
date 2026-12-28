@@ -1,6 +1,9 @@
 id: spelt_flake
-name_en: spelt flake
-name_fr: flocon d'épeautre
+names:
+  en:
+    name: spelt flake
+  fr:
+    name: flocon d’épeautre
 serving_mode: weight
 food_group: cereal
 states:

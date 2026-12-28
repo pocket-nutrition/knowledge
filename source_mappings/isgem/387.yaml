@@ -1,0 +1,9 @@
+source: isgem
+source_id: '387'
+label: Coconut oil
+meta:
+  foodex2: A037M
+  name_original: KÓKOSFEITI
+canonical_ingredient_id: coconut_oil
+confidence: 0.8
+match_method: name_en_exact

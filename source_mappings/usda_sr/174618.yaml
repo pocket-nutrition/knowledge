@@ -2,8 +2,15 @@ canonical_ingredient_id: beef_sausage
 confidence: 0.9
 cooking_method: cooked
 label: Sausage, beef, fresh, cooked
-match_method: auto_precise
+match_method: ai_review
 meta:
   category: Sausages and Luncheon Meats
 source: usda_sr
 source_id: '174618'
+review:
+  ingredient: beef_sausage
+  verdict: variety
+  reader: ai
+  reason: 'No raw row of the same sausage: the only one is merguez, much fatter.'
+  rechecked_by: ai
+ignored: 'No raw row of the same sausage: the only one is merguez, much fatter.'

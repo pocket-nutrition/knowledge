@@ -1,8 +1,12 @@
 id: lard
-name_en: lard
-name_fr: saindoux
+names:
+  en:
+    name: lard
+  fr:
+    name: saindoux
 serving_mode: measure
 food_group: fat
+foodex2: A037V
 states:
   raw:
     portion_g: 13.0

@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1586'
+label: Popcorn microwave popped app. 22% fat
+meta:
+  foodex2: A00DC
+  name_original: Popcorn mikropopcorn poppade fett ca 22%
+canonical_ingredient_id: popcorn
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: E811032
+label: Fresh pasta egg-free, boiled
+meta:
+  group: E
+  name_de: Frischteigwaren eifrei, gekocht
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: boiled

@@ -1,6 +1,9 @@
 id: distilled_white_vinegar
-name_en: distilled white vinegar
-name_fr: vinaigre blanc distillé
+names:
+  en:
+    name: distilled white vinegar
+  fr:
+    name: vinaigre blanc distillé
 serving_mode: measure
 food_group: sauce
 states:

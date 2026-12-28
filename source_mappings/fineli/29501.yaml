@@ -1,0 +1,9 @@
+source: fineli
+source_id: '29501'
+label: TONIC WATER
+meta:
+  foodex2: A03EY
+  name_original: TONIKKI, TONIC VESI
+canonical_ingredient_id: tonic_water
+confidence: 0.8
+match_method: name_en_exact

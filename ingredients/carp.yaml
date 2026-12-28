@@ -1,8 +1,12 @@
 id: carp
-name_en: carp
-name_fr: carpe
+names:
+  en:
+    name: carp
+  fr:
+    name: carpe
 serving_mode: weight
 food_group: fish
+foodex2: A027D
 states:
   cooked:
     portion_g: 130.0

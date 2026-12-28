@@ -1,6 +1,9 @@
 id: fontal_cheese
-name_en: fontal cheese
-name_fr: fromage fontal
+names:
+  en:
+    name: fontal cheese
+  fr:
+    name: fromage fontal
 serving_mode: weight
 food_group: dairy
 states:

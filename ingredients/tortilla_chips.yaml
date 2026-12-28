@@ -1,22 +1,32 @@
 id: tortilla_chips
-name_en: plain tortilla chips
-name_fr: chips de tortilla
+names:
+  en:
+    name: plain tortilla chips
+    aliases:
+    - tortilla chips
+    - corn tortilla chips
+    - tortilla chip
+    - corn tortilla chip
+    - corn chip
+    - corn chips
+  fr:
+    name: chips de tortilla
+    aliases:
+    - tortilla chips
+    - chips de maïs
+    - chips tortilla
+    - chips de maïs ou tortilla chips
 serving_mode: weight
 food_group: cereal
+foodex2: A00FD
 states:
   cooked:
     portion_g: 60.0
-    density_g_ml: 0.2
+    density_g_ml: 0.13
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
-aliases_en:
-- tortilla chips
-- corn tortilla chips
-aliases_fr:
-- tortilla chips
-- chips de maïs
 serving_unit_types:
 - small_handful
 - handful

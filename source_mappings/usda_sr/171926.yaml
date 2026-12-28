@@ -1,9 +1,14 @@
-canonical_ingredient_id: monk_fruit_sweetener
+canonical_ingredient_id: null
 confidence: 0.65
 label: Water, non-carbonated, bottles, natural fruit flavors, sweetened with low calorie
   sweetener
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Beverages
 source: usda_sr
 source_id: '171926'
+review:
+  ingredient: monk_fruit_sweetener
+  verdict: other_food
+  reader: ai
+  reason: sweetened flavoured water

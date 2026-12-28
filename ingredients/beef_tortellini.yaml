@@ -1,6 +1,9 @@
 id: beef_tortellini
-name_en: beef tortellini
-name_fr: tortellini de bœuf
+names:
+  en:
+    name: beef tortellini
+  fr:
+    name: tortellini de bœuf
 serving_mode: weight
 food_group: prepared_dish
 states:

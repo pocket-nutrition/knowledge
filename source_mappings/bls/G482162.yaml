@@ -1,0 +1,10 @@
+source: bls
+source_id: G482162
+label: Spring onion baked
+meta:
+  group: G
+  name_de: Frühlingszwiebel/Lauchzwiebel, gebacken
+canonical_ingredient_id: spring_onion
+confidence: 0.95
+match_method: auto_precise
+cooking_method: roasted

@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '20011'
-canonical_ingredient_id: mushroom
+canonical_ingredient_id: canned_mushroom
 label: Champignon, tout type, appertisé, égoutté
-cooking_method: cooked
-match_method: auto_before_comma
-confidence: 0.8
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: canned_mushroom
+  verdict: same_food
+  reader: ai
+  reason: Canned mushrooms, drained.
+  rechecked_by: ai

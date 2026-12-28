@@ -1,0 +1,9 @@
+source: nevo
+source_id: '212'
+label: Barley pearl raw
+meta:
+  foodex2: A002K
+  name_original: Gort parel- rauw
+canonical_ingredient_id: pearl_barley
+confidence: 0.8
+match_method: foodex2

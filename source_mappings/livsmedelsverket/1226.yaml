@@ -1,0 +1,14 @@
+source: livsmedelsverket
+source_id: '1226'
+label: Egg yolk raw
+meta:
+  foodex2: A031S
+  name_original: Äggula rå
+canonical_ingredient_id: egg_yolk
+confidence: 0.8
+match_method: foodex2
+review:
+  ingredient: egg_yolk
+  verdict: same_food
+  reason: Raw egg yolk; values match.
+  reader: ai

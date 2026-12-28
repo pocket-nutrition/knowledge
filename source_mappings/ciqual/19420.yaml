@@ -1,8 +1,13 @@
-canonical_ingredient_id: _composite
-confidence: 0.0
+canonical_ingredient_id: whipped_cream
+confidence: 0.9
 label: Crème chantilly, sous pression, UHT
-match_method: auto_name
+match_method: ai_review
 meta:
   group: produits laitiers
 source: ciqual
 source_id: '19420'
+review:
+  ingredient: whipped_cream
+  verdict: same_food
+  reader: ai
+  reason: the row names this very food

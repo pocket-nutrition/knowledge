@@ -1,6 +1,9 @@
 id: vietnamese_mint
-name_en: vietnamese mint
-name_fr: menthe vietnamienne
+names:
+  en:
+    name: vietnamese mint
+  fr:
+    name: menthe vietnamienne
 serving_mode: weight
 food_group: spice_herb
 states:

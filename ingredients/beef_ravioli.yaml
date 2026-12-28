@@ -1,6 +1,9 @@
 id: beef_ravioli
-name_en: beef ravioli
-name_fr: ravioli de bœuf
+names:
+  en:
+    name: beef ravioli
+  fr:
+    name: ravioli de bœuf
 serving_mode: weight
 food_group: prepared_dish
 states:

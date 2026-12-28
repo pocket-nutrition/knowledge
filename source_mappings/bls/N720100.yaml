@@ -1,0 +1,9 @@
+source: bls
+source_id: N720100
+label: Herbal tea (infusion)
+meta:
+  group: N
+  name_de: Kräutertee (Getränk)
+canonical_ingredient_id: herbal_tea
+confidence: 0.95
+match_method: auto_precise

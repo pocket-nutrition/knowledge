@@ -1,6 +1,9 @@
 id: self_raising_flour
-name_en: self-raising flour
-name_fr: farine à levure incorporée
+names:
+  en:
+    name: self-raising flour
+  fr:
+    name: farine à levure incorporée
 serving_mode: weight
 food_group: cereal
 states:

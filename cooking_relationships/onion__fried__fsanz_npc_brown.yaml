@@ -1,0 +1,6 @@
+confidence: 0.8
+cooking_method: fried
+notes: FSANZ NPC 2026 weight change factor -44 % for "Onion (cooked brown)" (Pan Fried)
+raw_id: onion
+source: fsanz_npc
+yield_factor: 0.56

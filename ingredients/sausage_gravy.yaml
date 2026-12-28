@@ -1,6 +1,9 @@
 id: sausage_gravy
-name_en: sausage gravy
-name_fr: sauce à la saucisse
+names:
+  en:
+    name: sausage gravy
+  fr:
+    name: sauce à la saucisse
 serving_mode: volume
 food_group: sauce
 states:
@@ -10,8 +13,9 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - tablespoon
 - cup
 display_unit: ml
+unavailable: 'No food table describes it: its only values were FNDDS recipes computed from other foods.'

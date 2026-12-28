@@ -1,9 +1,12 @@
 id: hershey_kiss
-name_en: hershey kiss
-name_fr: hershey kiss
+names:
+  en:
+    name: hershey kiss
+    unit_label: kiss
+  fr:
+    name: hershey kiss
+    unit_label: kiss
 serving_mode: item
-unit_label_en: kiss
-unit_label_fr: kiss
 food_group: sweetener
 states:
   raw:

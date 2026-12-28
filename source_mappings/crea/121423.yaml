@@ -1,0 +1,13 @@
+source: crea
+source_id: '121423'
+label: Cod, deep frozen, roasted in oven / Merluzzo o nasello, surgelato, cotto, in forno
+canonical_ingredient_id: cod
+cooking_method: roasted
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Oven-cooked frozen cod; little water loss but values plausible
+  reader: ai
+  rechecked_by: ai

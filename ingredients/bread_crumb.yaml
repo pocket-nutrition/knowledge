@@ -1,8 +1,12 @@
 id: bread_crumb
-name_en: bread crumb
-name_fr: chapelure
+names:
+  en:
+    name: bread crumb
+  fr:
+    name: chapelure
 serving_mode: weight
 food_group: baked_good
+foodex2: A007A
 states:
   raw:
     portion_g: 30.0

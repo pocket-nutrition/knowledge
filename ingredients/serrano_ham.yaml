@@ -1,10 +1,18 @@
 id: serrano_ham
-name_en: serrano ham
-name_fr: jambon Serrano
+names:
+  en:
+    name: serrano ham
+    aliases:
+    - jamón serrano
+    unit_label: slice
+  fr:
+    name: jambon Serrano
+    aliases:
+    - jambon sec serrano
+    unit_label: tranche
 serving_mode: item
-unit_label_en: slice
-unit_label_fr: tranche
 food_group: processed_meat
+foodex2: A022T
 states:
   processed:
     portion_g: 15.0
@@ -13,8 +21,4 @@ states:
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- jamón serrano
-aliases_fr:
-- jambon sec serrano
 display_unit: g

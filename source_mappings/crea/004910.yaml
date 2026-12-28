@@ -1,0 +1,9 @@
+source: crea
+source_id: 004910
+label: Soy, protein isolate
+meta:
+  foodex2: A01BG
+  name_original: Soia, isolato proteico
+canonical_ingredient_id: soy_protein_isolate
+confidence: 0.8
+match_method: foodex2

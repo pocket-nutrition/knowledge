@@ -1,9 +1,12 @@
 id: potsticker_wrapper
-name_en: potsticker wrapper
-name_fr: pâte à gyoza
+names:
+  en:
+    name: potsticker wrapper
+    unit_label: wrapper
+  fr:
+    name: pâte à gyoza
+    unit_label: feuille
 serving_mode: item
-unit_label_en: wrapper
-unit_label_fr: feuille
 food_group: cereal
 states:
   raw:

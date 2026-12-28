@@ -1,0 +1,9 @@
+source: isgem
+source_id: '1353'
+label: Tortilla, whole wheat
+meta:
+  foodex2: A006V
+  name_original: TORTILLA, úr heilhveiti
+canonical_ingredient_id: whole_wheat_tortilla
+confidence: 0.8
+match_method: name_en_exact

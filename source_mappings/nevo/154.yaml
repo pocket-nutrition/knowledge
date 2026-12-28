@@ -1,0 +1,9 @@
+source: nevo
+source_id: '154'
+label: Blackcurrants
+meta:
+  foodex2: A01FN
+  name_original: Bessen zwarte
+canonical_ingredient_id: blackcurrant
+confidence: 0.8
+match_method: foodex2

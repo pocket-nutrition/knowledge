@@ -1,6 +1,9 @@
 id: chili_bean
-name_en: chili bean
-name_fr: haricots chili
+names:
+  en:
+    name: chili bean
+  fr:
+    name: haricots chili
 serving_mode: weight
 food_group: legume
 states:
@@ -9,5 +12,5 @@ states:
   raw: {}
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 display_unit: g

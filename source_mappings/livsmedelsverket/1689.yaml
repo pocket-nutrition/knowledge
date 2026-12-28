@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '1689'
+label: Ice cream dairy cream 12% fat
+meta:
+  foodex2: A02QA
+  name_original: Glass gräddglass fett 12%
+canonical_ingredient_id: ice_cream
+confidence: 0.8
+match_method: foodex2

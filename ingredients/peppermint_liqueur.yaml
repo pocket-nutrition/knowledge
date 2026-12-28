@@ -1,6 +1,9 @@
 id: peppermint_liqueur
-name_en: peppermint liqueur
-name_fr: liqueur de menthe poivrée
+names:
+  en:
+    name: peppermint liqueur
+  fr:
+    name: liqueur de menthe poivrée
 serving_mode: volume
 food_group: alcohol
 states:

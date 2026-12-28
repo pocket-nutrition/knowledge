@@ -1,6 +1,9 @@
 id: garlic_granule
-name_en: garlic granule
-name_fr: ail en granulés
+names:
+  en:
+    name: garlic granule
+  fr:
+    name: ail en granulés
 serving_mode: measure
 food_group: spice_herb
 states:

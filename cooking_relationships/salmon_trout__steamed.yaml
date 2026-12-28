@@ -1,0 +1,14 @@
+confidence: 0.765
+cooking_method: steamed
+notes: 'Inherited from trout (mccance_pair): variant_of in ingredients/salmon_trout.yaml'
+nutrient_retention:
+  iron_mg: 0.93
+  niacin_mg: 0.8
+  phosphorus_mg: 0.86
+  potassium_mg: 0.8
+  vitamin_b12_ug: 0.78
+  vitamin_b6_mg: 0.72
+  vitamin_d_ug: 0.85
+  zinc_mg: 0.93
+raw_id: salmon_trout
+source: variant

@@ -1,6 +1,9 @@
 id: acai_berry_juice
-name_en: acai berry juice
-name_fr: jus d'açaï
+names:
+  en:
+    name: acai berry juice
+  fr:
+    name: jus d’açaï
 serving_mode: volume
 food_group: beverage
 states:

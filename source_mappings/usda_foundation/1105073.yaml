@@ -7,3 +7,8 @@ match_method: manual
 confidence: 1.0
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: banana
+  verdict: variety
+  reason: Overripe raw banana; same fruit at a ripeness stage.
+  reader: ai

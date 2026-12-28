@@ -1,0 +1,10 @@
+source: bls
+source_id: V634200
+label: Chicken liver, deep-frozen
+meta:
+  group: V
+  name_de: Hähnchen Leber, tiefgefroren
+canonical_ingredient_id: chicken_liver
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

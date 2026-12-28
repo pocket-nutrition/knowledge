@@ -1,0 +1,10 @@
+source: bls
+source_id: D710300
+label: Small sponge biscuits
+meta:
+  group: D
+  name_de: Biskuitplätzchen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

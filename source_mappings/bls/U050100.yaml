@@ -1,0 +1,10 @@
+source: bls
+source_id: U050100
+label: Beef/pork, mince mixed, raw
+meta:
+  group: U
+  name_de: Rind/Schwein, Hackfleisch gemischt, roh
+canonical_ingredient_id: mixed_ground_meat
+confidence: 0.85
+match_method: ai_review
+cooking_method: raw

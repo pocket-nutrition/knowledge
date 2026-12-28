@@ -1,0 +1,10 @@
+source: bls
+source_id: V572100
+label: Veal kidney, raw
+meta:
+  group: V
+  name_de: Kalb Niere, roh
+canonical_ingredient_id: veal_kidney
+confidence: 0.95
+match_method: auto_precise
+cooking_method: raw

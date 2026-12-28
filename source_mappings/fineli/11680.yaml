@@ -1,0 +1,9 @@
+source: fineli
+source_id: '11680'
+label: POTATO, PEELED, VACUUM PACKED, CATERING
+meta:
+  foodex2: A00ZT
+  name_original: PERUNA, KUORITTU, SUURTALOUSTUOTE, SUOJAKAASUPAKATTU
+canonical_ingredient_id: potato
+confidence: 0.8
+match_method: foodex2

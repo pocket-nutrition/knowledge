@@ -15,6 +15,14 @@
         "usda",
         "usda_foundation",
         "usda_sr",
+        "bls",
+        "nevo",
+        "matvaretabellen",
+        "livsmedelsverket",
+        "frida",
+        "fineli",
+        "isgem",
+        "crea",
         "reference"
       ]
     },
@@ -63,7 +71,8 @@
         "name_en_before_comma",
         "name_en_partial",
         "manual",
-        "ai_review"
+        "ai_review",
+        "foodex2"
       ]
     },
     "confidence": {
@@ -80,6 +89,27 @@
     },
     "notes": {
       "type": "string"
+    },
+    "ignored": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Why this row is left out although it describes the ingredient (e.g. cooked values a measured yield contradicts). The row stays linked and visible; the training pipeline does not read it. Same convention as `ignored` on a cooking relationship."
+    },
+    "review": {
+      "type": "object",
+      "description": "Verdict of a reader who compared the row with the ingredient. It counts only for the ingredient it names.",
+      "required": ["ingredient", "verdict", "reader", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "ingredient": { "type": "string", "pattern": "^[a-z0-9_]{1,128}$" },
+        "verdict": {
+          "type": "string",
+          "enum": ["same_food", "variety", "prepared_form", "added_fat", "other_food", "doubt"]
+        },
+        "reader": { "type": "string", "minLength": 1, "description": "\"ai\" or \"human\": who judged." },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "rechecked_by": { "type": "string", "minLength": 1, "description": "Second reader, required when an alarm is raised on the link." }
+      }
     }
   }
 }

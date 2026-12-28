@@ -1,0 +1,9 @@
+source: frida
+source_id: '544'
+label: Chicory, raw
+meta:
+  foodex2: A00NE
+  name_original: Julesalat, rå
+canonical_ingredient_id: belgian_endive
+confidence: 0.8
+match_method: foodex2

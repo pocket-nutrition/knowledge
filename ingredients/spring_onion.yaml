@@ -1,18 +1,24 @@
 id: spring_onion
-name_en: spring onion
-name_fr: oignon de printemps
+names:
+  en:
+    name: spring onion
+    aliases:
+    - scallion
+    - green onion
+  fr:
+    name: oignon de printemps
+    aliases:
+    - oignon nouveau
+    - cébette
+    - oignon vert
+    - ciboule
 serving_mode: weight
 food_group: vegetable
+foodex2: A00HH
 states:
   raw:
     portion_g: 80.0
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: raw
-aliases_en:
-- scallion
-- green onion
-aliases_fr:
-- oignon nouveau
-- cébette
 display_unit: g

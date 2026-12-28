@@ -1,9 +1,12 @@
 id: pluot
-name_en: pluot
-name_fr: pluot
+names:
+  en:
+    name: pluot
+    unit_label: pluot
+  fr:
+    name: pluot
+    unit_label: pluot
 serving_mode: item
-unit_label_en: pluot
-unit_label_fr: pluot
 food_group: fruit
 states:
   raw:

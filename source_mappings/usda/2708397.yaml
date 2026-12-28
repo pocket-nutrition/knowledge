@@ -1,4 +1,4 @@
-canonical_ingredient_id: oatmeal
+canonical_ingredient_id: null
 confidence: 0.9
 label: Oatmeal, reduced sugar
 match_method: auto_ai

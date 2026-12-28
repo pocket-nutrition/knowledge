@@ -1,0 +1,9 @@
+source: crea
+source_id: 005690
+label: Celeriac, raw
+meta:
+  foodex2: A00QJ
+  name_original: Sedano rapa, crudo
+canonical_ingredient_id: celeriac
+confidence: 0.8
+match_method: foodex2

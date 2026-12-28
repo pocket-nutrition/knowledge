@@ -1,6 +1,9 @@
 id: young_jackfruit
-name_en: young jackfruit
-name_fr: jeune jacquier
+names:
+  en:
+    name: young jackfruit
+  fr:
+    name: jeune jacquier
 serving_mode: weight
 food_group: vegetable
 states:

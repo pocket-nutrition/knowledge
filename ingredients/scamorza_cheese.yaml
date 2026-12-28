@@ -1,6 +1,9 @@
 id: scamorza_cheese
-name_en: scamorza cheese
-name_fr: fromage scamorza
+names:
+  en:
+    name: scamorza cheese
+  fr:
+    name: fromage scamorza
 serving_mode: weight
 food_group: dairy
 states:

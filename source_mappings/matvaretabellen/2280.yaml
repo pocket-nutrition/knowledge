@@ -1,0 +1,12 @@
+source: matvaretabellen
+source_id: '2280'
+label: Chicken fillet, fried without fat / Kylling, filet, stekt uten fett
+canonical_ingredient_id: chicken_breast
+cooking_method: fried
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Fillet fried without fat; values fit.
+  reader: ai

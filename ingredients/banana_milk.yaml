@@ -1,6 +1,9 @@
 id: banana_milk
-name_en: banana milk
-name_fr: lait de banane
+names:
+  en:
+    name: banana milk
+  fr:
+    name: lait de banane
 serving_mode: volume
 food_group: dairy
 states:

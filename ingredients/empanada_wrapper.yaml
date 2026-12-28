@@ -1,9 +1,12 @@
 id: empanada_wrapper
-name_en: empanada wrapper
-name_fr: pâte à empanada
+names:
+  en:
+    name: empanada wrapper
+    unit_label: wrapper
+  fr:
+    name: pâte à empanada
+    unit_label: disque
 serving_mode: item
-unit_label_en: wrapper
-unit_label_fr: disque
 food_group: cereal
 states:
   raw:

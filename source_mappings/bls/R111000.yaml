@@ -1,0 +1,9 @@
+source: bls
+source_id: R111000
+label: Common salt/table salt
+meta:
+  group: R
+  name_de: Speisesalz/Siedesalz/Tafelsalz
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

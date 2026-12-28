@@ -1,8 +1,13 @@
-canonical_ingredient_id: orange_juice_concentrate
+canonical_ingredient_id: null
 confidence: 0.65
 label: Beverages, Orange drink, breakfast type, with juice and pulp, frozen concentrate
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Beverages
 source: usda_sr
 source_id: '175100'
+review:
+  ingredient: orange_juice_concentrate
+  verdict: other_food
+  reader: ai
+  reason: orange-flavoured drink, not orange juice

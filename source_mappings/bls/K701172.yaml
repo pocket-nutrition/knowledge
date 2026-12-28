@@ -1,0 +1,10 @@
+source: bls
+source_id: K701172
+label: Button mushroom grilled
+meta:
+  group: K
+  name_de: Champignon gegrillt
+canonical_ingredient_id: button_mushroom
+confidence: 0.95
+match_method: auto_precise
+cooking_method: grilled

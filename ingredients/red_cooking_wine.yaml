@@ -1,6 +1,9 @@
 id: red_cooking_wine
-name_en: red cooking wine
-name_fr: vin rouge de cuisine
+names:
+  en:
+    name: red cooking wine
+  fr:
+    name: vin rouge de cuisine
 serving_mode: volume
 food_group: alcohol
 states:

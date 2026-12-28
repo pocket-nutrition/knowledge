@@ -2,8 +2,11 @@ can_eat_cooked: true
 can_eat_raw: true
 food_group: prepared_dish
 id: beefy_onion_soup_mix
-name_en: beefy onion soup mix
-name_fr: beefy onion soup mix
+names:
+  en:
+    name: beefy onion soup mix
+  fr:
+    name: beefy onion soup mix
 states:
   raw:
     density_g_ml: 0.101

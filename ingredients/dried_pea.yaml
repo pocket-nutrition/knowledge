@@ -1,11 +1,19 @@
 id: dried_pea
-name_en: dried pea
-name_fr: pois sec
+names:
+  en:
+    name: dried pea
+    aliases:
+    - dry peas
+  fr:
+    name: pois sec
+    aliases:
+    - pois séchés
 serving_mode: weight
 food_group: legume
+variant_of: split_pea
 states:
   cooked:
-    portion_g: 60.0
+    portion_g: 200.0
   raw:
     portion_g: 70.0
 can_eat_raw: false

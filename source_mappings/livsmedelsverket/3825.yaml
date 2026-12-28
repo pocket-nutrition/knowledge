@@ -1,0 +1,9 @@
+source: livsmedelsverket
+source_id: '3825'
+label: Hamburger bun coarse
+meta:
+  foodex2: A0BB2
+  name_original: Hamburgerbröd grovt
+canonical_ingredient_id: burger_bun
+confidence: 0.8
+match_method: foodex2

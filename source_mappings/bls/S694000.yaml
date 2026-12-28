@@ -1,0 +1,10 @@
+source: bls
+source_id: S694000
+label: Whole milk chocolate covered dried fruits
+meta:
+  group: S
+  name_de: Trockenfrüchte mit Vollmilchschokoladenüberzug
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

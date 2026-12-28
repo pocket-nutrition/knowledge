@@ -1,6 +1,9 @@
 id: caciocavallo_cheese
-name_en: caciocavallo cheese
-name_fr: fromage caciocavallo
+names:
+  en:
+    name: caciocavallo cheese
+  fr:
+    name: fromage caciocavallo
 serving_mode: weight
 food_group: dairy
 states:

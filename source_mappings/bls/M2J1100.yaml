@@ -1,0 +1,11 @@
+source: bls
+source_id: M2J1100
+label: Yogurt from skimmed milk, max. 0.5 % fat, with fruit preparation, sugar and
+  artificial sweeteners, fortified with vitamins
+meta:
+  group: M
+  name_de: Joghurt aus entrahmter Milch, max. 0,5 % Fett, mit Fruchtzubereitung, Zucker
+    und Süßungsmitteln, angereichert mit Vitaminen
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

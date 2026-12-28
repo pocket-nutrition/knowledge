@@ -1,6 +1,9 @@
 id: whipped_cream_cheese_spread
-name_en: whipped cream cheese spread
-name_fr: fromage à tartiner fouetté
+names:
+  en:
+    name: whipped cream cheese spread
+  fr:
+    name: fromage à tartiner fouetté
 serving_mode: measure
 food_group: dairy
 states:

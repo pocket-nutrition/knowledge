@@ -1,0 +1,9 @@
+source: bls
+source_id: P730000
+label: Grain spirit
+meta:
+  group: P
+  name_de: Getreidebrand (Korn)
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

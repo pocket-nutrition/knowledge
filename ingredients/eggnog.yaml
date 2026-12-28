@@ -1,8 +1,12 @@
 id: eggnog
-name_en: eggnog
-name_fr: lait de poule
+names:
+  en:
+    name: eggnog
+  fr:
+    name: lait de poule
 serving_mode: volume
 food_group: beverage
+foodex2: A02MP
 states:
   raw:
     portion_g: 143.0

@@ -1,17 +1,25 @@
 id: wax_bean
-name_en: wax bean
-name_fr: haricot beurre
+names:
+  en:
+    name: wax bean
+    aliases:
+    - yellow string bean
+    - yellow bean
+    - yellow snap beans
+    - butter bean
+    - golden wax bean
+  fr:
+    name: haricot beurre
+    aliases:
+    - haricot jaune
 serving_mode: weight
 food_group: vegetable
+foodex2: A00PG
 states:
   cooked:
     portion_g: 60.0
+    density_g_ml: 0.61
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
-aliases_en:
-- yellow string bean
-- yellow bean
-aliases_fr:
-- haricot jaune
+typical_state: boiled
 display_unit: g

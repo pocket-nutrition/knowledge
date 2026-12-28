@@ -1,8 +1,18 @@
 id: potato_flake
-name_en: potato flake
-name_fr: flocons de pomme de terre
+names:
+  en:
+    name: potato flake
+    aliases:
+    - instant mashed potato flakes
+    - dehydrated potato flakes
+  fr:
+    name: flocons de pomme de terre
+    aliases:
+    - pommes de terre déshydratées
+    - purée en flocons
 serving_mode: weight
 food_group: vegetable
+foodex2: A011D
 states:
   cooked: {}
   processed:
@@ -11,12 +21,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
-aliases_en:
-- instant mashed potato flakes
-- dehydrated potato flakes
-aliases_fr:
-- pommes de terre déshydratées
-- purée en flocons
 serving_unit_types:
 - tablespoon
 - cup

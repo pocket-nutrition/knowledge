@@ -1,7 +1,11 @@
 id: giraumon
-name_en: giraumon squash
-name_fr: giraumon
+names:
+  en:
+    name: giraumon squash
+  fr:
+    name: giraumon
 food_group: vegetable
+variant_of: squash
 states:
   raw:
     portion_g: 80.0

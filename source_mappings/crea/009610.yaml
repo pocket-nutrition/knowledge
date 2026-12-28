@@ -1,0 +1,9 @@
+source: crea
+source_id: 009610
+label: Peanuts Oil
+meta:
+  foodex2: A037A
+  name_original: Olio di arachide
+canonical_ingredient_id: peanut_oil
+confidence: 0.8
+match_method: foodex2

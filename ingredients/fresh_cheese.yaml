@@ -1,6 +1,9 @@
 id: fresh_cheese
-name_en: fresh cheese
-name_fr: fromage frais
+names:
+  en:
+    name: fresh cheese
+  fr:
+    name: fromage frais
 serving_mode: weight
 food_group: dairy
 states:

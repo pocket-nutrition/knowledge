@@ -1,6 +1,9 @@
 id: galangal
-name_en: galangal
-name_fr: galanga
+names:
+  en:
+    name: galangal
+  fr:
+    name: galanga
 serving_mode: weight
 food_group: spice_herb
 states:

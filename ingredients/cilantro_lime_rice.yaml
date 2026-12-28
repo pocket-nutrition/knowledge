@@ -1,6 +1,9 @@
 id: cilantro_lime_rice
-name_en: cilantro lime rice
-name_fr: riz coriandre-citron vert
+names:
+  en:
+    name: cilantro lime rice
+  fr:
+    name: riz coriandre-citron vert
 serving_mode: weight
 food_group: prepared_dish
 states:
@@ -9,7 +12,7 @@ states:
     density_g_ml: 0.8
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: processed
 serving_unit_types:
 - cup
 - bowl

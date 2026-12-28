@@ -1,0 +1,12 @@
+source: isgem
+source_id: '737'
+label: Aubergine, raw / EGGALDIN, hrá
+canonical_ingredient_id: eggplant
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: eggplant
+  verdict: same_food
+  reason: Raw aubergine; values match raw eggplant rows.
+  reader: ai

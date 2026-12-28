@@ -1,9 +1,12 @@
 id: ham_steak
-name_en: ham steak
-name_fr: steak de jambon
+names:
+  en:
+    name: ham steak
+    unit_label: steak
+  fr:
+    name: steak de jambon
+    unit_label: steak
 serving_mode: item
-unit_label_en: steak
-unit_label_fr: steak
 food_group: processed_meat
 states:
   raw:

@@ -1,0 +1,9 @@
+source: bls
+source_id: M206100
+label: Milk drink < 1 % fat, with cocoa/chocolate, sweetened
+meta:
+  group: M
+  name_de: Milchmischgetränk < 1 % Fett, mit Kakao/Schokolade, gesüßt
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise

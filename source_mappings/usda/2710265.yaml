@@ -1,6 +1,6 @@
 source: usda
 source_id: '2710265'
-canonical_ingredient_id: stevia
+canonical_ingredient_id: null
 label: Sugar substitute, stevia, liquid
 match_method: manual
 confidence: 1.0

@@ -1,0 +1,9 @@
+source: frida
+source_id: '1292'
+label: Poppy seeds
+meta:
+  foodex2: A015J
+  name_original: Birkes, frø
+canonical_ingredient_id: poppy_seed
+confidence: 0.8
+match_method: foodex2

@@ -1,0 +1,10 @@
+source: bls
+source_id: D7B6000
+label: Shortcrust pastry biscuit with chocolate icing
+meta:
+  group: D
+  name_de: Mürbchen (Mürbeteig) schokoliert
+canonical_ingredient_id: null
+confidence: 0.0
+match_method: auto_precise
+cooking_method: raw

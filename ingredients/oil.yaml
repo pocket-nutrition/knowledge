@@ -1,6 +1,9 @@
 id: oil
-name_en: oil
-name_fr: huile
+names:
+  en:
+    name: oil
+  fr:
+    name: huile
 serving_mode: volume
 food_group: fat
 states:

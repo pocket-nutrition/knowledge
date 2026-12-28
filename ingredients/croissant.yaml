@@ -1,7 +1,11 @@
 id: croissant
-name_en: croissant
-name_fr: croissant
+names:
+  en:
+    name: croissant
+  fr:
+    name: croissant
 food_group: baked_good
+foodex2: A00CD
 states:
   raw:
     portion_g: 100.0

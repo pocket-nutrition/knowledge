@@ -1,6 +1,9 @@
 id: cilantro_dressing
-name_en: cilantro dressing
-name_fr: vinaigrette à la coriandre
+names:
+  en:
+    name: cilantro dressing
+  fr:
+    name: vinaigrette à la coriandre
 serving_mode: measure
 food_group: sauce
 states:
