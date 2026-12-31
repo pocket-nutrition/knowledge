@@ -5,3 +5,8 @@ label: Melon miel ou melon honeydew, chair sans peau, sans pépins, cru
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: cantaloupe
+  verdict: variety
+  reason: Honeydew, a different melon type; low kcal.
+  reader: ai

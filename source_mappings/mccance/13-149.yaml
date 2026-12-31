@@ -4,3 +4,8 @@ label: Amaranth leaves, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-149
+review:
+  ingredient: amaranth_leaves
+  verdict: same_food
+  reason: Raw amaranth leaves; values consistent
+  reader: ai

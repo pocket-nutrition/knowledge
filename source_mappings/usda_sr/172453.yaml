@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: winged_bean
+  verdict: same_food
+  reason: Boiled mature winged beans; values fit the dry seeds after cooking.
+  reader: ai
+  rechecked_by: ai

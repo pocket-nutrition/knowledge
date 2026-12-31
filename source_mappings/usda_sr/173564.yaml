@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '173564'
+review:
+  ingredient: chicken_fat
+  verdict: same_food
+  reason: Rendered chicken fat; values fit.
+  reader: ai

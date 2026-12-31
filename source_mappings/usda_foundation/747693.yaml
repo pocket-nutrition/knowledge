@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '747693'
+review:
+  ingredient: ketchup
+  verdict: same_food
+  reason: Restaurant-style tomato ketchup; values fit.
+  reader: ai

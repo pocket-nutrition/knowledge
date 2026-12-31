@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '746773'
+review:
+  ingredient: pear
+  verdict: variety
+  reason: Bartlett cultivar, raw; covered by pear name.
+  reader: ai

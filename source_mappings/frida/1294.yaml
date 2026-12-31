@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: barley_flour
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: barley_flour
+  verdict: same_food
+  reason: Raw barley flour; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '173573'
+review:
+  ingredient: avocado_oil
+  verdict: same_food
+  reason: Pure avocado oil, 100% fat, as sold.
+  reader: ai

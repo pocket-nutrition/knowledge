@@ -6,3 +6,8 @@ meta:
   category: Nut and Seed Products
 source: usda_foundation
 source_id: '2262075'
+review:
+  ingredient: flaxseed_meal
+  verdict: same_food
+  reason: Ground flaxseed is the same food; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: baby_carrot
+  verdict: same_food
+  reason: Raw baby carrots; name covers this cut and size.
+  reader: ai

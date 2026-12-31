@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: parsley
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: parsley
+  verdict: same_food
+  reason: Raw parsley; values consistent.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: OF
 source: mccance
 source_id: 17-010
+review:
+  ingredient: lard
+  verdict: same_food
+  reason: Lard from several brands; values fit.
+  reader: ai

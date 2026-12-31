@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: enoki_mushroom
+  verdict: same_food
+  reason: Enoki mushroom, raw; values fit.
+  reader: ai

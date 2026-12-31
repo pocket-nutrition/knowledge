@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: whole_wheat_bread
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whole_wheat_bread
+  verdict: variety
+  reason: Dark wheat bread; fibre matches the same table's wholemeal bread.
+  reader: ai
+  rechecked_by: ai

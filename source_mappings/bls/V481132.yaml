@@ -8,3 +8,8 @@ canonical_ingredient_id: turkey_meat
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: turkey_meat
+  verdict: same_food
+  reason: Boiled turkey without skin; values fit
+  reader: ai

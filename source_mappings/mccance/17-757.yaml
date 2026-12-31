@@ -6,3 +6,8 @@ meta:
   group: QE
 source: mccance
 source_id: 17-757
+review:
+  ingredient: sparkling_wine
+  verdict: same_food
+  reason: Sparkling white wine, 11.5% ABV; values fit.
+  reader: ai

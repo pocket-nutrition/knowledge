@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: veal
+  verdict: variety
+  reason: Raw veal rib, a fattier cut; values plausible.
+  reader: ai
+  rechecked_by: ai

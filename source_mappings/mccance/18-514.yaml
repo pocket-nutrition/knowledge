@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: Calculated from 81% lean and 19% fat. No fat removed, not including skin.
   food_group: MAG
+review:
+  ingredient: pork_leg_joint
+  verdict: variety
+  reason: Raw leg joint, untrimmed, 19% fat tissue; a fat level.
+  reader: ai
+  rechecked_by: ai

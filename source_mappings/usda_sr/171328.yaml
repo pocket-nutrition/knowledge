@@ -7,3 +7,8 @@ meta:
 source: usda_sr
 source_id: '171328'
 cooking_method: dry
+review:
+  ingredient: oregano
+  verdict: same_food
+  reason: Dried oregano spice; carbs fit once fibre removed.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 source: ciqual
 source_id: '20353'
 cooking_method: cooked
+review:
+  ingredient: carrot
+  verdict: same_food
+  reason: Cooked carrot, average food; values fit.
+  reader: ai

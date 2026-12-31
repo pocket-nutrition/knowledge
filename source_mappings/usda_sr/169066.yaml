@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '169066'
+review:
+  ingredient: vegan_luncheon_slices
+  verdict: same_food
+  reason: Meatless luncheon slices, values fit a plant-based deli slice.
+  reader: ai

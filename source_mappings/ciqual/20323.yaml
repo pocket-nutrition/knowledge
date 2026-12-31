@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '20323'
-canonical_ingredient_id: onion
+canonical_ingredient_id: spring_onion
 label: Oignon nouveau ou oignon frais ou cébette, sauté/poêlé sans matière grasse
-cooking_method: grilled
-match_method: name_fr_partial
+cooking_method: fried
+match_method: ai_review
 confidence: 0.7
+review:
+  ingredient: spring_onion
+  verdict: same_food
+  reason: Spring onion, eaten with green stems; distinct from bulb onion
+  reader: ai
+  rechecked_by: ai

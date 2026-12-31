@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: soybean_oil
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: soybean_oil
+  verdict: same_food
+  reason: Soy oil; values match
+  reader: ai

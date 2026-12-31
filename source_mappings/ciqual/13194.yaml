@@ -4,3 +4,8 @@ label: Pêche blanche, chair sans peau, sans noyau, crue
 match_method: name_fr_partial
 source: ciqual
 source_id: '13194'
+review:
+  ingredient: peach
+  verdict: variety
+  reason: White peach flesh without skin; a cut of peach.
+  reader: ai

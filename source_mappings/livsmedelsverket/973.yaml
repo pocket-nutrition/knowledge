@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pigs_feet
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pigs_feet
+  verdict: same_food
+  reason: Raw pork trotters; values fit
+  reader: ai

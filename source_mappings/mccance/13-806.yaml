@@ -5,3 +5,8 @@ label: Bay leaf, dried
 cooking_method: dry
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: bay_leaf
+  verdict: same_food
+  reason: Dried bay leaf, matches the counted dry state.
+  reader: ai

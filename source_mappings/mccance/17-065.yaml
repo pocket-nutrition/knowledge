@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-065
+review:
+  ingredient: golden_syrup
+  verdict: same_food
+  reason: Golden syrup; values fit.
+  reader: ai

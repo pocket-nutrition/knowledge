@@ -8,3 +8,9 @@ canonical_ingredient_id: goose_liver
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: goose_liver
+  verdict: same_food
+  reason: Goose liver pan-fried without fat; cooking is only a state.
+  reader: ai
+  rechecked_by: ai

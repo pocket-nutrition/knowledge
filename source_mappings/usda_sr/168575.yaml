@@ -1,4 +1,4 @@
-canonical_ingredient_id: grape_leaves
+canonical_ingredient_id: grape_leaf
 confidence: 0.9
 label: Grape leaves, raw
 match_method: auto_ai
@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168575'
+review:
+  ingredient: grape_leaf
+  verdict: same_food
+  reason: Raw grape leaves; values fit.
+  reader: ai

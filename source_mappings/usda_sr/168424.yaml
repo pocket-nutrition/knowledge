@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168424'
+review:
+  ingredient: kohl_rabi
+  verdict: same_food
+  reason: Raw kohlrabi; USDA carbs include fibre, values fit.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: veal_breast
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: veal_breast
+  verdict: same_food
+  reason: Boiled veal breast, counted boiled; values fit.
+  reader: ai

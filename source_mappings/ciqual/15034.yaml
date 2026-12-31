@@ -2,8 +2,13 @@ source: ciqual
 source_id: '15034'
 canonical_ingredient_id: flax
 label: Lin, graine
-cooking_method: dry
+cooking_method: raw
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: flax
+  verdict: same_food
+  reason: Whole flaxseed sold dry; values fit.
+  reader: ai

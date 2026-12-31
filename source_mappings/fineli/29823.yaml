@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: corn_flour
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: corn_flour
+  verdict: same_food
+  reason: Finely milled corn flour; values fit.
+  reader: ai
+  rechecked_by: ai

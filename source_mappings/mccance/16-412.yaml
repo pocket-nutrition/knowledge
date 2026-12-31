@@ -6,3 +6,8 @@ meta:
   group: JC
 source: mccance
 source_id: 16-412
+review:
+  ingredient: smoked_salmon
+  verdict: same_food
+  reason: Cold-smoked salmon; values match smoked salmon.
+  reader: ai

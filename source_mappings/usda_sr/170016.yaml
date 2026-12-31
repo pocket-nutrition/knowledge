@@ -7,3 +7,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170016'
+review:
+  ingredient: green_peas
+  verdict: same_food
+  reason: Frozen green peas, unprepared; values plausible.
+  reader: ai

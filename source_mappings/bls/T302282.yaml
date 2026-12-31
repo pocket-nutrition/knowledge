@@ -8,3 +8,8 @@ canonical_ingredient_id: turbot
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: turbot
+  verdict: same_food
+  reason: Deep-frozen pan-fried without fat; fried state matches.
+  reader: ai

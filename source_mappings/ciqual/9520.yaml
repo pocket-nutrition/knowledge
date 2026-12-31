@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '9520'
+review:
+  ingredient: rice_flour
+  verdict: same_food
+  reason: Rice flour, raw, values fit well
+  reader: ai

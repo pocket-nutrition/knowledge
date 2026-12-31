@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: sweet_corn
+  verdict: same_food
+  reason: Raw sweet corn; USDA carbs include fibre, values fit
+  reader: ai

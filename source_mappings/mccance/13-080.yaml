@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 5 samples. Ends trimmed
   food_group: DB
+review:
+  ingredient: cluster_bean
+  verdict: same_food
+  reason: Raw cluster beans, trimmed; values fit pods.
+  reader: ai

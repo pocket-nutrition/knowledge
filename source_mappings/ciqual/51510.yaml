@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: produits céréaliers
   subgroup: pâtes, riz et céréales
+review:
+  ingredient: cracked_wheat
+  verdict: same_food
+  reason: Frik is cracked green durum wheat; dry values fit.
+  reader: ai

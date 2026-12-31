@@ -50,7 +50,6 @@ borrowed_raw:
 - {ingredient: bacon, method: cooked, source: usda_foundation, conclusion: Same cured bacon.}
 - {ingredient: beef_roast, method: roasted, source: ciqual, conclusion: Same roasting cuts.}
 - {ingredient: beef_steak_raw, method: grilled, source: ciqual, conclusion: Same steak cuts.}
-- {ingredient: black_eyed_pea, method: boiled, source: mccance, conclusion: Same dried pulse.}
 - {ingredient: bok_choy, method: steamed, source: mccance, conclusion: Same vegetable. Its weight is not read from this row.}
 - {ingredient: button_mushroom, method: fried, source: mccance, conclusion: "Same mushroom, weight only. The weight served was measured."}
 - {ingredient: cashews, method: roasted, source: ciqual, conclusion: Same nut.}

@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: plaice
+  verdict: added_fat
+  reason: Breaded and fried; breading and oil change values.
+  reader: ai
+  rechecked_by: ai
+ignored: Breaded and fried; breading and oil change values.

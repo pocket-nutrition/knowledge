@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '24300'
+review:
+  ingredient: wafer
+  verdict: same_food
+  reason: Plain unfilled wafer; values fit.
+  reader: ai

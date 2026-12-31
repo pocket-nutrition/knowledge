@@ -4,3 +4,8 @@ label: Pomelo (dit Pamplemousse) jaune, chair sans peau, sans pépins, cru
 match_method: name_fr_partial
 source: ciqual
 source_id: '13179'
+review:
+  ingredient: pomelo
+  verdict: variety
+  reason: Yellow-skinned pomelo cultivar, raw; values fit
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: mascarpone_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: mascarpone_cheese
+  verdict: same_food
+  reason: Mascarpone; values identical to crea row.
+  reader: ai

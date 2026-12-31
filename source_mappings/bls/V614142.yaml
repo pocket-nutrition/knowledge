@@ -8,3 +8,9 @@ canonical_ingredient_id: chicken_heart
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: chicken_heart
+  verdict: same_food
+  reason: Chicken heart braised without fat; cooking is only a state.
+  reader: ai
+  rechecked_by: ai

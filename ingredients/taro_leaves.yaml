@@ -6,6 +6,7 @@ names:
     - patra leaves
     - colocasia leaves
     - arbi leaves
+    - taro leaf
   fr:
     name: Feuilles de taro
     aliases:
@@ -23,3 +24,4 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: steamed
 display_unit: g
+part_of: taro

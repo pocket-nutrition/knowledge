@@ -5,3 +5,8 @@ label: Roquette, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: arugula
+  verdict: same_food
+  reason: Raw rocket leaves; values match.
+  reader: ai

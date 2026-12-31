@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16415'
+review:
+  ingredient: light_butter
+  verdict: same_food
+  reason: Light butter 41% fat, unsalted; matches the name.
+  reader: ai

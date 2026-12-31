@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: liqueur
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: liqueur
+  verdict: same_food
+  reason: Average liqueur values; generic type.
+  reader: ai

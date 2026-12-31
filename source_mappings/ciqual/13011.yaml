@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: date
+  verdict: prepared_form
+  reason: Dried date; the ingredient's raw rows are fresh dates.
+  reader: ai
+  rechecked_by: ai

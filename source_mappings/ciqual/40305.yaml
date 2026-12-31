@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '40305'
-canonical_ingredient_id: veal
+canonical_ingredient_id: veal_sweetbread
 label: Ris, veau, braisé ou grillé/poêlé
 cooking_method: cooked
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: veal_sweetbread
+  verdict: same_food
+  reason: Ris de veau is sweetbread, an offal, not veal meat.
+  reader: ai
+  rechecked_by: ai

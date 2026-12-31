@@ -7,3 +7,10 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: giraumon
+  verdict: added_fat
+  reason: Giraumon crisps, phoenix variety, fried in oil
+  reader: ai
+  rechecked_by: ai
+ignored: Giraumon crisps, phoenix variety, fried in oil

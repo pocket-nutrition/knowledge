@@ -8,3 +8,8 @@ canonical_ingredient_id: rice_white
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: rice_white
+  verdict: same_food
+  reason: Steamed white rice; values fit steamed rice.
+  reader: ai

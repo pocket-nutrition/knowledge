@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: ling
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: ling
+  verdict: same_food
+  reason: Raw ling; values match raw.
+  reader: ai

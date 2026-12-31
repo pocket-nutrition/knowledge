@@ -1,17 +1,15 @@
 id: musquee_squash
 names:
   en:
-    name: musquee squash
+    name: musquée squash
   fr:
     name: courge musquée
-serving_mode: weight
 food_group: vegetable
-variant_of: squash
 states:
   raw:
-    portion_g: 80.0
-    density_g_ml: 0.6
-can_eat_raw: true
+    portion_g: 150.0
+can_eat_raw: false
 can_eat_cooked: true
 typical_state: raw
 display_unit: g
+serving_mode: weight

@@ -6,3 +6,8 @@ meta:
   category: Nut and Seed Products
 source: usda_foundation
 source_id: '2346395'
+review:
+  ingredient: pecan
+  verdict: same_food
+  reason: Raw pecan halves; values match.
+  reader: ai

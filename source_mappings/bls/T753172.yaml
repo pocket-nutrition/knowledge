@@ -8,3 +8,9 @@ canonical_ingredient_id: shrimp
 confidence: 0.85
 match_method: ai_review
 cooking_method: grilled
+review:
+  ingredient: shrimp
+  verdict: same_food
+  reason: Common shrimp boiled then grilled, no fat added
+  reader: ai
+  rechecked_by: ai

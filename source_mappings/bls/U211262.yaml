@@ -8,3 +8,9 @@ canonical_ingredient_id: beef_fillet
 confidence: 0.92
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: beef_fillet
+  verdict: same_food
+  reason: Beef fillet oven-roasted without fat; cooking is only a state.
+  reader: ai
+  rechecked_by: ai

@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: IFR; removed from cob
   food_group: DG
+review:
+  ingredient: sweet_corn
+  verdict: same_food
+  reason: Raw kernels removed from cob; values fit
+  reader: ai

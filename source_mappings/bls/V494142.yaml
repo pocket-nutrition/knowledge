@@ -8,3 +8,9 @@ canonical_ingredient_id: pigeon
 confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
+review:
+  ingredient: pigeon
+  verdict: same_food
+  reason: Pigeon braised without fat, moist heat; values fit cooked meat.
+  reader: ai
+  rechecked_by: ai

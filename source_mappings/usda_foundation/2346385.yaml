@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2346385'
+review:
+  ingredient: cream_cheese
+  verdict: same_food
+  reason: Full-fat cream cheese block; values fit.
+  reader: ai

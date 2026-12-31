@@ -6,3 +6,10 @@ meta:
   group: PAA
 source: mccance
 source_id: 17-499
+review:
+  ingredient: drinking_chocolate
+  verdict: variety
+  reason: Reduced-fat version of drinking chocolate powder.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

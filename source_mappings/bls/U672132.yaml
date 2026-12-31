@@ -8,3 +8,9 @@ canonical_ingredient_id: ham_hock
 confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
+review:
+  ingredient: ham_hock
+  verdict: same_food
+  reason: Pork hock, boiled and counted as boiled; values fit.
+  reader: ai
+  rechecked_by: ai

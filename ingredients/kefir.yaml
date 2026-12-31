@@ -2,8 +2,12 @@ id: kefir
 names:
   en:
     name: kefir
+    aliases:
+    - milk kefir
   fr:
     name: kéfir
+    aliases:
+    - kéfir de lait
 serving_mode: volume
 food_group: dairy
 states:
@@ -17,3 +21,7 @@ serving_unit_types:
 - glass
 - cup
 display_unit: ml
+foodex2: A02NV
+made_from:
+  ingredient: milk
+  process: fermented

@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17210'
+review:
+  ingredient: hazelnut_oil
+  verdict: same_food
+  reason: Hazelnut oil; values fit pure oil.
+  reader: ai

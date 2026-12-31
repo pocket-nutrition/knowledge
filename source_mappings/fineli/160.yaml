@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: millet_flour
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: millet_flour
+  verdict: same_food
+  reason: Millet flour or grits; values match millet flour.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

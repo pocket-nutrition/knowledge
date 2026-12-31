@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '30791'
+review:
+  ingredient: bologna
+  verdict: variety
+  reason: Pork and beef mortadella, a type the name covers
+  reader: ai

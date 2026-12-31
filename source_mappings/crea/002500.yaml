@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: brioche
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: brioche
+  verdict: same_food
+  reason: Italian brioches (cornetti); values fit.
+  reader: ai

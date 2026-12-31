@@ -8,3 +8,8 @@ canonical_ingredient_id: corned_beef
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: corned_beef
+  verdict: same_food
+  reason: Boiled corned beef, counted as boiled, same food
+  reader: ai

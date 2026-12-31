@@ -8,3 +8,9 @@ canonical_ingredient_id: hollandaise_sauce
 confidence: 0.92
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: hollandaise_sauce
+  verdict: variety
+  reason: Ready-made canned hollandaise, a lower-fat commercial version.
+  reader: ai
+  rechecked_by: ai

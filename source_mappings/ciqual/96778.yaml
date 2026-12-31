@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: produits céréaliers
+review:
+  ingredient: pizza_dough
+  verdict: same_food
+  reason: Same prepacked pizza dough, cooked; values fit water loss
+  reader: ai
+  rechecked_by: ai

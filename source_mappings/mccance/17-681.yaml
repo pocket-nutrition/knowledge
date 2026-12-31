@@ -6,3 +6,8 @@ meta:
   group: WY
 source: mccance
 source_id: 17-681
+review:
+  ingredient: chicken_stock
+  verdict: same_food
+  reason: Ready-made chicken stock; values fit broth.
+  reader: ai

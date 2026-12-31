@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: young_goat
+  verdict: same_food
+  reason: Cooked kid goat meat; values fit.
+  reader: ai

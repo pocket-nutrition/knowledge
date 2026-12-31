@@ -8,3 +8,9 @@ canonical_ingredient_id: mutton
 confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
+review:
+  ingredient: mutton
+  verdict: variety
+  reason: Mutton shoulder, a cut, plainly boiled.
+  reader: ai
+  rechecked_by: ai

@@ -1,10 +1,16 @@
 source: ciqual
 source_id: '10048'
-canonical_ingredient_id: bay_scallop
+canonical_ingredient_id: scallop
 label: Pecten d'Amérique ou peigne du Canada, noix, crue
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
   subgroup: mollusques et crustacés crus
+review:
+  ingredient: scallop
+  verdict: variety
+  reason: Canadian/American pecten is the sea scallop, not bay scallop
+  reader: ai
+  rechecked_by: ai

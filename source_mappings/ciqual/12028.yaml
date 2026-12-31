@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12028'
+review:
+  ingredient: chaource
+  verdict: same_food
+  reason: Soft cow's milk cheese; fat and protein fit.
+  reader: ai

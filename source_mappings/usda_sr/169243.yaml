@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: portobello_mushroom
+  verdict: same_food
+  reason: Grilled portabella counted as grilled; state matches.
+  reader: ai

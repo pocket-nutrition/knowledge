@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '31109'
+review:
+  ingredient: bee_pollen
+  verdict: prepared_form
+  reason: Partially dried bee pollen, the form usually sold; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

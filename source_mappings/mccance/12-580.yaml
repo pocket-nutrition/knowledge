@@ -6,3 +6,9 @@ meta:
   group: BR
 source: mccance
 source_id: 12-580
+review:
+  ingredient: rice_pudding
+  verdict: same_food
+  reason: Canned ready-to-eat rice pudding, as sold; values fit.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: bouillon_cube
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: bouillon_cube
+  verdict: same_food
+  reason: Generic stock cubes, sold as such; values fit
+  reader: ai
+  rechecked_by: ai

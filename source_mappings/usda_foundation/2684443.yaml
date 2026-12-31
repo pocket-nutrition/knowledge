@@ -1,9 +1,15 @@
 source: usda_foundation
 source_id: '2684443'
-canonical_ingredient_id: wild_shrimp
+canonical_ingredient_id: shrimp
 label: Crustaceans, shrimp, farm raised, raw
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   category: Finfish and Shellfish Products
+review:
+  ingredient: shrimp
+  verdict: variety
+  reason: Farm-raised shrimp, not wild; belongs to shrimp
+  reader: ai
+  rechecked_by: ai

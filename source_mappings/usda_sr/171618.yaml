@@ -6,3 +6,8 @@ meta:
   category: Sausages and Luncheon Meats
 source: usda_sr
 source_id: '171618'
+review:
+  ingredient: blood_sausage
+  verdict: same_food
+  reason: Raw blood sausage; values match.
+  reader: ai

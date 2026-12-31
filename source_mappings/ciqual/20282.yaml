@@ -4,3 +4,8 @@ label: Asperge, blanche ou violette, pelée, crue
 match_method: manual
 source: ciqual
 source_id: '20282'
+review:
+  ingredient: white_asparagus
+  verdict: same_food
+  reason: Peeled raw white (or violet) asparagus; values fit.
+  reader: ai

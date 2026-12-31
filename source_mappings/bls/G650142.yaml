@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: salsify
 confidence: 0.85
 match_method: ai_review
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: salsify
+  verdict: same_food
+  reason: Black salsify braised without fat; water loss shows not boiled.
+  reader: ai
+  rechecked_by: ai

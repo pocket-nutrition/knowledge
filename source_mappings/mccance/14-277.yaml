@@ -6,3 +6,9 @@ meta:
   group: PE
 source: mccance
 source_id: 14-277
+review:
+  ingredient: lemon_juice
+  verdict: same_food
+  reason: Fresh lemon juice; low energy because organic acids are not counted
+  reader: ai
+  rechecked_by: ai

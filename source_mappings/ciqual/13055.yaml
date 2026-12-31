@@ -5,3 +5,8 @@ label: Cerise acérola, chair et peau, sans noyau, crue
 cooking_method: raw
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: acerola
+  verdict: same_food
+  reason: Raw acerola flesh and skin; values fit.
+  reader: ai

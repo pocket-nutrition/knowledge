@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-063
+review:
+  ingredient: white_sugar
+  verdict: same_food
+  reason: Granulated white sugar; carbs 105 is the table's convention.
+  reader: ai

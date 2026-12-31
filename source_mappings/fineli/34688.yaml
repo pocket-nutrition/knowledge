@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: coconut_water
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: coconut_water
+  verdict: same_food
+  reason: Unsweetened coconut water; values fit.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: trout
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: trout
+  verdict: same_food
+  reason: Grilled trout counted grilled; values fit.
+  reader: ai

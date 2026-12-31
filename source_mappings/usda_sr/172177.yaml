@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172177'
+review:
+  ingredient: brie
+  verdict: same_food
+  reason: Generic brie cheese; values consistent
+  reader: ai

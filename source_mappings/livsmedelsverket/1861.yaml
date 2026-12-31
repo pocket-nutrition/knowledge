@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chocolate
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chocolate
+  verdict: variety
+  reason: Milk chocolate with sweeteners; a chocolate type.
+  reader: ai

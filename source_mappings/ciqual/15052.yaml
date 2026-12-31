@@ -2,8 +2,13 @@ source: ciqual
 source_id: '15052'
 canonical_ingredient_id: flax
 label: Lin, brun, graine
-cooking_method: dry
+cooking_method: raw
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: flax
+  verdict: variety
+  reason: Brown flaxseed, a variety of flax.
+  reader: ai

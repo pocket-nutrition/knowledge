@@ -6,3 +6,10 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '175098'
+review:
+  ingredient: coffee_liqueur
+  verdict: added_fat
+  reason: 'Cream added: 15.7 g fat against 0.3 g.'
+  reader: ai
+  rechecked_by: ai
+ignored: 'Cream added: 15.7 g fat against 0.3 g.'

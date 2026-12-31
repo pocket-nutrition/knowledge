@@ -6,3 +6,9 @@ meta:
   group: WC
 source: mccance
 source_id: 17-800
+review:
+  ingredient: hollandaise_sauce
+  verdict: same_food
+  reason: Traditional homemade hollandaise; butter content explains the high energy.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,9 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169208'
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: Plain frozen unprepared asparagus; values match fresh raw.
+  reader: ai
+  rechecked_by: ai

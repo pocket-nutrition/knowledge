@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: eggplant
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: eggplant
+  verdict: same_food
+  reason: Raw aubergine; values fit.
+  reader: ai

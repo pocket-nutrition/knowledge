@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: charcuteries et alternatives végétales
+review:
+  ingredient: chopped_bacon
+  verdict: same_food
+  reason: Plain cooked diced bacon, matches counted cooked state
+  reader: ai

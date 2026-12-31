@@ -8,3 +8,9 @@ canonical_ingredient_id: radish
 confidence: 0.85
 match_method: ai_review
 cooking_method: steamed
+review:
+  ingredient: radish
+  verdict: same_food
+  reason: Same radish, stewed without fat; cooking is only a state.
+  reader: ai
+  rechecked_by: ai

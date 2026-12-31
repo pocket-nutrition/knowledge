@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: herring
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: herring
+  verdict: same_food
+  reason: Raw Atlantic herring; values match.
+  reader: ai

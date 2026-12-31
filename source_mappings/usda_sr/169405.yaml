@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: fiddlehead_ferns
+  verdict: same_food
+  reason: Raw fiddlehead ferns; values fit.
+  reader: ai

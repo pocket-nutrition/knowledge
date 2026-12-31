@@ -18,3 +18,6 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: g
+made_from:
+  ingredient: anchovy_raw
+  process: other

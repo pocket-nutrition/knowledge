@@ -4,3 +4,8 @@ label: Empereur, filet, sans peau, cru
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '26241'
+review:
+  ingredient: orange_roughy
+  verdict: same_food
+  reason: Empereur fillet raw; empereur is orange roughy
+  reader: ai

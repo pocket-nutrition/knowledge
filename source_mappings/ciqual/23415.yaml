@@ -5,3 +5,8 @@ label: Pâte brisée, pur beurre, surgelée, préemballée, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: brisee
+  verdict: same_food
+  reason: Frozen raw butter dough; still uncooked dough.
+  reader: ai

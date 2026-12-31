@@ -8,3 +8,8 @@ canonical_ingredient_id: pork_shoulder
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: pork_shoulder
+  verdict: variety
+  reason: Raw shoulder trimmed of fat and rind; lean variant.
+  reader: ai

@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: prune
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: prune
+  verdict: same_food
+  reason: Svisker are prunes; water and carbohydrate fit dried fruit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

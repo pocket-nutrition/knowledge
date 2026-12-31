@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '2003588'
+review:
+  ingredient: semolina
+  verdict: same_food
+  reason: Coarse semolina; values fit
+  reader: ai

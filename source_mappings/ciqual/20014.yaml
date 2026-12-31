@@ -5,3 +5,8 @@ label: Chou rouge, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: red_cabbage
+  verdict: same_food
+  reason: Red cabbage raw; matches ingredient.
+  reader: ai

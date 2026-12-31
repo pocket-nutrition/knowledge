@@ -8,3 +8,10 @@ confidence: 0.9
 meta:
   description: Calculated from 80% lean and 19% fat
   food_group: MAC
+review:
+  ingredient: beef_silverside
+  verdict: prepared_form
+  reason: Salted (cured) silverside; ingredient means fresh meat.
+  reader: ai
+  rechecked_by: ai
+ignored: Salted (cured) silverside; ingredient means fresh meat.

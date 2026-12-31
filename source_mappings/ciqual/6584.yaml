@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '6584'
-canonical_ingredient_id: boneless_chicken
+canonical_ingredient_id: null
 label: Viande blanche, cuite (aliment moyen)
 cooking_method: cooked
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: boneless_chicken
+  verdict: other_food
+  reason: Average of cooked white meats, not specifically chicken.
+  reader: ai
+  rechecked_by: ai

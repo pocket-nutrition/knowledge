@@ -8,3 +8,8 @@ canonical_ingredient_id: dark_chocolate
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: dark_chocolate
+  verdict: same_food
+  reason: German dark chocolate; values fit
+  reader: ai

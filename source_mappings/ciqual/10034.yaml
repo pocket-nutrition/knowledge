@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '10034'
-canonical_ingredient_id: clam
+canonical_ingredient_id: cockle
 label: Coque, cuite
 cooking_method: cooked
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: cockle
+  verdict: same_food
+  reason: French coque is cockle, a different bivalve from clam.
+  reader: ai
+  rechecked_by: ai

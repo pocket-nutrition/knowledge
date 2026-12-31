@@ -6,3 +6,10 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '172342'
+review:
+  ingredient: fish_oil
+  verdict: prepared_form
+  reason: Fully hydrogenated industrial fat; fatty acids no longer match fish oil
+  reader: ai
+  rechecked_by: ai
+ignored: Fully hydrogenated industrial fat; fatty acids no longer match fish oil

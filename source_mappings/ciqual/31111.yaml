@@ -7,3 +7,8 @@ meta:
   subgroup: aides culinaires
 source: ciqual
 source_id: '31111'
+review:
+  ingredient: bee_pollen
+  verdict: same_food
+  reason: Fresh bee pollen, raw; fits.
+  reader: ai

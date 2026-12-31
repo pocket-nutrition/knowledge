@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12528'
+review:
+  ingredient: blue_cheese
+  verdict: variety
+  reason: Low-fat cow-milk blue cheese; fat-level variant.
+  reader: ai

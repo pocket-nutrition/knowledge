@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '26093'
-canonical_ingredient_id: swordfish
+canonical_ingredient_id: null
 label: Espadon, rôti/cuit au four
 cooking_method: roasted
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: swordfish
+  verdict: other_food
+  reader: human
+  reason: 'Fat exceeds water-loss effect: added oil or naturally fatty fish, unclear'
+  rechecked_by: human

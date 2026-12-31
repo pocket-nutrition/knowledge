@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: canned_mandarin_orange
+  verdict: variety
+  reason: Light syrup pack is a common form of canned mandarins.
+  reader: ai
+  rechecked_by: ai

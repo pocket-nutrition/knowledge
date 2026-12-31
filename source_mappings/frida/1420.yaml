@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rye_bread
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: rye_bread
+  verdict: variety
+  reason: Soft industrial Danish rugbrød; a rye bread variety.
+  reader: ai

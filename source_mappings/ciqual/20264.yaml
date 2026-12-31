@@ -2,8 +2,15 @@ source: ciqual
 source_id: '20264'
 canonical_ingredient_id: zucchini
 label: Courgette, purée
-cooking_method: boiled
+cooking_method: cooked
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: zucchini
+  verdict: added_fat
+  reason: Puree with raised fat, protein and carbohydrate; other ingredients evidently added.
+  reader: ai
+  rechecked_by: ai
+ignored: Puree with raised fat, protein and carbohydrate; other ingredients evidently added.

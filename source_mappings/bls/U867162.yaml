@@ -8,3 +8,8 @@ canonical_ingredient_id: lamb_shoulder
 confidence: 0.92
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: lamb_shoulder
+  verdict: same_food
+  reason: Oven-fried without added fat; roasted; same food.
+  reader: ai

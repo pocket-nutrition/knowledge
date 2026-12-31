@@ -6,3 +6,10 @@ meta:
   group: aliments infantiles
 source: ciqual
 source_id: '3000'
+review:
+  ingredient: infant_formula
+  verdict: same_food
+  reason: First-age infant formula sold as powder; values fit powder.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

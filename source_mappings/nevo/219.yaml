@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tapioca_pearl
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: tapioca_pearl
+  verdict: same_food
+  reason: Dry tapioca pearls counted raw; values fit.
+  reader: ai

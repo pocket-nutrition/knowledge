@@ -2,8 +2,15 @@ source: ciqual
 source_id: '26695'
 canonical_ingredient_id: salmon
 label: Saumon, sauvage, fumé
-cooking_method: cooked
+cooking_method: raw
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: salmon
+  verdict: prepared_form
+  reason: Smoked wild salmon, cured and not cooked.
+  reader: ai
+  rechecked_by: ai
+ignored: Smoked wild salmon, cured and not cooked.

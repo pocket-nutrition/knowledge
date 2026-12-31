@@ -6,3 +6,8 @@ match_method: manual
 confidence: 1.0
 meta:
   category: Poultry Products
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Raw skinless boneless breast; values fit.
+  reader: ai

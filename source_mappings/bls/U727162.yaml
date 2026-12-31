@@ -8,3 +8,8 @@ canonical_ingredient_id: lamb_chop
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: lamb_chop
+  verdict: same_food
+  reason: Lamb chop roasted without added fat; fits
+  reader: ai

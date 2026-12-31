@@ -6,3 +6,10 @@ meta:
   group: JA
 source: mccance
 source_id: 16-005
+review:
+  ingredient: bombay_duck
+  verdict: same_food
+  reason: Salted dried fish, the usual form called Bombay duck.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

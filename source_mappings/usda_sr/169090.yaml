@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: mangosteen
+  verdict: prepared_form
+  reason: Canned in syrup; the ingredient means the fresh fruit.
+  reader: ai
+  rechecked_by: ai

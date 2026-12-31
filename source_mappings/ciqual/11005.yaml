@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: curry
+  verdict: same_food
+  reason: Curry powder, dry spice blend; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '327046'
+review:
+  ingredient: kiwi
+  verdict: same_food
+  reason: Green kiwifruit, raw; same food.
+  reader: ai

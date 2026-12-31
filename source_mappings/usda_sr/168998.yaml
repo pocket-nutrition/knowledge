@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: rose_hips
+  verdict: same_food
+  reason: Solids near 40 g fit fresh wild hips, not dried
+  reader: ai
+  rechecked_by: ai

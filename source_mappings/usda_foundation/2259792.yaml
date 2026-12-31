@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2259792'
+review:
+  ingredient: buttermilk
+  verdict: variety
+  reason: Low-fat buttermilk; a fat level the name covers.
+  reader: ai

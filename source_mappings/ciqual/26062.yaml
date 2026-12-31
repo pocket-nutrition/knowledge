@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '26062'
-canonical_ingredient_id: sole
+canonical_ingredient_id: null
 label: Sole, frite
 cooking_method: fried
 match_method: auto_before_comma
@@ -8,3 +8,9 @@ confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
 ignored: "Ciqual gives fried sole a weight gain (21 % against its own raw rows: 83 g of water for 80 g raw); fish loses weight when fried"
+review:
+  ingredient: sole
+  verdict: other_food
+  reader: human
+  reason: Labelled fried, but wetter than raw and only 1 g fat.
+  rechecked_by: human

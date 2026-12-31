@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: belgian_endive
+  verdict: same_food
+  reason: French endive means witloof; roasted, values plausible despite low fibre
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_foundation
 source_id: '1104766'
+review:
+  ingredient: soy_flour
+  verdict: same_food
+  reason: Full-fat soy flour, raw; values fit.
+  reader: ai

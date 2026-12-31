@@ -8,3 +8,8 @@ canonical_ingredient_id: salami
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: salami
+  verdict: same_food
+  reason: Salami; values fit typical salami.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: halloumi_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: halloumi_cheese
+  verdict: variety
+  reason: 22% fat halloumi; fat level the name covers.
+  reader: ai

@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: brussels_sprout
+  verdict: prepared_form
+  reason: Canned (appertisé), drained sprouts; name means fresh vegetable.
+  reader: ai
+  rechecked_by: ai

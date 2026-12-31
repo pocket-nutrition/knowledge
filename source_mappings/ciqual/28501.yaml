@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: charcuteries et alternatives végétales
+review:
+  ingredient: bacon
+  verdict: same_food
+  reason: Plain unsmoked raw pork lardons, i.e. raw bacon
+  reader: ai

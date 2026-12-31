@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: horseradish
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: horseradish
+  verdict: same_food
+  reason: Raw horseradish root; values fit.
+  reader: ai

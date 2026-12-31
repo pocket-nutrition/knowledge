@@ -4,3 +4,8 @@ label: Yaourt au lait de brebis, nature, 3% MG environ
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '19554'
+review:
+  ingredient: sheeps_milk_yoghurt
+  verdict: variety
+  reason: Plain sheep yoghurt, 3% fat level.
+  reader: ai

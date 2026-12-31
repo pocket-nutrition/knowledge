@@ -6,3 +6,8 @@ meta:
   group: BJC
 source: mccance
 source_id: 12-592
+review:
+  ingredient: clotted_cream
+  verdict: same_food
+  reason: Clotted cream as sold; fat level fits.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: lettuce
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: lettuce
+  verdict: variety
+  reason: Jääsalaatti is Finnish for iceberg lettuce
+  reader: ai

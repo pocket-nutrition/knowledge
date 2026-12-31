@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Spices and Herbs
+review:
+  ingredient: bay_leaf
+  verdict: same_food
+  reason: Dried bay leaf spice; carbs include fibre, consistent.
+  reader: ai

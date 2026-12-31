@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: corn_oil
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: corn_oil
+  verdict: same_food
+  reason: Corn germ oil; is corn oil; values fit
+  reader: ai

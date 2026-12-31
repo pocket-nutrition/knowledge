@@ -6,3 +6,8 @@ meta:
   group: PE
 source: mccance
 source_id: 14-275
+review:
+  ingredient: grapefruit_juice
+  verdict: same_food
+  reason: Unsweetened grapefruit juice, packaged; values fit.
+  reader: ai

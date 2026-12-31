@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: shrimp
+  verdict: same_food
+  reason: Peeled cooked chilled shrimp, plain; values fit
+  reader: ai
+  rechecked_by: ai

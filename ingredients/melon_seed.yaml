@@ -17,3 +17,4 @@ serving_unit_types:
 - small_handful
 - handful
 display_unit: g
+part_of: cantaloupe

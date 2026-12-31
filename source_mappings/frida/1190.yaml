@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: gelatin
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: gelatin
+  verdict: same_food
+  reason: Dry gelatin; values match
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

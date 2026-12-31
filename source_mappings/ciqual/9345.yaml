@@ -2,9 +2,14 @@ source: ciqual
 source_id: '9345'
 canonical_ingredient_id: amaranth
 label: Amarante, crue
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
   subgroup: pâtes, riz et céréales
+review:
+  ingredient: amaranth
+  verdict: same_food
+  reason: Uncooked amaranth grain; values consistent
+  reader: ai

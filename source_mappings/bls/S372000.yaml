@@ -8,3 +8,8 @@ canonical_ingredient_id: marshmallow
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: marshmallow
+  verdict: same_food
+  reason: Marshmallow sweet, counted raw; values match.
+  reader: ai

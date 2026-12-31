@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: carambola
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: carambola
+  verdict: same_food
+  reason: Raw carambola; values fit.
+  reader: ai

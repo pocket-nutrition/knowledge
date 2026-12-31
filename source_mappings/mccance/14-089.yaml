@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: FA
+review:
+  ingredient: elderberry
+  verdict: same_food
+  reason: Whole raw elderberries; carbs close to BLS, fibre energy excluded.
+  reader: ai
+  rechecked_by: ai

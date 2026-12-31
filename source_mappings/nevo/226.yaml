@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: potato_starch
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: potato_starch
+  verdict: same_food
+  reason: Aardappelzetmeel is potato starch; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

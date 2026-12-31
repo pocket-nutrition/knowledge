@@ -8,3 +8,8 @@ canonical_ingredient_id: pearl_barley
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: pearl_barley
+  verdict: same_food
+  reason: Pearl barley boiled; values fit cooked grain
+  reader: ai

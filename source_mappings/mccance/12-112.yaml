@@ -6,3 +6,8 @@ meta:
   group: BJC
 source: mccance
 source_id: 12-112
+review:
+  ingredient: light_cream
+  verdict: same_food
+  reason: Fresh half cream, 13% fat; fits half cream name.
+  reader: ai

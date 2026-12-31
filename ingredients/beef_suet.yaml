@@ -17,3 +17,4 @@ typical_state: processed
 serving_unit_types:
 - tablespoon
 display_unit: g
+part_of: beef

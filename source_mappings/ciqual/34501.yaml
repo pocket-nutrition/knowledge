@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: frog_meat
+  verdict: same_food
+  reason: Grilled or pan-fried frog leg; low fat, counted as grilled.
+  reader: ai
+  rechecked_by: ai

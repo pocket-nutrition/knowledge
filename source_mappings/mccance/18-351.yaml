@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 21 samples
   food_group: MCO
+review:
+  ingredient: turkey_skin
+  verdict: same_food
+  reason: Raw turkey skin; values fit.
+  reader: ai

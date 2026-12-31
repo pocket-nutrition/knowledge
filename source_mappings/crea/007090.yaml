@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: persimmon
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: persimmon
+  verdict: same_food
+  reason: Fresh persimmon; values fit.
+  reader: ai

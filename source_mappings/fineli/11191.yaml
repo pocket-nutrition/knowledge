@@ -8,3 +8,8 @@ canonical_ingredient_id: oregano
 confidence: 0.8
 match_method: manual
 cooking_method: dry
+review:
+  ingredient: oregano
+  verdict: same_food
+  reason: Dried oregano; values fit.
+  reader: ai

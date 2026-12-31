@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: bell_pepper
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: bell_pepper
+  verdict: same_food
+  reason: Raw sweet pepper, average of colours; generic bell pepper.
+  reader: ai

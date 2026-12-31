@@ -4,6 +4,12 @@ label: EXOTIC FRUIT, AVERAGE, MANGO/PAPAYA, WITHOUT SKIN
 meta:
   foodex2: A01LF
   name_original: EKSOOTTINEN HEDELMÄ, KESKIARVO, MANGO/PAPAIJA, KUORITTU
-canonical_ingredient_id: mango
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: mango
+  verdict: other_food
+  reason: Average of mango and papaya, not a single fruit.
+  reader: ai
+  rechecked_by: ai

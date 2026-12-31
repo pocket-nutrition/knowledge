@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18430'
+review:
+  ingredient: mineral_water
+  verdict: variety
+  reason: Spring water, not mineral water; near-identical zero values.
+  reader: ai

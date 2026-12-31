@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: banana_powder
+  verdict: same_food
+  reason: Dehydrated banana powder is the ingredient itself.
+  reader: ai

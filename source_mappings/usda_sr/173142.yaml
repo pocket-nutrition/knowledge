@@ -6,3 +6,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Snacks
+review:
+  ingredient: plantain_chip
+  verdict: same_food
+  reason: Plantain chips as sold; frying is part of the product.
+  reader: ai
+  rechecked_by: ai

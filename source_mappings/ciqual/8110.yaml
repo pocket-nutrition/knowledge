@@ -6,3 +6,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: duck_confit
+  verdict: same_food
+  reason: Canned duck confit as sold; values fit.
+  reader: ai
+  rechecked_by: ai

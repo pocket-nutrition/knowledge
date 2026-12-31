@@ -6,3 +6,11 @@ meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '170559'
+review:
+  ingredient: safflower_seed
+  verdict: prepared_form
+  reason: Defatted ground meal; fat 2.4 against 38 in seeds.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry
+ignored: Defatted ground meal; fat 2.4 against 38 in seeds.

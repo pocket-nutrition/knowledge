@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: chicken_drumstick
+  verdict: same_food
+  reason: Raw drumstick; fat level fits skin-on, values fit.
+  reader: ai

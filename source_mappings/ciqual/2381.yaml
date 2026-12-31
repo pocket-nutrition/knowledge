@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '2381'
+review:
+  ingredient: cranberry_juice
+  verdict: same_food
+  reason: Cranberry juice; values fit.
+  reader: ai

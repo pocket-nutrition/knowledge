@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11021'
+review:
+  ingredient: wholegrain_mustard
+  verdict: same_food
+  reason: Old-style wholegrain mustard; values fit.
+  reader: ai

@@ -6,3 +6,9 @@ meta:
   group: AA
 source: mccance
 source_id: 11-906
+review:
+  ingredient: wheat_bran
+  verdict: same_food
+  reason: Plain wheat bran; lower fibre and energy plausibly reflect analytical method.
+  reader: ai
+  rechecked_by: ai

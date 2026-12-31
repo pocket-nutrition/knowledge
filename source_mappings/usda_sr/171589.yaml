@@ -7,3 +7,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Soups, Sauces, and Gravies
+review:
+  ingredient: beef_gravy
+  verdict: prepared_form
+  reason: Dry instant powder, not the ready gravy.
+  reader: ai
+  rechecked_by: ai

@@ -4,3 +4,8 @@ label: Mérou, cru
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '26178'
+review:
+  ingredient: garoupa
+  verdict: same_food
+  reason: Raw grouper; lean white fish values fit.
+  reader: ai

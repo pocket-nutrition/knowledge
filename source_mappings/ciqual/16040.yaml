@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16040'
+review:
+  ingredient: coconut_oil
+  verdict: same_food
+  reason: Coconut oil or fat, unspecified; values fit
+  reader: ai

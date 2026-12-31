@@ -5,3 +5,8 @@ label: Mûre (de ronce), crue
 cooking_method: raw
 match_method: manual
 confidence: 1.0
+review:
+  ingredient: blackberry
+  verdict: same_food
+  reason: Raw bramble blackberry; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11013'
+review:
+  ingredient: mustard
+  verdict: same_food
+  reason: Prepared mustard; values fit.
+  reader: ai

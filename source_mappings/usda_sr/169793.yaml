@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '169793'
+review:
+  ingredient: bear_meat
+  verdict: same_food
+  reason: Raw black bear meat; values fit raw game meat.
+  reader: ai

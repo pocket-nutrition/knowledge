@@ -6,3 +6,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: mashed_potato
+  verdict: same_food
+  reason: Classic salted mash with milk and butter, as eaten.
+  reader: ai
+  rechecked_by: ai

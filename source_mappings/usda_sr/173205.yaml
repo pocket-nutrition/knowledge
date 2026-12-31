@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '173205'
+review:
+  ingredient: lemon_lime_soda
+  verdict: same_food
+  reason: Lemon-lime soda without caffeine; values fit.
+  reader: ai

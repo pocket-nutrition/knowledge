@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12113'
+review:
+  ingredient: gruyere_cheese
+  verdict: variety
+  reason: Protected IGP Gruyère from France; a regional variety.
+  reader: ai

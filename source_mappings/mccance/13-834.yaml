@@ -6,3 +6,10 @@ meta:
   group: H
 source: mccance
 source_id: 13-834
+review:
+  ingredient: mace
+  verdict: same_food
+  reason: Ground mace spice; values match the USDA row.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

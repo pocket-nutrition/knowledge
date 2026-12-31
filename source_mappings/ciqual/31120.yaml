@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: produits sucrés
+review:
+  ingredient: chocolate
+  verdict: same_food
+  reason: Average chocolate bar; values fit.
+  reader: ai

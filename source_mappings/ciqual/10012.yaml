@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: langoustine
+  verdict: added_fat
+  reason: Breaded and fried; breading and oil change values
+  reader: ai
+  rechecked_by: ai
+ignored: Breaded and fried; breading and oil change values

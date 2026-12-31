@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Dairy and Egg Products
+review:
+  ingredient: yogurt
+  verdict: same_food
+  reason: Plain whole-milk yogurt; values fit
+  reader: ai

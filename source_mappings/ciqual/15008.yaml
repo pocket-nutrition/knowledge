@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15008'
+review:
+  ingredient: brazil_nut
+  verdict: same_food
+  reason: Raw unsalted Brazil nuts; values consistent.
+  reader: ai

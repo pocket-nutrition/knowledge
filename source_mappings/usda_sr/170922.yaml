@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Spices and Herbs
+review:
+  ingredient: coriander_seeds
+  verdict: same_food
+  reason: Coriander seed spice; USDA carbs include fibre, consistent.
+  reader: ai

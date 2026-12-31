@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: buckwheat
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: buckwheat
+  verdict: prepared_form
+  reason: Buckwheat processed into flakes, not the grain; sold dry, uncooked.
+  reader: ai
+  rechecked_by: ai
+ignored: Buckwheat processed into flakes, not the grain; sold dry, uncooked.

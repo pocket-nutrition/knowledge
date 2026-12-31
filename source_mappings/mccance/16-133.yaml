@@ -7,3 +7,8 @@ meta:
   food_group: JA
 source: mccance
 source_id: 16-133
+review:
+  ingredient: dogfish
+  verdict: same_food
+  reason: Raw rock salmon/dogfish; values fit.
+  reader: ai

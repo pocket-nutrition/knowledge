@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cream
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: cream
+  verdict: variety
+  reason: 36% fat cream; fat-level variety.
+  reader: ai

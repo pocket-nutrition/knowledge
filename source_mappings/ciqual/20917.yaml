@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '20917'
+review:
+  ingredient: tempeh
+  verdict: same_food
+  reason: Tempeh, raw; lower protein within table variation.
+  reader: ai

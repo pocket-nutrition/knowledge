@@ -6,3 +6,10 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '9437'
+review:
+  ingredient: wheat_flour
+  verdict: added_fat
+  reason: Self-raising flour; added raising agent changes minerals, especially sodium
+  reader: ai
+  rechecked_by: ai
+ignored: Self-raising flour; added raising agent changes minerals, especially sodium

@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Sausages and Luncheon Meats
+review:
+  ingredient: kielbasa
+  verdict: same_food
+  reason: Fully cooked kielbasa, grilled; values consistent.
+  reader: ai

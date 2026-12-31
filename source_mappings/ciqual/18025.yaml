@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18025'
+review:
+  ingredient: kombucha
+  verdict: same_food
+  reason: Packaged kombucha drink; very low energy fits.
+  reader: ai

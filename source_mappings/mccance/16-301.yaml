@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: JR
+review:
+  ingredient: roe
+  verdict: added_fat
+  reason: Cod roe battered and fried; batter and oil change values.
+  reader: ai
+  rechecked_by: ai
+ignored: Cod roe battered and fried; batter and oil change values.

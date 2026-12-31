@@ -4,3 +4,8 @@ label: Rice, wild, raw
 match_method: auto_precise
 source: mccance
 source_id: 11-872
+review:
+  ingredient: wild_rice
+  verdict: same_food
+  reason: Raw wild rice; values fit.
+  reader: ai

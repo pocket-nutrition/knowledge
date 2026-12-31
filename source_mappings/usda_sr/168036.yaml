@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '168036'
+review:
+  ingredient: willow_leaf
+  verdict: same_food
+  reason: Raw young willow leaves, values fit a leafy plant.
+  reader: ai

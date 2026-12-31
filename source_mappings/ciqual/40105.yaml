@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: beef_liver
+  verdict: variety
+  reason: Cooked heifer liver; young beef cattle, cooked state matches.
+  reader: ai

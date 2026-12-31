@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: red_cabbage
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: red_cabbage
+  verdict: same_food
+  reason: Plain red cabbage braised without fat; values concentrated by water loss.
+  reader: ai
+  rechecked_by: ai

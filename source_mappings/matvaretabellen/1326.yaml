@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: coffee
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: coffee
+  verdict: same_food
+  reason: Brewed coffee infusion; values consistent.
+  reader: ai

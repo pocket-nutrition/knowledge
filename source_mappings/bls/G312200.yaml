@@ -8,3 +8,9 @@ canonical_ingredient_id: broccoli
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Plain frozen broccoli, nothing added; values close to fresh raw.
+  reader: ai
+  rechecked_by: ai

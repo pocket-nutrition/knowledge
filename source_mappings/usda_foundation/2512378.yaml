@@ -2,8 +2,13 @@ source: usda_foundation
 source_id: '2512378'
 canonical_ingredient_id: buckwheat
 label: Buckwheat, whole grain
-cooking_method: dry
+cooking_method: raw
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: buckwheat
+  verdict: same_food
+  reason: Whole grain buckwheat, dry; values fit.
+  reader: ai

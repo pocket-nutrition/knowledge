@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '20906'
+review:
+  ingredient: silken_tofu
+  verdict: same_food
+  reason: Pre-packed silken tofu; values fit.
+  reader: ai

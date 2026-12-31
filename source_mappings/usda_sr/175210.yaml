@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: hyacinth_bean
+  verdict: prepared_form
+  reason: Mature dry seeds counted dry; fits the legume.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pork_loin_chops
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: pork_loin_chops
+  verdict: same_food
+  reason: Raw pork loin chop; values fit.
+  reader: ai

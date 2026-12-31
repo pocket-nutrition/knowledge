@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15011'
+review:
+  ingredient: sunflower_seed
+  verdict: same_food
+  reason: Raw sunflower seed; values fit.
+  reader: ai

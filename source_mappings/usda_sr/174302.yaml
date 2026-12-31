@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: soy_protein_isolate
+  verdict: variety
+  reason: Potassium-type soy protein isolate; isolate variety.
+  reader: ai

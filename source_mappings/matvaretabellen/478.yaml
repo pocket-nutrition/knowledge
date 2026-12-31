@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: flax
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: flax
+  verdict: same_food
+  reason: Crushed whole linseeds, nothing removed; values match whole seeds.
+  reader: ai
+  rechecked_by: ai

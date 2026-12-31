@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: buckwheat_flour
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: buckwheat_flour
+  verdict: same_food
+  reason: Buckwheat flour; higher water, but values within normal differences.
+  reader: ai
+  rechecked_by: ai

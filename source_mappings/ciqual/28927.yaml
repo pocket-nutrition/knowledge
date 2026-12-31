@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '28927'
+review:
+  ingredient: ground_poultry
+  verdict: same_food
+  reason: Raw minced poultry; values fit.
+  reader: ai

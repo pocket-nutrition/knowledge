@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Spices and Herbs
+review:
+  ingredient: caraway_seeds
+  verdict: same_food
+  reason: Caraway seed spice, dry; values fit.
+  reader: ai

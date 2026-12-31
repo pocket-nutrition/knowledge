@@ -8,3 +8,9 @@ canonical_ingredient_id: chanterelle
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: chanterelle
+  verdict: same_food
+  reason: Plain baked chanterelle, no added fat; state is correct.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,9 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Sweets
+review:
+  ingredient: banana_pudding
+  verdict: same_food
+  reason: Prepared banana pudding, as eaten; values match other rows.
+  reader: ai
+  rechecked_by: ai

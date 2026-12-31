@@ -6,3 +6,9 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '9436'
+review:
+  ingredient: wheat_flour
+  verdict: variety
+  reason: T55 white wheat flour; values fit
+  reader: ai
+  rechecked_by: ai

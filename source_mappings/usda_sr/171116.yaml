@@ -6,3 +6,8 @@ meta:
   category: Poultry Products
 source: usda_sr
 source_id: '171116'
+review:
+  ingredient: ground_chicken
+  verdict: same_food
+  reason: Raw ground chicken; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
   food_group: DG
 source: mccance
 source_id: 13-357
+review:
+  ingredient: spaghetti_squash
+  verdict: same_food
+  reason: Raw spaghetti squash; values fit.
+  reader: ai

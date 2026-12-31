@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12737'
+review:
+  ingredient: mimolette_cheese
+  verdict: variety
+  reason: Half-aged mimolette; ripening-age variety of the cheese.
+  reader: ai

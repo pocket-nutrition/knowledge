@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: yam
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: yam
+  verdict: same_food
+  reason: Raw yam; values fit.
+  reader: ai

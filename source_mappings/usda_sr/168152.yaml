@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: jujube
+  verdict: prepared_form
+  reason: Dried jujube; the ingredient is the fresh fruit.
+  reader: ai
+  rechecked_by: ai

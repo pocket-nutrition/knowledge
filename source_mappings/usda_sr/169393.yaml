@@ -6,3 +6,10 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169393'
+review:
+  ingredient: grape_leaf
+  verdict: prepared_form
+  reason: Canned leaves; the ingredient name means the fresh leaf.
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

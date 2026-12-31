@@ -6,3 +6,10 @@ meta:
   group: FA
 source: mccance
 source_id: 14-395
+review:
+  ingredient: dried_fig
+  verdict: variety
+  reason: Ready-to-eat semi-dried figs, a moister type of dried fig
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

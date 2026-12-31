@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: tuna
+  verdict: variety
+  reason: Bluefin tuna, a tuna species; fattier values fit.
+  reader: ai

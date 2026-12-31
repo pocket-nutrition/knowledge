@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13418'
+review:
+  ingredient: mandarin_juice
+  verdict: variety
+  reason: Macaque mandarin juice; a local mandarin variety.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: turkey_breast
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: turkey_breast
+  verdict: same_food
+  reason: Raw turkey fillet; values fit raw breast.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
   food_group: JA
 source: mccance
 source_id: 16-143
+review:
+  ingredient: skate
+  verdict: same_food
+  reason: Raw skate; values fit.
+  reader: ai

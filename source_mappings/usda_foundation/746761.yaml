@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Beef Products
+review:
+  ingredient: beef
+  verdict: variety
+  reason: Top round roast, lean, raw, values consistent
+  reader: ai

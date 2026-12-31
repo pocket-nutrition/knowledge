@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: turkey_breast
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: turkey_breast
+  verdict: same_food
+  reason: Turkey breast braised without fat; values fit moisture loss.
+  reader: ai
+  rechecked_by: ai

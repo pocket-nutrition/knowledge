@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '5008'
+review:
+  ingredient: beer
+  verdict: variety
+  reason: Low-alcohol (3%) beer; a beer type.
+  reader: ai

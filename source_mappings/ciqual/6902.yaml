@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: horse_meat
+  verdict: same_food
+  reason: Roasted horse meat; values fit roasted meat.
+  reader: ai

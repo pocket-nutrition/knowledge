@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: hearts_of_palm
+  verdict: prepared_form
+  reason: Canned palm heart; the ingredient also exists fresh.
+  reader: ai
+  rechecked_by: ai

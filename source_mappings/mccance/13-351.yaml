@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Peeled
   food_group: DG
+review:
+  ingredient: spring_onion
+  verdict: variety
+  reason: Bulbs only, a cut of spring onion; higher carbs fit.
+  reader: ai

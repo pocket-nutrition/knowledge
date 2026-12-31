@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: lamb_kidney
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: lamb_kidney
+  verdict: same_food
+  reason: Raw lamb kidney; values match
+  reader: ai

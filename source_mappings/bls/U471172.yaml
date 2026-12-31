@@ -8,3 +8,9 @@ canonical_ingredient_id: veal_shank
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: veal_shank
+  verdict: same_food
+  reason: Veal shank, grilled; no added fat, values fit.
+  reader: ai
+  rechecked_by: ai

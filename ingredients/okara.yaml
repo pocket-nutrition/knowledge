@@ -13,3 +13,6 @@ can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
 display_unit: g
+made_from:
+  ingredient: soybean
+  process: other

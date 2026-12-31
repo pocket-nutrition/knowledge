@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: frozen_french_fries
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: frozen_french_fries
+  verdict: variety
+  reason: Frozen wedge-cut potato product; wedge cut variety.
+  reader: ai

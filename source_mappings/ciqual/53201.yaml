@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: taro
+  verdict: same_food
+  reason: Boiled taro tuber, counted boiled; values consistent
+  reader: ai

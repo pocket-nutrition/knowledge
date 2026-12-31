@@ -8,3 +8,8 @@ canonical_ingredient_id: veal_chop
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: veal_chop
+  verdict: same_food
+  reason: Pan-fried veal chop without fat, counted as fried
+  reader: ai

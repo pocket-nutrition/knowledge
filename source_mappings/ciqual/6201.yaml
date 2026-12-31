@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: beef
+  verdict: same_food
+  reason: Plain raw beef steak, matches the French name
+  reader: ai
+  rechecked_by: ai

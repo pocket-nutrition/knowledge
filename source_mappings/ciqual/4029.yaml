@@ -7,3 +7,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4029'
+review:
+  ingredient: potato
+  verdict: variety
+  reason: New/early potato, boiled; a harvest type of potato.
+  reader: ai

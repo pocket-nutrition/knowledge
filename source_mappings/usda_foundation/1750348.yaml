@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_foundation
 source_id: '1750348'
+review:
+  ingredient: peanut_oil
+  verdict: same_food
+  reason: Peanut oil by label; no values given to check.
+  reader: ai

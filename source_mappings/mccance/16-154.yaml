@@ -4,3 +4,8 @@ label: Tilapia, raw
 match_method: auto_precise
 source: mccance
 source_id: 16-154
+review:
+  ingredient: tilapia
+  verdict: same_food
+  reason: Raw tilapia; source note mentions bream; values fit.
+  reader: ai

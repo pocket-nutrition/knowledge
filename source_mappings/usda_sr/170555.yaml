@@ -6,3 +6,8 @@ meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '170555'
+review:
+  ingredient: cottonseed_flour
+  verdict: variety
+  reason: Partly defatted cottonseed flour; fat level covered by name.
+  reader: ai

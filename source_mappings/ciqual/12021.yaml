@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12021'
+review:
+  ingredient: brie
+  verdict: variety
+  reason: Brie de Meaux, a protected regional brie variety
+  reader: ai

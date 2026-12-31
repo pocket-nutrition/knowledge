@@ -5,3 +5,8 @@ label: Pomfret, black, raw
 cooking_method: raw
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: pomfret
+  verdict: variety
+  reason: Black pomfret, a species the pomfret name covers
+  reader: ai

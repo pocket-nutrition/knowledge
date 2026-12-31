@@ -7,3 +7,8 @@ meta:
   food_group: JK
 source: mccance
 source_id: 16-235
+review:
+  ingredient: crayfish
+  verdict: same_food
+  reason: Raw crayfish, literature source; values fit.
+  reader: ai

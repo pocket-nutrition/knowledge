@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: JA
+review:
+  ingredient: plaice
+  verdict: added_fat
+  reason: Battered and fried in retail blend oil.
+  reader: ai
+  rechecked_by: ai
+ignored: Battered and fried in retail blend oil.

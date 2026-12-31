@@ -4,3 +4,8 @@ canonical_ingredient_id: yeast
 label: Levure de boulanger fraîche
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: yeast
+  verdict: same_food
+  reason: Fresh baker's yeast; same food.
+  reader: ai

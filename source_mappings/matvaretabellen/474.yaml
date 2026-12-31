@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rolled_oat
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: rolled_oat
+  verdict: same_food
+  reason: Rolled oats (havregryn) sold uncooked; values fit.
+  reader: ai

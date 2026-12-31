@@ -6,3 +6,8 @@ meta:
   category: Sausages and Luncheon Meats
 source: usda_sr
 source_id: '174592'
+review:
+  ingredient: turkey_bacon
+  verdict: same_food
+  reason: Unprepared turkey bacon; values fit.
+  reader: ai

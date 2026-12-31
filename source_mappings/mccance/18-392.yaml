@@ -6,3 +6,10 @@ meta:
   group: MG
 source: mccance
 source_id: 18-392
+review:
+  ingredient: lamb_brain
+  verdict: same_food
+  reason: Lamb brain, boiled; values match the other boiled row.
+  reader: ai
+  rechecked_by: ai
+cooking_method: boiled

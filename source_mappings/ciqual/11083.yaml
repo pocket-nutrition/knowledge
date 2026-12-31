@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11083'
+review:
+  ingredient: grey_sea_salt
+  verdict: same_food
+  reason: Unrefined unfluorided grey sea salt; values fit.
+  reader: ai

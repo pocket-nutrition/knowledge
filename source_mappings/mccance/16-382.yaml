@@ -5,3 +5,8 @@ label: Pangasius, flesh only, raw
 cooking_method: raw
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: pangasius
+  verdict: same_food
+  reason: Raw pangasius flesh; values fit white fish.
+  reader: ai

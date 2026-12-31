@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19270'
+review:
+  ingredient: buffalo_milk
+  verdict: same_food
+  reason: Whole buffalo milk; fat fits, protein and kcal missing.
+  reader: ai

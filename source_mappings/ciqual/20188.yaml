@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: bamboo_shoot
+  verdict: prepared_form
+  reason: Canned, drained bamboo shoots; the ingredient is fresh.
+  reader: ai
+  rechecked_by: ai

@@ -5,3 +5,8 @@ label: Écrevisse, crue
 cooking_method: raw
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: crayfish
+  verdict: same_food
+  reason: Écrevisse crue; raw crayfish, values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: carp
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: carp
+  verdict: same_food
+  reason: Raw carp (Italian label); fat level within range.
+  reader: ai

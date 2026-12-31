@@ -7,3 +7,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168390'
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: Boiled and drained asparagus; values fit.
+  reader: ai

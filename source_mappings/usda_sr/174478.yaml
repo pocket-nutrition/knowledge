@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Poultry Products
+review:
+  ingredient: emu
+  verdict: variety
+  reason: Flat fillet cut, raw; a cut of emu.
+  reader: ai

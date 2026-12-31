@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-064
+review:
+  ingredient: dark_corn_syrup
+  verdict: same_food
+  reason: Dark corn syrup; values fit.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: chicken_drumstick
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: chicken_drumstick
+  verdict: same_food
+  reason: Raw drumstick with skin; values fit.
+  reader: ai

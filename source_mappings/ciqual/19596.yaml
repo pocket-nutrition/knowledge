@@ -4,3 +4,8 @@ label: Yaourt ou lait fermenté, nature, 0% MG, enrichi en vitamine D
 match_method: name_fr_partial
 source: ciqual
 source_id: '19596'
+review:
+  ingredient: yogurt
+  verdict: variety
+  reason: 0% fat, vitamin D fortified; variety
+  reader: ai

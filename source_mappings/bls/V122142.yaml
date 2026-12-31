@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: goat_meat
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: goat_meat
+  verdict: same_food
+  reason: Goat meat braised without fat; braising is not plain boiling
+  reader: ai
+  rechecked_by: ai

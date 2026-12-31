@@ -6,3 +6,10 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13407'
+review:
+  ingredient: guava
+  verdict: prepared_form
+  reason: Guava puree, more watery than the raw fruit flesh.
+  reader: ai
+  rechecked_by: ai
+ignored: Guava puree, more watery than the raw fruit flesh.

@@ -6,3 +6,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: MI
+review:
+  ingredient: deli_turkey
+  verdict: same_food
+  reason: Turkey slices, 78-100% meat; fits deli turkey.
+  reader: ai

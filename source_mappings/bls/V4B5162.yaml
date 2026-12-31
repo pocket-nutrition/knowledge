@@ -8,3 +8,8 @@ canonical_ingredient_id: chicken_drumstick
 confidence: 0.92
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: chicken_drumstick
+  verdict: same_food
+  reason: Oven-fried without added fat; roasted label fits.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: QG
 source: mccance
 source_id: 17-239
+review:
+  ingredient: vermouth
+  verdict: variety
+  reason: Dry vermouth only; the name also covers sweet vermouth.
+  reader: ai

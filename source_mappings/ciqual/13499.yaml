@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: fruits
+review:
+  ingredient: jackfruit
+  verdict: same_food
+  reason: Raw jackfruit flesh without skin; values fit.
+  reader: ai

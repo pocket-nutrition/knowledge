@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '26154'
-canonical_ingredient_id: halibut
+canonical_ingredient_id: greenland_halibut
 label: Flétan du Groënland ou flétan noir ou flétan commun, cru
 cooking_method: raw
-match_method: name_fr_partial
+match_method: ai_review
 confidence: 0.7
+review:
+  ingredient: greenland_halibut
+  verdict: same_food
+  reason: Greenland halibut, a different, much fattier species; fat value fits it.
+  reader: ai
+  rechecked_by: ai

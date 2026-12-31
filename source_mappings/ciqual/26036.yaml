@@ -5,3 +5,8 @@ label: Saumon, élevage, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: salmon
+  verdict: same_food
+  reason: Farmed raw salmon; values fit.
+  reader: ai

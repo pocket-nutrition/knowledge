@@ -6,3 +6,10 @@ meta:
   group: DG
 source: mccance
 source_id: 13-531
+review:
+  ingredient: tomato_puree
+  verdict: prepared_form
+  reason: Double concentrate, i.e. tomato paste; much denser than plain puree
+  reader: ai
+  rechecked_by: ai
+ignored: Double concentrate, i.e. tomato paste; much denser than plain puree

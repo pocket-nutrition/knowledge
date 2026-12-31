@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: WC
+review:
+  ingredient: salad_dressing
+  verdict: variety
+  reason: Homemade oil and lemon dressing, one type of salad dressing
+  reader: ai

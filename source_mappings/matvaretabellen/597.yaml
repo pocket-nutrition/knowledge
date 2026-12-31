@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pumpernickel
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pumpernickel
+  verdict: same_food
+  reason: Extra coarse rye pumpernickel, bought; fits the name.
+  reader: ai

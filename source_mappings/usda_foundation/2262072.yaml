@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_foundation
 source_id: '2262072'
+review:
+  ingredient: peanut_butter
+  verdict: same_food
+  reason: Creamy peanut butter; values fit.
+  reader: ai

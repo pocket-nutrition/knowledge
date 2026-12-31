@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: beef_kidney
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: beef_kidney
+  verdict: same_food
+  reason: Raw beef kidney; values fit
+  reader: ai

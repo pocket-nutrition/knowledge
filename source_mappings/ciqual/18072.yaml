@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18072'
+review:
+  ingredient: decaf_coffee
+  verdict: variety
+  reason: Instant-made decaf, ready to drink; values match brewed.
+  reader: ai

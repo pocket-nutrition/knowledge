@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7125'
+review:
+  ingredient: rye_bread
+  verdict: variety
+  reason: Mixed rye and wheat bread; a rye bread variety.
+  reader: ai

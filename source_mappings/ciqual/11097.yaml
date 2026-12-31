@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11097'
+review:
+  ingredient: pickle
+  verdict: variety
+  reason: Sweet-sour pickle with added sugar; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '168986'
+review:
+  ingredient: chiton
+  verdict: same_food
+  reason: Raw leathery chiton; values fit this shellfish.
+  reader: ai

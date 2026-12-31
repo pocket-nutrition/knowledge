@@ -6,3 +6,10 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '167631'
+review:
+  ingredient: maize
+  verdict: same_food
+  reason: Dried maize grain; values fit, carbohydrate includes fibre.
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

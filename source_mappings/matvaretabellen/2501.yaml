@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: cumin
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cumin
+  verdict: same_food
+  reason: Ground cumin; same spice, same values as the seeds.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-360
+review:
+  ingredient: fresh_mozzarella_cheese
+  verdict: same_food
+  reason: Soft fresh mozzarella; matches the ingredient.
+  reader: ai

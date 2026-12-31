@@ -6,3 +6,8 @@ meta:
   group: PCA
 source: mccance
 source_id: 17-175
+review:
+  ingredient: coke
+  verdict: same_food
+  reason: Cola, averaged over brands; values match.
+  reader: ai

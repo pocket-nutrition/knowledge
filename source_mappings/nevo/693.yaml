@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: papaya
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: papaya
+  verdict: same_food
+  reason: Raw papaya, values consistent.
+  reader: ai

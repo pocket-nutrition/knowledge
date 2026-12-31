@@ -6,3 +6,10 @@ meta:
   group: H
 source: mccance
 source_id: 13-880
+review:
+  ingredient: black_pepper
+  verdict: same_food
+  reason: Black pepper; protein, fat and water fit dried spice.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

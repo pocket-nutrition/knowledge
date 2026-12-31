@@ -6,3 +6,10 @@ meta:
   category: Soups, Sauces, and Gravies
 source: usda_sr
 source_id: '171831'
+review:
+  ingredient: wasabi
+  verdict: added_fat
+  reason: 'Prepared paste: 11 g fat and high carbohydrate, not plain wasabi'
+  reader: ai
+  rechecked_by: ai
+ignored: 'Prepared paste: 11 g fat and high carbohydrate, not plain wasabi'

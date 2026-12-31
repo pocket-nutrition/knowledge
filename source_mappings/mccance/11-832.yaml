@@ -6,3 +6,10 @@ meta:
   group: AN
 source: mccance
 source_id: 11-832
+review:
+  ingredient: sponge_cake
+  verdict: added_fat
+  reason: Soft icing added; mix of several iced cakes
+  reader: ai
+  rechecked_by: ai
+ignored: Soft icing added; mix of several iced cakes

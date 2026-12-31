@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Flesh and skin
   food_group: FA
+review:
+  ingredient: damson
+  verdict: same_food
+  reason: Raw damson flesh and skin; values fit.
+  reader: ai

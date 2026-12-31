@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Snacks
+review:
+  ingredient: popcorn
+  verdict: added_fat
+  reason: Oil-popped with salt; 28 g fat
+  reader: ai
+  rechecked_by: ai
+ignored: Oil-popped with salt; 28 g fat

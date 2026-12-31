@@ -6,3 +6,8 @@ meta:
   group: AA
 source: mccance
 source_id: 11-021
+review:
+  ingredient: rice_flour
+  verdict: same_food
+  reason: Rice flour, raw, values fit well
+  reader: ai

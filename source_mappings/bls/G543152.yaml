@@ -8,3 +8,9 @@ canonical_ingredient_id: red_bell_pepper
 confidence: 0.85
 match_method: ai_review
 cooking_method: steamed
+review:
+  ingredient: red_bell_pepper
+  verdict: same_food
+  reason: Red pepper stewed without added fat; cooking is only a state.
+  reader: ai
+  rechecked_by: ai

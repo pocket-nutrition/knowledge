@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '16530'
-canonical_ingredient_id: lard
+canonical_ingredient_id: pork_back_fat
 label: Lard gras, cru
 cooking_method: raw
-match_method: name_fr_partial
+match_method: ai_review
 confidence: 0.7
+review:
+  ingredient: pork_back_fat
+  verdict: same_food
+  reason: Raw unrendered pork back fat; French lard gras is not saindoux.
+  reader: ai
+  rechecked_by: ai

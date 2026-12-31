@@ -6,3 +6,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: rice_cake
+  verdict: same_food
+  reason: Puffed whole rice cake; values fit.
+  reader: ai

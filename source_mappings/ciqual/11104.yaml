@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11104'
+review:
+  ingredient: soy_sauce
+  verdict: same_food
+  reason: Packaged soy sauce; values fit
+  reader: ai

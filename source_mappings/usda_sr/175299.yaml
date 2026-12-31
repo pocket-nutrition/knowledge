@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Lamb, Veal, and Game Products
+review:
+  ingredient: buffalo_meat
+  verdict: same_food
+  reason: Raw water buffalo meat; values fit lean game meat.
+  reader: ai

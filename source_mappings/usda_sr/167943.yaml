@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '167943'
+review:
+  ingredient: potato_bread
+  verdict: same_food
+  reason: Potato bread as a baked product, counted raw.
+  reader: ai

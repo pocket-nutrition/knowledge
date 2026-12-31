@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: oat
+  verdict: same_food
+  reason: Oat flakes cooked in water; boiled row, values fit.
+  reader: ai

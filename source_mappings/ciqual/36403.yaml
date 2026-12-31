@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: pheasant
+  verdict: variety
+  reason: Pheasant meat and skin, raw; skin cut
+  reader: ai

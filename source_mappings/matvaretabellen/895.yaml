@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: bok_choy
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: bok_choy
+  verdict: same_food
+  reason: Pak-choi, bok choy, raw; values fit
+  reader: ai

@@ -7,3 +7,9 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: pommes de terre et autres tubercules
+review:
+  ingredient: potato_chip
+  verdict: same_food
+  reason: Potato crisps as sold, unsalted; values fit.
+  reader: ai
+  rechecked_by: ai

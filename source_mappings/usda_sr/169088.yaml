@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: loganberry
+  verdict: same_food
+  reason: Plain frozen loganberries; carbs include fibre, no sugar added
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19201'
+review:
+  ingredient: goat_milk
+  verdict: variety
+  reason: 'Semi-skimmed goat milk: a fat-level variety'
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: wheat_berry
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: wheat_berry
+  verdict: variety
+  reason: Soft wheat is one wheat type; name covers wheat grain
+  reader: ai

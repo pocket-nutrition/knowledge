@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: vinegar
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: vinegar
+  verdict: same_food
+  reason: Vinegar; values fit.
+  reader: ai

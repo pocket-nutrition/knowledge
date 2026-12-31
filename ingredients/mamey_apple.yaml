@@ -1,0 +1,17 @@
+id: mamey_apple
+names:
+  en:
+    name: mamey apple
+    aliases:
+    - mammee apple
+  fr:
+    name: abricot pays
+food_group: fruit
+states:
+  raw:
+    portion_g: 150.0
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: raw
+display_unit: g
+serving_mode: weight

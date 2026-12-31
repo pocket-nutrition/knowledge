@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Thymus and pancreas, 12 samples
   food_group: MG
+review:
+  ingredient: lamb_sweetbread
+  verdict: same_food
+  reason: Raw sweetbread (thymus and pancreas); values match
+  reader: ai

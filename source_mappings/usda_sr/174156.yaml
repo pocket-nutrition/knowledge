@@ -6,3 +6,9 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '174156'
+review:
+  ingredient: chamomile_tea
+  verdict: same_food
+  reason: Brewed chamomile tea, the drink itself as consumed.
+  reader: ai
+  rechecked_by: ai

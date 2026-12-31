@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: duck
+  verdict: variety
+  reason: Roasted skinless duck meat; lower fat level.
+  reader: ai

@@ -1,10 +1,16 @@
 source: ciqual
 source_id: '20128'
-canonical_ingredient_id: butternut_squash
+canonical_ingredient_id: musquee_squash
 label: Courge musquée, chair sans peau, crue
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumes
+review:
+  ingredient: musquee_squash
+  verdict: same_food
+  reason: Musquée squash, another cultivar than butternut; more watery
+  reader: ai
+  rechecked_by: ai

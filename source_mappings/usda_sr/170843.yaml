@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '170843'
+review:
+  ingredient: fontina_cheese
+  verdict: same_food
+  reason: Fontina cheese; values fit.
+  reader: ai

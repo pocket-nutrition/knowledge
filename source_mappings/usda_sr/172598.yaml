@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Lamb, Veal, and Game Products
+review:
+  ingredient: bison
+  verdict: variety
+  reason: Bison chuck shoulder clod cut, raw; values fit.
+  reader: ai

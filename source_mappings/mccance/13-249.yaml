@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Literature sources
   food_group: DG
+review:
+  ingredient: bottle_gourd
+  verdict: same_food
+  reason: Raw bottle gourd; values fit.
+  reader: ai

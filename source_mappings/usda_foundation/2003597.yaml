@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '2003597'
+review:
+  ingredient: orange_juice
+  verdict: same_food
+  reason: Not from concentrate, refrigerated orange juice; values fit.
+  reader: ai

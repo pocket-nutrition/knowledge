@@ -7,3 +7,8 @@ meta:
   food_group: FA
 source: mccance
 source_id: 14-268
+review:
+  ingredient: white_currant
+  verdict: same_food
+  reason: Raw whitecurrants; values match.
+  reader: ai

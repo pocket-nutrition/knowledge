@@ -9,3 +9,9 @@ confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
 ignored: "BLS gives fish and seafood cooked in water a weight gain (11 % at the median against its own raw row); measured yields and the other tables show a loss"
+review:
+  ingredient: perch
+  verdict: same_food
+  reason: Plain poached perch; being cooked is only a state.
+  reader: ai
+  rechecked_by: ai

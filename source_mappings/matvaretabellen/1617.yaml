@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: kiwi
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: kiwi
+  verdict: same_food
+  reason: Raw kiwi fruit; same food.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whole_wheat_bread
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whole_wheat_bread
+  verdict: same_food
+  reason: Whole-grain wheat bread, industrially produced
+  reader: ai

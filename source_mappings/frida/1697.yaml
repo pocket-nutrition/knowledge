@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: caraway_seeds
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: caraway_seeds
+  verdict: same_food
+  reason: Kommen is caraway; 10% water shows dried seed.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

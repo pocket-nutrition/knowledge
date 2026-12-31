@@ -6,3 +6,8 @@ meta:
   group: PE
 source: mccance
 source_id: 14-286
+review:
+  ingredient: pineapple_juice
+  verdict: same_food
+  reason: Unsweetened pineapple juice; values fit.
+  reader: ai

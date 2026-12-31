@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '20803'
-canonical_ingredient_id: taro
+canonical_ingredient_id: tannia
 label: Chou dur ou chou caraïbe ou macabo, pulpe, cuit à la vapeur, prélevé à la Martinique
 cooking_method: steamed
 match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: tannia
+  verdict: same_food
+  reason: Chou caraïbe or macabo is tannia (Xanthosoma), not taro
+  reader: ai
+  rechecked_by: ai

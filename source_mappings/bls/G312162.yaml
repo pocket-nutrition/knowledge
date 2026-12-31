@@ -8,3 +8,8 @@ canonical_ingredient_id: broccoli
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Baked broccoli, low fat; no added fat evident.
+  reader: ai

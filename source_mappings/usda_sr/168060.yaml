@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: steelhead_trout
+  verdict: prepared_form
+  reason: Canned boiled steelhead; ingredient means fresh fish.
+  reader: ai
+  rechecked_by: ai

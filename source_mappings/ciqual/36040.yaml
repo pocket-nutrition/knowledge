@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Label rouge raw skinless fillet; values fit.
+  reader: ai

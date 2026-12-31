@@ -8,3 +8,8 @@ canonical_ingredient_id: pork_loin
 confidence: 0.92
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: pork_loin
+  verdict: variety
+  reason: Cranial loin cut deep-frozen, oven-cooked without fat
+  reader: ai

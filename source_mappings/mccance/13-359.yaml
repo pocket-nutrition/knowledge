@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Peeled thinly
   food_group: DG
+review:
+  ingredient: rutabaga
+  verdict: same_food
+  reason: Raw swede, flesh only; values fit.
+  reader: ai

@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '26194'
-canonical_ingredient_id: ling
+canonical_ingredient_id: null
 label: Lingue bleue, crue
 cooking_method: raw
 match_method: ai_review
@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: ling
+  verdict: other_food
+  reason: Blue ling, Molva dypterygia, is a different species from ling
+  reader: ai
+  rechecked_by: ai

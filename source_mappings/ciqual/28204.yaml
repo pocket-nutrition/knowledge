@@ -5,3 +5,8 @@ label: Porc, filet mignon, cru
 cooking_method: raw
 match_method: ciqual_pair_generator
 confidence: 0.8
+review:
+  ingredient: pork_fillet
+  verdict: same_food
+  reason: Raw pork tenderloin; values fit.
+  reader: ai

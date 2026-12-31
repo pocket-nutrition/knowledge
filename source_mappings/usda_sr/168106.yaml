@@ -6,3 +6,10 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '168106'
+review:
+  ingredient: papad
+  verdict: same_food
+  reason: Dry uncooked papad wafer; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

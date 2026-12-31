@@ -5,3 +5,9 @@ label: Mûre (de ronce), surgelée, crue
 cooking_method: raw
 match_method: manual
 confidence: 1.0
+review:
+  ingredient: blackberry
+  verdict: same_food
+  reason: Plain bramble blackberry, frozen uncooked; values fit raw fruit.
+  reader: ai
+  rechecked_by: ai

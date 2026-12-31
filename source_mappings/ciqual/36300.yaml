@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: turkey
+  verdict: variety
+  reason: Raw turkey meat with skin; fat-level variant of turkey
+  reader: ai

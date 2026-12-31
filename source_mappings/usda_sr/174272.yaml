@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '174272'
+review:
+  ingredient: tempeh
+  verdict: same_food
+  reason: Raw tempeh; values fit.
+  reader: ai

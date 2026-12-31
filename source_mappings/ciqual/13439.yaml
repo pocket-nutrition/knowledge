@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '13439'
-canonical_ingredient_id: plum
+canonical_ingredient_id: null
 label: Prune de cythère, chair et peau, avec pépins, verte ou immature, crue, prélevée à la Martinique
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: plum
+  verdict: other_food
+  reason: Unripe ambarella, Spondias dulcis, not a plum.
+  reader: ai
+  rechecked_by: ai

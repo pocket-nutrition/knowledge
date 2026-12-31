@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31087'
+review:
+  ingredient: stevia
+  verdict: same_food
+  reason: Stevia-extract sweetener; near-zero values fit
+  reader: ai

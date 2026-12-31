@@ -4,3 +4,8 @@ canonical_ingredient_id: fermented_milk_drink
 label: Lait fermenté type yaourt au bifidus, nature, 0% MG
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: fermented_milk_drink
+  verdict: variety
+  reason: Bifidus yogurt-type 0% fat; fat-level variety of fermented milk.
+  reader: ai

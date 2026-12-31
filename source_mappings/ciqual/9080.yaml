@@ -2,8 +2,14 @@ source: ciqual
 source_id: '9080'
 canonical_ingredient_id: durum_wheat
 label: Blé dur complet, précuit, à cuire
-cooking_method: cooked
+cooking_method: dry
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: durum_wheat
+  verdict: prepared_form
+  reason: Precooked then dried wheat, sold dry; 8.8 g water, less fibre
+  reader: ai
+  rechecked_by: ai

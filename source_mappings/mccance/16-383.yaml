@@ -8,3 +8,8 @@ confidence: 0.8
 meta:
   description: 8 samples, 8 products, frozen and chilled
   food_group: JA
+review:
+  ingredient: pollock
+  verdict: same_food
+  reason: Raw coley flesh; values fit.
+  reader: ai

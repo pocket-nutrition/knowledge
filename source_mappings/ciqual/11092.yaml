@@ -5,3 +5,8 @@ label: Estragon, frais
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: tarragon
+  verdict: same_food
+  reason: Fresh tarragon; matches ingredient, kcal missing.
+  reader: ai

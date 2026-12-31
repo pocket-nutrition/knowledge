@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '325198'
+review:
+  ingredient: american_cheese
+  verdict: same_food
+  reason: Pasteurized process American cheese; matches ingredient.
+  reader: ai

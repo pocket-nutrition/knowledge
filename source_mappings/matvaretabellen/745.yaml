@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: taco_shell
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: taco_shell
+  verdict: same_food
+  reason: Taco shells as sold, ready to eat; values fit
+  reader: ai
+  rechecked_by: ai

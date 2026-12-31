@@ -7,3 +7,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '9341'
+review:
+  ingredient: quinoa
+  verdict: same_food
+  reason: Quinoa cooked in water without salt; boiled, counted boiled.
+  reader: ai

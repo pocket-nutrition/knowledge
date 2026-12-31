@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: FA
+review:
+  ingredient: currant
+  verdict: same_food
+  reason: Redcurrants stewed in water without sugar, correctly counted as boiled.
+  reader: ai
+  rechecked_by: ai

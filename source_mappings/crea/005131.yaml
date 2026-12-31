@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: artichoke
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: artichoke
+  verdict: variety
+  reason: Romanesco PGI artichoke cultivar.
+  reader: ai

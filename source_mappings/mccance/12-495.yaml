@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-495
+review:
+  ingredient: paneer_cheese
+  verdict: same_food
+  reason: Paneer cheese, raw; values fit
+  reader: ai

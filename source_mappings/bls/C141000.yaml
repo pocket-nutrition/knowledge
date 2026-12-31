@@ -8,3 +8,8 @@ canonical_ingredient_id: barley
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: barley
+  verdict: same_food
+  reason: Raw whole grain barley; values match.
+  reader: ai

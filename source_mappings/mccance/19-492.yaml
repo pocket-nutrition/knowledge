@@ -8,3 +8,8 @@ meta:
   food_group: MBG
 source: mccance
 source_id: 19-492
+review:
+  ingredient: burger_patty
+  verdict: same_food
+  reason: Raw beef patty; values fit raw mince.
+  reader: ai

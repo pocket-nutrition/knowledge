@@ -1,0 +1,15 @@
+id: pork_back_fat
+names:
+  en:
+    name: pork back fat
+  fr:
+    name: lard gras
+food_group: fat
+states:
+  raw:
+    portion_g: 15.0
+can_eat_raw: false
+can_eat_cooked: true
+typical_state: raw
+display_unit: g
+serving_mode: weight

@@ -2,8 +2,13 @@ source: ciqual
 source_id: '9410'
 canonical_ingredient_id: bread_flour
 label: Farine de blé tendre ou froment T110
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: bread_flour
+  verdict: same_food
+  reason: French T110 bread wheat flour; matches.
+  reader: ai

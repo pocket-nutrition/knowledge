@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12724'
+review:
+  ingredient: cantal_cheese
+  verdict: same_food
+  reason: Plain Cantal cheese; values fit.
+  reader: ai

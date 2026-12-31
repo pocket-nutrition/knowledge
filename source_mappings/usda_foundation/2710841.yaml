@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: pearled_sorghum
+  verdict: same_food
+  reason: Pearled white sorghum grain, dry; values fit.
+  reader: ai

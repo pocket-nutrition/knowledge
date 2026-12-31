@@ -6,3 +6,8 @@ meta:
   group: FA
 source: mccance
 source_id: 14-059
+review:
+  ingredient: carambola
+  verdict: same_food
+  reason: Raw star fruit, literature values; values fit.
+  reader: ai

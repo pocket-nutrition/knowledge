@@ -1,8 +1,15 @@
-canonical_ingredient_id: soy_protein
+canonical_ingredient_id: soy_based_plant_mince
 confidence: 0.9
 label: Haché végétal à base de soja, préemballé
-match_method: auto_ai
+match_method: ai_review
 meta:
   group: entrées et plats composés
 source: ciqual
 source_id: '30181'
+review:
+  ingredient: soy_based_plant_mince
+  verdict: same_food
+  reason: Prepacked soy-based mince with added ingredients, not soy protein
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

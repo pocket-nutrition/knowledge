@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4045'
+review:
+  ingredient: frozen_french_fries
+  verdict: variety
+  reason: Microwave type of par-fried frozen fries; fattier, drier product as sold.
+  reader: ai
+  rechecked_by: ai

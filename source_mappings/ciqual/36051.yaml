@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: capon
+  verdict: same_food
+  reason: Roasted capon with skin, counted roasted; values fit.
+  reader: ai

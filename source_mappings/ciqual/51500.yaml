@@ -6,3 +6,11 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '51500'
+review:
+  ingredient: meloukhia
+  verdict: prepared_form
+  reason: Dried powdered jute leaves; the vegetable ingredient means fresh leaves
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry
+ignored: Dried powdered jute leaves; the vegetable ingredient means fresh leaves

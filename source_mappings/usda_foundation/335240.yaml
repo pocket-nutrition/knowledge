@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_foundation
 source_id: '335240'
+review:
+  ingredient: whole_wheat_bread
+  verdict: same_food
+  reason: Whole-wheat bread; USDA carbs include fibre, consistent
+  reader: ai

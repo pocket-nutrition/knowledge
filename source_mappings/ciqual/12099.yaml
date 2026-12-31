@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12099'
+review:
+  ingredient: swiss_cheese
+  verdict: variety
+  reason: Emmental de Savoie, a regional variety; values fit
+  reader: ai

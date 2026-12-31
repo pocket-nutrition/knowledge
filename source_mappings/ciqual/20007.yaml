@@ -6,3 +6,9 @@ match_method: manual
 confidence: 1.0
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: canned_carrot
+  verdict: same_food
+  reason: Canned drained carrot is exactly the ingredient, as sold.
+  reader: ai
+  rechecked_by: ai

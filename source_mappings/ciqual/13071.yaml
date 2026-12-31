@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '13071'
-canonical_ingredient_id: blackberry
+canonical_ingredient_id: mulberry
 label: Mûre noire (du mûrier), crue
 cooking_method: raw
-match_method: manual
+match_method: ai_review
 confidence: 1.0
+review:
+  ingredient: mulberry
+  verdict: variety
+  reason: Black mulberry, fruit of the mulberry tree, not bramble blackberry.
+  reader: ai
+  rechecked_by: ai

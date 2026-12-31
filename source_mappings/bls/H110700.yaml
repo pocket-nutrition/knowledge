@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: peanut
 confidence: 0.92
 match_method: auto_precise
-cooking_method: raw
+cooking_method: roasted
+review:
+  ingredient: peanut
+  verdict: same_food
+  reason: Roasted salted peanut; roasted state, not raw.
+  reader: ai
+  rechecked_by: ai

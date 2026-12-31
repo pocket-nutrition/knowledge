@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rose_wine
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: rose_wine
+  verdict: same_food
+  reason: Rosé wine; values fit.
+  reader: ai

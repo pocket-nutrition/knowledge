@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '173419'
+review:
+  ingredient: edam_cheese
+  verdict: same_food
+  reason: Edam cheese, raw; fat slightly high but within variation.
+  reader: ai

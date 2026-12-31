@@ -58,8 +58,10 @@ def _parent_problem(ingredient_id: str, data: dict, ingredients: dict[str, dict]
 
 
 def ingredient_link_errors(repo_root: Path, mapped: set[str] | None = None) -> list[str]:
-    ingredients = load_ingredients(repo_root)
-    mapped = mapped_ingredients(repo_root) if mapped is None else mapped
+    return errors_among(load_ingredients(repo_root), mapped_ingredients(repo_root) if mapped is None else mapped)
+
+
+def errors_among(ingredients: dict[str, dict], mapped: set[str]) -> list[str]:
     errors = []
     for ingredient_id, data in ingredients.items():
         where = f"ingredients/{ingredient_id}.yaml"

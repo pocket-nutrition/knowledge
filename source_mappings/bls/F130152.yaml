@@ -8,3 +8,9 @@ canonical_ingredient_id: pear
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: pear
+  verdict: same_food
+  reason: Plain pear stewed in own juice, no sugar added; values fit.
+  reader: ai
+  rechecked_by: ai

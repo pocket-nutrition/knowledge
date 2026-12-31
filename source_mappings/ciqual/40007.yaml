@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: veal_brain
+  verdict: same_food
+  reason: Cooked veal brain; values fit cooked state.
+  reader: ai

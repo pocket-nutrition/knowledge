@@ -4,3 +4,8 @@ label: Orange roughy, raw
 match_method: auto_precise
 source: mccance
 source_id: 16-199
+review:
+  ingredient: orange_roughy
+  verdict: same_food
+  reason: Orange roughy raw; values fit
+  reader: ai

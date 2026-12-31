@@ -15,3 +15,4 @@ states:
     portion_g: 150
     density_g_ml: 0.57
 typical_state: fried
+part_of: chicken

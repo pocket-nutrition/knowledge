@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: FA
+review:
+  ingredient: blackcurrant
+  verdict: same_food
+  reason: Blackcurrants stewed in water without sugar, counted as boiled.
+  reader: ai
+  rechecked_by: ai

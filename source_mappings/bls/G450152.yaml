@@ -8,3 +8,8 @@ canonical_ingredient_id: asparagus
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: Stewed without added fat; values fit steamed.
+  reader: ai

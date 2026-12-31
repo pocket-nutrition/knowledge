@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: lemon
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: lemon
+  verdict: same_food
+  reason: Lemon without skin; edible flesh, values fit.
+  reader: ai

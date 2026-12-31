@@ -6,3 +6,8 @@ meta:
   category: Pork Products
 source: usda_sr
 source_id: '167902'
+review:
+  ingredient: ground_pork
+  verdict: same_food
+  reason: Raw fresh ground pork; values match.
+  reader: ai

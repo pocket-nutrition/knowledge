@@ -1,6 +1,13 @@
 source: ciqual
 source_id: '39247'
-canonical_ingredient_id: custard
+canonical_ingredient_id: dairy_dessert_cream
 label: Crème dessert au caramel, rayon frais
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: dairy_dessert_cream
+  verdict: same_food
+  reason: Starch-thickened caramel dessert cream, not custard sauce
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

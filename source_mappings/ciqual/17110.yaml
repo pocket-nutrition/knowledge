@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17110'
+review:
+  ingredient: wheat_germ_oil
+  verdict: same_food
+  reason: Wheat germ oil; values match.
+  reader: ai

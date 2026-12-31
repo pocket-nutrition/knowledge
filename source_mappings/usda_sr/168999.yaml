@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: chokecherry
+  verdict: same_food
+  reason: Explicitly raw pitted chokecherries; values agree with the other sample.
+  reader: ai
+  rechecked_by: ai

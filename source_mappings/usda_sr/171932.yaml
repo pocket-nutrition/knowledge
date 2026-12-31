@@ -1,4 +1,4 @@
-canonical_ingredient_id: juice_blend
+canonical_ingredient_id: null
 confidence: 0.65
 label: Beverages, V8 SPLASH Juice Drinks, Tropical Blend
 match_method: auto_token
@@ -6,3 +6,9 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '171932'
+review:
+  ingredient: juice_blend
+  verdict: other_food
+  reason: Branded diluted juice drink, not a blend of pure juices.
+  reader: ai
+  rechecked_by: ai

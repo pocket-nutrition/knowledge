@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17420'
+review:
+  ingredient: soybean_oil
+  verdict: same_food
+  reason: Soybean oil; values match
+  reader: ai

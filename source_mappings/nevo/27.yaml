@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cucumber
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cucumber
+  verdict: variety
+  reason: Peeled raw cucumber; a cut of cucumber the name covers.
+  reader: ai

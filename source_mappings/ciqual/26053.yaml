@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: tuna
+  verdict: same_food
+  reason: Raw tuna; carbs 2.7 odd but otherwise fits.
+  reader: ai

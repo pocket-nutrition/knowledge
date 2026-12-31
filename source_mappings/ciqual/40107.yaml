@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: veal_liver
+  verdict: same_food
+  reason: Cooked veal liver, no added fat, state correctly counted
+  reader: ai
+  rechecked_by: ai

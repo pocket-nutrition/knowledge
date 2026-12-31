@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: conger_fish
+  verdict: same_food
+  reason: Raw conger eel; lean sea eel values fit.
+  reader: ai

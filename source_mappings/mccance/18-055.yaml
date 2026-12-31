@@ -7,3 +7,8 @@ meta:
   food_group: MAC
 source: mccance
 source_id: 18-055
+review:
+  ingredient: beef_silverside
+  verdict: variety
+  reason: Raw silverside, lean and fat; fat-level variety.
+  reader: ai

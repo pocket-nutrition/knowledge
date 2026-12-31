@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: msg
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: msg
+  verdict: variety
+  reason: Ve-tsin brand of monosodium glutamate.
+  reader: ai

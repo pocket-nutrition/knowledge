@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12010'
+review:
+  ingredient: coulommiers
+  verdict: same_food
+  reason: Coulommiers soft cheese; values plausible.
+  reader: ai

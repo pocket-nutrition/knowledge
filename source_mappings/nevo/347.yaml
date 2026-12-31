@@ -1,0 +1,12 @@
+source: nevo
+source_id: '347'
+label: Kipper smoked / Bokking gerookt
+canonical_ingredient_id: kipper
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: kipper
+  verdict: same_food
+  reason: Smoked kipper sold as such; values fit kipper.
+  reader: ai

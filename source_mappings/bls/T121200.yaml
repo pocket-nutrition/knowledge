@@ -8,3 +8,8 @@ canonical_ingredient_id: tuna
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: tuna
+  verdict: same_food
+  reason: Deep-frozen raw tuna; frozen storage, values fit raw tuna.
+  reader: ai

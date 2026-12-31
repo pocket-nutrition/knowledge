@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2346408'
+review:
+  ingredient: cabbage
+  verdict: variety
+  reason: Raw red cabbage, a cultivar of cabbage.
+  reader: ai

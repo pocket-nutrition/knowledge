@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-152
+review:
+  ingredient: derby_cheese
+  verdict: same_food
+  reason: Derby cheese; values plausible.
+  reader: ai

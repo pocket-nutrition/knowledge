@@ -2,8 +2,12 @@ id: mackerel
 names:
   en:
     name: mackerel
+    aliases:
+    - fresh mackerel
   fr:
     name: maquereau
+    aliases:
+    - maquereau frais
 serving_mode: weight
 food_group: fish
 foodex2: A02CT

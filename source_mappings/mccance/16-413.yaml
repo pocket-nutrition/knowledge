@@ -6,3 +6,9 @@ meta:
   group: JC
 source: mccance
 source_id: 16-413
+review:
+  ingredient: smoked_salmon
+  verdict: variety
+  reason: Hot-smoked type of smoked salmon, as sold; values fit.
+  reader: ai
+  rechecked_by: ai

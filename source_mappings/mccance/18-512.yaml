@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 11 samples, 11 products, chilled
   food_group: MAG
+review:
+  ingredient: pork_leg_joint
+  verdict: variety
+  reason: Lean-only leg joint; fat-level variety of the cut.
+  reader: ai

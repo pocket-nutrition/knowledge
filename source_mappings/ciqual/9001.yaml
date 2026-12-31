@@ -2,6 +2,11 @@ source: ciqual
 source_id: '9001'
 canonical_ingredient_id: spelt
 label: Épeautre, cru
-cooking_method: dry
+cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: spelt
+  verdict: same_food
+  reason: Raw spelt grain; values match
+  reader: ai

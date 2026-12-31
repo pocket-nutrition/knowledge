@@ -8,3 +8,9 @@ canonical_ingredient_id: ground_pork
 confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
+review:
+  ingredient: ground_pork
+  verdict: same_food
+  reason: Pork mince braised without fat; moist cooking, values fit.
+  reader: ai
+  rechecked_by: ai

@@ -5,3 +5,9 @@ label: Maïs doux, surgelé, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: sweet_corn
+  verdict: same_food
+  reason: Frozen raw sweet corn; carbs high but within natural range
+  reader: ai
+  rechecked_by: ai

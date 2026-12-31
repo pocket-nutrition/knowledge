@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: battered_fish
+  verdict: same_food
+  reason: Breaded fried fish; name includes fried fish.
+  reader: ai

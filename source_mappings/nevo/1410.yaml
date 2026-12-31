@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: beef_roast
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: beef_roast
+  verdict: same_food
+  reason: Raw beef roast; values fit.
+  reader: ai

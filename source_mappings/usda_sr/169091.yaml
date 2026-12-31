@@ -6,3 +6,10 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '169091'
+review:
+  ingredient: dried_mango
+  verdict: same_food
+  reason: Dried mango, commonly sold sweetened; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

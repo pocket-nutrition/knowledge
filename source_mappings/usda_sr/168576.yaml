@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168576'
+review:
+  ingredient: jalapeno
+  verdict: same_food
+  reason: Raw jalapeño pepper; values fit.
+  reader: ai

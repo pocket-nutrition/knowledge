@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: butterbur
+  verdict: prepared_form
+  reason: Canned butterbur, much more diluted than the fresh vegetable.
+  reader: ai
+  rechecked_by: ai

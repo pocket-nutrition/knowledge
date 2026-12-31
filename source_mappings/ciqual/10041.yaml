@@ -5,3 +5,8 @@ label: Ormeau, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: abalone
+  verdict: same_food
+  reason: Raw abalone (ormeau); values fit.
+  reader: ai

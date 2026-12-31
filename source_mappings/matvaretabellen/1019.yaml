@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tamarind
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: tamarind
+  verdict: same_food
+  reason: Raw tamarind; values fit.
+  reader: ai

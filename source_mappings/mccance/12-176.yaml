@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-176
+review:
+  ingredient: ricotta
+  verdict: same_food
+  reason: Ricotta cheese; values fit.
+  reader: ai

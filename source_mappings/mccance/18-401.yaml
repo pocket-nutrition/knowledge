@@ -7,3 +7,8 @@ meta:
   group: MG
 source: mccance
 source_id: 18-401
+review:
+  ingredient: pork_heart
+  verdict: same_food
+  reason: Pig heart stewed, fat removed, no added fat; fits
+  reader: ai

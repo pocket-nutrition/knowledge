@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: oregano
+  verdict: same_food
+  reason: Dried oregano, counted as dry; values fit.
+  reader: ai

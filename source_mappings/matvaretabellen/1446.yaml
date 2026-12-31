@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: light_cream
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: light_cream
+  verdict: variety
+  reason: Reduced-fat 10% coffee cream; a lower-fat light variant.
+  reader: ai

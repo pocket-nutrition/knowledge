@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '167808'
+review:
+  ingredient: raspberry_sauce
+  verdict: variety
+  reason: Seedless raspberry puree, a variety of the sauce; values fit.
+  reader: ai

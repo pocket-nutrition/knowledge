@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169226'
+review:
+  ingredient: dandelion
+  verdict: same_food
+  reason: Raw dandelion greens; values fit.
+  reader: ai

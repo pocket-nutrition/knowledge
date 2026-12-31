@@ -6,3 +6,9 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11105'
+review:
+  ingredient: hollandaise_sauce
+  verdict: same_food
+  reason: Pre-packaged hollandaise sauce, sold ready to use; values plausible.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: DA
+review:
+  ingredient: potato
+  verdict: added_fat
+  reason: Roasted in rapeseed oil; 5.7 g fat
+  reader: ai
+  rechecked_by: ai
+ignored: Roasted in rapeseed oil; 5.7 g fat

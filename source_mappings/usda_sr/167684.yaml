@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '167684'
+review:
+  ingredient: creamy_dressing
+  verdict: variety
+  reason: Reduced-calorie creamy dressing; fat-level variant.
+  reader: ai

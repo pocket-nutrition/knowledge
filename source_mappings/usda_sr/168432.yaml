@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: mountain_yam
+  verdict: same_food
+  reason: Raw Hawaii mountain yam; values fit.
+  reader: ai

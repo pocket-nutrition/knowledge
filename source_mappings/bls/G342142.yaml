@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: white_cabbage
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: white_cabbage
+  verdict: same_food
+  reason: White cabbage braised without fat; concentrated by water loss.
+  reader: ai
+  rechecked_by: ai

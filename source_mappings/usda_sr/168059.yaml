@@ -2,8 +2,15 @@ source: usda_sr
 source_id: '168059'
 canonical_ingredient_id: steelhead_trout
 label: Steelhead trout, dried, flesh (Shoshone Bannock)
-cooking_method: cooked
+cooking_method: dry
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: steelhead_trout
+  verdict: prepared_form
+  reason: Dried steelhead flesh, 77 g protein; ingredient means fresh fish.
+  reader: ai
+  rechecked_by: ai
+ignored: Dried steelhead flesh, 77 g protein; ingredient means fresh fish.

@@ -6,3 +6,8 @@ meta:
   group: WY
 source: mccance
 source_id: 17-355
+review:
+  ingredient: baking_powder
+  verdict: same_food
+  reason: Baking powder brand samples; values plausible.
+  reader: ai

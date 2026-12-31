@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: zander
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: zander
+  verdict: same_food
+  reason: Raw pike-perch; values consistent
+  reader: ai

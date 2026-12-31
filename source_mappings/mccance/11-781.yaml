@@ -6,3 +6,10 @@ meta:
   group: AI
 source: mccance
 source_id: 11-781
+review:
+  ingredient: muesli
+  verdict: variety
+  reason: Muesli without added sugar or salt; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

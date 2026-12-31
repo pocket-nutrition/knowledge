@@ -6,3 +6,8 @@ meta:
   group: BN
 source: mccance
 source_id: 12-547
+review:
+  ingredient: tzatziki
+  verdict: same_food
+  reason: Yogurt-based tzatziki recipe; values fit.
+  reader: ai

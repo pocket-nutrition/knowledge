@@ -7,3 +7,10 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: hazelnut
+  verdict: added_fat
+  reason: Roasted hazelnut with added salt, which changes sodium values.
+  reader: ai
+  rechecked_by: ai
+ignored: Roasted hazelnut with added salt, which changes sodium values.

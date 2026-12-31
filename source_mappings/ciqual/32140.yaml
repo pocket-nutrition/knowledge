@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits sucrés
+review:
+  ingredient: oat
+  verdict: same_food
+  reason: Plain rolled oats; values fit, no sign of added sugar.
+  reader: ai
+  rechecked_by: ai

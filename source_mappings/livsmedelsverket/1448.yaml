@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pork_heart
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pork_heart
+  verdict: same_food
+  reason: Raw pork heart; values fit
+  reader: ai

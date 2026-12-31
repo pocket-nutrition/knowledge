@@ -6,3 +6,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: smoked_haddock
+  verdict: same_food
+  reason: Smoked haddock as sold; values fit
+  reader: ai

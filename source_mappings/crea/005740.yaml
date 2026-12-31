@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: zucchini
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: zucchini
+  verdict: variety
+  reason: Light green zucchini cultivar, raw; name covers it.
+  reader: ai

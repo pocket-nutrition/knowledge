@@ -1,8 +1,14 @@
 source: usda_sr
 source_id: '168793'
-canonical_ingredient_id: vanilla_pudding
+canonical_ingredient_id: null
 label: Rennin, vanilla, dry mix, prepared with whole milk
 match_method: ai_review
 confidence: 0.9
 meta:
   category: Sweets
+review:
+  ingredient: vanilla_pudding
+  verdict: other_food
+  reason: Rennet-set milk dessert (junket), not starch-thickened pudding
+  reader: ai
+  rechecked_by: ai

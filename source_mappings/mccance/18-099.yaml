@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Weighted average of 7 different cuts
   food_group: MAE
+review:
+  ingredient: lamb_fat
+  verdict: same_food
+  reason: Raw lamb fat; high fat values fit.
+  reader: ai

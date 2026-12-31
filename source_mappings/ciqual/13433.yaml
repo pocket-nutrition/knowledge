@@ -5,3 +5,8 @@ label: Pastèque, chair sans peau, sans pépins, crue, prélevée à la Martiniq
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: watermelon
+  verdict: variety
+  reason: Same flesh, sampled in Martinique; origin variant.
+  reader: ai

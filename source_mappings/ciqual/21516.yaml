@@ -7,3 +7,8 @@ meta:
   subgroup: viandes crues
 source: ciqual
 source_id: '21516'
+review:
+  ingredient: lamb_loin
+  verdict: variety
+  reason: Raw loin chop with bone and fat; a fattier cut.
+  reader: ai

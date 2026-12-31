@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: marshmallow
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: marshmallow
+  verdict: variety
+  reason: Spekkie brand marshmallow-type sweet; brand of marshmallow.
+  reader: ai

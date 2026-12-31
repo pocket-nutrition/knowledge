@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19555'
+review:
+  ingredient: sheeps_milk_yoghurt
+  verdict: variety
+  reason: Sheep yoghurt on fruit bed, sweetened; carbs higher.
+  reader: ai

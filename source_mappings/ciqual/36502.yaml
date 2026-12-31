@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: goose
+  verdict: variety
+  reason: Roasted skinless goose; cut variety, roasted state.
+  reader: ai

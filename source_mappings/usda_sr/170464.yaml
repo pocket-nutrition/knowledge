@@ -1,9 +1,15 @@
 source: usda_sr
 source_id: '170464'
-canonical_ingredient_id: fiddlehead_ferns
+canonical_ingredient_id: null
 label: Tree fern, cooked, without salt
 cooking_method: boiled
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: fiddlehead_ferns
+  verdict: other_food
+  reason: Tree fern is another plant; starchy, almost no protein; method not named.
+  reader: ai
+  rechecked_by: ai

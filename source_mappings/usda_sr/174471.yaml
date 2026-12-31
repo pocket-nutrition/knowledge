@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Poultry Products
+review:
+  ingredient: guinea_fowl
+  verdict: same_food
+  reason: Lean meat only, raw; generic guinea fowl meat
+  reader: ai

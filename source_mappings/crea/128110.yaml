@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: shrimp
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: shrimp
+  verdict: same_food
+  reason: Frozen but uncooked shelled prawns; values fit
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '28860'
+review:
+  ingredient: viande_des_grisons
+  verdict: same_food
+  reason: Grisons cured beef, values fit a lean air-dried beef.
+  reader: ai

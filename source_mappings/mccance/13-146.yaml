@@ -7,3 +7,10 @@ meta:
   food_group: DG
 source: mccance
 source_id: 13-146
+review:
+  ingredient: agar_seaweed
+  verdict: same_food
+  reason: Dried agar, 9.7 g water; dry rather than raw
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

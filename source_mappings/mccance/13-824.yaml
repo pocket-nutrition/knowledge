@@ -6,3 +6,8 @@ meta:
   group: H
 source: mccance
 source_id: 13-824
+review:
+  ingredient: dill
+  verdict: same_food
+  reason: Fresh dill; values fit.
+  reader: ai

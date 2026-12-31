@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whole_milk
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whole_milk
+  verdict: variety
+  reason: Organic whole milk at 4.1% fat, a fat-level variety
+  reader: ai

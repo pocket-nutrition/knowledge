@@ -6,3 +6,10 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '171319'
+review:
+  ingredient: chili_powder
+  verdict: same_food
+  reason: Chili powder, sold dry; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

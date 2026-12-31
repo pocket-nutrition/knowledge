@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: carrot
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: carrot
+  verdict: same_food
+  reason: Raw imported carrot; values fit.
+  reader: ai

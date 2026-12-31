@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12520'
+review:
+  ingredient: blue_cheese
+  verdict: same_food
+  reason: Full-fat cow-milk blue cheese; matches blue cheese.
+  reader: ai

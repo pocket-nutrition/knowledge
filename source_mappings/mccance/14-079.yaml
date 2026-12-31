@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: FA
+review:
+  ingredient: damson
+  verdict: added_fat
+  reason: Stewed with added sugar, which doubles the carbohydrate
+  reader: ai
+  rechecked_by: ai
+ignored: Stewed with added sugar, which doubles the carbohydrate

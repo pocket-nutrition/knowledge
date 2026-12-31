@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '2003586'
+review:
+  ingredient: flour
+  verdict: variety
+  reason: 00 wheat flour, a type of flour; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: hake
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: hake
+  verdict: variety
+  reason: Shallow-water Cape hake, raw; a hake species.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '175235'
+review:
+  ingredient: extra_firm_tofu
+  verdict: variety
+  reason: Azumaya extra firm tofu; values typical for the style.
+  reader: ai

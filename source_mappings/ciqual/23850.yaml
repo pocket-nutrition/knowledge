@@ -4,3 +4,9 @@ label: Gaufre bruxelloise ou liégeoise nature, artisanale
 match_method: name_fr_partial
 source: ciqual
 source_id: '23850'
+review:
+  ingredient: waffle
+  verdict: variety
+  reason: Plain Brussels or Liège waffle, baked good sold as such.
+  reader: ai
+  rechecked_by: ai

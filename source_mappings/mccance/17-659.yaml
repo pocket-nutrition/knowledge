@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-659
+review:
+  ingredient: chocolate_spread
+  verdict: same_food
+  reason: Chocolate spread as sold; fat and sugar fit.
+  reader: ai

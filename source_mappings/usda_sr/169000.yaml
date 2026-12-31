@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: stellar_sea_lion_liver
+  verdict: same_food
+  reason: Raw Steller sea lion liver; values fit
+  reader: ai

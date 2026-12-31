@@ -4,3 +4,8 @@ label: Pêche jaune, chair sans peau, sans noyau, crue
 match_method: name_fr_partial
 source: ciqual
 source_id: '13195'
+review:
+  ingredient: peach
+  verdict: variety
+  reason: Yellow peach flesh without skin; a cut of peach.
+  reader: ai

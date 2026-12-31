@@ -8,3 +8,8 @@ canonical_ingredient_id: turkey_meat
 confidence: 0.92
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: turkey_meat
+  verdict: same_food
+  reason: Deep-frozen, oven-roasted without added fat; values fit
+  reader: ai

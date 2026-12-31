@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Sweets
+review:
+  ingredient: confectioners_sugar
+  verdict: same_food
+  reason: Powdered sugar, counted as dry.
+  reader: ai

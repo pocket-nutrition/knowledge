@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: sweet_potato
+  verdict: same_food
+  reason: Cooked sweet potato; values match boiled rows
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '169640'
+review:
+  ingredient: honey
+  verdict: same_food
+  reason: Honey; values fit.
+  reader: ai

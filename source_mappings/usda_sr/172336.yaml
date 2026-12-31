@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '172336'
+review:
+  ingredient: canola_oil
+  verdict: same_food
+  reason: Canola oil; values fit
+  reader: ai

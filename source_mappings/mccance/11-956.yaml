@@ -6,3 +6,8 @@ meta:
   group: AN
 source: mccance
 source_id: 11-956
+review:
+  ingredient: sponge_cake
+  verdict: variety
+  reason: Butter-rich homemade sponge; fat level higher than plain
+  reader: ai

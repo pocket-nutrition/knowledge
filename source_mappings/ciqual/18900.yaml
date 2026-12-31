@@ -7,3 +7,8 @@ meta:
   subgroup: boissons sans alcool
 source: ciqual
 source_id: '18900'
+review:
+  ingredient: soy_milk
+  verdict: same_food
+  reason: Plain unsweetened soy drink; values fit
+  reader: ai

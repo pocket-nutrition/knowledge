@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12022'
+review:
+  ingredient: brie
+  verdict: variety
+  reason: Brie de Melun, a protected regional brie variety
+  reader: ai

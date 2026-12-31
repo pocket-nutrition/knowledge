@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: cherry_tomato
+  verdict: variety
+  reason: Grape tomato, an elongated cherry-type cultivar.
+  reader: ai

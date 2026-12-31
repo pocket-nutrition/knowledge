@@ -6,3 +6,9 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '167768'
+review:
+  ingredient: canned_apricot
+  verdict: variety
+  reason: Canned apricot in heavy syrup, drained; carbohydrate includes fibre.
+  reader: ai
+  rechecked_by: ai

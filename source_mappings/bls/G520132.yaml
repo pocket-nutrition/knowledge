@@ -8,3 +8,8 @@ canonical_ingredient_id: cucumber
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: cucumber
+  verdict: same_food
+  reason: Boiled cucumber; values fit a boiled row.
+  reader: ai

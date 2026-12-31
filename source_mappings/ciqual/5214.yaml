@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '5214'
+review:
+  ingredient: red_wine
+  verdict: same_food
+  reason: French red wine; values typical for wine.
+  reader: ai

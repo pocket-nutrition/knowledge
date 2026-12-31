@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: DG
+review:
+  ingredient: rutabaga
+  verdict: same_food
+  reason: Boiled swede; label fits, fibre 0.7 looks low.
+  reader: ai

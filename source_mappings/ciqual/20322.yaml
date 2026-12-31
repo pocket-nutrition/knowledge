@@ -2,8 +2,14 @@ source: ciqual
 source_id: '20322'
 canonical_ingredient_id: onion
 label: Oignon blanc ou jaune, sauté/poêlé sans matière grasse
-cooking_method: grilled
+cooking_method: fried
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: onion
+  verdict: same_food
+  reason: White or yellow onion, pan-fried without fat
+  reader: ai
+  rechecked_by: ai

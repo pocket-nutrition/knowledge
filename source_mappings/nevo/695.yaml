@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: cassava_flour
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cassava_flour
+  verdict: same_food
+  reason: Cassava flour, sold dry; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -6,3 +6,8 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '172241'
+review:
+  ingredient: balsamic_vinegar
+  verdict: same_food
+  reason: Balsamic vinegar; values fit the ingredient.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: chicken_liver
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: chicken_liver
+  verdict: same_food
+  reason: Pan-fried without added fat; counted fried.
+  reader: ai

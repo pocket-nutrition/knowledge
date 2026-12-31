@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Calculated from 96% lean and 4% fat. Subcutaneous fat and skin removed.
   food_group: MAG
+review:
+  ingredient: pork_leg_joint
+  verdict: variety
+  reason: Trimmed leg joint with 4% fat; fat-level variety.
+  reader: ai

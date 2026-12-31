@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: JM
+review:
+  ingredient: bigorneau
+  verdict: same_food
+  reason: Boiled winkles bought cooked; values fit.
+  reader: ai

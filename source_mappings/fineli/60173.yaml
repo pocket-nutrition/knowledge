@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: tortilla_chips
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: tortilla_chips
+  verdict: variety
+  reason: Cheese-flavoured tortilla chips; values match the plain ones.
+  reader: ai
+  rechecked_by: ai

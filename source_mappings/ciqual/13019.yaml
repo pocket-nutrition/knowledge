@@ -5,3 +5,8 @@ label: Groseille, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: currant
+  verdict: same_food
+  reason: Fresh raw redcurrant; values consistent.
+  reader: ai

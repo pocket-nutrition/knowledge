@@ -7,3 +7,10 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Soups, Sauces, and Gravies
+review:
+  ingredient: pork_gravy
+  verdict: prepared_form
+  reason: Dry gravy powder; the ingredient means the liquid sauce
+  reader: ai
+  rechecked_by: ai
+ignored: Dry gravy powder; the ingredient means the liquid sauce

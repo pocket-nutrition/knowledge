@@ -6,3 +6,8 @@ meta:
   category: Soups, Sauces, and Gravies
 source: usda_sr
 source_id: '174523'
+review:
+  ingredient: bbq_sauce
+  verdict: same_food
+  reason: Barbecue sauce as sold; sugar-rich values fit.
+  reader: ai

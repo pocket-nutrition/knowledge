@@ -7,3 +7,8 @@ meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '168595'
+review:
+  ingredient: seed_butter
+  verdict: variety
+  reason: Sunflower seed butter, salted variety; values fit.
+  reader: ai

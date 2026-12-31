@@ -8,3 +8,9 @@ canonical_ingredient_id: leek
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: leek
+  verdict: same_food
+  reason: Frozen leek gently stewed, no fat added
+  reader: ai
+  rechecked_by: ai

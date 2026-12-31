@@ -7,3 +7,8 @@ meta:
   food_group: DG
 source: mccance
 source_id: 13-212
+review:
+  ingredient: cassava
+  verdict: same_food
+  reason: Frozen raw cassava; values match raw.
+  reader: ai

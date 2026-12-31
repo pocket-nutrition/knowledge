@@ -4,3 +4,10 @@ label: Parsley, dried
 match_method: auto_precise
 source: mccance
 source_id: 13-845
+review:
+  ingredient: dried_parsley_flake
+  verdict: same_food
+  reason: Dried parsley, water 9 g; matches the ingredient.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

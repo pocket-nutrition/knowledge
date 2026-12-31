@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Spices and Herbs
+review:
+  ingredient: dried_parsley_flake
+  verdict: same_food
+  reason: Dried parsley; values fit.
+  reader: ai

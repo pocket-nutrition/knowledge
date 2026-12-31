@@ -8,3 +8,9 @@ canonical_ingredient_id: green_peas
 confidence: 0.85
 match_method: ai_review
 cooking_method: roasted
+review:
+  ingredient: green_peas
+  verdict: same_food
+  reason: Baked green peas without fat; values fit slight water loss.
+  reader: ai
+  rechecked_by: ai

@@ -5,3 +5,8 @@ label: Prune mirabelle, sans noyau, crue
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: plum
+  verdict: variety
+  reason: Mirabelle is a small plum cultivar.
+  reader: ai

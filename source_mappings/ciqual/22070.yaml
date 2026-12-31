@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: oeufs
+review:
+  ingredient: goose_egg
+  verdict: same_food
+  reason: Raw goose egg; values fit.
+  reader: ai

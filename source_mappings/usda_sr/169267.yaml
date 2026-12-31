@@ -1,8 +1,14 @@
 source: usda_sr
 source_id: '169267'
-canonical_ingredient_id: frozen_french_fries
+canonical_ingredient_id: null
 label: Potatoes, frozen, french fried, par fried, extruded, unprepared
 match_method: ai_review
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: frozen_french_fries
+  verdict: other_food
+  reader: human
+  reason: Extruded, reformed potato product; fat about three times ordinary frozen fries.
+  rechecked_by: human

@@ -6,3 +6,8 @@ meta:
   group: WY
 source: mccance
 source_id: 17-774
+review:
+  ingredient: chicken_stock
+  verdict: same_food
+  reason: Chicken stock made from cube and water; values fit.
+  reader: ai

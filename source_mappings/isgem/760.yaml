@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tallow
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: tallow
+  verdict: variety
+  reason: Rendered lamb suet tallow; a tallow by animal.
+  reader: ai

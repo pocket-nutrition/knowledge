@@ -6,3 +6,8 @@ meta:
   group: FA
 source: mccance
 source_id: 14-338
+review:
+  ingredient: mixed_peel
+  verdict: same_food
+  reason: Candied mixed peel sold as such; sugar values fit.
+  reader: ai

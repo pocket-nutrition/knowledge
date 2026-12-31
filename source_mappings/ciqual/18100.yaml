@@ -6,3 +6,10 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18100'
+review:
+  ingredient: cocoa_powder
+  verdict: same_food
+  reason: Cocoa powder without added sugar; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

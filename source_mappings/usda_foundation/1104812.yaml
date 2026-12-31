@@ -6,3 +6,9 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '1104812'
+review:
+  ingredient: brown_rice_flour
+  verdict: same_food
+  reason: Brown rice flour, uncooked as sold; values fit
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: wheat_flakes
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: wheat_flakes
+  verdict: same_food
+  reason: Raw wheat flakes; values fit
+  reader: ai

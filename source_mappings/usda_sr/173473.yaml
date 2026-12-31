@@ -6,3 +6,8 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '173473'
+review:
+  ingredient: rosemary
+  verdict: same_food
+  reason: Fresh rosemary; carbs include fibre, consistent.
+  reader: ai

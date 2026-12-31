@@ -4,3 +4,8 @@ label: Crème 12 à 20% MG, légère, fluide, rayon frais
 match_method: manual
 source: ciqual
 source_id: '19436'
+review:
+  ingredient: light_cream
+  verdict: same_food
+  reason: Crème légère, 12-20% fat, fluid; fits.
+  reader: ai

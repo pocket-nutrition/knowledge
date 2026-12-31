@@ -8,3 +8,9 @@ canonical_ingredient_id: wild_rice
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: wild_rice
+  verdict: same_food
+  reason: Boiled then pan-fried without fat; values fit cooked wild rice
+  reader: ai
+  rechecked_by: ai

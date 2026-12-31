@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: beef_tongue
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: beef_tongue
+  verdict: same_food
+  reason: Raw ox tongue; values consistent.
+  reader: ai

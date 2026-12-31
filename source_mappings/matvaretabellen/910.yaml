@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: anise_seed
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: anise_seed
+  verdict: same_food
+  reason: Anise seeds, a spice sold dry; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

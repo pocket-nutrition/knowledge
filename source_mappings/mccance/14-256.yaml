@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: FA
+review:
+  ingredient: sapodilla
+  verdict: same_food
+  reason: Sapodilla flesh; values fit the fruit
+  reader: ai

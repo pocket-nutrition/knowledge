@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cod_liver_oil
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cod_liver_oil
+  verdict: variety
+  reason: Children's cod liver oil; a product variety of the same oil.
+  reader: ai

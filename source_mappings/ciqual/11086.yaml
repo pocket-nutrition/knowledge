@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: spirulina
+  verdict: prepared_form
+  reason: Dried spirulina, as sold; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '173947'
+review:
+  ingredient: blackberry_juice
+  verdict: same_food
+  reason: Canned blackberry juice; juice is commonly canned.
+  reader: ai

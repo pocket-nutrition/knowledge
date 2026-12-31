@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Nut and Seed Products
+review:
+  ingredient: almond
+  verdict: same_food
+  reason: Dry roasted almonds, no added fat; state should be roasted, not raw.
+  reader: ai
+  rechecked_by: ai
+cooking_method: roasted

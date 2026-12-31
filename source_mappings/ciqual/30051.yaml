@@ -1,10 +1,16 @@
 source: ciqual
 source_id: '30051'
-canonical_ingredient_id: pork
+canonical_ingredient_id: sausage_meat
 label: Chair à saucisse, pur porc, crue
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: charcuteries et alternatives végétales
+review:
+  ingredient: sausage_meat
+  verdict: same_food
+  reason: Sausage meat, a charcuterie preparation, not plain pork.
+  reader: ai
+  rechecked_by: ai

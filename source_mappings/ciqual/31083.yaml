@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31083'
+review:
+  ingredient: jam
+  verdict: same_food
+  reason: Mixed-fruit jam sold as such; energy and sugar fit.
+  reader: ai

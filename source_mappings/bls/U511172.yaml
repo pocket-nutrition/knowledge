@@ -8,3 +8,9 @@ canonical_ingredient_id: pork_fillet
 confidence: 0.85
 match_method: ai_review
 cooking_method: grilled
+review:
+  ingredient: pork_fillet
+  verdict: same_food
+  reason: Pork fillet medallion grilled without fat, correctly counted as grilled.
+  reader: ai
+  rechecked_by: ai

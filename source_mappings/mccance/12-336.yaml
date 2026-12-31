@@ -6,3 +6,9 @@ meta:
   group: BJC
 source: mccance
 source_id: 12-336
+review:
+  ingredient: creme_fraiche
+  verdict: variety
+  reason: Half-fat creme fraiche; lower energy explained by fat level.
+  reader: ai
+  rechecked_by: ai

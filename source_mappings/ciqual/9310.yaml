@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: produits céréaliers
   subgroup: pâtes, riz et céréales
+review:
+  ingredient: oat
+  verdict: same_food
+  reason: Raw oats, sold dry; values fit.
+  reader: ai

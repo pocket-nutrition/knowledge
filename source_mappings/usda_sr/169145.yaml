@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169145'
+review:
+  ingredient: beetroot
+  verdict: same_food
+  reason: Raw beets; values fit raw beetroot.
+  reader: ai

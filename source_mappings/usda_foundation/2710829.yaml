@@ -6,3 +6,9 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '2710829'
+review:
+  ingredient: fonio
+  verdict: same_food
+  reason: Uncooked dry fonio grain; values fit.
+  reader: ai
+  rechecked_by: ai

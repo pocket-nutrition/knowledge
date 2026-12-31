@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168561'
+review:
+  ingredient: sweet_pickle_relish
+  verdict: same_food
+  reason: Sweet pickle relish; values fit
+  reader: ai

@@ -6,3 +6,9 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '168018'
+review:
+  ingredient: mouse_nuts
+  verdict: same_food
+  reason: Only food of this name; the Alaska Native mouse nuts themselves
+  reader: ai
+  rechecked_by: ai

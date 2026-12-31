@@ -4,3 +4,8 @@ label: Barley, pearl, raw
 match_method: auto_precise
 source: mccance
 source_id: 11-002
+review:
+  ingredient: pearl_barley
+  verdict: same_food
+  reason: Pearl barley, raw; values fit uncooked grain
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: mackerel
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: mackerel
+  verdict: same_food
+  reason: Pan-fried without added fat; plain cooked mackerel.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '1017'
+review:
+  ingredient: sangria
+  verdict: same_food
+  reason: Homemade sangria drink; values fit
+  reader: ai

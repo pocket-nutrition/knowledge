@@ -2,8 +2,12 @@ id: corn_starch
 names:
   en:
     name: corn starch
+    aliases:
+    - cornstarch
   fr:
     name: amidon de maïs
+    aliases:
+    - maïzena
 serving_mode: weight
 food_group: cereal
 foodex2: A002R
@@ -15,6 +19,7 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
 serving_unit_types:
+- teaspoon
 - tablespoon
 - cup
 display_unit: g

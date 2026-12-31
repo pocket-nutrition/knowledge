@@ -1,8 +1,14 @@
-canonical_ingredient_id: corn_flour
+canonical_ingredient_id: corn_starch
 confidence: 0.9
 label: Flour, corn
-match_method: auto_precise
+match_method: ai_review
 meta:
   group: AA
 source: mccance
 source_id: 11-1045
+review:
+  ingredient: corn_starch
+  verdict: same_food
+  reason: 'British cornflour is starch: protein 0.6, carbohydrate 92, fibre 0.1.'
+  reader: ai
+  rechecked_by: ai

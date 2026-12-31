@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: snail
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: snail
+  verdict: same_food
+  reason: Raw vineyard snail, values plausible.
+  reader: ai

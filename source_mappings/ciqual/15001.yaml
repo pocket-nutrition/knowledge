@@ -6,3 +6,10 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15001'
+review:
+  ingredient: peanut
+  verdict: same_food
+  reason: Unsalted peanut; 2.2% water matches roasted rows, not raw.
+  reader: ai
+  rechecked_by: ai
+cooking_method: roasted

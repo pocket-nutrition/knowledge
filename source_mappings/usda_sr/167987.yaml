@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '167987'
+review:
+  ingredient: chocolate_fudge
+  verdict: same_food
+  reason: Plain chocolate fudge candy, matches the ingredient
+  reader: ai

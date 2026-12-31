@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Literature sources. Imported frozen from Bangladesh
   food_group: JA
+review:
+  ingredient: ayr
+  verdict: same_food
+  reason: Raw ayr catfish; values fit.
+  reader: ai

@@ -1,8 +1,14 @@
-canonical_ingredient_id: extra_virgin_olive_oil
+canonical_ingredient_id: olive_oil
 confidence: 0.65
 label: Oil, olive, extra light
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Fats and Oils
 source: usda_foundation
 source_id: '1750351'
+review:
+  ingredient: olive_oil
+  verdict: variety
+  reason: Extra light olive oil is refined, not extra virgin.
+  reader: ai
+  rechecked_by: ai

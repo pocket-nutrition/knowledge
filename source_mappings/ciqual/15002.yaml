@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: peanut
+  verdict: same_food
+  reason: Roasted salted peanut, counted as roasted; state matches.
+  reader: ai

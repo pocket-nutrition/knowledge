@@ -8,3 +8,8 @@ canonical_ingredient_id: coconut_water
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: coconut_water
+  verdict: same_food
+  reason: Coconut water; values fit.
+  reader: ai

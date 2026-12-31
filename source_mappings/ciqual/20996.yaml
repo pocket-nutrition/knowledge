@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: seaweed
+  verdict: prepared_form
+  reason: Chondrus crispus is a seaweed species; dried and counted as dry.
+  reader: ai
+  rechecked_by: ai

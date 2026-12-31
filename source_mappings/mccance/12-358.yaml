@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-358
+review:
+  ingredient: gouda_cheese
+  verdict: same_food
+  reason: Gouda cheese; values fit.
+  reader: ai

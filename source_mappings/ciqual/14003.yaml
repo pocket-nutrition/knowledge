@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: wild_boar
+  verdict: same_food
+  reason: Oven-roasted wild boar; counted roasted.
+  reader: ai

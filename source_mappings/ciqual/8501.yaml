@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '8501'
+review:
+  ingredient: andouille
+  verdict: variety
+  reason: Guéméné andouille, a regional variety; values plausible.
+  reader: ai

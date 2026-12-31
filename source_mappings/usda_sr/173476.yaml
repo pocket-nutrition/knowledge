@@ -1,4 +1,4 @@
-canonical_ingredient_id: chili_lime_seasoning
+canonical_ingredient_id: null
 confidence: 0.65
 label: Seasoning mix, dry, chili, original
 match_method: auto_token
@@ -6,3 +6,9 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '173476'
+review:
+  ingredient: chili_lime_seasoning
+  verdict: other_food
+  reason: Seasoning mix for chili con carne, without lime.
+  reader: ai
+  rechecked_by: ai

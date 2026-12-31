@@ -8,3 +8,8 @@ canonical_ingredient_id: sweet_corn
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: sweet_corn
+  verdict: same_food
+  reason: Deep-frozen boiled, counted boiled
+  reader: ai

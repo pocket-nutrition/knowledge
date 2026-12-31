@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Literature sources
   food_group: JA
+review:
+  ingredient: redfish
+  verdict: same_food
+  reason: Raw redfish; values consistent.
+  reader: ai

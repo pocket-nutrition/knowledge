@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17180'
+review:
+  ingredient: flaxseed_oil
+  verdict: same_food
+  reason: Flaxseed oil; values match
+  reader: ai

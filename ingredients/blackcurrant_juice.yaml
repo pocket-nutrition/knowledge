@@ -19,3 +19,7 @@ serving_unit_types:
 - glass
 - cup
 display_unit: ml
+made_from:
+  ingredient: blackcurrant
+  process: juiced
+unavailable: 'No food table describes it: the rows once linked to it described other foods.'

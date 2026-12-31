@@ -2,6 +2,11 @@ source: ciqual
 source_id: '9340'
 canonical_ingredient_id: quinoa
 label: Quinoa, cru
-cooking_method: dry
+cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: quinoa
+  verdict: same_food
+  reason: Raw quinoa seed; values fit.
+  reader: ai

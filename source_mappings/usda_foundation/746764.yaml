@@ -6,3 +6,9 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '746764'
+review:
+  ingredient: carrot
+  verdict: same_food
+  reason: Plain frozen unprepared carrot; values fit raw, carbohydrate includes fibre
+  reader: ai
+  rechecked_by: ai

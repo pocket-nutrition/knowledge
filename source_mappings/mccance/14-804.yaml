@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: GA
+review:
+  ingredient: hazelnut
+  verdict: variety
+  reason: Barcelona cultivar of hazelnut, kernel only.
+  reader: ai

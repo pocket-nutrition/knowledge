@@ -6,3 +6,10 @@ meta:
   category: Soups, Sauces, and Gravies
 source: usda_sr
 source_id: '171833'
+review:
+  ingredient: horseradish_sauce
+  verdict: added_fat
+  reason: Mayonnaise-style sauce with 51% fat, far from ordinary horseradish sauce.
+  reader: ai
+  rechecked_by: ai
+ignored: Mayonnaise-style sauce with 51% fat, far from ordinary horseradish sauce.

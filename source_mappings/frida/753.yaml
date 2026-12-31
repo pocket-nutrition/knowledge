@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: asparagus
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: All types raw; covered by the asparagus name.
+  reader: ai

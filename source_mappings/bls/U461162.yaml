@@ -8,3 +8,9 @@ canonical_ingredient_id: veal_shoulder
 confidence: 0.92
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: veal_shoulder
+  verdict: same_food
+  reason: Veal shoulder oven-roasted without added fat
+  reader: ai
+  rechecked_by: ai

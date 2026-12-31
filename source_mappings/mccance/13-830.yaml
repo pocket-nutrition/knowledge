@@ -6,3 +6,10 @@ meta:
   group: H
 source: mccance
 source_id: 13-830
+review:
+  ingredient: garlic_powder
+  verdict: same_food
+  reason: Garlic powder; lower carbohydrate reflects calculation from fresh garlic.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

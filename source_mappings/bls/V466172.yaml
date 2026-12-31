@@ -8,3 +8,9 @@ canonical_ingredient_id: duck_breast
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: duck_breast
+  verdict: same_food
+  reason: Duck breast with skin, grilled; cooking is only a state
+  reader: ai
+  rechecked_by: ai

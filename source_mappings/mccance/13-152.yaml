@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: DG
+review:
+  ingredient: arrowhead
+  verdict: same_food
+  reason: Boiled arrowhead, counted as boiled; values fit.
+  reader: ai

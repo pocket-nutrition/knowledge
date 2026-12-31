@@ -5,3 +5,8 @@ label: Pintade, poitrine crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: guinea_fowl
+  verdict: variety
+  reason: Breast cut of guinea fowl, a cut the name covers
+  reader: ai

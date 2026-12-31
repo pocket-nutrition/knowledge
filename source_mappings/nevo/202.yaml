@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: coconut
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: coconut
+  verdict: same_food
+  reason: Raw coconut meat; higher fat within normal variation.
+  reader: ai

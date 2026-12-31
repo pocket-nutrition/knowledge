@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: chicken_giblet
 confidence: 0.85
 match_method: ai_review
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: chicken_giblet
+  verdict: same_food
+  reason: Giblets braised without fat; cooked state, values fit.
+  reader: ai
+  rechecked_by: ai

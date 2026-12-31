@@ -6,3 +6,8 @@ meta:
   category: Poultry Products
 source: usda_sr
 source_id: '172855'
+review:
+  ingredient: chicken_skin
+  verdict: variety
+  reason: Drumstick and thigh skin cut; values fit
+  reader: ai

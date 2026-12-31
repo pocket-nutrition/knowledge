@@ -6,3 +6,10 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '172685'
+review:
+  ingredient: rye_bread
+  verdict: same_food
+  reason: Rye bread after toasting; further cooked, slightly drier than bread.
+  reader: ai
+  rechecked_by: ai
+cooking_method: grilled

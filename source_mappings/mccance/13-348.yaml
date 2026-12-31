@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Main ribs and stems removed
   food_group: DG
+review:
+  ingredient: spring_greens
+  verdict: same_food
+  reason: Raw spring greens, ribs removed; values fit.
+  reader: ai

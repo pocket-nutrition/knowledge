@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '173661'
+review:
+  ingredient: sour_mix
+  verdict: same_food
+  reason: Bottled whiskey sour mixer; values fit sour mix.
+  reader: ai

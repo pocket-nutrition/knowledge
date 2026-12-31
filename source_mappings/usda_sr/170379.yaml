@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170379'
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Raw broccoli; carbs include fibre, values fit.
+  reader: ai

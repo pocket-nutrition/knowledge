@@ -5,3 +5,8 @@ label: Lotte de rivière, crue
 cooking_method: raw
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: burbot
+  verdict: same_food
+  reason: Raw burbot; values match.
+  reader: ai

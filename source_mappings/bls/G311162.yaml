@@ -8,3 +8,8 @@ canonical_ingredient_id: cauliflower
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: cauliflower
+  verdict: same_food
+  reason: Oven-baked, no added fat; counted roasted fits.
+  reader: ai

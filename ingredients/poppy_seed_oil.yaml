@@ -22,3 +22,6 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: ml
+made_from:
+  ingredient: poppy_seed
+  process: pressed_oil

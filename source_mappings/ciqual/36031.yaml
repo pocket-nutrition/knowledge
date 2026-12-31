@@ -7,3 +7,8 @@ match_method: manual
 confidence: 1.0
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: chicken_leg
+  verdict: same_food
+  reason: Boiled leg meat and skin; correctly labelled boiled.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: almond
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: almond
+  verdict: same_food
+  reason: Raw almond; values match
+  reader: ai

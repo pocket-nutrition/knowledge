@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: gluten_free_pasta
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: gluten_free_pasta
+  verdict: same_food
+  reason: Uncooked gluten-free pasta; values fit
+  reader: ai

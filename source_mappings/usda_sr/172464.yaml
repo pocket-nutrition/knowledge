@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172464'
+review:
+  ingredient: silken_tofu
+  verdict: variety
+  reason: Lite extra-firm silken tofu; reduced-fat variety.
+  reader: ai

@@ -5,3 +5,8 @@ label: Plaice, flesh only, raw
 cooking_method: raw
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: plaice
+  verdict: same_food
+  reason: Plaice flesh raw; values fit.
+  reader: ai

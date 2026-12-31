@@ -6,3 +6,10 @@ meta:
   group: WY
 source: mccance
 source_id: 17-360
+review:
+  ingredient: gelatin
+  verdict: same_food
+  reason: Dry gelatine; values match
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: turkey_liver
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: turkey_liver
+  verdict: same_food
+  reason: Raw turkey liver; values fit.
+  reader: ai

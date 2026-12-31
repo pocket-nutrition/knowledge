@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '168988'
+review:
+  ingredient: fireweed
+  verdict: same_food
+  reason: Raw young fireweed leaves; same plant as Epilobium.
+  reader: ai

@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: As purchased
   food_group: DB
+review:
+  ingredient: bean_sprout
+  verdict: same_food
+  reason: Raw mung bean sprouts as purchased.
+  reader: ai

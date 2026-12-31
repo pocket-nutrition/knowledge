@@ -6,3 +6,10 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '171325'
+review:
+  ingredient: garlic_powder
+  verdict: same_food
+  reason: Garlic powder; carbohydrate includes fibre, values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

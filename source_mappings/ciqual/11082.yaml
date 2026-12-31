@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11082'
+review:
+  ingredient: fleur_de_sel
+  verdict: same_food
+  reason: Unrefined unfluorided sea salt; zero-energy values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: black_tea
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: black_tea
+  verdict: same_food
+  reason: Brewed black tea infusion; unsweetened drink, values fit.
+  reader: ai

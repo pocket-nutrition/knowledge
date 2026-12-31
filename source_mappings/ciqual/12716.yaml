@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12716'
+review:
+  ingredient: provolone_cheese
+  verdict: same_food
+  reason: Raw provolone cheese; values fit.
+  reader: ai

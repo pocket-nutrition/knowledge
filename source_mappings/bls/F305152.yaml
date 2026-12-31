@@ -8,3 +8,9 @@ canonical_ingredient_id: gooseberry
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: gooseberry
+  verdict: same_food
+  reason: Gooseberry stewed; slight concentration, no sign of added sugar
+  reader: ai
+  rechecked_by: ai

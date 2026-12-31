@@ -6,3 +6,9 @@ meta:
   group: PCC
 source: mccance
 source_id: 17-807
+review:
+  ingredient: lemonade
+  verdict: variety
+  reason: Homemade lemonade, sweeter than commercial versions.
+  reader: ai
+  rechecked_by: ai

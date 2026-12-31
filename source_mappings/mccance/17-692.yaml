@@ -6,3 +6,9 @@ meta:
   group: SN
 source: mccance
 source_id: 17-692
+review:
+  ingredient: popcorn
+  verdict: variety
+  reason: Retail salted popcorn, ready to eat; fat typical of popcorn.
+  reader: ai
+  rechecked_by: ai

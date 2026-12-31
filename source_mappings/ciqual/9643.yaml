@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '9643'
+review:
+  ingredient: rice_bran
+  verdict: same_food
+  reason: Rice bran sold as such; values fit.
+  reader: ai

@@ -6,3 +6,9 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11143'
+review:
+  ingredient: bechamel_sauce
+  verdict: same_food
+  reason: Homemade butter béchamel; butter belongs to the sauce itself.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '170274'
+review:
+  ingredient: dark_chocolate
+  verdict: same_food
+  reason: Dark chocolate NFS; cacao range fits
+  reader: ai

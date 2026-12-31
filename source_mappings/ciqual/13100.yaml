@@ -5,3 +5,8 @@ label: Prune, sans noyau, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: plum
+  verdict: same_food
+  reason: Raw plum without stone; values fit.
+  reader: ai

@@ -4,3 +4,8 @@ label: Chou vert, cru
 match_method: name_fr_partial
 source: ciqual
 source_id: '20069'
+review:
+  ingredient: cabbage
+  verdict: same_food
+  reason: Raw green cabbage; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: lemon_sole
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: lemon_sole
+  verdict: same_food
+  reason: Raw lemon sole; values fit.
+  reader: ai

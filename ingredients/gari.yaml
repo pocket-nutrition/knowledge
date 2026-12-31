@@ -1,0 +1,21 @@
+id: gari
+names:
+  en:
+    name: gari
+  fr:
+    name: gari
+    aliases:
+    - semoule de manioc
+food_group: cereal
+states:
+  raw:
+    portion_g: 60.0
+    density_g_ml: 0.7
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: processed
+display_unit: g
+serving_mode: weight
+serving_unit_types:
+- tablespoon
+- cup

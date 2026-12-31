@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: orphe_commune
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: orphe_commune
+  verdict: same_food
+  reason: Raw garfish; values match.
+  reader: ai

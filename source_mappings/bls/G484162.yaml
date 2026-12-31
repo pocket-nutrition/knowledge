@@ -8,3 +8,8 @@ canonical_ingredient_id: pearl_onion
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: pearl_onion
+  verdict: same_food
+  reason: Baked onion with no added fat; values fit.
+  reader: ai

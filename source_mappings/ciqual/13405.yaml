@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: fruits
+review:
+  ingredient: pomelo
+  verdict: same_food
+  reason: Chadèque is the French name for pomelo; raw flesh
+  reader: ai

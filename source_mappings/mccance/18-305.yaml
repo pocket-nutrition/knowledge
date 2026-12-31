@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Calculated from 34% light meat, 40% dark meat and 26% skin
   food_group: MCA
+review:
+  ingredient: young_chicken
+  verdict: same_food
+  reason: Raw poussin, meat and skin; young chicken.
+  reader: ai

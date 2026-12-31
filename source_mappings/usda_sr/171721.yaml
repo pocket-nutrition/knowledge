@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '171721'
+review:
+  ingredient: crabapple
+  verdict: same_food
+  reason: Raw crabapples; values match.
+  reader: ai

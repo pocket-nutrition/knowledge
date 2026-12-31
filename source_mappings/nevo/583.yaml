@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: ketchup
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: ketchup
+  verdict: variety
+  reason: Chilli-flavoured ketchup variety; still ketchup.
+  reader: ai

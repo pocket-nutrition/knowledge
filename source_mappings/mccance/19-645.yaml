@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   group: MAA
+review:
+  ingredient: back_bacon
+  verdict: same_food
+  reason: Dry-cured back bacon, grilled; a cure style of back bacon
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '174288'
+review:
+  ingredient: chickpea_flour
+  verdict: same_food
+  reason: Raw besan; carbs include fibre, consistent.
+  reader: ai

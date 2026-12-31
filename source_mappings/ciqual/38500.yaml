@@ -6,3 +6,9 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '38500'
+review:
+  ingredient: crouton
+  verdict: variety
+  reason: Garlic, herb or onion flavoured croutons; values near plain.
+  reader: ai
+  rechecked_by: ai

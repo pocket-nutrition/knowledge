@@ -8,3 +8,8 @@ canonical_ingredient_id: wax_bean
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: wax_bean
+  verdict: same_food
+  reason: Boiled wax bean counted as boiled; values fit.
+  reader: ai

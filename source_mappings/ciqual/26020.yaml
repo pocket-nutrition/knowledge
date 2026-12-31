@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: mackerel
+  verdict: same_food
+  reason: Fried mackerel; fat not raised above raw, no breading evident.
+  reader: ai

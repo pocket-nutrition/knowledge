@@ -6,3 +6,10 @@ meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '170558'
+review:
+  ingredient: safflower_seed
+  verdict: same_food
+  reason: Dried safflower kernels; values fit the seed.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

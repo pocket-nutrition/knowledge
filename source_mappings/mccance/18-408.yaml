@@ -1,9 +1,15 @@
 canonical_ingredient_id: pork_kidney
 confidence: 0.9
-cooking_method: cooked
+cooking_method: boiled
 label: Kidney, pig, stewed
 match_method: auto_precise
 meta:
   group: MG
 source: mccance
 source_id: 18-408
+review:
+  ingredient: pork_kidney
+  verdict: same_food
+  reason: Stewed pork kidney; only salt added, values fit water loss.
+  reader: ai
+  rechecked_by: ai

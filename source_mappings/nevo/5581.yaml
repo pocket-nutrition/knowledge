@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: oat_flour
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: oat_flour
+  verdict: same_food
+  reason: Wholemeal oat flour, raw; name covers it.
+  reader: ai

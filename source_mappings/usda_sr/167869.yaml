@@ -6,3 +6,8 @@ meta:
   category: Pork Products
 source: usda_sr
 source_id: '167869'
+review:
+  ingredient: canadian_bacon
+  verdict: same_food
+  reason: Canadian bacon, unprepared; values fit
+  reader: ai

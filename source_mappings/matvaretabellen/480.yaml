@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: clove
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: clove
+  verdict: same_food
+  reason: Ground clove, same dry spice; values identical to whole clove.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

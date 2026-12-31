@@ -2,8 +2,14 @@ source: usda_sr
 source_id: '167650'
 canonical_ingredient_id: bearded_seal
 label: Seal, bearded (Oogruk), meat, partially dried (Alaska Native)
-cooking_method: cooked
+cooking_method: dry
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: bearded_seal
+  verdict: prepared_form
+  reason: Partially dried seal meat, protein concentrated; not fresh meat.
+  reader: ai
+  rechecked_by: ai

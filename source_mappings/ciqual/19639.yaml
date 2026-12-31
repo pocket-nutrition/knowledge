@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19639'
+review:
+  ingredient: faisselle
+  verdict: variety
+  reason: 0% fat faisselle; a fat level the name covers.
+  reader: ai

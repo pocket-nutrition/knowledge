@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: chestnut_flour
+  verdict: same_food
+  reason: Chestnut flour sold dry; values fit.
+  reader: ai

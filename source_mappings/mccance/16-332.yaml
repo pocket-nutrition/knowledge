@@ -7,3 +7,8 @@ meta:
   group: JK
 source: mccance
 source_id: 16-332
+review:
+  ingredient: lobster
+  verdict: same_food
+  reason: Lobster boiled in water, counted as boiled
+  reader: ai

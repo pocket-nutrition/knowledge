@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: radicchio
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: radicchio
+  verdict: variety
+  reason: Castelfranco variegated, a radicchio-type cultivar.
+  reader: ai

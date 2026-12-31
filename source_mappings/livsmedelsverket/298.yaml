@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: salsify
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: salsify
+  verdict: same_food
+  reason: Raw black salsify (Svartrot); values consistent.
+  reader: ai

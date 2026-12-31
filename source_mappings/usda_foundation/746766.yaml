@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Dairy and Egg Products
+review:
+  ingredient: ricotta
+  verdict: same_food
+  reason: Whole-milk ricotta; values fit.
+  reader: ai

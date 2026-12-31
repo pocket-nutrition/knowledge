@@ -16,3 +16,4 @@ typical_state: processed
 serving_unit_types:
 - teaspoon
 display_unit: g
+unavailable: 'No food table describes it: the rows once linked to it described other foods.'

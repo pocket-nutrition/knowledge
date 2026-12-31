@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7500'
+review:
+  ingredient: bread_crumb
+  verdict: same_food
+  reason: Plain French breadcrumbs, counted raw; values fit.
+  reader: ai

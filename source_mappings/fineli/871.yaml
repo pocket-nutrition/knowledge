@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: salmon_fillet
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: salmon_fillet
+  verdict: same_food
+  reason: Raw salmon fillet; values fit
+  reader: ai

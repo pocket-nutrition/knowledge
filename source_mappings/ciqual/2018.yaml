@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '2018'
+review:
+  ingredient: prune_juice
+  verdict: same_food
+  reason: Prune juice; values in plausible range.
+  reader: ai

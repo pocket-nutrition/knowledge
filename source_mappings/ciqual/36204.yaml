@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: duck
+  verdict: same_food
+  reason: Raw duck meat with skin; fattier, plausible.
+  reader: ai

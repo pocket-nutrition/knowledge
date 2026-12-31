@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: pork_brain
+  verdict: same_food
+  reason: Raw pork brain; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: FC
 source: mccance
 source_id: 14-279
+review:
+  ingredient: lime_juice
+  verdict: same_food
+  reason: Fresh lime juice; values fit.
+  reader: ai

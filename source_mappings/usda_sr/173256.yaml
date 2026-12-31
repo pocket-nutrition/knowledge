@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Baked Products
+review:
+  ingredient: muffin_mix
+  verdict: variety
+  reason: Krusteaz almond poppyseed flavoured muffin mix; brand variety.
+  reader: ai

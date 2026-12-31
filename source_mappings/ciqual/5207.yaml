@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '5207'
+review:
+  ingredient: champagne
+  verdict: same_food
+  reason: Champagne itself; values fit sparkling wine.
+  reader: ai

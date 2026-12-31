@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: bell_pepper
+  verdict: same_food
+  reason: Pan-cooked green pepper; fat 0.3 g shows no added fat.
+  reader: ai
+  rechecked_by: ai

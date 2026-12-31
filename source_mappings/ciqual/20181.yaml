@@ -5,3 +5,8 @@ label: Panais, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: parsnip
+  verdict: same_food
+  reason: Raw panais; values fit raw parsnip.
+  reader: ai

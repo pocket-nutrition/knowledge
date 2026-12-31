@@ -8,3 +8,8 @@ canonical_ingredient_id: bulgur
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: bulgur
+  verdict: same_food
+  reason: Boiled bulgur; values fit cooked bulgur.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: SEC
 source: mccance
 source_id: 17-116
+review:
+  ingredient: peanut_brittle
+  verdict: same_food
+  reason: Homemade peanut brittle recipe; values fit.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: oregano
 confidence: 0.8
 match_method: manual
 cooking_method: dry
+review:
+  ingredient: oregano
+  verdict: same_food
+  reason: Dried oregano; water 23% looks too high for a dry herb.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: DG
+review:
+  ingredient: amaranth_leaves
+  verdict: same_food
+  reason: Amaranth leaves boiled, counted as boiled; state fits
+  reader: ai

@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: doughnut
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: doughnut
+  verdict: variety
+  reason: Gluten-free doughnut as sold, similar energy and fat.
+  reader: ai
+  rechecked_by: ai

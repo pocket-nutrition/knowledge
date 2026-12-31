@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 1.0
 meta:
   group: produits céréaliers
+review:
+  ingredient: rice_vermicelli
+  verdict: same_food
+  reason: Dry rice vermicelli; values fit dry noodles.
+  reader: ai

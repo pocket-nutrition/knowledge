@@ -5,3 +5,8 @@ label: Bar commun ou loup (Méditerranée), sauvage, cru
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: sea_bas
+  verdict: variety
+  reason: Wild Mediterranean sea bass; a wild-caught variant.
+  reader: ai

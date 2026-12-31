@@ -4,3 +4,8 @@ label: Nectarine ou brugnon, chair et peau, sans noyau, crue (aliment moyen)
 match_method: name_fr_partial
 source: ciqual
 source_id: '13399'
+review:
+  ingredient: nectarine
+  verdict: same_food
+  reason: Average raw nectarine, flesh and skin, stone removed.
+  reader: ai

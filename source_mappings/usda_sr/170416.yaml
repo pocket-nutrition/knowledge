@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170416'
+review:
+  ingredient: parsley
+  verdict: same_food
+  reason: Fresh parsley, raw; USDA carbs include fibre, values fit.
+  reader: ai

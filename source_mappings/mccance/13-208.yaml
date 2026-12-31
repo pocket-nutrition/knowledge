@@ -7,3 +7,8 @@ meta:
   food_group: DG
 source: mccance
 source_id: 13-208
+review:
+  ingredient: cassava
+  verdict: same_food
+  reason: Raw cassava; values match.
+  reader: ai

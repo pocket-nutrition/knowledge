@@ -5,3 +5,8 @@ label: Caille, viande crue
 cooking_method: raw
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: quail
+  verdict: variety
+  reason: Raw quail meat without skin; a cut variant.
+  reader: ai

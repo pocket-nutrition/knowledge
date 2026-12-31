@@ -7,3 +7,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4026'
+review:
+  ingredient: potato
+  verdict: same_food
+  reason: Baked potato with skin, no added fat.
+  reader: ai

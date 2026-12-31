@@ -6,3 +6,8 @@ meta:
   group: OC
 source: mccance
 source_id: 17-038
+review:
+  ingredient: olive_oil
+  verdict: same_food
+  reason: Olive oil, mean of samples; values match.
+  reader: ai

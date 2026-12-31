@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: sea_bean
+  verdict: same_food
+  reason: Himanthalia elongata, dried and counted as dry
+  reader: ai
+  rechecked_by: ai

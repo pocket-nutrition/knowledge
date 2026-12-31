@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13411'
+review:
+  ingredient: lime_juice
+  verdict: variety
+  reason: Large-calibre lime juice, pure juice; the name covers it.
+  reader: ai

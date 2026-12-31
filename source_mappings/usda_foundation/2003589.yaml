@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '2003589'
+review:
+  ingredient: semolina
+  verdict: variety
+  reason: Fine-ground semolina; a grind the name covers
+  reader: ai

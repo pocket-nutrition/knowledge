@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: avocado
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: avocado
+  verdict: same_food
+  reason: Raw avocado, Nordic table; values fit.
+  reader: ai

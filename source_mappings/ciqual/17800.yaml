@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17800'
+review:
+  ingredient: cameline_oil
+  verdict: same_food
+  reason: Cameline oil; name matches, fat value not shown.
+  reader: ai

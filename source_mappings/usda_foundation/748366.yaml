@@ -6,3 +6,9 @@ meta:
   category: Fats and Oils
 source: usda_foundation
 source_id: '748366'
+review:
+  ingredient: soybean_oil
+  verdict: same_food
+  reason: Label is plain soybean oil; missing values do no harm
+  reader: ai
+  rechecked_by: ai

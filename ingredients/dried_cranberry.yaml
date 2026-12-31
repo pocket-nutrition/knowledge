@@ -23,3 +23,6 @@ serving_unit_types:
 - handful
 - tablespoon
 display_unit: g
+made_from:
+  ingredient: cranberry
+  process: dried

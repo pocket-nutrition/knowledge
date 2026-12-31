@@ -8,3 +8,8 @@ canonical_ingredient_id: chicken_giblet
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: chicken_giblet
+  verdict: same_food
+  reason: Raw chicken giblets; values fit.
+  reader: ai

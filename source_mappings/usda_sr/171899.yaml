@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '171899'
+review:
+  ingredient: cranberry_raspberry_juice
+  verdict: variety
+  reason: Sweetened Ocean Spray juice drink; brand product of this blend.
+  reader: ai

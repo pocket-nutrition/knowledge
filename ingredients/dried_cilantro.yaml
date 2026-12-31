@@ -20,3 +20,6 @@ serving_unit_types:
 - pinch
 - teaspoon
 display_unit: g
+made_from:
+  ingredient: cilantro
+  process: dried

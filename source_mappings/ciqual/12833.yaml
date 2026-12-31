@@ -7,3 +7,8 @@ meta:
   subgroup: fromages et alternatives végétales
 source: ciqual
 source_id: '12833'
+review:
+  ingredient: goat_cheese
+  verdict: variety
+  reason: Crottin goat cheese, milk type unspecified; a variety
+  reader: ai

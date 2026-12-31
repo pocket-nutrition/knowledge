@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: snail
+  verdict: same_food
+  reason: Cooked escargot, counted cooked, matching its state.
+  reader: ai

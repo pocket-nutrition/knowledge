@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168440'
+review:
+  ingredient: tetragone_cornue
+  verdict: same_food
+  reason: Raw New Zealand spinach; carbs include fibre.
+  reader: ai

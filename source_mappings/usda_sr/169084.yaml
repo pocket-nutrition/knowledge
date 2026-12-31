@@ -6,3 +6,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: canned_potato
+  verdict: same_food
+  reason: Drained canned potatoes, as sold; the ingredient is this preparation.
+  reader: ai
+  rechecked_by: ai

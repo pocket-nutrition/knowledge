@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: rye_flour
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: rye_flour
+  verdict: same_food
+  reason: Sifted rye flour, uncooked; lower protein and fibre expected
+  reader: ai
+  rechecked_by: ai

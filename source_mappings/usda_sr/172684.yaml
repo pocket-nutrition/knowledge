@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '172684'
+review:
+  ingredient: rye_bread
+  verdict: same_food
+  reason: Rye bread in raw state; values consistent.
+  reader: ai

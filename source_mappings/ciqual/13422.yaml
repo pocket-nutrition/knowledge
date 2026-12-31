@@ -1,4 +1,4 @@
-canonical_ingredient_id: prune_juice
+canonical_ingredient_id: null
 confidence: 0.9
 label: Jus de prune de cythère verte "géante" (variété locale), fruit vert, pur jus
   filtré, prélevée à la Martinique
@@ -7,3 +7,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13422'
+review:
+  ingredient: prune_juice
+  verdict: other_food
+  reason: Juice of green ambarella (Spondias dulcis), not prune; rare product.
+  reader: ai
+  rechecked_by: ai

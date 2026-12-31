@@ -5,3 +5,8 @@ label: Boeuf, steak haché 5% MG, cru
 cooking_method: raw
 match_method: ciqual_pair_generator
 confidence: 0.8
+review:
+  ingredient: ground_beef_5pct
+  verdict: same_food
+  reason: Raw 5% fat minced beef; values fit.
+  reader: ai

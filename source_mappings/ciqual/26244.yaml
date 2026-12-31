@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: red_mullet
+  verdict: variety
+  reason: Frozen raw skin-on fillet; a cut of red mullet.
+  reader: ai

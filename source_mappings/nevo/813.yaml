@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: plaice
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: plaice
+  verdict: same_food
+  reason: Schol is plaice; raw values fit.
+  reader: ai

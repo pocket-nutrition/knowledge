@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169985'
+review:
+  ingredient: cassava
+  verdict: same_food
+  reason: Raw cassava; values match.
+  reader: ai

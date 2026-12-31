@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cognac
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cognac
+  verdict: same_food
+  reason: Cognac brandy; values fit.
+  reader: ai

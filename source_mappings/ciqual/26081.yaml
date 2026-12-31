@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: monkfish
+  verdict: same_food
+  reason: Grilled or pan-fried lotte, counted as grilled; low fat, no added fat.
+  reader: ai

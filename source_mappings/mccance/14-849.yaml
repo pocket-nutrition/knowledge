@@ -6,3 +6,8 @@ meta:
   group: GA
 source: mccance
 source_id: 14-849
+review:
+  ingredient: trail_mix
+  verdict: same_food
+  reason: Mixed nuts and dried fruit, values fit a trail mix.
+  reader: ai

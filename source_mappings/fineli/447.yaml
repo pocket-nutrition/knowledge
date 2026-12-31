@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: strawberry
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: strawberry
+  verdict: same_food
+  reason: Fresh strawberry; values fit
+  reader: ai

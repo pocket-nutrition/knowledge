@@ -4,3 +4,8 @@ label: Poire Conférence, chair sans peau, crue
 match_method: name_fr_partial
 source: ciqual
 source_id: '13188'
+review:
+  ingredient: pear
+  verdict: variety
+  reason: Conférence cultivar, flesh without skin; a cut of pear.
+  reader: ai

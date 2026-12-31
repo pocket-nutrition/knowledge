@@ -2,8 +2,14 @@ source: ciqual
 source_id: '8504'
 canonical_ingredient_id: andouille
 label: Andouille, réchauffée à la poêle
-cooking_method: grilled
+cooking_method: fried
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: andouille
+  verdict: same_food
+  reason: Andouille reheated in a pan; values fit water loss, no added fat.
+  reader: ai
+  rechecked_by: ai

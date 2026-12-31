@@ -4,3 +4,8 @@ label: Camembert au lait cru ou thermisé
 match_method: name_fr_partial
 source: ciqual
 source_id: '12006'
+review:
+  ingredient: camembert_cheese
+  verdict: same_food
+  reason: Raw or thermised milk Camembert; values match.
+  reader: ai

@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: espresso
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: espresso
+  verdict: same_food
+  reason: Swedish label says brewed espresso, ready to drink; matches USDA espresso values.
+  reader: ai
+  rechecked_by: ai

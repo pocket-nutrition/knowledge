@@ -7,3 +7,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16413'
+review:
+  ingredient: butter
+  verdict: variety
+  reason: Average butter, fat level unspecified, incl. light; fat 78.6 fits.
+  reader: ai

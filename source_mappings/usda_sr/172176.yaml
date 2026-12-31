@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172176'
+review:
+  ingredient: brick_cheese
+  verdict: same_food
+  reason: Brick cheese; values fit.
+  reader: ai

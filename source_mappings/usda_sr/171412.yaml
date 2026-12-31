@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '171412'
+review:
+  ingredient: coconut_oil
+  verdict: same_food
+  reason: Coconut oil; values fit fat
+  reader: ai

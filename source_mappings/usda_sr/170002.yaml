@@ -6,3 +6,10 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170002'
+review:
+  ingredient: onion_flake
+  verdict: same_food
+  reason: Dehydrated onion flakes are exactly this ingredient; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

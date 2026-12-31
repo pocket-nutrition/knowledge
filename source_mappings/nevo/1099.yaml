@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: kumquat
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: kumquat
+  verdict: same_food
+  reason: Raw kumquat; values consistent.
+  reader: ai

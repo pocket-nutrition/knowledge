@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: peanut_butter
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: peanut_butter
+  verdict: variety
+  reason: Light reduced-fat version; fibre 25.8 g looks implausible.
+  reader: ai

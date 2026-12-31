@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-540
+review:
+  ingredient: cheese_spread
+  verdict: same_food
+  reason: Plain cheese spread; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '23952'
+review:
+  ingredient: muffin
+  verdict: variety
+  reason: Chocolate muffin, a flavour variety of muffin; values fit.
+  reader: ai

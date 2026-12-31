@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: bogue
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: bogue
+  verdict: same_food
+  reason: Raw bogue (boga); values fit the fish.
+  reader: ai

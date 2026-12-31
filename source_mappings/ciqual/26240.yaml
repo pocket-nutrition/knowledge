@@ -7,3 +7,8 @@ meta:
   subgroup: poissons crus
 source: ciqual
 source_id: '26240'
+review:
+  ingredient: joels_fish
+  verdict: same_food
+  reason: Raw whole small fish for frying; values fit.
+  reader: ai

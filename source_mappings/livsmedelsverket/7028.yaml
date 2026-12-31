@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: arrowroot_flour
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: arrowroot_flour
+  verdict: same_food
+  reason: Arrowroot flour, sold dry; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: bouillon_cube
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: bouillon_cube
+  verdict: variety
+  reason: Chicken bouillon cube, undiluted; a flavour variety
+  reader: ai
+  rechecked_by: ai

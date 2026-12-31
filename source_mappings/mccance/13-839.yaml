@@ -6,3 +6,10 @@ meta:
   group: H
 source: mccance
 source_id: 13-839
+review:
+  ingredient: mustard_seed
+  verdict: same_food
+  reason: Mustard seeds, dry spice; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

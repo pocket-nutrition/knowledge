@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pork_spare_rib
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: pork_spare_rib
+  verdict: same_food
+  reason: Raw pork spare ribs; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '168820'
+review:
+  ingredient: molasses
+  verdict: same_food
+  reason: Molasses; values fit the ingredient.
+  reader: ai

@@ -2,8 +2,14 @@ source: ciqual
 source_id: '10100'
 canonical_ingredient_id: wild_shrimp
 label: Crevette sauvage, cuite
-cooking_method: boiled
+cooking_method: cooked
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: wild_shrimp
+  verdict: same_food
+  reason: Wild shrimp, cooked; method not named
+  reader: ai
+  rechecked_by: ai

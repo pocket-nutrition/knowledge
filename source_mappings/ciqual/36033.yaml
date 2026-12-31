@@ -7,3 +7,9 @@ match_method: manual
 confidence: 1.0
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: chicken_wing
+  verdict: same_food
+  reason: Wing meat and skin, oven roasted; values fit
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   group: OC
 source: mccance
 source_id: 17-036
+review:
+  ingredient: grapeseed_oil
+  verdict: same_food
+  reason: Grapeseed oil, mean of samples; values match
+  reader: ai

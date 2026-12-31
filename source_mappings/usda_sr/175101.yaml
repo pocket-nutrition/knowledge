@@ -7,3 +7,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '175101'
+review:
+  ingredient: orange_drink
+  verdict: variety
+  reason: Breakfast orange drink with juice and pulp, from concentrate.
+  reader: ai

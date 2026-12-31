@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168560'
+review:
+  ingredient: dill_pickle_relish
+  verdict: variety
+  reason: Sweet relish, not dill; sugar level suggests sweetened.
+  reader: ai

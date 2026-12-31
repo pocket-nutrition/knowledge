@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: cashews
+  verdict: same_food
+  reason: Roasted cashew nuts counted as roasted; salted
+  reader: ai

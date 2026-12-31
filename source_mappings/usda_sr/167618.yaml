@@ -6,3 +6,9 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '167618'
+review:
+  ingredient: sea_cucumber
+  verdict: same_food
+  reason: Sea cucumber; 13 g protein is plausible for raw flesh
+  reader: ai
+  rechecked_by: ai

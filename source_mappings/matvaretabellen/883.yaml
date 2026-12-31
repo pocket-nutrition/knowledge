@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chili_pepper
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chili_pepper
+  verdict: variety
+  reason: Raw green chilli; a colour variety the name covers.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11168'
+review:
+  ingredient: aioli_sauce
+  verdict: same_food
+  reason: Packaged aioli sauce; values fit mayonnaise-type sauce.
+  reader: ai

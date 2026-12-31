@@ -6,3 +6,8 @@ meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '170584'
+review:
+  ingredient: ginkgo_nut
+  verdict: same_food
+  reason: Raw ginkgo nuts; seed values fit.
+  reader: ai

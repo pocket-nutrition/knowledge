@@ -6,3 +6,8 @@ meta:
   group: OC
 source: mccance
 source_id: 17-031
+review:
+  ingredient: coconut_oil
+  verdict: same_food
+  reason: Coconut oil, mean of samples; values fit
+  reader: ai

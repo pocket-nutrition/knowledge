@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '31108'
+review:
+  ingredient: royal_jelly
+  verdict: same_food
+  reason: Royal jelly; protein and fat fit.
+  reader: ai

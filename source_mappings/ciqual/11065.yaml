@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11065'
+review:
+  ingredient: vanilla_extract
+  verdict: same_food
+  reason: Alcoholic vanilla extract; the standard product.
+  reader: ai

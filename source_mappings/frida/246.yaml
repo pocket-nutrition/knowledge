@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: champagne
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: champagne
+  verdict: same_food
+  reason: Sparkling champagne wine; values fit.
+  reader: ai

@@ -6,3 +6,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: canned_tomato
+  verdict: same_food
+  reason: Crushed canned tomatoes, as sold; slightly concentrated but plausible.
+  reader: ai
+  rechecked_by: ai

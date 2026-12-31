@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '1999628'
+review:
+  ingredient: shiitake_mushroom
+  verdict: same_food
+  reason: No cooking named; values plausible for raw
+  reader: ai

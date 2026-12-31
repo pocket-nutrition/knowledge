@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '167809'
+review:
+  ingredient: raspberry_sauce
+  verdict: same_food
+  reason: Raspberry puree with seeds; values fit.
+  reader: ai

@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '20591'
+review:
+  ingredient: soy_protein
+  verdict: prepared_form
+  reason: Textured soy protein diluted by rehydration, 63% water
+  reader: ai
+  rechecked_by: ai
+ignored: Textured soy protein diluted by rehydration, 63% water

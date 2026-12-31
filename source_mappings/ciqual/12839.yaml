@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12839'
+review:
+  ingredient: goat_cheese
+  verdict: variety
+  reason: Pouligny Saint-Pierre goat cheese, a named variety
+  reader: ai

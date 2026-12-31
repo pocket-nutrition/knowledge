@@ -23,3 +23,6 @@ serving_unit_types:
 - tablespoon
 - cup
 display_unit: g
+made_from:
+  ingredient: cassava
+  process: other

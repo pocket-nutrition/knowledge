@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cantaloupe
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: cantaloupe
+  verdict: same_food
+  reason: Fresh cantaloupe; values match.
+  reader: ai

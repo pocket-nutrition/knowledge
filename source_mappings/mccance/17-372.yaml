@@ -5,3 +5,9 @@ label: Stuffing mix, dried, assorted flavours, made up
 cooking_method: cooked
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: stuffing_mix
+  verdict: prepared_form
+  reason: Mix made up with water; ingredient is the dry mix.
+  reader: ai
+  rechecked_by: ai

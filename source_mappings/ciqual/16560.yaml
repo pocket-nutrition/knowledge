@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16560'
+review:
+  ingredient: goose_fat
+  verdict: same_food
+  reason: Goose fat; values fit.
+  reader: ai

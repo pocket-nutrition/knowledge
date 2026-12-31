@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: arrowhead
+  verdict: same_food
+  reason: Boiled arrowhead without salt; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_exact
 confidence: 0.95
 meta:
   group: FA
+review:
+  ingredient: amla
+  verdict: same_food
+  reason: Raw amla; values fit raw Indian gooseberry.
+  reader: ai

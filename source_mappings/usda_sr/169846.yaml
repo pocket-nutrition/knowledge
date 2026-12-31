@@ -7,3 +7,10 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Restaurant Foods
+review:
+  ingredient: alaska_fish_fillet
+  verdict: added_fat
+  reason: Battered or breaded fried fillet; coating and oil change values.
+  reader: ai
+  rechecked_by: ai
+ignored: Battered or breaded fried fillet; coating and oil change values.

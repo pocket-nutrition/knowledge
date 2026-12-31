@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-490
+review:
+  ingredient: mascarpone_cheese
+  verdict: same_food
+  reason: Mascarpone; values fit.
+  reader: ai

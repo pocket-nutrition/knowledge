@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172189'
+review:
+  ingredient: duck_egg
+  verdict: same_food
+  reason: Whole fresh raw duck egg; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168462'
+review:
+  ingredient: spinach
+  verdict: same_food
+  reason: Raw spinach; USDA carbs include fibre, values fit
+  reader: ai

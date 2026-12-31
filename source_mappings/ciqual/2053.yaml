@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '2053'
+review:
+  ingredient: tomato_juice
+  verdict: same_food
+  reason: Pure tomato juice, average; values fit.
+  reader: ai

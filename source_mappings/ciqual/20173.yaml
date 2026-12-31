@@ -5,3 +5,8 @@ label: Pois mange-tout ou pois gourmand, cru
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: snow_pea
+  verdict: same_food
+  reason: Pois mange-tout cru, raw; values fit
+  reader: ai

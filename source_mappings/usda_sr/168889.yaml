@@ -6,3 +6,9 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168889'
+review:
+  ingredient: hard_red_spring_wheat
+  verdict: same_food
+  reason: Uncooked hard red spring wheat grain; exact name.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: sausage_chipolata
+  verdict: same_food
+  reason: Cooked chipolata, no added fat; cooked state fits.
+  reader: ai

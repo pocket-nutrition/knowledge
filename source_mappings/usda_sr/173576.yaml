@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '173576'
+review:
+  ingredient: oat_oil
+  verdict: same_food
+  reason: Oat oil, pure fat; values match an oil.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31064'
+review:
+  ingredient: saccharin_sweetener
+  verdict: same_food
+  reason: Saccharin sweetener; near-zero energy fits; protein odd.
+  reader: ai

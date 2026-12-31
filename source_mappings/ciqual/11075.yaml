@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11075'
+review:
+  ingredient: cardamom
+  verdict: same_food
+  reason: Ground cardamom, a dry spice; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

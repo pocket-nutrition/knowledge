@@ -4,3 +4,8 @@ canonical_ingredient_id: apple
 label: Pomme, chair sans peau, crue (aliment moyen)
 match_method: manual
 confidence: 1.0
+review:
+  ingredient: apple
+  verdict: same_food
+  reason: Generic raw apple, peeled, average.
+  reader: ai

@@ -6,3 +6,10 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169241'
+review:
+  ingredient: kanpyo
+  verdict: same_food
+  reason: Kanpyo is by definition dried gourd strips; values fit dried product
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

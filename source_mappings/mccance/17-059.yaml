@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-059
+review:
+  ingredient: molasses
+  verdict: same_food
+  reason: Molasses; values fit the ingredient.
+  reader: ai

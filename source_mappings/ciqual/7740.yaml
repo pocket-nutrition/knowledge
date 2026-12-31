@@ -4,3 +4,8 @@ label: Brioche nature, préemballée
 match_method: name_fr_partial
 source: ciqual
 source_id: '7740'
+review:
+  ingredient: brioche
+  verdict: same_food
+  reason: Plain packaged brioche, raw as sold; values fit.
+  reader: ai

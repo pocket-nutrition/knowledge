@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Dairy and Egg Products
+review:
+  ingredient: greek_yogurt
+  verdict: added_fat
+  reason: Added strawberry and sugar raise carbohydrate well above plain yogurt.
+  reader: ai
+  rechecked_by: ai
+ignored: Added strawberry and sugar raise carbohydrate well above plain yogurt.

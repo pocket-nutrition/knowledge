@@ -7,3 +7,8 @@ meta:
   food_group: MG
 source: mccance
 source_id: 18-423
+review:
+  ingredient: lamb_tongue
+  verdict: same_food
+  reason: Raw lamb tongue; values match.
+  reader: ai

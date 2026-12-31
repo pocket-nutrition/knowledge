@@ -2,9 +2,14 @@ source: ciqual
 source_id: '9060'
 canonical_ingredient_id: durum_wheat
 label: Blé dur complet, cru
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
   subgroup: pâtes, riz et céréales
+review:
+  ingredient: durum_wheat
+  verdict: same_food
+  reason: Whole durum grain, uncooked; values match dry grain
+  reader: ai

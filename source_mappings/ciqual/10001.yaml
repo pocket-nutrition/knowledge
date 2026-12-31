@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: mollusques et crustacés crus
+review:
+  ingredient: squid
+  verdict: same_food
+  reason: Calmar raw; squid, values fit.
+  reader: ai

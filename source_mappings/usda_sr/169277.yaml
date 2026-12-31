@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169277'
+review:
+  ingredient: salsify
+  verdict: same_food
+  reason: Raw salsify (vegetable oyster); values consistent.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: produits céréaliers
+review:
+  ingredient: wild_rice
+  verdict: same_food
+  reason: Cooked wild rice without salt, counted boiled.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '13186'
+review:
+  ingredient: black_olive
+  verdict: same_food
+  reason: Average black olive; values plausible.
+  reader: ai

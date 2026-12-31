@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '171433'
+review:
+  ingredient: salad_oil
+  verdict: variety
+  reason: ENOVA diglyceride salad/cooking oil brand.
+  reader: ai

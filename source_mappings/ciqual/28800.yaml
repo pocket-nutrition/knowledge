@@ -1,6 +1,12 @@
 source: ciqual
 source_id: '28800'
-canonical_ingredient_id: deli_ham
+canonical_ingredient_id: prosciutto
 label: Jambon cru
-match_method: name_fr_exact
+match_method: ai_review
 confidence: 0.95
+review:
+  ingredient: prosciutto
+  verdict: same_food
+  reason: Dry-cured ham, 50% water; deli ham is cooked and moister.
+  reader: ai
+  rechecked_by: ai

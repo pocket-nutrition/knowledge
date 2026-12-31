@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: grape
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: grape
+  verdict: same_food
+  reason: Average green or red seedless grape, raw; values match.
+  reader: ai

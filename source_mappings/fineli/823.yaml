@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: trout
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: trout
+  verdict: same_food
+  reason: Finnish 'taimen' means trout (Salmo trutta); values fit raw trout.
+  reader: ai
+  rechecked_by: ai

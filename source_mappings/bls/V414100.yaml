@@ -8,3 +8,8 @@ canonical_ingredient_id: whole_chicken
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: whole_chicken
+  verdict: variety
+  reason: Boneless whole chicken with skin; a cut of whole chicken.
+  reader: ai

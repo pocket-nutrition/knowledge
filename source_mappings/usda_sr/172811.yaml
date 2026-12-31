@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '172811'
+review:
+  ingredient: pie_crust
+  verdict: variety
+  reason: Graham cracker cookie-type crust, chilled, raw.
+  reader: ai

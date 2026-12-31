@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tuna
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: tuna
+  verdict: same_food
+  reason: Raw tuna; values fit.
+  reader: ai

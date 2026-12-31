@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: puff_pastry
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: puff_pastry
+  verdict: same_food
+  reason: Raw butter dough (Butterdeig), i.e. puff pastry.
+  reader: ai

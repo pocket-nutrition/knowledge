@@ -7,3 +7,10 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172451'
+review:
+  ingredient: tofu
+  verdict: added_fat
+  reason: Tofu fried in oil; fat 20 g against 6-9 g
+  reader: ai
+  rechecked_by: ai
+ignored: Tofu fried in oil; fat 20 g against 6-9 g

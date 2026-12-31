@@ -7,3 +7,8 @@ meta:
   category: Sausages and Luncheon Meats
 source: usda_sr
 source_id: '173871'
+review:
+  ingredient: turkey_sausage
+  verdict: same_food
+  reason: Cooked fresh turkey sausage; values fit.
+  reader: ai

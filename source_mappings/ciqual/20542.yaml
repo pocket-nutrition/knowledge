@@ -8,3 +8,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumineuses
 cooking_method: boiled
+review:
+  ingredient: broad_bean
+  verdict: variety
+  reason: Peeled frozen boiled beans; a cut of broad bean.
+  reader: ai

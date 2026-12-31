@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17001'
+review:
+  ingredient: vegetable_oil
+  verdict: same_food
+  reason: Average vegetable oil; matches ingredient.
+  reader: ai

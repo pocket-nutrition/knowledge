@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Soups, Sauces, and Gravies
+review:
+  ingredient: green_pea_soup
+  verdict: variety
+  reason: Low-sodium pea soup, ready to eat, diluted with water.
+  reader: ai
+  rechecked_by: ai

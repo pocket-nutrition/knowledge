@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: wheat_germ_oil
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: wheat_germ_oil
+  verdict: same_food
+  reason: Wheat germ oil; values match.
+  reader: ai

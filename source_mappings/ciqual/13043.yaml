@@ -4,3 +4,8 @@ label: Pêche, chair et peau, sans noyau, crue
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '13043'
+review:
+  ingredient: peach
+  verdict: same_food
+  reason: Raw peach flesh and skin, stoned; matches.
+  reader: ai

@@ -6,3 +6,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: pimiento_stuffed_green_olive
+  verdict: same_food
+  reason: Manzanilla green olives stuffed with pimiento, as sold.
+  reader: ai

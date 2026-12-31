@@ -1,4 +1,4 @@
-canonical_ingredient_id: kefir_milk
+canonical_ingredient_id: kefir
 confidence: 0.9
 label: Kéfir de lait
 match_method: auto_ai
@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19865'
+review:
+  ingredient: kefir
+  verdict: same_food
+  reason: Milk kefir; values fit.
+  reader: ai

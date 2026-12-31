@@ -17,3 +17,6 @@ typical_state: raw
 serving_unit_types:
 - shot
 display_unit: ml
+made_from:
+  ingredient: apple
+  process: other

@@ -5,3 +5,8 @@ label: Litchi, chair sans peau, sans noyau, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: lychee
+  verdict: same_food
+  reason: Raw lychee flesh, peeled and stoned; values fit.
+  reader: ai

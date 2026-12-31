@@ -5,3 +5,9 @@ label: Brocoli, surgelé, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Frozen uncooked broccoli, nothing added; values match fresh raw.
+  reader: ai
+  rechecked_by: ai

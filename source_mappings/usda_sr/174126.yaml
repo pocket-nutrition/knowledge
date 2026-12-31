@@ -6,3 +6,10 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '174126'
+review:
+  ingredient: instant_coffee
+  verdict: variety
+  reason: Half-caffeine instant coffee; values match the powder.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

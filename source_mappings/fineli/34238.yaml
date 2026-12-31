@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cilantro
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cilantro
+  verdict: same_food
+  reason: Fresh coriander leaves; values fit.
+  reader: ai

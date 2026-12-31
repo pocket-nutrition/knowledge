@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: watercress
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: watercress
+  verdict: same_food
+  reason: Raw watercress; values consistent
+  reader: ai

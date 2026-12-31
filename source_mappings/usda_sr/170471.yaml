@@ -6,3 +6,9 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170471'
+review:
+  ingredient: mixed_vegetables
+  verdict: variety
+  reason: Plain frozen mix, starchier vegetables; carbohydrate includes fibre.
+  reader: ai
+  rechecked_by: ai

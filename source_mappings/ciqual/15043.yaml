@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: macadamia_nut
+  verdict: same_food
+  reason: Roasted salted macadamia; no fat added according to values
+  reader: ai
+  rechecked_by: ai

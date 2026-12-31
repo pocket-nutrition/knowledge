@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: thyme
+  verdict: prepared_form
+  reason: Dried thyme; the ingredient is the fresh herb.
+  reader: ai
+  rechecked_by: ai

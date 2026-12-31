@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 3 samples
   food_group: DG
+review:
+  ingredient: taro_leaves
+  verdict: same_food
+  reason: Patra leaves are taro leaves, raw; values fit.
+  reader: ai

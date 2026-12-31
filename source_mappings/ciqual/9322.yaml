@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: produits céréaliers
+review:
+  ingredient: pearl_barley
+  verdict: same_food
+  reason: Orge perlée cuite à l'eau, no salt; values fit
+  reader: ai

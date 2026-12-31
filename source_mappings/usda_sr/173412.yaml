@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '173412'
+review:
+  ingredient: butter_oil
+  verdict: same_food
+  reason: Anhydrous butter oil; the ingredient itself.
+  reader: ai

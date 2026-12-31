@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Pork Products
+review:
+  ingredient: bacon
+  verdict: same_food
+  reason: Cooked cured pork bacon; values fit crisped bacon
+  reader: ai

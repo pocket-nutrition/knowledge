@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tomato_paste
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: tomato_paste
+  verdict: same_food
+  reason: Tomato paste; values fit a concentrate.
+  reader: ai

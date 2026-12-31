@@ -5,3 +5,8 @@ label: Kaki, chair et peau, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: persimmon
+  verdict: same_food
+  reason: Raw kaki flesh and skin; values fit.
+  reader: ai

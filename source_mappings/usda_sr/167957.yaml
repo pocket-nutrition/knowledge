@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '167957'
+review:
+  ingredient: flavored_syrup
+  verdict: variety
+  reason: Fruit-flavoured syrup, one kind of flavored syrup.
+  reader: ai

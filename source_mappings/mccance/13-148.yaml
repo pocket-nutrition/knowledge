@@ -4,3 +4,8 @@ label: Alfalfa sprouts, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-148
+review:
+  ingredient: alfalfa
+  verdict: same_food
+  reason: Raw alfalfa sprouts; values fit.
+  reader: ai

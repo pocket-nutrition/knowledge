@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7117'
+review:
+  ingredient: sandwich_bread
+  verdict: variety
+  reason: Pullman loaf without added sugar; a sub-variant of sandwich bread
+  reader: ai

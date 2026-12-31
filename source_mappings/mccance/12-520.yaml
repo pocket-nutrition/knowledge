@@ -6,3 +6,8 @@ meta:
   group: BAR
 source: mccance
 source_id: 12-520
+review:
+  ingredient: sweetened_condensed_milk
+  verdict: same_food
+  reason: Sweetened condensed whole milk; values fit.
+  reader: ai

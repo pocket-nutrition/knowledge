@@ -4,3 +4,8 @@ label: Brioche nature, artisanale
 match_method: name_fr_partial
 source: ciqual
 source_id: '7742'
+review:
+  ingredient: brioche
+  verdict: variety
+  reason: Artisanal brioche, richer in fat; same food.
+  reader: ai

@@ -1,0 +1,23 @@
+id: low_moisture_mozzarella
+names:
+  en:
+    name: low-moisture mozzarella
+    aliases:
+    - pizza mozzarella
+  fr:
+    name: mozzarella à pizza
+    aliases:
+    - mozzarella râpée
+food_group: dairy
+states:
+  raw:
+    portion_g: 30.0
+    density_g_ml: 0.48
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: processed
+display_unit: g
+serving_mode: weight
+serving_unit_types:
+- tablespoon
+- handful

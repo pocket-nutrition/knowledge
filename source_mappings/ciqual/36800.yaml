@@ -5,3 +5,8 @@ label: Autruche, viande crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: ostrich
+  verdict: variety
+  reason: Raw ostrich meat with fat; a fat-level cut of the same meat.
+  reader: ai

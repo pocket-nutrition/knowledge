@@ -6,3 +6,9 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '11506'
+review:
+  ingredient: aspartame
+  verdict: same_food
+  reason: Aspartame sweetener tablets; the French name covers aspartame-based sweetener
+  reader: ai
+  rechecked_by: ai

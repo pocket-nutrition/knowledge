@@ -2,8 +2,14 @@ source: ciqual
 source_id: '20335'
 canonical_ingredient_id: shallot
 label: Échalote, sautée/poêlée sans matière grasse
-cooking_method: grilled
+cooking_method: fried
 match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: shallot
+  verdict: same_food
+  reason: Shallot pan-fried without fat, not grilled
+  reader: ai
+  rechecked_by: ai

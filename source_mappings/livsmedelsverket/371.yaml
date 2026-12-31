@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: garlic
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: garlic
+  verdict: same_food
+  reason: Raw garlic (Vitlök); values fit.
+  reader: ai

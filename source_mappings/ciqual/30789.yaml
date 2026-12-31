@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '30789'
+review:
+  ingredient: bologna
+  verdict: same_food
+  reason: Mortadella, raw; values fit a cooked sausage
+  reader: ai

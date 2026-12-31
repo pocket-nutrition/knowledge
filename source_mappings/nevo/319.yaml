@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: corned_beef
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: corned_beef
+  verdict: same_food
+  reason: Corned beef, matches the ingredient
+  reader: ai

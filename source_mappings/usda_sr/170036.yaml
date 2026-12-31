@@ -7,3 +7,10 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: hash_brown
+  verdict: added_fat
+  reason: Home-prepared hash browns fried in fat, 12.5 g fat.
+  reader: ai
+  rechecked_by: ai
+ignored: Home-prepared hash browns fried in fat, 12.5 g fat.

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: lettuce
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: lettuce
+  verdict: same_food
+  reason: Generic lettuce label; lollo rosso is a covered type
+  reader: ai

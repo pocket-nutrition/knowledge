@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: eel
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: eel
+  verdict: variety
+  reason: Large female eel (capitone), a type of eel.
+  reader: ai

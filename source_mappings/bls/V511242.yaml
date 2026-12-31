@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: beef_heart
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: beef_heart
+  verdict: same_food
+  reason: Frozen beef heart braised without fat; braising is not boiling
+  reader: ai
+  rechecked_by: ai

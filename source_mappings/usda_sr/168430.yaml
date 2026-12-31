@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: lotus_root
+  verdict: same_food
+  reason: Boiled drained lotus root, counted as boiled; values fit
+  reader: ai
+  rechecked_by: ai

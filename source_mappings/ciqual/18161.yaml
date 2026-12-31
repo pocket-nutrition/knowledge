@@ -7,3 +7,10 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18161'
+review:
+  ingredient: chicory_coffee
+  verdict: added_fat
+  reason: Reconstituted with semi-skimmed milk, which changes energy and fat.
+  reader: ai
+  rechecked_by: ai
+ignored: Reconstituted with semi-skimmed milk, which changes energy and fat.

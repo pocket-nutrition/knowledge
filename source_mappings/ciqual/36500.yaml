@@ -5,3 +5,9 @@ label: Oie, viande crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: goose
+  verdict: variety
+  reason: Raw goose meat without skin; leaner cut, values fit.
+  reader: ai
+  rechecked_by: ai

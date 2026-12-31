@@ -6,3 +6,9 @@ meta:
   group: SC
 source: mccance
 source_id: 17-762
+review:
+  ingredient: lemon_curd
+  verdict: same_food
+  reason: Commercial lemon curd as sold; values fit.
+  reader: ai
+  rechecked_by: ai

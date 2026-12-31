@@ -1,4 +1,4 @@
-canonical_ingredient_id: dark_chocolate
+canonical_ingredient_id: null
 confidence: 0.65
 label: Candies, dark chocolate coated coffee beans
 match_method: auto_token
@@ -6,3 +6,9 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '169634'
+review:
+  ingredient: dark_chocolate
+  verdict: other_food
+  reason: Coffee beans coated in chocolate, a confection, not plain dark chocolate
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '2512381'
+review:
+  ingredient: rice_white
+  verdict: same_food
+  reason: Raw long-grain white rice; values fit dry rice.
+  reader: ai

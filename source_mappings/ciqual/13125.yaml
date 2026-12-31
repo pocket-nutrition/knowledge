@@ -1,6 +1,12 @@
-canonical_ingredient_id: lemon
+canonical_ingredient_id: lemon_peel
 confidence: 0.8
 label: Citron, zeste, cru
-match_method: name_fr_before_comma
+match_method: ai_review
 source: ciqual
 source_id: '13125'
+review:
+  ingredient: lemon_peel
+  verdict: same_food
+  reason: Lemon zest only, not the fruit flesh; much higher fibre
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: beef_kidney
+  verdict: same_food
+  reason: Cooked beef kidney; counted as cooked
+  reader: ai

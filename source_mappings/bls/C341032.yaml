@@ -8,3 +8,9 @@ canonical_ingredient_id: maize
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: maize
+  verdict: same_food
+  reason: Boiled maize grain; dry-matter values match the raw BLS row.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '173168'
+review:
+  ingredient: creme_de_menthe
+  verdict: same_food
+  reason: Mint liqueur, 72 proof; matches ingredient.
+  reader: ai

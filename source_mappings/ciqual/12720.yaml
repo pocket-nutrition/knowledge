@@ -6,3 +6,9 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12720'
+review:
+  ingredient: pressed_cheese
+  verdict: same_food
+  reason: Wax-coated pressed cheese; 'non cuite' describes the curd, values fit
+  reader: ai
+  rechecked_by: ai

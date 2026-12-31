@@ -6,3 +6,10 @@ meta:
   group: AN
 source: mccance
 source_id: 11-1118
+review:
+  ingredient: sponge_cake
+  verdict: added_fat
+  reason: Butter icing added; changes fat and sugar
+  reader: ai
+  rechecked_by: ai
+ignored: Butter icing added; changes fat and sugar

@@ -6,3 +6,9 @@ meta:
   group: WAC
 source: mccance
 source_id: 17-698
+review:
+  ingredient: lentil_soup
+  verdict: same_food
+  reason: Canned lentil soup, ready to eat as sold.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,9 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: hyacinth_bean
+  verdict: same_food
+  reason: Boiled mature seeds; values fit the dry seeds after cooking.
+  reader: ai
+  rechecked_by: ai

@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Calculated from 18-536
   food_group: MAG
+review:
+  ingredient: pork_loin_chops
+  verdict: variety
+  reason: Bone-in weighing of the same chop; values include bone.
+  reader: ai

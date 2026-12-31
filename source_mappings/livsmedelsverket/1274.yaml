@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: herring
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: herring
+  verdict: prepared_form
+  reason: Salt-cured Baltic herring; low water, high protein, not fresh
+  reader: ai
+  rechecked_by: ai
+ignored: Salt-cured Baltic herring; low water, high protein, not fresh

@@ -6,3 +6,8 @@ meta:
   category: Soups, Sauces, and Gravies
 source: usda_sr
 source_id: '171604'
+review:
+  ingredient: chili_garlic_sauce
+  verdict: variety
+  reason: Hot red chili pepper sauce, close to chili-garlic; no garlic.
+  reader: ai

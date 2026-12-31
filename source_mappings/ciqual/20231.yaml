@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumes
+review:
+  ingredient: crosne
+  verdict: same_food
+  reader: human
+  reason: Label fits, but protein 7.4 and zero fibre are implausible.
+  rechecked_by: human

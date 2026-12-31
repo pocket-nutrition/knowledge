@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: corn_flake
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: corn_flake
+  verdict: added_fat
+  reason: Chocolate-coated corn flakes; added cocoa and sugar change values.
+  reader: ai
+  rechecked_by: ai
+ignored: Chocolate-coated corn flakes; added cocoa and sugar change values.

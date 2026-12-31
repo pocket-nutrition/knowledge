@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12008'
+review:
+  ingredient: brie
+  verdict: variety
+  reason: Double-cream bloomy-rind cheese, about 30% fat; fat-level variety
+  reader: ai

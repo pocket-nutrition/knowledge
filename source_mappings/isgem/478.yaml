@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: dried_raisin
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: dried_raisin
+  verdict: same_food
+  reason: Rúsínur means raisins; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

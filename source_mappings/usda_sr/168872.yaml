@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168872'
+review:
+  ingredient: oat_bran
+  verdict: same_food
+  reason: Raw oat bran; values consistent.
+  reader: ai

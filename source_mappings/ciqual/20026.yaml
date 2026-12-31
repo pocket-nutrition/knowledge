@@ -5,3 +5,9 @@ label: Endive, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: belgian_endive
+  verdict: same_food
+  reason: French endive means witloof; values match other witloof rows
+  reader: ai
+  rechecked_by: ai

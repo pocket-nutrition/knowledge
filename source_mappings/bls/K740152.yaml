@@ -8,3 +8,8 @@ canonical_ingredient_id: oyster_mushroom
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: oyster_mushroom
+  verdict: same_food
+  reason: Stewed oyster mushroom, counted steamed; values fit.
+  reader: ai

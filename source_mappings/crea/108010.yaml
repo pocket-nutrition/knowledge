@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: deer_meat
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: deer_meat
+  verdict: variety
+  reason: Lean-only raw deer cut; fat level fits the name.
+  reader: ai

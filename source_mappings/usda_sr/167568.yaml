@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '167568'
+review:
+  ingredient: baking_chocolate
+  verdict: same_food
+  reason: Unsweetened baking chocolate squares; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chicken_fat
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chicken_fat
+  verdict: same_food
+  reason: Dutch 'vet kippen' is chicken fat; values fit.
+  reader: ai

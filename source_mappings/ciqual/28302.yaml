@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: pork
+  verdict: variety
+  reason: Raw neck/blade cut; fat level fits this cut.
+  reader: ai

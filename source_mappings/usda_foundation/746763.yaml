@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Beef Products
+review:
+  ingredient: beef
+  verdict: variety
+  reason: Grilled T-bone steak, lean only; values fit grilled beef
+  reader: ai
+  rechecked_by: ai

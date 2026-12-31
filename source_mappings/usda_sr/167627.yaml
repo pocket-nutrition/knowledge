@@ -1,9 +1,15 @@
 source: usda_sr
 source_id: '167627'
-canonical_ingredient_id: blue_corn
+canonical_ingredient_id: null
 label: Mush, blue corn with ash (Navajo)
 cooking_method: boiled
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: blue_corn
+  verdict: other_food
+  reason: Navajo mush with ash, a diluted dish, not the grain.
+  reader: ai
+  rechecked_by: ai

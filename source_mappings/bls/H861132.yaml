@@ -8,3 +8,8 @@ canonical_ingredient_id: silken_tofu
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: silken_tofu
+  verdict: same_food
+  reason: Poached silken tofu, counted as boiled; fits.
+  reader: ai

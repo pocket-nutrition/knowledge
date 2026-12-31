@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: beef
+  verdict: variety
+  reason: Flank steak cut, grilled state recorded correctly
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '790214'
+review:
+  ingredient: rice_flour
+  verdict: same_food
+  reason: White rice flour, unenriched, raw
+  reader: ai

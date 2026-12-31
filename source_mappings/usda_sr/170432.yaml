@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170432'
+review:
+  ingredient: pokeberry_shoot
+  verdict: same_food
+  reason: Raw pokeberry shoots
+  reader: ai

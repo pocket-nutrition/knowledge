@@ -4,3 +4,8 @@ label: Yaourt ou lait fermenté, nature, sucré
 match_method: name_fr_partial
 source: ciqual
 source_id: '19599'
+review:
+  ingredient: yogurt
+  verdict: variety
+  reason: Sweetened plain yogurt; sugar variety
+  reader: ai

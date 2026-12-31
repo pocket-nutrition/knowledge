@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7116'
+review:
+  ingredient: gluten_free_bread
+  verdict: variety
+  reason: White sandwich loaf, a type of gluten-free bread.
+  reader: ai

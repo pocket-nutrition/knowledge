@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12820'
+review:
+  ingredient: goat_cheese
+  verdict: variety
+  reason: Bloomy-rind goat cheese, camembert type
+  reader: ai

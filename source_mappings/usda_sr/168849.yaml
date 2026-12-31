@@ -6,3 +6,9 @@ meta:
   category: Snacks
 source: usda_sr
 source_id: '168849'
+review:
+  ingredient: banana_chip
+  verdict: same_food
+  reason: Banana chips snack as sold; values fit.
+  reader: ai
+  rechecked_by: ai

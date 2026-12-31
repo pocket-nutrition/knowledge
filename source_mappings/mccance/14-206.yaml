@@ -1,6 +1,6 @@
 source: mccance
 source_id: 14-206
-canonical_ingredient_id: asian_pear
+canonical_ingredient_id: null
 label: Pears, Nashi, flesh and skin, raw, weighed with core
 cooking_method: raw
 match_method: auto_ai
@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: Calculated from 14-205
   food_group: FA
+review:
+  ingredient: asian_pear
+  verdict: other_food
+  reader: human
+  reason: Right fruit, but values include inedible core weight, so understated.
+  rechecked_by: human

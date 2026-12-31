@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172423'
+review:
+  ingredient: lupini_bean
+  verdict: same_food
+  reason: Raw mature lupin seeds; protein, fat and fibre match.
+  reader: ai

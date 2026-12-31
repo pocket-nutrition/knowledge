@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18004'
+review:
+  ingredient: coffee
+  verdict: same_food
+  reason: Black brewed coffee ready to drink; values fit.
+  reader: ai

@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: chive
+  verdict: prepared_form
+  reason: Dried chives; the ingredient name means the fresh herb.
+  reader: ai
+  rechecked_by: ai

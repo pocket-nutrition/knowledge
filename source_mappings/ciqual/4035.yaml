@@ -7,3 +7,10 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4035'
+review:
+  ingredient: potato
+  verdict: added_fat
+  reason: Frozen potato noisettes prepared with fat; 6.6 g fat
+  reader: ai
+  rechecked_by: ai
+ignored: Frozen potato noisettes prepared with fat; 6.6 g fat

@@ -13,3 +13,4 @@ states:
     density_g_ml: 0.57
     portion_g: 150
 typical_state: roasted
+part_of: turkey

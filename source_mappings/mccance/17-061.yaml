@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-061
+review:
+  ingredient: demerara_sugar
+  verdict: same_food
+  reason: Demerara sugar; values match.
+  reader: ai

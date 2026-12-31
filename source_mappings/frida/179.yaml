@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rice_starch
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: rice_starch
+  verdict: same_food
+  reason: Rice starch; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2003601'
+review:
+  ingredient: mushroom
+  verdict: variety
+  reason: Crimini, a brown cultivar of the common mushroom.
+  reader: ai

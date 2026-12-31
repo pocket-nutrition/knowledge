@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Literature sources
   food_group: DG
+review:
+  ingredient: drumstick_pods
+  verdict: same_food
+  reason: Raw drumstick pods; values consistent.
+  reader: ai

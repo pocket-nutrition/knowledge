@@ -7,3 +7,10 @@ meta:
   food_group: FA
 source: mccance
 source_id: 14-092
+review:
+  ingredient: dried_fig
+  verdict: same_food
+  reason: Whole dried figs; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

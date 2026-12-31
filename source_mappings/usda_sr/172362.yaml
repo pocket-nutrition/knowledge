@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Fats and Oils
+review:
+  ingredient: soybean_oil
+  verdict: prepared_form
+  reason: Partially hydrogenated industrial fat, fatty acids differ from plain oil
+  reader: ai
+  rechecked_by: ai
+ignored: Partially hydrogenated industrial fat, fatty acids differ from plain oil

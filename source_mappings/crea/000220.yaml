@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: wheat_flour
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: wheat_flour
+  verdict: variety
+  reason: Italian type 00 soft wheat flour; values fit
+  reader: ai
+  rechecked_by: ai

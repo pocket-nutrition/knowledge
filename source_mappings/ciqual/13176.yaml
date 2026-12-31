@@ -7,3 +7,8 @@ match_method: manual
 confidence: 1.0
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: apple
+  verdict: same_food
+  reason: Apple cooked in water, counted as boiled.
+  reader: ai

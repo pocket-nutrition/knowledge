@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: octopus
+  verdict: same_food
+  reason: Cooked octopus, correctly counted as cooked; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: dried_cranberry
+  verdict: same_food
+  reason: Dried sweetened cranberry; values match.
+  reader: ai

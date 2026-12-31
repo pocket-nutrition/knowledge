@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '2710815'
+review:
+  ingredient: apricot
+  verdict: same_food
+  reason: Raw apricot with skin; carbs include fibre.
+  reader: ai

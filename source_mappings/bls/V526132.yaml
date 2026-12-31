@@ -8,3 +8,8 @@ canonical_ingredient_id: lamb_brain
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: lamb_brain
+  verdict: same_food
+  reason: Boiled mutton brain; counted as boiled, which is right.
+  reader: ai

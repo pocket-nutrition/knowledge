@@ -8,3 +8,8 @@ confidence: 0.65
 meta:
   description: Mixed sample including heart, liver and gizzard
   food_group: MG
+review:
+  ingredient: chicken_giblet
+  verdict: same_food
+  reason: 'Mixed raw giblets: heart, liver, gizzard; values fit.'
+  reader: ai

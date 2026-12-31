@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: fresh_sausage
+  verdict: variety
+  reason: Knack/Strasbourg sausage to cook; a fresh sausage type.
+  reader: ai

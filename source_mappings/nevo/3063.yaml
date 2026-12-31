@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: maple_syrup
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: maple_syrup
+  verdict: same_food
+  reason: Maple syrup, values match ciqual; group mislabelled as beverage.
+  reader: ai

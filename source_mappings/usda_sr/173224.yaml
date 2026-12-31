@@ -1,8 +1,14 @@
 source: usda_sr
 source_id: '173224'
-canonical_ingredient_id: pineapple_juice
+canonical_ingredient_id: null
 label: Beverages, pineapple and grapefruit juice drink, canned
 match_method: ai_review
 confidence: 0.9
 meta:
   category: Beverages
+review:
+  ingredient: pineapple_juice
+  verdict: other_food
+  reason: Mixed pineapple and grapefruit juice drink, not pure pineapple juice.
+  reader: ai
+  rechecked_by: ai

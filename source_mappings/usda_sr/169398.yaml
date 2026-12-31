@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169398'
+review:
+  ingredient: epazote
+  verdict: same_food
+  reason: Raw epazote; values match.
+  reader: ai

@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Nut and Seed Products
+review:
+  ingredient: lotus_seed
+  verdict: prepared_form
+  reason: Dried lotus seeds, the usual sold form, correctly counted as dry.
+  reader: ai
+  rechecked_by: ai

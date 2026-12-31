@@ -8,3 +8,8 @@ canonical_ingredient_id: olive_oil
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: olive_oil
+  verdict: same_food
+  reason: Olive oil; values match pure oil.
+  reader: ai

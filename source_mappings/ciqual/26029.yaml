@@ -5,3 +5,8 @@ label: Poisson pané, surgelé, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: battered_fish
+  verdict: same_food
+  reason: Raw frozen breaded fish; fits breaded fish name.
+  reader: ai

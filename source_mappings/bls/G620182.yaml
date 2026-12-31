@@ -8,3 +8,8 @@ canonical_ingredient_id: carrot
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: carrot
+  verdict: same_food
+  reason: Pan-fried without fat; water loss consistent with frying.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: turnip
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: turnip
+  verdict: same_food
+  reason: Gedünstet turnip; steamed, counted steamed matches.
+  reader: ai

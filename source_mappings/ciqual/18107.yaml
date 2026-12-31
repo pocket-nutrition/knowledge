@@ -7,3 +7,8 @@ meta:
   subgroup: boissons sans alcool
 source: ciqual
 source_id: '18107'
+review:
+  ingredient: almond_milk
+  verdict: same_food
+  reason: Unsweetened, unenriched almond beverage; matches almond milk.
+  reader: ai

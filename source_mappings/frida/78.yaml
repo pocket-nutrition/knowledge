@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: lard
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: lard
+  verdict: variety
+  reason: Refined rendered pork lard, a lard type.
+  reader: ai

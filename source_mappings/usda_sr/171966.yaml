@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Finfish and Shellfish Products
+review:
+  ingredient: canned_crab
+  verdict: same_food
+  reason: Canned crab as sold; blue crab is the usual species.
+  reader: ai
+  rechecked_by: ai

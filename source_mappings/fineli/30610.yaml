@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: butter
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: butter
+  verdict: variety
+  reason: Low-sodium butter; values fit.
+  reader: ai

@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: atlantic_seabass
+  verdict: same_food
+  reason: Loup de l'Atlantique is Atlantic wolffish; lean raw fish values fit.
+  reader: ai
+  rechecked_by: ai

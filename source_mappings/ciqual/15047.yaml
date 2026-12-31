@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15047'
+review:
+  ingredient: chia_seeds
+  verdict: same_food
+  reason: Chia seeds are normally sold dried; values fit.
+  reader: ai
+  rechecked_by: ai

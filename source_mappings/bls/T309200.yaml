@@ -8,3 +8,9 @@ canonical_ingredient_id: sole
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: sole
+  verdict: same_food
+  reason: Plain frozen sole, uncooked; values fit raw sole.
+  reader: ai
+  rechecked_by: ai

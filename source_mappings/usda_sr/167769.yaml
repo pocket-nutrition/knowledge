@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: canned_sour_cherry
+  verdict: same_food
+  reason: Canned sour cherries in water, drained; sold as such.
+  reader: ai
+  rechecked_by: ai

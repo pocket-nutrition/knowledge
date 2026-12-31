@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: medlar
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: medlar
+  verdict: same_food
+  reason: Raw medlar; values consistent.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pepperoni
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pepperoni
+  verdict: same_food
+  reason: Cured fermented pepperoni sausage, sold ready to eat.
+  reader: ai

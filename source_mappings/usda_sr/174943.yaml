@@ -6,3 +6,10 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '174943'
+review:
+  ingredient: sponge_cake
+  verdict: added_fat
+  reason: Creme-filled snack cake; filling changes fat and sugar
+  reader: ai
+  rechecked_by: ai
+ignored: Creme-filled snack cake; filling changes fat and sugar

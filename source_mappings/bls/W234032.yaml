@@ -8,3 +8,8 @@ canonical_ingredient_id: bologna
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: bologna
+  verdict: same_food
+  reason: Boiled Fleischwurst; boiling only, values fit
+  reader: ai

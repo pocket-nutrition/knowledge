@@ -6,3 +6,10 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '28550'
+review:
+  ingredient: pork_belly
+  verdict: prepared_form
+  reason: Salt-cured (demi-sel) belly, not fresh belly.
+  reader: ai
+  rechecked_by: ai
+ignored: Salt-cured (demi-sel) belly, not fresh belly.

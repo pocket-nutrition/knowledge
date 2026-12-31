@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: msg
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: msg
+  verdict: same_food
+  reason: Monosodium glutamate; zero energy fits.
+  reader: ai

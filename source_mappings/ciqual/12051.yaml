@@ -7,3 +7,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12051'
+review:
+  ingredient: mont_d_or_vacherin
+  verdict: same_food
+  reason: Mont d'Or cheese sold as such; values fit.
+  reader: ai

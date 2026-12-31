@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: red_cabbage
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: red_cabbage
+  verdict: same_food
+  reason: Red cabbage raw; matches ingredient.
+  reader: ai

@@ -4,3 +4,9 @@ canonical_ingredient_id: custard
 label: Crème aux oeufs (petit pot de crème chocolat, vanille, etc.), rayon frais
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: custard
+  verdict: variety
+  reason: Egg custard pot, flavoured; covered by the name custard
+  reader: ai
+  rechecked_by: ai

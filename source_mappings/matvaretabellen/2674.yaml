@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: serrano_ham
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: serrano_ham
+  verdict: same_food
+  reason: Serrano ham; values fit, slightly higher fat.
+  reader: ai

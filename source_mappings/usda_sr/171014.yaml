@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '171014'
+review:
+  ingredient: wheat_germ_oil
+  verdict: same_food
+  reason: Wheat germ oil; values match.
+  reader: ai

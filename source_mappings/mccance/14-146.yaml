@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   group: FA
+review:
+  ingredient: canned_mandarin_orange
+  verdict: same_food
+  reason: Canned mandarins in juice, as sold; values fit.
+  reader: ai
+  rechecked_by: ai

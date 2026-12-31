@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: turkey_egg
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: turkey_egg
+  verdict: same_food
+  reason: Raw whole turkey egg; kcal somewhat low, still same food.
+  reader: ai

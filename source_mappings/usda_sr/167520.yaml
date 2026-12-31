@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '167520'
+review:
+  ingredient: pie_crust
+  verdict: variety
+  reason: Graham cracker ready crust, a pie crust variety.
+  reader: ai

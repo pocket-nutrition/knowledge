@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Soups, Sauces, and Gravies
+review:
+  ingredient: beef_broth
+  verdict: variety
+  reason: Lower-sodium ready-to-serve beef broth; same food, lower salt.
+  reader: ai

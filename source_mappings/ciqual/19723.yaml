@@ -4,3 +4,8 @@ label: Yaourt ou lait fermenté, nature, enrichi en vitamine D
 match_method: name_fr_partial
 source: ciqual
 source_id: '19723'
+review:
+  ingredient: yogurt
+  verdict: variety
+  reason: Plain yogurt, vitamin D fortified; variety
+  reader: ai

@@ -6,3 +6,10 @@ meta:
   group: glaces et sorbets
 source: ciqual
 source_id: '39528'
+review:
+  ingredient: sorbet
+  verdict: added_fat
+  reason: Includes cone wafer and coating, which add fat and carbohydrate.
+  reader: ai
+  rechecked_by: ai
+ignored: Includes cone wafer and coating, which add fat and carbohydrate.

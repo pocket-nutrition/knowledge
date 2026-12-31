@@ -8,3 +8,8 @@ canonical_ingredient_id: gnocchi
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: gnocchi
+  verdict: same_food
+  reason: Boiled then baked gnocchi; fat 0.8 means no added fat.
+  reader: ai

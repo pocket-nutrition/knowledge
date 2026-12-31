@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: soy_flour
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: soy_flour
+  verdict: variety
+  reason: Soy flour about 20% fat; name covers fat level.
+  reader: ai

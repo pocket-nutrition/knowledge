@@ -7,3 +7,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '20304'
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Steamed broccoli; values fit.
+  reader: ai

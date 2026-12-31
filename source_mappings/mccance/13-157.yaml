@@ -4,3 +4,8 @@ label: Asparagus, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-157
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: Raw, tough base removed; values fit.
+  reader: ai

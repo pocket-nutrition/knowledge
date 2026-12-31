@@ -6,3 +6,9 @@ meta:
   group: WAC
 source: mccance
 source_id: 17-712
+review:
+  ingredient: vegetable_soup
+  verdict: variety
+  reason: Canned vegetable soup as sold; values fit.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,10 @@ meta:
   group: H
 source: mccance
 source_id: 13-803
+review:
+  ingredient: asafoetida
+  verdict: same_food
+  reason: Asafoetida resin, sold as a dry spice; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

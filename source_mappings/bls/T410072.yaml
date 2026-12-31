@@ -8,3 +8,8 @@ canonical_ingredient_id: salmon
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: salmon
+  verdict: same_food
+  reason: Grilled salmon, no added fat; values fit.
+  reader: ai

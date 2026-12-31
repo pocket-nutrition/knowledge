@@ -5,3 +5,8 @@ label: Échalote, crue
 cooking_method: raw
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: shallot
+  verdict: same_food
+  reason: Raw shallot, matches ingredient.
+  reader: ai

@@ -5,3 +5,9 @@ label: Chou de Bruxelles, surgelé, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: brussels_sprout
+  verdict: same_food
+  reason: Plain frozen raw sprouts; values match fresh.
+  reader: ai
+  rechecked_by: ai

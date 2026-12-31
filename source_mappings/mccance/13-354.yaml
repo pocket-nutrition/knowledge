@@ -7,3 +7,9 @@ meta:
   group: DG
 source: mccance
 source_id: 13-354
+review:
+  ingredient: acorn_squash
+  verdict: same_food
+  reason: Acorn squash baked without fat, correctly counted as roasted
+  reader: ai
+  rechecked_by: ai

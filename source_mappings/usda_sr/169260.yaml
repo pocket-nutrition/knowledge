@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169260'
+review:
+  ingredient: okra
+  verdict: same_food
+  reason: Raw okra, counted raw
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   group: FA
+review:
+  ingredient: custard_apple
+  verdict: same_food
+  reason: Custard apple flesh (Annona reticulata); values fit.
+  reader: ai

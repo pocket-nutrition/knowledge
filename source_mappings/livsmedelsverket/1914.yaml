@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: madeira_wine
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: madeira_wine
+  verdict: same_food
+  reason: Madeira-type fortified wine 18%; values fit.
+  reader: ai

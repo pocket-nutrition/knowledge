@@ -8,3 +8,8 @@ canonical_ingredient_id: egg_noodle
 confidence: 0.8
 match_method: manual
 cooking_method: dry
+review:
+  ingredient: egg_noodle
+  verdict: same_food
+  reason: Dried egg noodles, uncooked ('okokta'); values fit.
+  reader: ai

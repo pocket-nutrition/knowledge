@@ -1,9 +1,15 @@
 source: usda_sr
 source_id: '174301'
-canonical_ingredient_id: soy_protein_isolate
+canonical_ingredient_id: soy_protein
 label: Soy protein concentrate, produced by acid wash
 cooking_method: dry
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: soy_protein
+  verdict: variety
+  reason: 'Concentrate, not isolate: 64 g protein, 25 g carbohydrate.'
+  reader: ai
+  rechecked_by: ai

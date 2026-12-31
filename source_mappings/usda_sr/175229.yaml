@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '175229'
+review:
+  ingredient: soy_yogurt
+  verdict: variety
+  reason: SILK key lime flavour of soy yogurt
+  reader: ai

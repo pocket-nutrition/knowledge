@@ -6,3 +6,8 @@ meta:
   group: OC
 source: mccance
 source_id: 17-045
+review:
+  ingredient: sunflower_oil
+  verdict: same_food
+  reason: Mean of 46 sunflower oil samples; consistent.
+  reader: ai

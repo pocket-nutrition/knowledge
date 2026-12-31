@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: soy_meal
+  verdict: same_food
+  reason: Defatted soy meal; values fit
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11004'
+review:
+  ingredient: pickle
+  verdict: same_food
+  reason: Cornichon in vinegar; pickled gherkin, values fit.
+  reader: ai

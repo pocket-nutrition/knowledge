@@ -1,8 +1,14 @@
 source: usda_sr
 source_id: '173175'
-canonical_ingredient_id: fruit_juice
+canonical_ingredient_id: null
 label: Beverages, Acai berry drink, fortified
 match_method: ai_review
 confidence: 0.9
 meta:
   category: Beverages
+review:
+  ingredient: fruit_juice
+  verdict: other_food
+  reason: Fortified acai drink with added nutrients, not plain fruit juice.
+  reader: ai
+  rechecked_by: ai

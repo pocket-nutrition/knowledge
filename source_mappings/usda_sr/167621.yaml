@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: walrus
+  verdict: prepared_form
+  reason: Dried walrus meat; the ingredient means fresh meat.
+  reader: ai
+  rechecked_by: ai

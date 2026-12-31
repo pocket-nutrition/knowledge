@@ -4,6 +4,12 @@ label: Catfish, raw
 meta:
   foodex2: A0FBD
   name_original: Steinbit, rå
-canonical_ingredient_id: catfish
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: catfish
+  verdict: other_food
+  reason: Norwegian steinbit is Atlantic wolffish, a marine fish, not catfish.
+  reader: ai
+  rechecked_by: ai

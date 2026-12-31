@@ -4,3 +4,8 @@ label: Poire Williams, chair sans peau, crue
 match_method: name_fr_partial
 source: ciqual
 source_id: '13189'
+review:
+  ingredient: pear
+  verdict: variety
+  reason: Williams cultivar, flesh without skin; a cut of pear.
+  reader: ai

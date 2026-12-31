@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: JA
+review:
+  ingredient: pollock
+  verdict: same_food
+  reason: Baked coley counted as roasted; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '169586'
+review:
+  ingredient: peanut_brittle
+  verdict: same_food
+  reason: Peanut brittle from recipe; values fit.
+  reader: ai

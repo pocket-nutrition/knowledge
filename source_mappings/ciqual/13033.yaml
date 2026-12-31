@@ -6,3 +6,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: green_olive
+  verdict: same_food
+  reason: Table green olive in brine, drained; typical retail form.
+  reader: ai

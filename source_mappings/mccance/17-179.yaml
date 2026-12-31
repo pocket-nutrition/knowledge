@@ -6,3 +6,8 @@ meta:
   group: PCA
 source: mccance
 source_id: 17-179
+review:
+  ingredient: lemonade
+  verdict: same_food
+  reason: Commercial lemonade samples; values consistent.
+  reader: ai

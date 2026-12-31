@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: wax_bean
+  verdict: prepared_form
+  reason: Canned drained wax beans; the ingredient means fresh beans.
+  reader: ai
+  rechecked_by: ai

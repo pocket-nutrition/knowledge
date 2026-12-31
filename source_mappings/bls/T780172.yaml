@@ -8,3 +8,8 @@ canonical_ingredient_id: oyster
 confidence: 0.85
 match_method: ai_review
 cooking_method: grilled
+review:
+  ingredient: oyster
+  verdict: same_food
+  reason: Grilled oyster counted grilled; no sauce or breading evident.
+  reader: ai

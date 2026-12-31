@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: salmon
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: salmon
+  verdict: same_food
+  reason: Fresh raw salmon; values fit normal variation.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16050'
+review:
+  ingredient: virgin_coconut_oil
+  verdict: same_food
+  reason: Virgin coconut oil, pure fat, values fit.
+  reader: ai

@@ -6,3 +6,10 @@ meta:
   group: H
 source: mccance
 source_id: 13-879
+review:
+  ingredient: paprika
+  verdict: same_food
+  reason: Paprika spice; values identical to Ciqual
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

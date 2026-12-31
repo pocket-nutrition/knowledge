@@ -8,3 +8,9 @@ canonical_ingredient_id: halloumi_cheese
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: halloumi_cheese
+  verdict: same_food
+  reason: Halloumi grilled without added fat; cooking is only a state.
+  reader: ai
+  rechecked_by: ai

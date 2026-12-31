@@ -6,3 +6,9 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '173461'
+review:
+  ingredient: dulce_de_leche
+  verdict: same_food
+  reason: Dulce de leche as sold; values fit.
+  reader: ai
+  rechecked_by: ai

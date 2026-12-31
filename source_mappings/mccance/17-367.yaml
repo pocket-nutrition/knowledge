@@ -6,3 +6,8 @@ meta:
   group: WY
 source: mccance
 source_id: 17-367
+review:
+  ingredient: salt
+  verdict: same_food
+  reason: Table salt; values fit.
+  reader: ai

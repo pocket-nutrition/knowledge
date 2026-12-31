@@ -7,3 +7,8 @@ meta:
   subgroup: fruits
 source: ciqual
 source_id: '13552'
+review:
+  ingredient: longan
+  verdict: same_food
+  reason: Raw longan flesh; values fit.
+  reader: ai

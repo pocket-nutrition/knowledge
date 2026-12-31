@@ -6,3 +6,8 @@ meta:
   group: SEC
 source: mccance
 source_id: 17-683
+review:
+  ingredient: fudge
+  verdict: same_food
+  reason: Homemade fudge recipe; values fit fudge.
+  reader: ai

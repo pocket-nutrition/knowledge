@@ -7,3 +7,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169392'
+review:
+  ingredient: chinese_broccoli
+  verdict: same_food
+  reason: Cooked Chinese broccoli; values fit.
+  reader: ai

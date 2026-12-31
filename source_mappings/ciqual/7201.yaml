@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7201'
+review:
+  ingredient: sandwich_bread
+  verdict: variety
+  reason: Crustless pain de mie, a cut of sandwich bread
+  reader: ai

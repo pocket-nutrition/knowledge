@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_foundation
 source_id: '1999631'
+review:
+  ingredient: almond_milk
+  verdict: same_food
+  reason: Unsweetened plain almond milk, shelf stable.
+  reader: ai

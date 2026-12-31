@@ -6,3 +6,10 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Soups, Sauces, and Gravies
+review:
+  ingredient: green_pea_soup
+  verdict: prepared_form
+  reason: Undiluted condensed soup, about twice the values of ready soup.
+  reader: ai
+  rechecked_by: ai
+ignored: Undiluted condensed soup, about twice the values of ready soup.

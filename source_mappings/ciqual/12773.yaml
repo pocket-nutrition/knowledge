@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12773'
+review:
+  ingredient: tome
+  verdict: same_food
+  reason: Tomme des Pyrénées, named in the ingredient's French names.
+  reader: ai

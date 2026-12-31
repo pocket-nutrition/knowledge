@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2259796'
+review:
+  ingredient: feta_cheese
+  verdict: variety
+  reason: Cow-milk feta, crumbled; a cut of a variant
+  reader: ai

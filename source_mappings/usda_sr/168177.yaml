@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: asian_pear
+  verdict: same_food
+  reason: Asian pear raw; label matches, values plausible.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169274'
+review:
+  ingredient: purslane
+  verdict: same_food
+  reason: Raw purslane, carbs include fibre; plausible.
+  reader: ai

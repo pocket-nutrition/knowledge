@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '167747'
+review:
+  ingredient: lemon_juice
+  verdict: same_food
+  reason: Raw lemon juice; values fit, carbs include fibre
+  reader: ai

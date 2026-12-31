@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2647438'
+review:
+  ingredient: monterey_jack_cheese
+  verdict: same_food
+  reason: Monterey Jack cheese; values fit.
+  reader: ai

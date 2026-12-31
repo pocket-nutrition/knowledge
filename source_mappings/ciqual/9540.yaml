@@ -2,8 +2,13 @@ source: ciqual
 source_id: '9540'
 canonical_ingredient_id: buckwheat_flour
 label: Farine de sarrasin
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: buckwheat_flour
+  verdict: same_food
+  reason: Buckwheat flour, dry; values fit.
+  reader: ai

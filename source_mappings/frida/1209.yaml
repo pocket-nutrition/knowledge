@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: french_fries
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: french_fries
+  verdict: same_food
+  reason: Fast-food fries as sold; lower water explains higher energy.
+  reader: ai
+  rechecked_by: ai

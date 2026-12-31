@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12847'
+review:
+  ingredient: goat_cheese
+  verdict: variety
+  reason: Rocamadour goat cheese, a named variety
+  reader: ai

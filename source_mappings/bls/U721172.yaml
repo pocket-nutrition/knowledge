@@ -4,7 +4,13 @@ label: Sheep chop (loin) grilled
 meta:
   group: U
   name_de: Schaf Kotelett, gegrillt
-canonical_ingredient_id: lamb_chop
+canonical_ingredient_id: mutton
 confidence: 0.85
 match_method: ai_review
 cooking_method: grilled
+review:
+  ingredient: mutton
+  verdict: variety
+  reason: Grilled adult sheep chop; BLS lists lamb chop separately
+  reader: ai
+  rechecked_by: ai

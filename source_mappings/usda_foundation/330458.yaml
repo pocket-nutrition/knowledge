@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_foundation
 source_id: '330458'
+review:
+  ingredient: coconut_oil
+  verdict: same_food
+  reason: Coconut oil; kcal 833 inconsistent with its fat value
+  reader: ai

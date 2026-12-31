@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: heavy_cream
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: heavy_cream
+  verdict: same_food
+  reason: Whipping cream 35.5% fat; values fit.
+  reader: ai

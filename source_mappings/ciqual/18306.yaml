@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18306'
+review:
+  ingredient: aloe_vera_juice
+  verdict: variety
+  reason: Sweetened aloe drink; name 'aloe vera drink' covers it.
+  reader: ai

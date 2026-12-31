@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: sea_spider
+  verdict: same_food
+  reason: Spider crab, boiled and counted as boiled
+  reader: ai
+  rechecked_by: ai

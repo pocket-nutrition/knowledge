@@ -8,3 +8,9 @@ canonical_ingredient_id: sauerkraut
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: sauerkraut
+  verdict: same_food
+  reason: Plain sauerkraut pan-fried without fat; 0.6 g fat confirms
+  reader: ai
+  rechecked_by: ai

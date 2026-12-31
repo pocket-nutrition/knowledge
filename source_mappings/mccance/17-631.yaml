@@ -1,8 +1,14 @@
 source: mccance
 source_id: 17-631
-canonical_ingredient_id: bechamel_sauce
+canonical_ingredient_id: null
 label: Sauce, traditional cook in, white sauce based
 match_method: ai_review
 confidence: 0.9
 meta:
   group: WC
+review:
+  ingredient: bechamel_sauce
+  verdict: other_food
+  reason: Average of cook-in wine, cheese and creamy sauces, not béchamel.
+  reader: ai
+  rechecked_by: ai

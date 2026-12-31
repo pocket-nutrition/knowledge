@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sturgeon
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: sturgeon
+  verdict: same_food
+  reason: Fresh sturgeon (storione); values fit.
+  reader: ai

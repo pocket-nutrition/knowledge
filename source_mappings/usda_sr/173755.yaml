@@ -6,3 +6,10 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '173755'
+review:
+  ingredient: carob_flour
+  verdict: same_food
+  reason: Carob flour, sold dry; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

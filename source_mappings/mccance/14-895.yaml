@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: Literature sources
   food_group: G
+review:
+  ingredient: breadnut_seed
+  verdict: prepared_form
+  reason: Dried seeds; ingredient is the fresh seed, with a raw row.
+  reader: ai
+  rechecked_by: ai

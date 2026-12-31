@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170068'
+review:
+  ingredient: watercress
+  verdict: same_food
+  reason: Raw watercress; values consistent
+  reader: ai

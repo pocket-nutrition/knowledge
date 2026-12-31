@@ -4,3 +4,8 @@ label: Nèfle du Japon, chair et peau, sans noyau, crue
 match_method: name_fr_partial
 source: ciqual
 source_id: '13564'
+review:
+  ingredient: loquat
+  verdict: same_food
+  reason: Raw Japanese loquat (nèfle du Japon); values fit.
+  reader: ai

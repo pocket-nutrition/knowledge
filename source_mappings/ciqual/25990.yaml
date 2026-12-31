@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: mahi_mahi
+  verdict: same_food
+  reason: Cooked mahi-mahi flesh; counted as cooked.
+  reader: ai

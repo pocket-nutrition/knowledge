@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: squash
+  verdict: variety
+  reason: Green zucchini, a summer squash cultivar
+  reader: ai

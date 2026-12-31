@@ -8,3 +8,8 @@ canonical_ingredient_id: mixed_vegetables
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: mixed_vegetables
+  verdict: same_food
+  reason: Stewed mix; steamed label fits.
+  reader: ai

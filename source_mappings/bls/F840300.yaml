@@ -4,7 +4,13 @@ label: Currant (grape dried)
 meta:
   group: F
   name_de: Korinthe (Weinbeere getrocknet)
-canonical_ingredient_id: currant
+canonical_ingredient_id: dried_raisin
 confidence: 0.95
-match_method: auto_precise
-cooking_method: raw
+match_method: ai_review
+cooking_method: dry
+review:
+  ingredient: dried_raisin
+  verdict: variety
+  reason: Korinthe is a small dried grape, not redcurrant.
+  reader: ai
+  rechecked_by: ai

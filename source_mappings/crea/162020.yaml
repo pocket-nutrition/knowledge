@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: fontina_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: fontina_cheese
+  verdict: same_food
+  reason: Fontina cheese; slightly lower fat, within tolerance.
+  reader: ai

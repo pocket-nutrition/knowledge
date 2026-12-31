@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: tuna
+  verdict: variety
+  reason: Germon (white tuna, albacore); raw tuna species.
+  reader: ai

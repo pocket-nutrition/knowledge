@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17350'
+review:
+  ingredient: grapeseed_oil
+  verdict: same_food
+  reason: Grapeseed oil; values match
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12119'
+review:
+  ingredient: sheep_cheese
+  verdict: variety
+  reason: Ossau-Iraty, a specific sheep cheese; variety.
+  reader: ai

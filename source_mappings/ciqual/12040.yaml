@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12040'
+review:
+  ingredient: langres
+  verdict: same_food
+  reason: Langres cheese; values fit.
+  reader: ai

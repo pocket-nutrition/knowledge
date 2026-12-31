@@ -1,8 +1,15 @@
-canonical_ingredient_id: garlic_pasta_sauce
+canonical_ingredient_id: marinara_sauce
 confidence: 0.65
 label: Sauce, pasta, spaghetti/marinara, ready-to-serve
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Soups, Sauces, and Gravies
 source: usda_foundation
 source_id: '332282'
+review:
+  ingredient: marinara_sauce
+  verdict: same_food
+  reason: Generic tomato marinara sauce, not a garlic pasta sauce.
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

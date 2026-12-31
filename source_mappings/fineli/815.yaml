@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whitefish
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whitefish
+  verdict: same_food
+  reason: Raw whitefish (powan/lavaret); values consistent
+  reader: ai

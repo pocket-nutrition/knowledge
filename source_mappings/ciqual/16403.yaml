@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16403'
+review:
+  ingredient: butter
+  verdict: variety
+  reason: Salted butter, 80% fat; values fit.
+  reader: ai

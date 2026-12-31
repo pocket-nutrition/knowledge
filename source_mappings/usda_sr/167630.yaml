@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '167630'
+review:
+  ingredient: chilchen_red_berry
+  verdict: same_food
+  reason: Navajo red berry beverage; same drink.
+  reader: ai

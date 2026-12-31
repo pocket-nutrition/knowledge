@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '171869'
+review:
+  ingredient: tonic_water
+  verdict: same_food
+  reason: Carbonated tonic water; matches ingredient.
+  reader: ai

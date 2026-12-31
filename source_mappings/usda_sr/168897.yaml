@@ -7,3 +7,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168897'
+review:
+  ingredient: wild_rice
+  verdict: same_food
+  reason: Cooked wild rice, counted cooked.
+  reader: ai

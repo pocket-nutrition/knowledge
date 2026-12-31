@@ -6,3 +6,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: smoked_herring
+  verdict: added_fat
+  reason: Smoked herring packed in oil.
+  reader: ai
+  rechecked_by: ai
+ignored: Smoked herring packed in oil.

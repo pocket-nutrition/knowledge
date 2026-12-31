@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: celery
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: celery
+  verdict: same_food
+  reason: Label is plainly raw celery; higher protein is a table difference.
+  reader: ai
+  rechecked_by: ai

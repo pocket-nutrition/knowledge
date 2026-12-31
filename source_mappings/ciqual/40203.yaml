@@ -1,9 +1,14 @@
 source: ciqual
 source_id: '40203'
-canonical_ingredient_id: tongue
+canonical_ingredient_id: beef_tongue
 label: Langue, boeuf, cuite
 cooking_method: cooked
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: beef_tongue
+  verdict: same_food
+  reason: Cooked beef tongue, counted as cooked; fits.
+  reader: ai

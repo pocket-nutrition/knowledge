@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '8290'
+review:
+  ingredient: tarama
+  verdict: variety
+  reason: Smoked-salmon tarama; a flavour version the name covers.
+  reader: ai

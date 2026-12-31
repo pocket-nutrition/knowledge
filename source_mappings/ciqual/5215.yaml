@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '5215'
+review:
+  ingredient: white_wine
+  verdict: same_food
+  reason: Dry white wine, generic; values fit wine.
+  reader: ai

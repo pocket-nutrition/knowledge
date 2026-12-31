@@ -2,8 +2,13 @@ source: usda_foundation
 source_id: '2710840'
 canonical_ingredient_id: sorghum_flour
 label: Sorghum flour, white, pearled, unenriched, dry, raw
-cooking_method: dry
+cooking_method: raw
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: sorghum_flour
+  verdict: same_food
+  reason: Dry white pearled sorghum flour; values fit.
+  reader: ai

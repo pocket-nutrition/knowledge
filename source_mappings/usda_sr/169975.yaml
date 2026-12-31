@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169975'
+review:
+  ingredient: cabbage
+  verdict: same_food
+  reason: Raw cabbage; values fit, carbs include fibre.
+  reader: ai

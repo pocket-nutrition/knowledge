@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '167521'
+review:
+  ingredient: pie_crust
+  verdict: variety
+  reason: Chocolate cookie-crumb ready crust, a crust variety.
+  reader: ai

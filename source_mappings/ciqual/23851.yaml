@@ -4,3 +4,9 @@ label: Gaufre moelleuse (type bruxelloise ou liégeoise), nature ou sucrée, pr�
 match_method: name_fr_partial
 source: ciqual
 source_id: '23851'
+review:
+  ingredient: waffle
+  verdict: variety
+  reason: Packaged soft waffle, baked good sold as such.
+  reader: ai
+  rechecked_by: ai

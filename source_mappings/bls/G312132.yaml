@@ -8,3 +8,8 @@ canonical_ingredient_id: broccoli
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Boiled broccoli, no added fat; values fit.
+  reader: ai

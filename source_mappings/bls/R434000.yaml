@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whipped_cream_stabilizer
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: whipped_cream_stabilizer
+  verdict: same_food
+  reason: Whipped cream stabilizer powder, carbohydrate-based, values fit.
+  reader: ai

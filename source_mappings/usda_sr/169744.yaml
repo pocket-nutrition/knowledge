@@ -7,3 +7,9 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '169744'
+review:
+  ingredient: khorasan_wheat
+  verdict: same_food
+  reason: Cooked khorasan wheat, counted as cooked; values fit
+  reader: ai
+  rechecked_by: ai

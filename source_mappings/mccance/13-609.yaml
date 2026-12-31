@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: Calculated from raw sweetcorn (13-508)
   food_group: DI
+review:
+  ingredient: sweet_corn
+  verdict: prepared_form
+  reason: Dried sweet corn; the name means fresh corn
+  reader: ai
+  rechecked_by: ai

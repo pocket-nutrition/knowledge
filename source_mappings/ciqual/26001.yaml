@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '26001'
-canonical_ingredient_id: sea_bas
+canonical_ingredient_id: null
 label: Bar rayé ou bar d'Amérique, cru
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: sea_bas
+  verdict: other_food
+  reason: Striped bass, an American species distinct from European sea bass.
+  reader: ai
+  rechecked_by: ai

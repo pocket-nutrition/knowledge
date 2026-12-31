@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: butter
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: butter
+  verdict: same_food
+  reason: Butter, fat 81.3; values fit.
+  reader: ai

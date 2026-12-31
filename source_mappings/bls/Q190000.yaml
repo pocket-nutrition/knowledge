@@ -8,3 +8,8 @@ canonical_ingredient_id: almond_oil
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: almond_oil
+  verdict: same_food
+  reason: Almond oil; pure fat, values fit.
+  reader: ai

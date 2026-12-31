@@ -19,3 +19,6 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: ml
+made_from:
+  ingredient: rice_bran
+  process: pressed_oil

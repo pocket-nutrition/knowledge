@@ -4,3 +4,8 @@ label: Tzatziki à base de fromage frais, préemballé
 match_method: name_fr_partial
 source: ciqual
 source_id: '19864'
+review:
+  ingredient: tzatziki
+  verdict: variety
+  reason: Fresh-cheese tzatziki, fattier recipe the name covers.
+  reader: ai

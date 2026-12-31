@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '1024'
+review:
+  ingredient: calvados
+  verdict: same_food
+  reason: Eau de vie type calvados; same apple spirit, sparse values.
+  reader: ai

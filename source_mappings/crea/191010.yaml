@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: lard
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: lard
+  verdict: same_food
+  reason: Spreadable rendered lard; values fit.
+  reader: ai

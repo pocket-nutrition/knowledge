@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 6 samples;
   food_group: FA
+review:
+  ingredient: asian_pear
+  verdict: same_food
+  reason: Nashi pear, flesh and skin, raw; label matches.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: GA
+review:
+  ingredient: tiger_nuts
+  verdict: same_food
+  reason: Dried tigernuts, values fit a starchy dried tuber nut.
+  reader: ai

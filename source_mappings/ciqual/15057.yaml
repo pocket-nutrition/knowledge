@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: peanut
+  verdict: variety
+  reason: Flavoured roasted peanut; values remain close to plain roasted peanut.
+  reader: ai
+  rechecked_by: ai

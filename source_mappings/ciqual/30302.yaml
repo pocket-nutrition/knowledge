@@ -2,8 +2,14 @@ source: ciqual
 source_id: '30302'
 canonical_ingredient_id: dry_sausage
 label: Saucisson sec pur porc, qualité supérieure
-cooking_method: cooked
+cooking_method: dry
 match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: dry_sausage
+  verdict: variety
+  reason: Superior pure-pork dry sausage; cured and dried, not cooked.
+  reader: ai
+  rechecked_by: ai

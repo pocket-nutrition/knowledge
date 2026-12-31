@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: lime
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: lime
+  verdict: same_food
+  reason: Raw lime; values consistent.
+  reader: ai

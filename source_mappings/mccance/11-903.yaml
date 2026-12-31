@@ -4,3 +4,8 @@ label: Semolina, raw
 match_method: auto_precise
 source: mccance
 source_id: 11-903
+review:
+  ingredient: semolina
+  verdict: same_food
+  reason: Raw semolina; values fit
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31067'
+review:
+  ingredient: molasses
+  verdict: same_food
+  reason: Cane molasses; values fit molasses.
+  reader: ai

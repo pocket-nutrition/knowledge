@@ -7,3 +7,8 @@ meta:
   food_group: MG
 source: mccance
 source_id: 18-402
+review:
+  ingredient: lamb_kidney
+  verdict: same_food
+  reason: Raw lamb kidney; values match
+  reader: ai

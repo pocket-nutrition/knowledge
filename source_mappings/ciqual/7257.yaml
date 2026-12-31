@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7257'
+review:
+  ingredient: english_muffin
+  verdict: same_food
+  reason: Pre-packaged English muffin; values plausible.
+  reader: ai

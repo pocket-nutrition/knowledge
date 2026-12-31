@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: walnut
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: walnut
+  verdict: variety
+  reason: Fresh-type walnuts with higher moisture, still walnut
+  reader: ai

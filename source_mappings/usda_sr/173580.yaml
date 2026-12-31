@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Fats and Oils
+review:
+  ingredient: margarine
+  verdict: variety
+  reason: Margarine-like spread at 40% fat, lower fat level.
+  reader: ai

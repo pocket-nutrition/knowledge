@@ -5,3 +5,8 @@ label: Coriander leaves, dried
 cooking_method: dry
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: dried_cilantro
+  verdict: same_food
+  reason: Dried coriander leaf; values fit.
+  reader: ai

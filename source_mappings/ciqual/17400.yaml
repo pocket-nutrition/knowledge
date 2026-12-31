@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17400'
+review:
+  ingredient: sesame_oil
+  verdict: same_food
+  reason: Sesame oil; values match pure oil
+  reader: ai

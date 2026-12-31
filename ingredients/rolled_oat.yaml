@@ -4,10 +4,12 @@ names:
     name: rolled oat
     aliases:
     - oat flakes
+    - oatmeal
   fr:
     name: flocon d’avoine
     aliases:
     - avoine en flocons
+    - gruau d’avoine
 serving_mode: weight
 food_group: cereal
 states:
@@ -15,6 +17,8 @@ states:
     portion_g: 40.0
     density_g_ml: 0.37
   raw: {}
+  cooked:
+    density_g_ml: 1.01
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
@@ -22,3 +26,4 @@ serving_unit_types:
 - tablespoon
 - cup
 display_unit: g
+extends: oat

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: goose
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: goose
+  verdict: same_food
+  reason: Raw goose with skin, matches ingredient.
+  reader: ai

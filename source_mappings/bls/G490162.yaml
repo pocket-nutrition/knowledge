@@ -8,3 +8,8 @@ canonical_ingredient_id: garlic
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: garlic
+  verdict: same_food
+  reason: Baked garlic, counted as roasted; no added fat.
+  reader: ai

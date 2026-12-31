@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: veal_breast
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: veal_breast
+  verdict: same_food
+  reason: Frozen veal breast braised without fat; values fit.
+  reader: ai
+  rechecked_by: ai

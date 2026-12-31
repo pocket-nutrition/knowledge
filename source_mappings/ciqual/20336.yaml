@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: spinach
+  verdict: same_food
+  reason: Spinach boiled in water; values fit
+  reader: ai

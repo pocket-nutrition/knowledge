@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: pistachio
+  verdict: same_food
+  reason: Roasted pistachio counted roasted; salt adds minor change.
+  reader: ai

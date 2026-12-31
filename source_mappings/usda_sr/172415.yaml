@@ -6,3 +6,8 @@ meta:
   category: Poultry Products
 source: usda_sr
 source_id: '172415'
+review:
+  ingredient: goose_liver
+  verdict: same_food
+  reason: Raw goose liver; values fit.
+  reader: ai

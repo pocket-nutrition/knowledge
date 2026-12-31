@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31027'
+review:
+  ingredient: candied_fruit
+  verdict: same_food
+  reason: Fruit confit is candied fruit; matches the ingredient.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: fresh_mozzarella_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: fresh_mozzarella_cheese
+  verdict: variety
+  reason: Fresh buffalo-milk mozzarella; a variety of mozzarella.
+  reader: ai

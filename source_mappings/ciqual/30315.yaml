@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '30315'
+review:
+  ingredient: chorizo
+  verdict: same_food
+  reason: Chorizo sausage, raw; values fit.
+  reader: ai

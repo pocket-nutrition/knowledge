@@ -6,3 +6,10 @@ meta:
   category: Breakfast Cereals
 source: usda_sr
 source_id: '173912'
+review:
+  ingredient: puffed_rice
+  verdict: same_food
+  reason: Generic puffed rice, fortified; macronutrients fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 5 samples. Flesh only
   food_group: DG
+review:
+  ingredient: matoki
+  verdict: same_food
+  reason: Raw matoke flesh; values fit.
+  reader: ai

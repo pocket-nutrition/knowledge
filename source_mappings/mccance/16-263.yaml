@@ -4,3 +4,8 @@ label: Squid, raw
 match_method: auto_precise
 source: mccance
 source_id: 16-263
+review:
+  ingredient: squid
+  verdict: same_food
+  reason: Squid raw; values fit.
+  reader: ai

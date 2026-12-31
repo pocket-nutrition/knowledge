@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: iceberg_lettuce
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: iceberg_lettuce
+  verdict: same_food
+  reason: Fresh iceberg lettuce; values plausible
+  reader: ai

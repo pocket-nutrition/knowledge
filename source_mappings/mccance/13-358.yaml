@@ -7,3 +7,8 @@ meta:
   group: DG
 source: mccance
 source_id: 13-358
+review:
+  ingredient: spaghetti_squash
+  verdict: same_food
+  reason: Baked spaghetti squash counted roasted; no added fat stated.
+  reader: ai

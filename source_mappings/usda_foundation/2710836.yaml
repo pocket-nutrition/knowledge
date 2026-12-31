@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '2710836'
+review:
+  ingredient: pear
+  verdict: variety
+  reason: Anjou cultivar, green, with skin; covered by pear name.
+  reader: ai

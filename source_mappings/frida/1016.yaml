@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: goose_fat
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: goose_fat
+  verdict: same_food
+  reason: Goose fat; values fit.
+  reader: ai

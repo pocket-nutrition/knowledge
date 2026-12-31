@@ -7,3 +7,8 @@ meta:
   food_group: JA
 source: mccance
 source_id: 16-081
+review:
+  ingredient: kalabasu
+  verdict: same_food
+  reason: Raw kalabasu fish; protein and water fit.
+  reader: ai

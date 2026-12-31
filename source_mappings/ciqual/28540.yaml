@@ -6,3 +6,10 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '28540'
+review:
+  ingredient: pigs_feet
+  verdict: prepared_form
+  reason: Semi-salted cured trotters, not fresh ones
+  reader: ai
+  rechecked_by: ai
+ignored: Semi-salted cured trotters, not fresh ones

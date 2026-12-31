@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7109'
+review:
+  ingredient: whole_wheat_bread
+  verdict: variety
+  reason: Crustless whole-wheat sandwich loaf; a cut of whole wheat bread
+  reader: ai

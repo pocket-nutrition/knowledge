@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19417'
+review:
+  ingredient: cream
+  verdict: variety
+  reason: 30% fat fluid UHT cream; fat-level variety.
+  reader: ai

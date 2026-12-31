@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '173206'
+review:
+  ingredient: lemon_lime_soda
+  verdict: variety
+  reason: Sprite brand of lemon-lime soda; values fit.
+  reader: ai

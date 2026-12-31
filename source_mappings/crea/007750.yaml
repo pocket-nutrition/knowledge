@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: blackberry
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: blackberry
+  verdict: same_food
+  reason: Raw wild blackberry (mora di rovo); values fit.
+  reader: ai

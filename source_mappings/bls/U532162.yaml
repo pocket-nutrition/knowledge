@@ -8,3 +8,9 @@ canonical_ingredient_id: pork_steak
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: pork_steak
+  verdict: same_food
+  reason: Pork neck steak, oven-cooked without fat, counted as roasted.
+  reader: ai
+  rechecked_by: ai

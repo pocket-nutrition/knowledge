@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Lamb, Veal, and Game Products
+review:
+  ingredient: elk
+  verdict: same_food
+  reason: Raw elk meat; values fit lean game.
+  reader: ai

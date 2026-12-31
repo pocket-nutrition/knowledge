@@ -7,3 +7,9 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: beef_steak_raw
+  verdict: prepared_form
+  reason: Grilled or pan-fried ribeye; ingredient name explicitly means raw steak.
+  reader: ai
+  rechecked_by: ai

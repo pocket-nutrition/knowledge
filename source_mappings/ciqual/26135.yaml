@@ -5,3 +5,8 @@ label: Limande-sole, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: lemon_sole
+  verdict: same_food
+  reason: Raw lemon sole; values fit.
+  reader: ai

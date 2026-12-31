@@ -4,3 +4,8 @@ label: Poivron vert, cru
 match_method: name_fr_partial
 source: ciqual
 source_id: '20085'
+review:
+  ingredient: bell_pepper
+  verdict: variety
+  reason: Raw green pepper; colour variety of bell pepper.
+  reader: ai

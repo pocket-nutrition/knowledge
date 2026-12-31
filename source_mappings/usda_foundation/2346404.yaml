@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2346404'
+review:
+  ingredient: sweet_potato
+  verdict: variety
+  reason: Orange-flesh cultivar of raw sweet potato, without skin
+  reader: ai

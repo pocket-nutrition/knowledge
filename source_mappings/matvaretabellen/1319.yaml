@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: green_tea
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: green_tea
+  verdict: same_food
+  reason: Green tea infusion; values fit
+  reader: ai

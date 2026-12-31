@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15202'
+review:
+  ingredient: peanut_butter
+  verdict: same_food
+  reason: Peanut butter; values fit.
+  reader: ai

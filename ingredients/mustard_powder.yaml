@@ -17,3 +17,6 @@ serving_unit_types:
 - pinch
 - teaspoon
 display_unit: g
+made_from:
+  ingredient: mustard_seed
+  process: ground

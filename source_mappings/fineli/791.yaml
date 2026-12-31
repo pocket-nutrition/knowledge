@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: kidney
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: kidney
+  verdict: same_food
+  reason: Raw kidney, generic; values fit.
+  reader: ai

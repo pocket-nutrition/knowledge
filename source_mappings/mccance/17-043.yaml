@@ -6,3 +6,8 @@ meta:
   group: OC
 source: mccance
 source_id: 17-043
+review:
+  ingredient: sesame_oil
+  verdict: same_food
+  reason: Sesame oil, mean of samples; values match
+  reader: ai

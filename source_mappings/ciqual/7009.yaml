@@ -6,3 +6,9 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7009'
+review:
+  ingredient: bread
+  verdict: variety
+  reason: Part-baked white bread sold as such; values match ordinary bread.
+  reader: ai
+  rechecked_by: ai

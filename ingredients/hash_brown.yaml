@@ -14,3 +14,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: fried
+made_from:
+  ingredient: potato
+  process: other

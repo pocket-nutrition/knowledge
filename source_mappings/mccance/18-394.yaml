@@ -7,3 +7,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   group: MG
+review:
+  ingredient: chicken_giblet
+  verdict: same_food
+  reason: Boiled chicken giblets, counted as boiled; values fit.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   group: PE
 source: mccance
 source_id: 13-382
+review:
+  ingredient: tomato_juice
+  verdict: same_food
+  reason: Tomato juice; values fit.
+  reader: ai

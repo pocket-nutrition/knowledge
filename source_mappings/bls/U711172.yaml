@@ -8,3 +8,9 @@ canonical_ingredient_id: lamb_loin
 confidence: 0.85
 match_method: ai_review
 cooking_method: grilled
+review:
+  ingredient: lamb_loin
+  verdict: same_food
+  reason: Same lean loin cut, grilled without fat; values fit.
+  reader: ai
+  rechecked_by: ai

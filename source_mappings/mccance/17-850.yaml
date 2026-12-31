@@ -7,3 +7,11 @@ meta:
   food_group: WAE
 source: mccance
 source_id: 17-850
+review:
+  ingredient: chicken_noodle_soup
+  verdict: prepared_form
+  reason: Dry packet soup mix, not the ready-to-eat soup.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry
+ignored: Dry packet soup mix, not the ready-to-eat soup.

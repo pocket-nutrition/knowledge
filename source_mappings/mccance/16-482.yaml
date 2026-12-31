@@ -1,10 +1,16 @@
 source: mccance
 source_id: 16-482
-canonical_ingredient_id: king_prawn
+canonical_ingredient_id: shrimp
 label: Prawns, standard, dried
 cooking_method: dry
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   description: Calculated from 16-384
   food_group: JK
+review:
+  ingredient: shrimp
+  verdict: prepared_form
+  reason: Dried standard prawns, not king prawns
+  reader: ai
+  rechecked_by: ai

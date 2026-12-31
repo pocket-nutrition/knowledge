@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '7603'
+review:
+  ingredient: croissant
+  verdict: same_food
+  reason: Average butter croissant sold as such; values fit.
+  reader: ai

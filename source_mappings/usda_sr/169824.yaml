@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: steller_sea_lion
+  verdict: variety
+  reason: Sea lion meat with fat; a fat-level variety.
+  reader: ai

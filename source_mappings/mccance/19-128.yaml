@@ -6,3 +6,8 @@ meta:
   group: MI
 source: mccance
 source_id: 19-128
+review:
+  ingredient: corned_beef
+  verdict: same_food
+  reason: Canned corned beef, the usual sold form of this food
+  reader: ai

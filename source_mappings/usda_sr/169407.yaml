@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Nut and Seed Products
+review:
+  ingredient: watermelon_seed
+  verdict: same_food
+  reason: Dried watermelon seed kernels, values fit a seed.
+  reader: ai

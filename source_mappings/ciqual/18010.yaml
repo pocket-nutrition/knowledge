@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: eaux et autres boissons
+review:
+  ingredient: lemonade
+  verdict: same_food
+  reason: Sweetened lemonade; values consistent.
+  reader: ai

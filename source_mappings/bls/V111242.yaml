@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: horse_meat
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: horse_meat
+  verdict: same_food
+  reason: Frozen horse meat braised without fat; values fit.
+  reader: ai
+  rechecked_by: ai

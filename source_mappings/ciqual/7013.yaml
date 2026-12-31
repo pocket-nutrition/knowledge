@@ -6,3 +6,9 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7013'
+review:
+  ingredient: gluten_free_bread
+  verdict: variety
+  reason: Par-baked gluten-free bread sold as such; values match other breads.
+  reader: ai
+  rechecked_by: ai

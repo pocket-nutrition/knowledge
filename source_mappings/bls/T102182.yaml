@@ -8,3 +8,8 @@ canonical_ingredient_id: herring
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: herring
+  verdict: same_food
+  reason: Pan-cooked herring without added fat; values fit.
+  reader: ai

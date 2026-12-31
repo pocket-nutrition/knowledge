@@ -6,3 +6,10 @@ meta:
   category: Nut and Seed Products
 source: usda_foundation
 source_id: '2515382'
+review:
+  ingredient: coconut_flour
+  verdict: same_food
+  reason: Coconut flour, sold dry; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

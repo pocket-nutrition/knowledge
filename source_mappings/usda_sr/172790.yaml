@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Baked Products
+review:
+  ingredient: puff_pastry
+  verdict: same_food
+  reason: Raw frozen ready-to-bake puff pastry; same food.
+  reader: ai

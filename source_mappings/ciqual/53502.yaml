@@ -8,3 +8,8 @@ confidence: 1.0
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: pommes de terre et autres tubercules
+review:
+  ingredient: yam
+  verdict: same_food
+  reason: Peeled raw yam; values fit raw tuber.
+  reader: ai

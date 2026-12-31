@@ -6,3 +6,10 @@ meta:
   group: H
 source: mccance
 source_id: 13-829
+review:
+  ingredient: garam_masala
+  verdict: same_food
+  reason: Garam masala, dry spice blend; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

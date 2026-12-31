@@ -6,3 +6,8 @@ meta:
   group: H
 source: mccance
 source_id: 13-807
+review:
+  ingredient: betel_leaf
+  verdict: same_food
+  reason: Fresh betel leaves; values fit.
+  reader: ai

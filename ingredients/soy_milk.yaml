@@ -2,16 +2,26 @@ id: soy_milk
 names:
   en:
     name: soy milk
+    aliases:
+    - soy beverage
   fr:
     name: lait de soja
+    aliases:
+    - boisson au soja
 serving_mode: volume
 food_group: legume
 foodex2: A03TJ
 states:
   raw:
-    portion_g: 100.0
+    portion_g: 200.0
     density_g_ml: 1.017
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed
 display_unit: ml
+made_from:
+  ingredient: soybean
+  process: other
+serving_unit_types:
+- glass
+- cup

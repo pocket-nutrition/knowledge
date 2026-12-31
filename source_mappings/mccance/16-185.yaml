@@ -7,3 +7,8 @@ meta:
   food_group: JC
 source: mccance
 source_id: 16-185
+review:
+  ingredient: jackfish
+  verdict: same_food
+  reason: Raw jackfish; lean fish values fit.
+  reader: ai

@@ -4,6 +4,12 @@ label: Cider, pear, 0,6 vol-% alcohol
 meta:
   foodex2: A03ND
   name_original: Cider, pære, 0,6 vol-% alkohol
-canonical_ingredient_id: cider
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cider
+  verdict: other_food
+  reason: Sweet low-alcohol pear drink, not apple cider nor typical perry
+  reader: ai
+  rechecked_by: ai

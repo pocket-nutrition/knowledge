@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19042'
+review:
+  ingredient: semi_skimmed_milk
+  verdict: same_food
+  reason: Pasteurised semi-skimmed milk, same food.
+  reader: ai

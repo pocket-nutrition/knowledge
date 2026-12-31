@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whiting
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: whiting
+  verdict: same_food
+  reason: Labelled Melù (whiting); values fit raw fish
+  reader: ai

@@ -21,3 +21,6 @@ typical_state: processed
 serving_unit_types:
 - glass
 display_unit: ml
+made_from:
+  ingredient: grape
+  process: fermented

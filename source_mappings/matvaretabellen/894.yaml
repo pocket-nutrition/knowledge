@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rosemary
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: rosemary
+  verdict: same_food
+  reason: Raw rosemary; values match fresh herb.
+  reader: ai

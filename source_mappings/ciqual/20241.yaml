@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: cardoon
+  verdict: same_food
+  reason: Cardoon correctly labelled cooked; not a raw row.
+  reader: ai

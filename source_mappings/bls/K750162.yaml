@@ -8,3 +8,9 @@ canonical_ingredient_id: mixed_mushroom
 confidence: 0.85
 match_method: ai_review
 cooking_method: roasted
+review:
+  ingredient: mixed_mushroom
+  verdict: same_food
+  reason: Mixed mushrooms baked without fat; concentrated by water loss.
+  reader: ai
+  rechecked_by: ai

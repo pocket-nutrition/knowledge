@@ -5,3 +5,8 @@ label: Truite de mer, crue
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: trout
+  verdict: variety
+  reason: Sea trout (truite de mer), raw; a trout variety.
+  reader: ai

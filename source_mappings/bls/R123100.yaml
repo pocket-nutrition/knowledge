@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: apple_cider_vinegar
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: apple_cider_vinegar
+  verdict: same_food
+  reason: Apple cider vinegar; values plausible.
+  reader: ai

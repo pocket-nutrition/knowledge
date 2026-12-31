@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: port_wine
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: port_wine
+  verdict: same_food
+  reason: Port wine drink; values fit.
+  reader: ai

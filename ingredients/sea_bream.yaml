@@ -2,10 +2,13 @@ id: sea_bream
 names:
   en:
     name: sea bream
+    aliases:
+    - gilt-head bream
   fr:
     name: daurade
     aliases:
     - dorade
+    - dorade royale
 food_group: fish
 states:
   cooked:

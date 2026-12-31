@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '7710'
+review:
+  ingredient: milk_bread
+  verdict: same_food
+  reason: Artisanal pain au lait, counted as raw bread; fits.
+  reader: ai

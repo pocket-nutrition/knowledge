@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: horse_meat
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: horse_meat
+  verdict: same_food
+  reason: Raw horse meat; values fit, slightly lower fat.
+  reader: ai

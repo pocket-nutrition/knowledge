@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: coriander_seeds
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: coriander_seeds
+  verdict: same_food
+  reason: Coriander seed, 9% water, dried; only fibre split differs.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

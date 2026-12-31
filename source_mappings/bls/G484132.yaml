@@ -8,3 +8,8 @@ canonical_ingredient_id: pearl_onion
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: pearl_onion
+  verdict: same_food
+  reason: Boiled pearl onion; values fit.
+  reader: ai

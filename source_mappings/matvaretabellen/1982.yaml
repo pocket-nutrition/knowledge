@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: psyllium_husk
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: psyllium_husk
+  verdict: same_food
+  reason: English label says husk; 78 g fibre matches husk.
+  reader: ai
+  rechecked_by: ai

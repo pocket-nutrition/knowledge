@@ -5,3 +5,8 @@ label: Lotte ou baudroie, crue
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: monkfish
+  verdict: same_food
+  reason: Raw lotte, the monkfish species; values fit.
+  reader: ai

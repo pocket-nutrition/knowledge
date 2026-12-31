@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: MG
+review:
+  ingredient: veal_liver
+  verdict: added_fat
+  reason: Fried in corn oil, fat nearly triples
+  reader: ai
+  rechecked_by: ai
+ignored: Fried in corn oil, fat nearly triples

@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12029'
+review:
+  ingredient: maroilles
+  verdict: variety
+  reason: Dairy-made Maroilles, a production type of the same cheese.
+  reader: ai

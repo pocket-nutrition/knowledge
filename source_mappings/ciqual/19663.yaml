@@ -4,3 +4,8 @@ label: Fromage frais type petit suisse, nature, 0% MG
 match_method: name_fr_partial
 source: ciqual
 source_id: '19663'
+review:
+  ingredient: petit_suisse_cheese
+  verdict: variety
+  reason: 0% fat petit-suisse; fat-level variety.
+  reader: ai

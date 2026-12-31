@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: okra
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: okra
+  verdict: same_food
+  reason: Okra braised without fat; values fit plain cooked okra
+  reader: ai
+  rechecked_by: ai

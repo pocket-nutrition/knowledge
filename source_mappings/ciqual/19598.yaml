@@ -4,3 +4,9 @@ label: Yaourt ou lait fermenté, nature, à la crème
 match_method: name_fr_partial
 source: ciqual
 source_id: '19598'
+review:
+  ingredient: yogurt
+  verdict: variety
+  reason: Plain yogurt made with cream, a higher fat level.
+  reader: ai
+  rechecked_by: ai

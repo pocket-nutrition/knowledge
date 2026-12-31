@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sparkling_wine
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: sparkling_wine
+  verdict: same_food
+  reason: Spumante, sparkling wine; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: quinoa
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: quinoa
+  verdict: variety
+  reason: Red quinoa cultivar, raw; name covers cultivars.
+  reader: ai

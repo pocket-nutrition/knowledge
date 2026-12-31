@@ -6,3 +6,8 @@ meta:
   group: OC
 source: mccance
 source_id: 17-488
+review:
+  ingredient: cod_liver_oil
+  verdict: same_food
+  reason: Mean of 20 cod liver oil samples; values fit.
+  reader: ai

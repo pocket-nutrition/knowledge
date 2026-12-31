@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168874'
+review:
+  ingredient: quinoa
+  verdict: same_food
+  reason: Quinoa uncooked; carbs include fibre, values fit.
+  reader: ai

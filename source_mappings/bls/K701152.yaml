@@ -8,3 +8,8 @@ canonical_ingredient_id: button_mushroom
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Stewed (gedünstet) mushroom, counted as steamed.
+  reader: ai

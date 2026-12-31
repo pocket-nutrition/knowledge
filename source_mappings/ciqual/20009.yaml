@@ -4,3 +4,8 @@ canonical_ingredient_id: carrot
 label: Carotte, crue
 match_method: manual
 confidence: 1.0
+review:
+  ingredient: carrot
+  verdict: same_food
+  reason: Raw carrot; values match.
+  reader: ai

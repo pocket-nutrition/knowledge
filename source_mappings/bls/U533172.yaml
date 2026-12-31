@@ -8,3 +8,9 @@ canonical_ingredient_id: pork_steak
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: pork_steak
+  verdict: variety
+  reason: Loin cut of pork steak, grilled.
+  reader: ai
+  rechecked_by: ai

@@ -1,4 +1,4 @@
-canonical_ingredient_id: soy_beverage
+canonical_ingredient_id: soy_milk
 confidence: 0.8
 label: Boisson au soja, aromatisée, sucrée, non enrichie, préemballée
 match_method: auto_before_comma
@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18902'
+review:
+  ingredient: soy_milk
+  verdict: variety
+  reason: Flavoured sweetened soy drink; carbs fit sweetened
+  reader: ai

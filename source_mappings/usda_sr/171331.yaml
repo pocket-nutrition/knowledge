@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Spices and Herbs
+review:
+  ingredient: poultry_seasoning
+  verdict: same_food
+  reason: Poultry seasoning spice blend, sold dry.
+  reader: ai

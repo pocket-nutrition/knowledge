@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '746772'
+review:
+  ingredient: milk
+  verdict: variety
+  reason: 1% lowfat fluid milk, fortified; fat-level variety.
+  reader: ai

@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: FA
+review:
+  ingredient: damson
+  verdict: same_food
+  reason: Damsons stewed in water only, weighed with stones; counted as boiled
+  reader: ai
+  rechecked_by: ai

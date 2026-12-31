@@ -7,3 +7,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '170287'
+review:
+  ingredient: bulgur
+  verdict: same_food
+  reason: Cooked bulgur; values fit.
+  reader: ai

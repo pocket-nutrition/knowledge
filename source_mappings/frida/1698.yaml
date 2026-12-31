@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: cumin
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cumin
+  verdict: same_food
+  reason: Cumin seeds; water of 8% shows the dry spice.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

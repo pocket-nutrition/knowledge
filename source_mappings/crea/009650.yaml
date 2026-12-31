@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sunflower_oil
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: sunflower_oil
+  verdict: same_food
+  reason: Olio di girasole; fat 99.9 g, consistent.
+  reader: ai

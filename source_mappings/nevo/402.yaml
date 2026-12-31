@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: gin
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: gin
+  verdict: variety
+  reason: Old jenever, Dutch genever style; gin category.
+  reader: ai

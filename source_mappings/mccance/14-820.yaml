@@ -6,3 +6,8 @@ meta:
   group: GA
 source: mccance
 source_id: 14-820
+review:
+  ingredient: coconut_water
+  verdict: same_food
+  reason: Labelled coconut milk, but described as drained fresh-coconut fluid; values fit water.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '170850'
+review:
+  ingredient: provolone_cheese
+  verdict: same_food
+  reason: Provolone cheese; values fit.
+  reader: ai

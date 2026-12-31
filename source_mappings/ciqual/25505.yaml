@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '25505'
-canonical_ingredient_id: beef
+canonical_ingredient_id: null
 label: Brochette de boeuf, crue
 cooking_method: raw
 match_method: auto_ai
@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: entrées et plats composés
   subgroup: plats composés
+review:
+  ingredient: beef
+  verdict: other_food
+  reason: Composed skewer dish, usually with vegetables; not plain beef
+  reader: ai
+  rechecked_by: ai

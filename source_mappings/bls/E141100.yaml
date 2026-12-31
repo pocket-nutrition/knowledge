@@ -8,3 +8,8 @@ canonical_ingredient_id: goose_egg
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: goose_egg
+  verdict: same_food
+  reason: Raw goose egg; values fit.
+  reader: ai

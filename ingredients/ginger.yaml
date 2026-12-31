@@ -2,8 +2,12 @@ id: ginger
 names:
   en:
     name: ginger
+    aliases:
+    - ginger root
   fr:
     name: gingembre
+    aliases:
+    - racine de gingembre
 serving_mode: measure
 food_group: spice_herb
 foodex2: A01AB

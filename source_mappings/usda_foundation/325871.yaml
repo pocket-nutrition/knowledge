@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_foundation
 source_id: '325871'
+review:
+  ingredient: bread
+  verdict: same_food
+  reason: Commercial white bread; values fit bread.
+  reader: ai

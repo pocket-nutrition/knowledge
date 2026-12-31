@@ -1,8 +1,14 @@
 source: mccance
 source_id: 17-618
-canonical_ingredient_id: bolognese_sauce
+canonical_ingredient_id: tomato_sauce
 label: Sauce, pasta, tomato based, for bolognese
-match_method: auto_token
+match_method: ai_review
 confidence: 0.65
 meta:
   group: WC
+review:
+  ingredient: tomato_sauce
+  verdict: variety
+  reason: Meatless tomato pasta sauce to which mince is added; protein 1.5 g.
+  reader: ai
+  rechecked_by: ai

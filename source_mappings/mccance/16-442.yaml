@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: JK
+review:
+  ingredient: langoustine
+  verdict: added_fat
+  reason: Breadcrumbed and fried in rapeseed oil
+  reader: ai
+  rechecked_by: ai
+ignored: Breadcrumbed and fried in rapeseed oil

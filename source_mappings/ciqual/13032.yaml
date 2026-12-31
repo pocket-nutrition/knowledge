@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '13032'
+review:
+  ingredient: black_olive
+  verdict: same_food
+  reason: Brined, drained black olive; standard table form.
+  reader: ai

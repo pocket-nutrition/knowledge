@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '168819'
+review:
+  ingredient: orange_marmalade
+  verdict: same_food
+  reason: Orange marmalade; values fit a sugar preserve.
+  reader: ai

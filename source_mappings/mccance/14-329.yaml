@@ -6,3 +6,8 @@ meta:
   group: FC
 source: mccance
 source_id: 14-329
+review:
+  ingredient: orange_juice
+  verdict: same_food
+  reason: Chilled orange juice, mixed brands; values fit.
+  reader: ai

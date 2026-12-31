@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2647440'
+review:
+  ingredient: provolone_cheese
+  verdict: variety
+  reason: Sliced provolone is a cut of the same cheese.
+  reader: ai

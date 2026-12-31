@@ -1,10 +1,16 @@
 source: ciqual
 source_id: '11084'
-canonical_ingredient_id: agar_agar
+canonical_ingredient_id: seaweed
 label: Agar (algue), frais, cru
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
   subgroup: algues
+review:
+  ingredient: seaweed
+  verdict: variety
+  reason: Fresh agar seaweed, 91% water, not the dried gelling agent.
+  reader: ai
+  rechecked_by: ai

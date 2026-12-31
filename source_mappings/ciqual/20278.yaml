@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: celeriac
+  verdict: same_food
+  reason: Plain mashed cooked celeriac; values match boiled celeriac, nothing added.
+  reader: ai
+  rechecked_by: ai

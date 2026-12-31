@@ -4,6 +4,12 @@ label: Chocolate praline chocolate truffle
 meta:
   foodex2: A0EQD
   name_original: Choklad chokladpraliner
-canonical_ingredient_id: chocolate
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chocolate
+  verdict: other_food
+  reason: Filled pralines and truffles, a confection rather than plain chocolate.
+  reader: ai
+  rechecked_by: ai

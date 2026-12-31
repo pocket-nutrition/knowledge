@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172439'
+review:
+  ingredient: meatless_bacon
+  verdict: same_food
+  reason: Meatless bacon as sold; values fit a legume analogue.
+  reader: ai

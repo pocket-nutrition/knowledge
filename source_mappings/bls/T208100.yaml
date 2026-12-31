@@ -8,3 +8,8 @@ canonical_ingredient_id: whiting
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: whiting
+  verdict: same_food
+  reason: Raw whiting; values fit raw fish
+  reader: ai

@@ -7,3 +7,9 @@ meta:
   subgroup: fromages et alternatives végétales
 source: ciqual
 source_id: '12071'
+review:
+  ingredient: sheep_cheese
+  verdict: variety
+  reason: Fresh sheep whey cheese; moist, so lower energy.
+  reader: ai
+  rechecked_by: ai

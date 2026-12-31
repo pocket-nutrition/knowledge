@@ -6,3 +6,8 @@ meta:
   group: FA
 source: mccance
 source_id: 14-152
+review:
+  ingredient: medlar
+  verdict: same_food
+  reason: Raw medlar flesh, the eaten part.
+  reader: ai

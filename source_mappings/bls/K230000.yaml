@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: potato_starch
 confidence: 0.95
 match_method: auto_precise
-cooking_method: raw
+cooking_method: dry
+review:
+  ingredient: potato_starch
+  verdict: same_food
+  reason: Kartoffelstärke is potato starch; values fit.
+  reader: ai
+  rechecked_by: ai

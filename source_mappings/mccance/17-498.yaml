@@ -6,3 +6,10 @@ meta:
   group: PAA
 source: mccance
 source_id: 17-498
+review:
+  ingredient: drinking_chocolate
+  verdict: same_food
+  reason: Drinking chocolate powder, undiluted; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

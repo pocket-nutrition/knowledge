@@ -6,3 +6,10 @@ meta:
   group: WY
 source: mccance
 source_id: 17-362
+review:
+  ingredient: mustard_powder
+  verdict: same_food
+  reason: Mustard powder, sold dry; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '174842'
+review:
+  ingredient: club_soda
+  verdict: same_food
+  reason: Carbonated water; zero values fit.
+  reader: ai

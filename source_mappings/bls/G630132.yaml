@@ -8,3 +8,8 @@ canonical_ingredient_id: horseradish
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: horseradish
+  verdict: same_food
+  reason: Boiled horseradish, counted as boiled; values fit.
+  reader: ai

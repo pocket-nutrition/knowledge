@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169385'
+review:
+  ingredient: fennel
+  verdict: same_food
+  reason: Raw fennel bulb; USDA carbs include fibre, otherwise fits.
+  reader: ai

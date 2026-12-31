@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15004'
+review:
+  ingredient: hazelnut
+  verdict: same_food
+  reason: Raw unsalted hazelnut; values fit.
+  reader: ai

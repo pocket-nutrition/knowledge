@@ -6,3 +6,10 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168411'
+review:
+  ingredient: edamame
+  verdict: same_food
+  reason: Frozen edamame after preparation; cooked, method not named.
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '746776'
+review:
+  ingredient: skim_milk
+  verdict: same_food
+  reason: Fortified nonfat milk; values fit
+  reader: ai

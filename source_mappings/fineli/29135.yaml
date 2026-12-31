@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cider
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cider
+  verdict: variety
+  reason: Dry cider 4.7% ABV; a style of cider
+  reader: ai

@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: caraway_seeds
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: caraway_seeds
+  verdict: same_food
+  reason: Icelandic kúmen is caraway; dried seed, fibre method differs.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

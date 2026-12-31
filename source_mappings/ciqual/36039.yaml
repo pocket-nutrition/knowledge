@@ -8,3 +8,8 @@ confidence: 1.0
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Organic raw skinless fillet; same food, values fit.
+  reader: ai

@@ -7,3 +7,10 @@ confidence: 0.9
 meta:
   category: Nut and Seed Products
 notes: Roasted cottonseed kernels (glandless)
+review:
+  ingredient: cottonseed_kernel
+  verdict: same_food
+  reason: Cottonseed kernels, roasted; only the counted state is wrong.
+  reader: ai
+  rechecked_by: ai
+cooking_method: roasted

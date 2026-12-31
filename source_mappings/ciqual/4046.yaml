@@ -1,4 +1,4 @@
-canonical_ingredient_id: frozen_french_fries
+canonical_ingredient_id: null
 confidence: 0.9
 label: Frites de pommes de terre, surgelées, préfrites, pour cuisson en friteuse
 match_method: auto_name
@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4046'
+review:
+  ingredient: frozen_french_fries
+  verdict: other_food
+  reader: human
+  reason: Label says uncooked, but energy and fat look like deep-fried fries.
+  rechecked_by: human

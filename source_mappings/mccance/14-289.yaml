@@ -6,3 +6,8 @@ meta:
   group: FC
 source: mccance
 source_id: 14-289
+review:
+  ingredient: prune_juice
+  verdict: same_food
+  reason: Bottled prune juice; values in plausible range.
+  reader: ai

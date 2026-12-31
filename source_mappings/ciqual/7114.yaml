@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7114'
+review:
+  ingredient: matzo
+  verdict: same_food
+  reason: Matzo bread sold as such; values fit.
+  reader: ai

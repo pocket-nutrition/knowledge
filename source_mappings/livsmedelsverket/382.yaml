@@ -4,6 +4,12 @@ label: Bell pepper green red frozen product
 meta:
   foodex2: A00JA
   name_original: Paprika grön röd frysvara
-canonical_ingredient_id: red_bell_pepper
+canonical_ingredient_id: bell_pepper
 confidence: 0.8
-match_method: foodex2
+match_method: ai_review
+review:
+  ingredient: bell_pepper
+  verdict: same_food
+  reason: 'Frozen green and red peppers mixed: generic bell pepper, not red.'
+  reader: ai
+  rechecked_by: ai

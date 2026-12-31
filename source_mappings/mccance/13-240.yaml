@@ -5,3 +5,8 @@ label: Endive, raw
 cooking_method: raw
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: endive
+  verdict: same_food
+  reason: Raw curly endive (Cichorium endivia); values fit.
+  reader: ai

@@ -1,4 +1,4 @@
-canonical_ingredient_id: beef_shortribs
+canonical_ingredient_id: null
 confidence: 0.9
 label: Beef, flank, raw, lean
 match_method: auto_ai
@@ -7,3 +7,9 @@ meta:
   food_group: MAC
 source: mccance
 source_id: 18-024
+review:
+  ingredient: beef_shortribs
+  verdict: other_food
+  reader: human
+  reason: Lean-only British flank; short ribs differ, but names mention flank.
+  rechecked_by: human

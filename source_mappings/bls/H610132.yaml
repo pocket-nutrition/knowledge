@@ -8,3 +8,8 @@ canonical_ingredient_id: bamboo_shoot
 confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
+review:
+  ingredient: bamboo_shoot
+  verdict: same_food
+  reason: Boiled bamboo shoots; counted as boiled, values fit.
+  reader: ai

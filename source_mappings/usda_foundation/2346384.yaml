@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2346384'
+review:
+  ingredient: cottage_cheese
+  verdict: variety
+  reason: Full-fat cottage cheese; fat-level variant.
+  reader: ai

@@ -1,9 +1,15 @@
 source: usda_sr
 source_id: '171687'
-canonical_ingredient_id: acerola
+canonical_ingredient_id: cerise_acelora_juice
 label: Acerola juice, raw
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: cerise_acelora_juice
+  verdict: same_food
+  reason: Acerola juice, a drink made from the fruit.
+  reader: ai
+  rechecked_by: ai

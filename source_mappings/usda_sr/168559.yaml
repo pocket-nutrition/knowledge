@@ -6,3 +6,10 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: pimiento
+  verdict: prepared_form
+  reason: Canned pimento; the ingredient name means the fresh pepper.
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

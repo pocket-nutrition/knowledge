@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: almond
+  verdict: variety
+  reason: Roasted almond with smoke flavour; values match other roasted rows
+  reader: ai
+  rechecked_by: ai

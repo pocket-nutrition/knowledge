@@ -7,3 +7,8 @@ meta:
   food_group: JA
 source: mccance
 source_id: 16-142
+review:
+  ingredient: shark
+  verdict: same_food
+  reason: Raw shark; values fit
+  reader: ai

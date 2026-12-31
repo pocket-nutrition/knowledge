@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumes
+review:
+  ingredient: hokkaido_squash
+  verdict: same_food
+  reason: Hokkaido squash flesh, raw; values fit
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '168156'
+review:
+  ingredient: lime_juice
+  verdict: same_food
+  reason: Raw lime juice; USDA carbs include fibre, values fit.
+  reader: ai

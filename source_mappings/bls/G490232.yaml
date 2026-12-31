@@ -8,3 +8,8 @@ canonical_ingredient_id: garlic
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: garlic
+  verdict: same_food
+  reason: Deep-frozen boiled garlic, counted as boiled.
+  reader: ai

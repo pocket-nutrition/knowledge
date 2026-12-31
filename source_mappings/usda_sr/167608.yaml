@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '167608'
+review:
+  ingredient: mashu_root
+  verdict: same_food
+  reason: Raw mashu roots; values fit.
+  reader: ai

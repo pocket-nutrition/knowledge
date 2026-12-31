@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: H
+review:
+  ingredient: caraway_seeds
+  verdict: same_food
+  reason: Caraway seed spice, counted as dry; fits.
+  reader: ai

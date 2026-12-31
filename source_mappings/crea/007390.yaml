@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: grape
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: grape
+  verdict: variety
+  reason: White fresh grapes variety; values plausible.
+  reader: ai

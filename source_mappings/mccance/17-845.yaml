@@ -1,4 +1,4 @@
-canonical_ingredient_id: blackcurrant_juice
+canonical_ingredient_id: null
 confidence: 0.65
 label: Blackcurrant juice drink/squash, diluted
 match_method: auto_token
@@ -6,3 +6,9 @@ meta:
   group: PCC
 source: mccance
 source_id: 17-845
+review:
+  ingredient: blackcurrant_juice
+  verdict: other_food
+  reason: Squash diluted with water, a soft drink, not juice.
+  reader: ai
+  rechecked_by: ai

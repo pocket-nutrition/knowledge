@@ -1,10 +1,16 @@
 source: ciqual
 source_id: '15030'
-canonical_ingredient_id: radish
+canonical_ingredient_id: radish_sprout
 label: Graine germée de radis, fraîche, crue
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumes
+review:
+  ingredient: radish_sprout
+  verdict: same_food
+  reason: Sprouted radish seeds, not the root.
+  reader: ai
+  rechecked_by: ai

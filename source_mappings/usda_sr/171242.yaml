@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '171242'
+review:
+  ingredient: gruyere_cheese
+  verdict: same_food
+  reason: Gruyere cheese; values fit.
+  reader: ai

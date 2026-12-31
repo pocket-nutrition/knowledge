@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: mackerel
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: mackerel
+  verdict: same_food
+  reason: Fresh raw mackerel; values fit.
+  reader: ai

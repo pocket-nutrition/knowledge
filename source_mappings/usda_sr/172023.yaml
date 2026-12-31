@@ -6,3 +6,10 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '172023'
+review:
+  ingredient: millet_flour
+  verdict: same_food
+  reason: Millet flour; values fit, carbohydrate includes fibre.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

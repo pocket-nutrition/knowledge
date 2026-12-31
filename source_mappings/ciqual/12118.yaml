@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12118'
+review:
+  ingredient: grated_cheese
+  verdict: same_food
+  reason: Grated emmental; values fit grated cheese.
+  reader: ai

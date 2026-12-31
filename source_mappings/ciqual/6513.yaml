@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: veal_chop
+  verdict: variety
+  reason: Raw veal loin (carré), a cut close to the chop
+  reader: ai

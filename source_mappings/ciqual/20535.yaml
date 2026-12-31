@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: red_lentil
+  verdict: same_food
+  reason: Dry red (corail) lentils; values fit.
+  reader: ai

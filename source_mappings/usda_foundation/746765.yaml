@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '746765'
+review:
+  ingredient: cheese
+  verdict: variety
+  reason: Dry white queso seco; a specific cheese type.
+  reader: ai

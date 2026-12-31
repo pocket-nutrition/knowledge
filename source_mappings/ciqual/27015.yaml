@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: trout
+  verdict: same_food
+  reason: Farmed rainbow trout steamed, counted steamed.
+  reader: ai

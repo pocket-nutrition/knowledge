@@ -8,3 +8,9 @@ canonical_ingredient_id: black_truffle
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: black_truffle
+  verdict: same_food
+  reason: Black truffle, gedünstet, no added fat; values fit water loss.
+  reader: ai
+  rechecked_by: ai

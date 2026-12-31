@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: green_peas
+  verdict: prepared_form
+  reason: Canned drained peas; the ingredient means fresh peas.
+  reader: ai
+  rechecked_by: ai

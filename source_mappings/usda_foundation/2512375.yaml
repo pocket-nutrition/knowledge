@@ -6,3 +6,9 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '2512375'
+review:
+  ingredient: rye_flour
+  verdict: same_food
+  reason: Rye flour; carbohydrate includes fibre, values fit
+  reader: ai
+  rechecked_by: ai

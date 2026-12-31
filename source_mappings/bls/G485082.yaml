@@ -8,3 +8,9 @@ canonical_ingredient_id: shallot
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: shallot
+  verdict: same_food
+  reason: Shallot pan-fried without fat, state correctly counted
+  reader: ai
+  rechecked_by: ai

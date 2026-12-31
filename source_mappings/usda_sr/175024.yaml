@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Baked Products
+review:
+  ingredient: pie_crust
+  verdict: same_food
+  reason: Frozen unbaked ready-to-bake dough; same food.
+  reader: ai

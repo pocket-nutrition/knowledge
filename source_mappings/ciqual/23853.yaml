@@ -4,3 +4,9 @@ label: Gaufre croustillante (fine ou sèche), nature ou sucrée, préemballée
 match_method: name_fr_partial
 source: ciqual
 source_id: '23853'
+review:
+  ingredient: waffle
+  verdict: variety
+  reason: Packaged crisp thin waffle, baked good sold as such.
+  reader: ai
+  rechecked_by: ai

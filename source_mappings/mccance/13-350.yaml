@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: DG
+review:
+  ingredient: spring_greens
+  verdict: same_food
+  reason: Boiled spring greens, no added fat; values fit.
+  reader: ai

@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: salmon
+  verdict: prepared_form
+  reason: Appertisé means canned; drained canned salmon, not fresh.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: gelatin
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: gelatin
+  verdict: same_food
+  reason: Edible gelatine, sold dry; values match
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

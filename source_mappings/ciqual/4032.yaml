@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4032'
+review:
+  ingredient: french_fries
+  verdict: same_food
+  reason: Deep-fried fries, ready to eat; the ingredient as named.
+  reader: ai
+  rechecked_by: ai

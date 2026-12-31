@@ -6,3 +6,8 @@ meta:
   group: WY
 source: mccance
 source_id: 17-339
+review:
+  ingredient: vinegar
+  verdict: same_food
+  reason: Malt, cider and wine vinegars; values fit.
+  reader: ai

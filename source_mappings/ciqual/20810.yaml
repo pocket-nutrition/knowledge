@@ -5,3 +5,9 @@ label: Cresson, feuille, cru, prélevé à la Martinique
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: watercress
+  verdict: same_food
+  reason: Raw cress leaf; water, protein and fat match watercress
+  reader: ai
+  rechecked_by: ai

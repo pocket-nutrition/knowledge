@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: anchovy_raw
+  verdict: added_fat
+  reason: Salted fillets packed in olive oil; added fat and salt.
+  reader: ai
+  rechecked_by: ai
+ignored: Salted fillets packed in olive oil; added fat and salt.

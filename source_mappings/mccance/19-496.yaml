@@ -6,3 +6,8 @@ meta:
   group: MAA
 source: mccance
 source_id: 19-496
+review:
+  ingredient: ham
+  verdict: same_food
+  reason: Retail ham sold ready-to-eat; mixed samples, added water
+  reader: ai

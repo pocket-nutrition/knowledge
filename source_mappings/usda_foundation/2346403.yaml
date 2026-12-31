@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2346403'
+review:
+  ingredient: potato
+  verdict: variety
+  reason: Gold cultivar, peeled, raw.
+  reader: ai

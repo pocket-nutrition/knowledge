@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: mahi_mahi
+  verdict: same_food
+  reason: Raw mahi-mahi flesh; values fit raw fish.
+  reader: ai

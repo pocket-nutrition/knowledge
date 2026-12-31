@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: parsnip
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: parsnip
+  verdict: same_food
+  reason: Parsnip braised without fat; values fit slight water loss.
+  reader: ai
+  rechecked_by: ai

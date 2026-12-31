@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '38415'
+review:
+  ingredient: breadstick
+  verdict: variety
+  reason: Reduced-fat sesame breadstick; a fat-level variety.
+  reader: ai

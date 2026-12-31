@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 10 samples
   food_group: MG
+review:
+  ingredient: beef_heart
+  verdict: same_food
+  reason: Raw ox heart; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Poultry Products
+review:
+  ingredient: turkey_roast
+  verdict: same_food
+  reason: Raw frozen seasoned turkey roast, values fit a lean roast.
+  reader: ai

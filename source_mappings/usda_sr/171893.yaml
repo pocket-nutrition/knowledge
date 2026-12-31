@@ -6,3 +6,10 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '171893'
+review:
+  ingredient: instant_coffee
+  verdict: same_food
+  reason: Regular instant coffee powder; carbohydrate by difference.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

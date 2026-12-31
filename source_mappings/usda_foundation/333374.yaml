@@ -1,9 +1,15 @@
 source: usda_foundation
 source_id: '333374'
-canonical_ingredient_id: fish_raw
+canonical_ingredient_id: haddock
 label: Fish, haddock, raw
 cooking_method: raw
-match_method: auto_before_comma
+match_method: ai_review
 confidence: 0.8
 meta:
   category: Finfish and Shellfish Products
+review:
+  ingredient: haddock
+  verdict: same_food
+  reason: Raw haddock, a specific species with its own ingredient.
+  reader: ai
+  rechecked_by: ai

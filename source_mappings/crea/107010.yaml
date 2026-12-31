@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rabbit
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: rabbit
+  verdict: variety
+  reason: Whole carcass including bone; lower protein plausible.
+  reader: ai

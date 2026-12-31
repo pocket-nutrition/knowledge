@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: charcuteries et alternatives végétales
+review:
+  ingredient: beef_sausage
+  verdict: variety
+  reason: Raw merguez, pure beef; a spiced beef sausage.
+  reader: ai

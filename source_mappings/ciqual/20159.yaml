@@ -5,3 +5,8 @@ label: Champignon, oronge vraie, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: mixed_mushroom
+  verdict: variety
+  reason: Caesar's mushroom, raw; a wild species in the mix.
+  reader: ai

@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: spelt
+  verdict: prepared_form
+  reason: Spelt flour, milled; ingredient means the grain
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12524'
+review:
+  ingredient: gorgonzola
+  verdict: same_food
+  reason: Gorgonzola; values fit blue cheese
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12037'
+review:
+  ingredient: livarot
+  verdict: same_food
+  reason: Livarot cheese; values fit.
+  reader: ai

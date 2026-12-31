@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Baked Products
+review:
+  ingredient: pie_crust
+  verdict: variety
+  reason: Deep-dish frozen unbaked crust, a size variant of dough.
+  reader: ai

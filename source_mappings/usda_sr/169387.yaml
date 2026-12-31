@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169387'
+review:
+  ingredient: arugula
+  verdict: same_food
+  reason: Raw arugula; values match.
+  reader: ai

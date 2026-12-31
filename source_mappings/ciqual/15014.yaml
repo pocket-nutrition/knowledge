@@ -5,3 +5,8 @@ label: Noix de coco, amande immature, fraîche
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: coconut
+  verdict: variety
+  reason: Immature young coconut kernel, a stage of coconut.
+  reader: ai

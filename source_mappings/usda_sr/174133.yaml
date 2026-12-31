@@ -6,3 +6,10 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '174133'
+review:
+  ingredient: instant_coffee
+  verdict: variety
+  reason: Decaffeinated instant coffee powder; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

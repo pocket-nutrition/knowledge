@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: mustard_seed
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: mustard_seed
+  verdict: same_food
+  reason: Mustard seeds, dry spice; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

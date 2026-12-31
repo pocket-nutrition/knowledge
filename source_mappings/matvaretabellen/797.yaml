@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: parsnip
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: parsnip
+  verdict: same_food
+  reason: Raw parsnip; values fit, water slightly high.
+  reader: ai

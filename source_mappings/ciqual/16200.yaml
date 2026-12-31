@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16200'
+review:
+  ingredient: palm_kernel_oil
+  verdict: same_food
+  reason: Palm kernel fat; 900 kcal pure fat fits.
+  reader: ai

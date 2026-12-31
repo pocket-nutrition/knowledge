@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 9 samples
   food_group: MAI
+review:
+  ingredient: veal_cutlet
+  verdict: same_food
+  reason: Raw veal escalope, values fit a lean veal cut.
+  reader: ai

@@ -4,3 +4,8 @@ label: Cabbage, white, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-509
+review:
+  ingredient: white_cabbage
+  verdict: same_food
+  reason: Raw white cabbage; values fit
+  reader: ai

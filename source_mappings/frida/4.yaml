@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: potato
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: potato
+  verdict: same_food
+  reason: Unspecified raw potato; values fit raw.
+  reader: ai

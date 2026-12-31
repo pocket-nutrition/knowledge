@@ -6,3 +6,8 @@ meta:
   group: WCN
 source: mccance
 source_id: 50-1173
+review:
+  ingredient: tomato_sauce
+  verdict: same_food
+  reason: Homemade tomato sauce recipe; oil content plausible for sauce.
+  reader: ai

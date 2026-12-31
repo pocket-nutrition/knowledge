@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: chicken
+  verdict: same_food
+  reason: Chicken meat and skin, roasted, correctly counted as roasted.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Baked Products
+review:
+  ingredient: brownie_mix
+  verdict: variety
+  reason: One brand of dry brownie mix; generic name covers it.
+  reader: ai

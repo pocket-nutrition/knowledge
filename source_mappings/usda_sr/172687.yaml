@@ -6,3 +6,10 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '172687'
+review:
+  ingredient: wheat_bread
+  verdict: same_food
+  reason: Wheat bread after toasting; further cooked, drier than bread.
+  reader: ai
+  rechecked_by: ai
+cooking_method: grilled

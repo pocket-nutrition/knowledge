@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170095'
+review:
+  ingredient: radish_sprout
+  verdict: same_food
+  reason: Sprouted radish seeds, raw; values fit
+  reader: ai

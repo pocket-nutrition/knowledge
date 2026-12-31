@@ -6,3 +6,8 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '172232'
+review:
+  ingredient: basil
+  verdict: same_food
+  reason: Fresh basil; values match.
+  reader: ai

@@ -4,6 +4,12 @@ label: Vegetarian sausage w/ soy protein chilled or frozen product
 meta:
   foodex2: A03TF
   name_original: Korv veg. sojaprotein kylvara el. frysvara typ grillkorv
-canonical_ingredient_id: soy_protein
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: soy_protein
+  verdict: other_food
+  reason: Vegetarian sausage, composed product with added fat
+  reader: ai
+  rechecked_by: ai

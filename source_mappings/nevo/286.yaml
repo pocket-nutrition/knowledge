@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: semi_skimmed_milk
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: semi_skimmed_milk
+  verdict: same_food
+  reason: Semi-skimmed milk, same food.
+  reader: ai

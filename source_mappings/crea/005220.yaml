@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cucumber
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cucumber
+  verdict: same_food
+  reason: Fresh raw cucumber; values fit.
+  reader: ai

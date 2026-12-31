@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: lamb_shoulder
+  verdict: variety
+  reason: Raw lean lamb shoulder; fat-level variety.
+  reader: ai

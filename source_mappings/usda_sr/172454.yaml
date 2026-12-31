@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172454'
+review:
+  ingredient: hummus
+  verdict: variety
+  reason: Home-made recipe with lower fat; same dish.
+  reader: ai

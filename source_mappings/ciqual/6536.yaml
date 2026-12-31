@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: veal_ground
+  verdict: variety
+  reason: 15% fat ground veal; fat level covered by name.
+  reader: ai

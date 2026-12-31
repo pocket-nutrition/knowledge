@@ -7,3 +7,8 @@ meta:
   food_group: DG
 source: mccance
 source_id: 13-255
+review:
+  ingredient: snake_gourd
+  verdict: same_food
+  reason: Raw snake gourd; values fit
+  reader: ai

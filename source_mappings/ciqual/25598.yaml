@@ -6,3 +6,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: seitan
+  verdict: same_food
+  reason: Packaged seitan, raw as sold; values fit
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '168981'
+review:
+  ingredient: beluga_whale_oil
+  verdict: same_food
+  reason: Beluga whale oil; pure fat values fit.
+  reader: ai

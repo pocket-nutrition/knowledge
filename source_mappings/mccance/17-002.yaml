@@ -6,3 +6,8 @@ meta:
   group: OE
 source: mccance
 source_id: 17-002
+review:
+  ingredient: cocoa_butter
+  verdict: same_food
+  reason: Cocoa butter; fat values fit
+  reader: ai

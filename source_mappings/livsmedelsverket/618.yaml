@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: canned_apricot
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: canned_apricot
+  verdict: variety
+  reason: Canned apricot packed in juice; slightly less sugar, as expected.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2003596'
+review:
+  ingredient: tomato_juice
+  verdict: variety
+  reason: Shelf-stable juice from concentrate with added ingredients.
+  reader: ai

@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: GA
+review:
+  ingredient: hazelnut
+  verdict: prepared_form
+  reason: Values per 100 g including shells; too low for kernels.
+  reader: ai
+  rechecked_by: ai
+ignored: Values per 100 g including shells; too low for kernels.

@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11006'
+review:
+  ingredient: ginger_powder
+  verdict: same_food
+  reason: Ground dried ginger; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

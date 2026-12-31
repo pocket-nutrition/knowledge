@@ -2,6 +2,13 @@ source: ciqual
 source_id: '28507'
 canonical_ingredient_id: pork_belly
 label: Poitrine de porc en salaison, nature, crue
-cooking_method: cooked
+cooking_method: raw
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: pork_belly
+  verdict: prepared_form
+  reason: Cured unsmoked belly, uncooked; ingredient means fresh belly.
+  reader: ai
+  rechecked_by: ai
+ignored: Cured unsmoked belly, uncooked; ingredient means fresh belly.

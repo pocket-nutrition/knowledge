@@ -1,0 +1,17 @@
+id: candied_orange_peel
+names:
+  en:
+    name: candied orange peel
+  fr:
+    name: écorce d’orange confite
+    aliases:
+    - orange confite
+food_group: other
+states:
+  raw:
+    portion_g: 15.0
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: processed
+display_unit: g
+serving_mode: weight

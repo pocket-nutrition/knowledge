@@ -1,0 +1,12 @@
+source: nevo
+source_id: '673'
+label: Mustard leaves raw / Amsoi rauw
+canonical_ingredient_id: mustard_greens
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: mustard_greens
+  verdict: same_food
+  reason: Raw mustard leaves (Amsoi); values fit.
+  reader: ai

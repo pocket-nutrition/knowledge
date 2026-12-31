@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12771'
+review:
+  ingredient: tome_de_savoie
+  verdict: same_food
+  reason: Tomme de Savoie cheese, values fit a semi-hard cheese.
+  reader: ai

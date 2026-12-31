@@ -2,8 +2,14 @@ source: ciqual
 source_id: '10000'
 canonical_ingredient_id: bigorneau
 label: Bigorneau, cuit
-cooking_method: boiled
+cooking_method: cooked
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: bigorneau
+  verdict: same_food
+  reason: Cooked winkle, method not named; values fit.
+  reader: ai
+  rechecked_by: ai

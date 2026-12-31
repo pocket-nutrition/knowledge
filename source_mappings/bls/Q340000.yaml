@@ -8,3 +8,8 @@ canonical_ingredient_id: safflower_oil
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: safflower_oil
+  verdict: same_food
+  reason: Safflower oil; values fit pure oil.
+  reader: ai

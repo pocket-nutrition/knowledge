@@ -6,3 +6,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: mashed_potato
+  verdict: variety
+  reason: Mash from flakes with milk and fat, ready to eat.
+  reader: ai
+  rechecked_by: ai

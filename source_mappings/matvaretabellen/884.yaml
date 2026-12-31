@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: baby_corn
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: baby_corn
+  verdict: prepared_form
+  reason: Canned baby corn; the ingredient means the fresh vegetable.
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

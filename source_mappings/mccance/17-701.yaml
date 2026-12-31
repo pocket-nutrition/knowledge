@@ -6,3 +6,8 @@ meta:
   group: WCG
 source: mccance
 source_id: 17-701
+review:
+  ingredient: french_dressing
+  verdict: same_food
+  reason: Commercial French dressing; values fit.
+  reader: ai

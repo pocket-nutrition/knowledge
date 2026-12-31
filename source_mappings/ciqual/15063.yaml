@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15063'
+review:
+  ingredient: hemp_seed
+  verdict: same_food
+  reason: Dehulled hemp seed, raw; values fit.
+  reader: ai

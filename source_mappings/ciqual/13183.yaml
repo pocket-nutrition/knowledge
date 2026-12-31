@@ -6,3 +6,10 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13183'
+review:
+  ingredient: goji_berry
+  verdict: same_food
+  reason: Goji berries are usually sold dried; row is dry, not raw.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

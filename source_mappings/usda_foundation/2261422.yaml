@@ -6,3 +6,10 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2261422'
+review:
+  ingredient: potato_flour
+  verdict: same_food
+  reason: True potato flour; protein and fibre match USDA SR.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

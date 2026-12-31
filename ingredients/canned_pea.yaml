@@ -11,3 +11,6 @@ states:
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed
+made_from:
+  ingredient: green_peas
+  process: canned

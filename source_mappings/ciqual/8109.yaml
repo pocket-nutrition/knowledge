@@ -6,3 +6,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: duck_confit
+  verdict: variety
+  reason: 'Confit leg without skin, reheated: further cooking, leaner and drier.'
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

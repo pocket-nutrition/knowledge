@@ -7,3 +7,8 @@ meta:
   subgroup: viandes crues
 source: ciqual
 source_id: '40407'
+review:
+  ingredient: lamb_kidney
+  verdict: same_food
+  reason: Raw lamb kidney; values match
+  reader: ai

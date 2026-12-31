@@ -7,3 +7,8 @@ meta:
   food_group: DG
 source: mccance
 source_id: 13-271
+review:
+  ingredient: lotus_root
+  verdict: same_food
+  reason: Raw lotus tubers; values fit.
+  reader: ai

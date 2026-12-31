@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: napa_cabbage
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: napa_cabbage
+  verdict: same_food
+  reason: Salladskål is the Swedish name for napa cabbage.
+  reader: ai

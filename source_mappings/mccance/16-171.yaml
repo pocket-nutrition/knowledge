@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: JC
+review:
+  ingredient: smoked_herring
+  verdict: variety
+  reason: Grilled bloater, a smoked herring; values lowered by bones and skin.
+  reader: ai
+  rechecked_by: ai
+cooking_method: grilled

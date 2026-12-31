@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '9874'
+review:
+  ingredient: gluten_free_pasta
+  verdict: same_food
+  reason: Dry uncooked gluten-free pasta; values fit
+  reader: ai

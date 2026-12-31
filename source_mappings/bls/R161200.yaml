@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tomato_puree
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: tomato_puree
+  verdict: same_food
+  reason: Sieved (passiert) raw tomato puree, matches the ingredient
+  reader: ai

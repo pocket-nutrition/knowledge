@@ -6,3 +6,8 @@ meta:
   category: Nut and Seed Products
 source: usda_foundation
 source_id: '2261420'
+review:
+  ingredient: almond_flour
+  verdict: same_food
+  reason: Almond flour; carbs include fibre, values fit.
+  reader: ai

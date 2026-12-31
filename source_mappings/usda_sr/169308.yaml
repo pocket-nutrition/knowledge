@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169308'
+review:
+  ingredient: taro
+  verdict: same_food
+  reason: Raw taro; USDA carbohydrate includes fibre
+  reader: ai

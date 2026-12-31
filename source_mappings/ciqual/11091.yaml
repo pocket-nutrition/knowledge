@@ -6,3 +6,8 @@ match_method: manual
 confidence: 1.0
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: balsamic_vinegar
+  verdict: same_food
+  reason: Balsamic vinegar; values fit the ingredient.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19038'
+review:
+  ingredient: milk
+  verdict: variety
+  reason: 1.2% fat UHT milk, vitamin-enriched; fat-level variety.
+  reader: ai

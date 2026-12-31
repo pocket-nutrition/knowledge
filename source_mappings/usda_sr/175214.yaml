@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '175214'
+review:
+  ingredient: vanilla_soymilk
+  verdict: variety
+  reason: Light vanilla soymilk, a lower-fat brand of the same drink.
+  reader: ai

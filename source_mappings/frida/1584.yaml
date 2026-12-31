@@ -1,0 +1,12 @@
+source: frida
+source_id: '1584'
+label: Sweetcorn, baby, on-the-cob, raw / Babymajs, rå
+canonical_ingredient_id: baby_corn
+cooking_method: raw
+match_method: ai_review
+confidence: 0.9
+review:
+  ingredient: baby_corn
+  verdict: same_food
+  reason: Raw baby corn on the cob; values fit.
+  reader: ai

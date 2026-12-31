@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: banana_pepper_ring
+  verdict: variety
+  reason: Raw banana pepper; rings are only a cut of it.
+  reader: ai

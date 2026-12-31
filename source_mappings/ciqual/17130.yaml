@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17130'
+review:
+  ingredient: canola_oil
+  verdict: same_food
+  reason: Rapeseed oil, fat 100 g; fits
+  reader: ai

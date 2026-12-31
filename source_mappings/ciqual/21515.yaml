@@ -1,10 +1,16 @@
 source: ciqual
 source_id: '21515'
-canonical_ingredient_id: lamb_chop
+canonical_ingredient_id: lamb_saddle
 label: Agneau, selle crue
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: lamb_saddle
+  verdict: same_food
+  reason: Selle is lamb saddle, a separate cut from Ciqual's côtelette
+  reader: ai
+  rechecked_by: ai

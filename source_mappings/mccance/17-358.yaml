@@ -6,3 +6,10 @@ meta:
   group: WY
 source: mccance
 source_id: 17-358
+review:
+  ingredient: cream_of_tartar
+  verdict: same_food
+  reason: Pure cream of tartar powder; energy comes from tartrate.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -4,3 +4,8 @@ label: Parsnip, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-312
+review:
+  ingredient: parsnip
+  verdict: variety
+  reason: Raw parsnip, trimmed and peeled; a cut of the same food.
+  reader: ai

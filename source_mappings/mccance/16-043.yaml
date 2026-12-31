@@ -7,3 +7,8 @@ meta:
   food_group: JA
 source: mccance
 source_id: 16-043
+review:
+  ingredient: flying_fish
+  verdict: same_food
+  reason: Raw flying fish; lean fish values fit.
+  reader: ai

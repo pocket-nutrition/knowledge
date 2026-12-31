@@ -4,3 +4,8 @@ label: Camembert, sans précision sur le type de lait (pasteurisé ou cru)
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '12001'
+review:
+  ingredient: camembert_cheese
+  verdict: same_food
+  reason: Camembert, milk type unspecified; values match.
+  reader: ai

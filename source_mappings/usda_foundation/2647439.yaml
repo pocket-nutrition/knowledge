@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2647439'
+review:
+  ingredient: american_cheese
+  verdict: variety
+  reason: Process cheese singles; a lower-fat American cheese variety.
+  reader: ai

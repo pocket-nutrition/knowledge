@@ -1,8 +1,14 @@
 source: usda_sr
 source_id: '174162'
-canonical_ingredient_id: berry_juice
+canonical_ingredient_id: null
 label: Beverages, V8 SPLASH Juice Drinks, Diet Berry Blend
 match_method: ai_review
 confidence: 0.9
 meta:
   category: Beverages
+review:
+  ingredient: berry_juice
+  verdict: other_food
+  reason: Branded diet drink with sweeteners, almost no juice.
+  reader: ai
+  rechecked_by: ai

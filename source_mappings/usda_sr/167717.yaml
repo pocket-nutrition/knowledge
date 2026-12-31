@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '167717'
+review:
+  ingredient: yeast_extract_spread
+  verdict: same_food
+  reason: Yeast extract spread; values fit
+  reader: ai

@@ -7,3 +7,10 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4048'
+review:
+  ingredient: potato
+  verdict: added_fat
+  reason: Average of cooked potatoes; 1.6 g fat implies fat-cooked ones included
+  reader: ai
+  rechecked_by: ai
+ignored: Average of cooked potatoes; 1.6 g fat implies fat-cooked ones included

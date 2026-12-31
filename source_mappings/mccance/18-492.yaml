@@ -7,3 +7,9 @@ meta:
   group: MG
 source: mccance
 source_id: 18-492
+review:
+  ingredient: lamb_heart
+  verdict: same_food
+  reason: Roasted lamb heart; values plausible
+  reader: ai
+  rechecked_by: ai

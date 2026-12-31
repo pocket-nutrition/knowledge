@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: goat_milk
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: goat_milk
+  verdict: same_food
+  reason: Full-fat goat milk; values fit
+  reader: ai

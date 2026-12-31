@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Beverages
+review:
+  ingredient: almond_milk
+  verdict: same_food
+  reason: Unsweetened plain almond milk, shelf stable.
+  reader: ai

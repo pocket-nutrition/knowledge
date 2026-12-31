@@ -8,3 +8,8 @@ canonical_ingredient_id: asparagus
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: Boiled asparagus; values fit boiled state.
+  reader: ai

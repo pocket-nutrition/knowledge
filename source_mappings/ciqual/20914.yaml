@@ -6,3 +6,8 @@ meta:
   group: entrées et plats composés
 source: ciqual
 source_id: '20914'
+review:
+  ingredient: soy_patty
+  verdict: same_food
+  reason: Composed soy patty as sold; values fit
+  reader: ai

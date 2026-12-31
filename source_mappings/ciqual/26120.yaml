@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: hake
+  verdict: same_food
+  reason: Hake cooked covered; fat rise fits water loss and natural variation
+  reader: ai
+  rechecked_by: ai

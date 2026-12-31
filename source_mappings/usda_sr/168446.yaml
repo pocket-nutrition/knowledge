@@ -7,3 +7,8 @@ match_method: auto_exact
 confidence: 0.95
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: potato_flour
+  verdict: same_food
+  reason: Potato flour; protein and fibre fit.
+  reader: ai

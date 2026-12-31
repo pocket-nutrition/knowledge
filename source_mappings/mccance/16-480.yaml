@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: JA
+review:
+  ingredient: plaice
+  verdict: variety
+  reason: Steamed fillet weighed with bones and skin; lower edible yield.
+  reader: ai

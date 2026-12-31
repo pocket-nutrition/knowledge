@@ -6,3 +6,8 @@ meta:
   group: OC
 source: mccance
 source_id: 17-042
+review:
+  ingredient: safflower_oil
+  verdict: same_food
+  reason: Safflower oil, mean of samples; values fit.
+  reader: ai

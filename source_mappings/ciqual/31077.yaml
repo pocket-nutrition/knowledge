@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31077'
+review:
+  ingredient: fructose
+  verdict: same_food
+  reason: Pure fructose; values fit.
+  reader: ai

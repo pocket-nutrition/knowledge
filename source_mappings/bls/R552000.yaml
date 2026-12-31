@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: citric_acid
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: citric_acid
+  verdict: same_food
+  reason: Pure citric acid (E 330), as sold.
+  reader: ai
+  rechecked_by: ai

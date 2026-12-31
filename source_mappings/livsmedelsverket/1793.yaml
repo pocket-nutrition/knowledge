@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: orange_marmalade
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: orange_marmalade
+  verdict: same_food
+  reason: Orange marmalade; values fit a sugar preserve.
+  reader: ai

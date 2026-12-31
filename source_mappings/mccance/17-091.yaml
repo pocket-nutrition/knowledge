@@ -6,3 +6,8 @@ meta:
   group: SEA
 source: mccance
 source_id: 17-091
+review:
+  ingredient: white_chocolate
+  verdict: same_food
+  reason: White chocolate samples; values typical.
+  reader: ai

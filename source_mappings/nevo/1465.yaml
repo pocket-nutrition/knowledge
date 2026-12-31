@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: liqueur
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: liqueur
+  verdict: variety
+  reason: Liqueur at 15% vol; a strength variety.
+  reader: ai

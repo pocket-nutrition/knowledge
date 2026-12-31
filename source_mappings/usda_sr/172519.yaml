@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Lamb, Veal, and Game Products
+review:
+  ingredient: muskrat
+  verdict: same_food
+  reason: Roasted muskrat, counted as roasted; values fit.
+  reader: ai

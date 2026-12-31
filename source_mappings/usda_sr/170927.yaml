@@ -6,3 +6,10 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '170927'
+review:
+  ingredient: mace
+  verdict: same_food
+  reason: Ground mace spice; values fit dried spice.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

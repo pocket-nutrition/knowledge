@@ -1,8 +1,14 @@
-canonical_ingredient_id: extra_firm_tofu
+canonical_ingredient_id: tofu
 confidence: 0.65
 label: MORI-NU, Tofu, silken, firm
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172461'
+review:
+  ingredient: tofu
+  verdict: variety
+  reason: Silken firm tofu, not extra firm; belongs under general tofu.
+  reader: ai
+  rechecked_by: ai

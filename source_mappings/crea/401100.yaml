@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: coke
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: coke
+  verdict: same_food
+  reason: Cola soft drink; values match cola.
+  reader: ai

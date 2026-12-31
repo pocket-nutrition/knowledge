@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '169592'
+review:
+  ingredient: dark_chocolate
+  verdict: variety
+  reason: Hershey's Special Dark bar; brand variety
+  reader: ai

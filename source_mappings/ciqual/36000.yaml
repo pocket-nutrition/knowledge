@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '36000'
-canonical_ingredient_id: chicken
+canonical_ingredient_id: stewing_hen
 label: Poule, viande et peau crues
 cooking_method: raw
-match_method: manual
+match_method: ai_review
 confidence: 1.0
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: stewing_hen
+  verdict: same_food
+  reason: Poule is a mature stewing hen, fatter, sold separately from poulet.
+  reader: ai
+  rechecked_by: ai

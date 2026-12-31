@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: beef
+  verdict: variety
+  reason: Raw fatty beef plate ribs cut; values consistent
+  reader: ai
+  rechecked_by: ai

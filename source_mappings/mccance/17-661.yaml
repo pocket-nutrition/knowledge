@@ -6,3 +6,8 @@ meta:
   group: OA
 source: mccance
 source_id: 17-661
+review:
+  ingredient: butter
+  verdict: variety
+  reason: Unsalted butter, UK average; values fit.
+  reader: ai

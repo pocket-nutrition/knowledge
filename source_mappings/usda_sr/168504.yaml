@@ -7,3 +7,9 @@ meta:
 source: usda_sr
 source_id: '168504'
 cooking_method: cooked
+review:
+  ingredient: wax_bean
+  verdict: prepared_form
+  reason: Canned yellow beans with their liquid, which dilutes the values.
+  reader: ai
+  rechecked_by: ai

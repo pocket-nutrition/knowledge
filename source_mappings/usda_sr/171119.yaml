@@ -7,3 +7,8 @@ meta:
   category: Poultry Products
 source: usda_sr
 source_id: '171119'
+review:
+  ingredient: chicken_feet
+  verdict: same_food
+  reason: Boiled chicken feet, counted as boiled.
+  reader: ai

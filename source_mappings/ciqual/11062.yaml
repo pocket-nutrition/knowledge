@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: savory_herb
+  verdict: same_food
+  reason: Dried savory herb; fibre and water fit dry herb
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2346401'
+review:
+  ingredient: potato
+  verdict: variety
+  reason: Russet cultivar, peeled, raw; name covers cultivars.
+  reader: ai

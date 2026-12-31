@@ -1,6 +1,12 @@
-canonical_ingredient_id: biscuit
+canonical_ingredient_id: cracker
 confidence: 0.7
 label: Biscuit ou cracker apéritif, à base de blé, nature, allégé en matière grasse
-match_method: name_fr_partial
+match_method: ai_review
 source: ciqual
 source_id: '38403'
+review:
+  ingredient: cracker
+  verdict: variety
+  reason: Reduced-fat savoury wheat cracker, not a sweet biscuit.
+  reader: ai
+  rechecked_by: ai

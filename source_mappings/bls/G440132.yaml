@@ -8,3 +8,8 @@ canonical_ingredient_id: hearts_of_palm
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: hearts_of_palm
+  verdict: same_food
+  reason: Boiled palm heart counted as boiled; values fit.
+  reader: ai

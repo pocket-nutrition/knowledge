@@ -6,3 +6,10 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '30155'
+review:
+  ingredient: merguez
+  verdict: same_food
+  reason: Beef and mutton merguez, cooked; the sausage is sold uncooked.
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

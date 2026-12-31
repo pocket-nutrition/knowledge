@@ -2,12 +2,17 @@ id: grape_leaf
 names:
   en:
     name: grape leaf
+    aliases:
+    - grape leaves
   fr:
     name: feuille de vigne
+    aliases:
+    - feuilles de vigne
 food_group: vegetable
 states:
   raw:
     portion_g: 80.0
+    density_g_ml: 0.06
 can_eat_raw: false
 can_eat_cooked: true
 typical_state: processed

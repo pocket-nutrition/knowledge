@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12834'
+review:
+  ingredient: goat_cheese
+  verdict: variety
+  reason: Crottin de Chavignol goat cheese, a variety
+  reader: ai

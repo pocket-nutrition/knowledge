@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pear
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pear
+  verdict: variety
+  reason: Norwegian-grown raw pear; origin variety of pear.
+  reader: ai

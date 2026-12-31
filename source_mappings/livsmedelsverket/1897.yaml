@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: glucose
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: glucose
+  verdict: same_food
+  reason: Glucose (dextrose) powder; values fit.
+  reader: ai

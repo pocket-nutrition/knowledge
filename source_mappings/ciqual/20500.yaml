@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: broad_bean
+  verdict: same_food
+  reason: Boiled broad bean; low fibre fits fresh, not dried, beans.
+  reader: ai

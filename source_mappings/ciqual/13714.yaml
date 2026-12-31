@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13714'
+review:
+  ingredient: canned_apricot
+  verdict: same_food
+  reason: Canned apricot in syrup, drained, as sold; values fit.
+  reader: ai
+  rechecked_by: ai

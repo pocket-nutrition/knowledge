@@ -7,3 +7,9 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumineuses
+review:
+  ingredient: broad_bean
+  verdict: same_food
+  reason: Peeled frozen raw broad bean; less water and skin explains higher energy
+  reader: ai
+  rechecked_by: ai

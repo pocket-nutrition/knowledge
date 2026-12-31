@@ -8,3 +8,9 @@ canonical_ingredient_id: scallop
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: scallop
+  verdict: same_food
+  reason: Scallop pan-fried without fat; fat unchanged, state correct
+  reader: ai
+  rechecked_by: ai

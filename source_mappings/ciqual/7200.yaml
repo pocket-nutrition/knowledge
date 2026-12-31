@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7200'
+review:
+  ingredient: sandwich_bread
+  verdict: same_food
+  reason: Packaged white pain de mie; values fit sandwich bread
+  reader: ai

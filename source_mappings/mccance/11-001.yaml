@@ -6,3 +6,10 @@ meta:
   group: AA
 source: mccance
 source_id: 11-001
+review:
+  ingredient: arrowroot_flour
+  verdict: same_food
+  reason: Arrowroot starch; carbohydrate as monosaccharide equivalents explains the total above 100.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -7,3 +7,8 @@ meta:
   group: MG
 source: mccance
 source_id: 18-399
+review:
+  ingredient: beef_heart
+  verdict: same_food
+  reason: Stewed ox heart, fat and valves removed; no added fat.
+  reader: ai

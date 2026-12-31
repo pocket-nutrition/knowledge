@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: sea_bream
+  verdict: variety
+  reason: Black sea bream, covered by the names sea bream and dorade
+  reader: ai
+  rechecked_by: ai

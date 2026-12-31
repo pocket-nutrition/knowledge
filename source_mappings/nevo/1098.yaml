@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: squid
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: squid
+  verdict: same_food
+  reason: Inktvis rauw is squid; values fit.
+  reader: ai

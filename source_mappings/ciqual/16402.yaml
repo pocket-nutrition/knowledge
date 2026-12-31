@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16402'
+review:
+  ingredient: butter
+  verdict: variety
+  reason: Demi-sel (lightly salted) butter, 80% fat; values fit.
+  reader: ai

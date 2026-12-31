@@ -18,3 +18,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: g
+unavailable: 'No food table describes it: the rows once linked to it described other foods.'

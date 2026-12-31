@@ -8,3 +8,8 @@ canonical_ingredient_id: buckwheat_groats
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: buckwheat_groats
+  verdict: same_food
+  reason: Boiled groats, counted as boiled; fits.
+  reader: ai

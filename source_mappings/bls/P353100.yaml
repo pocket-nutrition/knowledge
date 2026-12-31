@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cider
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: cider
+  verdict: same_food
+  reason: German cider (Apfelwein); values fit cider
+  reader: ai

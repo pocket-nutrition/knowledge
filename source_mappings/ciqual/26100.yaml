@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: bogue
+  verdict: same_food
+  reason: Raw bogue; values fit the fish.
+  reader: ai

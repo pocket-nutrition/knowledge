@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: sago
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: sago
+  verdict: same_food
+  reason: Dry sago grains; values match the other sago row.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

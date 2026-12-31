@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sunflower_seed
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: sunflower_seed
+  verdict: same_food
+  reason: Raw shelled sunflower seed; values fit.
+  reader: ai

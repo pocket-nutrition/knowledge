@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '20106'
-canonical_ingredient_id: mixed_mushroom
+canonical_ingredient_id: black_truffle
 label: Champignon, truffe noire, crue
 cooking_method: raw
-match_method: name_fr_before_comma
+match_method: ai_review
 confidence: 0.8
+review:
+  ingredient: black_truffle
+  verdict: same_food
+  reason: Black truffle, a distinct fungus with much less water.
+  reader: ai
+  rechecked_by: ai

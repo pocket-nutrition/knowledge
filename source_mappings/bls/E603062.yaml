@@ -8,3 +8,9 @@ canonical_ingredient_id: ravioli
 confidence: 0.85
 match_method: ai_review
 cooking_method: roasted
+review:
+  ingredient: ravioli
+  verdict: same_food
+  reason: Same meat ravioli, boiled then baked; values show no added fat.
+  reader: ai
+  rechecked_by: ai

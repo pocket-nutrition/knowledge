@@ -6,3 +6,10 @@ match_method: manual
 confidence: 1.0
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: barley_malt_flour
+  verdict: same_food
+  reason: Barley malt flour, exact name; dry flour values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: wheat_germ
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: wheat_germ
+  verdict: same_food
+  reason: Germe di frumento; wheat germ, values fit.
+  reader: ai

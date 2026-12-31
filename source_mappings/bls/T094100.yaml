@@ -4,7 +4,13 @@ label: Salmon roe raw
 meta:
   group: T
   name_de: Lachsrogen roh
-canonical_ingredient_id: salmon_roe
+canonical_ingredient_id: null
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: salmon_roe
+  verdict: other_food
+  reader: human
+  reason: Label is salmon roe, but fat 2.6 is implausibly low.
+  rechecked_by: human

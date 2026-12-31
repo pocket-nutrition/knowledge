@@ -5,3 +5,8 @@ label: Ananas, chair sans peau, cru , prélevé à la Martinique
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: pineapple
+  verdict: same_food
+  reason: Raw pineapple from Martinique; protein and water fit.
+  reader: ai

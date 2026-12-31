@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: JR
+review:
+  ingredient: langoustine
+  verdict: added_fat
+  reason: Breadcrumb-coated, baked; coating adds fat and carbohydrate
+  reader: ai
+  rechecked_by: ai
+ignored: Breadcrumb-coated, baked; coating adds fat and carbohydrate

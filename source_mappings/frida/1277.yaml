@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: camembert_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: camembert_cheese
+  verdict: variety
+  reason: Camembert 50+; fat-level variety, values consistent.
+  reader: ai

@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: peanut
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: peanut
+  verdict: same_food
+  reason: Unsalted peanuts; 2.3% water matches roasted rows, not raw.
+  reader: ai
+  rechecked_by: ai
+cooking_method: roasted

@@ -5,3 +5,8 @@ label: Haricot mungo, frais, bouilli/cuit à l'eau
 cooking_method: boiled
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: mung_bean
+  verdict: same_food
+  reason: Boiled mung beans, counted as boiled; values fit.
+  reader: ai

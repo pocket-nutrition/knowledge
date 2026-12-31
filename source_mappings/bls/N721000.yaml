@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: peppermint_tea
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: peppermint_tea
+  verdict: same_food
+  reason: Peppermint infusion drink; zero values match the beverage.
+  reader: ai

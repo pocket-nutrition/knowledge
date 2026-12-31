@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: mussel
+  verdict: prepared_form
+  reason: Canned drained mussels in brine; ingredient means fresh mussel.
+  reader: ai
+  rechecked_by: ai

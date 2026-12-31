@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_foundation
 source_id: '1750350'
+review:
+  ingredient: safflower_oil
+  verdict: same_food
+  reason: Safflower oil by name; no nutrient values given.
+  reader: ai

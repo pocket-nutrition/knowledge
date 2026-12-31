@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: macadamia_nut
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: macadamia_nut
+  verdict: same_food
+  reason: Raw macadamia; values match raw.
+  reader: ai

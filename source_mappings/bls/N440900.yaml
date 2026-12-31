@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: instant_coffee
 confidence: 0.9
 match_method: auto_precise
+review:
+  ingredient: instant_coffee
+  verdict: variety
+  reason: Decaffeinated instant powder; low energy reflects carbohydrate analysis method.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

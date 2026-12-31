@@ -8,3 +8,8 @@ canonical_ingredient_id: chicken_thigh
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: chicken_thigh
+  verdict: same_food
+  reason: Pan-fried without added fat; values fit.
+  reader: ai

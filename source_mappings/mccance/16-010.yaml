@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: JA
+review:
+  ingredient: salted_fish
+  verdict: same_food
+  reason: Salted fish, steamed and counted as steamed
+  reader: ai
+  rechecked_by: ai

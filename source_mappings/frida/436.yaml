@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: corn_flake
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: corn_flake
+  verdict: added_fat
+  reason: Sugar-frosted; added sugar lowers protein and fibre, raises sugars.
+  reader: ai
+  rechecked_by: ai
+ignored: Sugar-frosted; added sugar lowers protein and fibre, raises sugars.

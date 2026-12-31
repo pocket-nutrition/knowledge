@@ -4,3 +4,10 @@ label: Marjoram, dried
 match_method: auto_precise
 source: mccance
 source_id: 13-835
+review:
+  ingredient: marjoram
+  verdict: same_food
+  reason: Dried marjoram, 7.6% water; a herb commonly sold dry.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

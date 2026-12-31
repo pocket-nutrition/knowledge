@@ -7,3 +7,8 @@ meta:
   group: DG
 source: mccance
 source_id: 13-516
+review:
+  ingredient: bok_choy
+  verdict: same_food
+  reason: Pak choi steamed; values fit
+  reader: ai

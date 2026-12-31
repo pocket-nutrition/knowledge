@@ -6,3 +6,10 @@ meta:
   group: AN
 source: mccance
 source_id: 11-831
+review:
+  ingredient: sponge_cake
+  verdict: added_fat
+  reason: Filled with jam and butter cream
+  reader: ai
+  rechecked_by: ai
+ignored: Filled with jam and butter cream

@@ -7,3 +7,8 @@ match_method: auto_exact
 confidence: 0.95
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: vital_wheat_gluten
+  verdict: same_food
+  reason: Dry vital wheat gluten, protein values fit.
+  reader: ai

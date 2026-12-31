@@ -8,3 +8,8 @@ canonical_ingredient_id: chinchard
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: chinchard
+  verdict: same_food
+  reason: Atlantic horse mackerel, raw; same species.
+  reader: ai

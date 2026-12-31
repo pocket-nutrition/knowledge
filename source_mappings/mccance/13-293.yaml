@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Literature sources
   food_group: DG
+review:
+  ingredient: oyster_mushroom
+  verdict: same_food
+  reason: Raw oyster mushroom; carbs missing, kcal understated.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: JA
+review:
+  ingredient: pangasius
+  verdict: same_food
+  reason: Poached flesh calculated from raw; cooked state fits.
+  reader: ai

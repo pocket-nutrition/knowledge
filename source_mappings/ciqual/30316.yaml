@@ -2,8 +2,14 @@ source: ciqual
 source_id: '30316'
 canonical_ingredient_id: chorizo
 label: Chorizo supérieur, doux ou fort, type saucisse sèche
-cooking_method: cooked
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: chorizo
+  verdict: variety
+  reason: Superior grade dry-cured chorizo, sold uncooked.
+  reader: ai
+  rechecked_by: ai

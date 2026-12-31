@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16540'
+review:
+  ingredient: chicken_fat
+  verdict: same_food
+  reason: Chicken fat; values fit.
+  reader: ai

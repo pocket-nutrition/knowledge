@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16401'
+review:
+  ingredient: ghee
+  verdict: same_food
+  reason: Concentrated butter fat; values match ghee.
+  reader: ai

@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: chicken_thigh
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: chicken_thigh
+  verdict: same_food
+  reason: Chicken thigh with skin, braised without fat; braising is not boiling.
+  reader: ai
+  rechecked_by: ai

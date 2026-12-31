@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: chia_seeds
+  verdict: same_food
+  reason: Dry raw chia seeds; USDA carbohydrate includes fibre.
+  reader: ai
+  rechecked_by: ai

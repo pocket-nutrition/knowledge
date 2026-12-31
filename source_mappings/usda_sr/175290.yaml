@@ -6,3 +6,8 @@ meta:
   category: Lamb, Veal, and Game Products
 source: usda_sr
 source_id: '175290'
+review:
+  ingredient: veal_ground
+  verdict: same_food
+  reason: Raw ground veal; matches ingredient.
+  reader: ai

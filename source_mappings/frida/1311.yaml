@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: semolina
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: semolina
+  verdict: same_food
+  reason: Wheat semolina; values fit
+  reader: ai

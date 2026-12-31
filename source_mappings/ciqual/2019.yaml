@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: eaux et autres boissons
+review:
+  ingredient: grape_juice
+  verdict: variety
+  reason: Grape juice made from concentrate; still grape juice
+  reader: ai

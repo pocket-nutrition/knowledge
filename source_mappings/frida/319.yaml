@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: yeast
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: yeast
+  verdict: same_food
+  reason: Compressed baker's yeast; same food.
+  reader: ai

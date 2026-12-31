@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: zucchini
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: zucchini
+  verdict: same_food
+  reason: Raw zucchini; values match.
+  reader: ai

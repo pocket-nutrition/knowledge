@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: turkey_breast
+  verdict: same_food
+  reason: Oven-roasted escalope without sauce; values fit roasted breast.
+  reader: ai

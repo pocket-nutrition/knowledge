@@ -4,3 +4,8 @@ label: 'Brioche pur beurre (ex : gâche vendéenne) nature, préemballée'
 match_method: name_fr_partial
 source: ciqual
 source_id: '7745'
+review:
+  ingredient: brioche
+  verdict: variety
+  reason: Pure-butter brioche, higher fat level; same food.
+  reader: ai

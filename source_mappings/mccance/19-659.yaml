@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   group: MAA
+review:
+  ingredient: back_bacon
+  verdict: same_food
+  reason: Smoked back bacon, grilled; values fit
+  reader: ai

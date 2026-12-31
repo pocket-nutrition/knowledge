@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: marmalade
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: marmalade
+  verdict: variety
+  reason: English-style marmalade; a type the name covers.
+  reader: ai

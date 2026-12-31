@@ -7,3 +7,9 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169306'
+review:
+  ingredient: sweet_potato
+  verdict: same_food
+  reason: Plain frozen sweet potato, unprepared; values close to raw
+  reader: ai
+  rechecked_by: ai

@@ -4,6 +4,12 @@ label: Fish roe cod herring raw
 meta:
   foodex2: A02EP
   name_original: Fiskrom torsk sill rå
-canonical_ingredient_id: cod_roe
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cod_roe
+  verdict: other_food
+  reader: human
+  reason: Label covers cod and herring roe; values fit, species unclear.
+  rechecked_by: human

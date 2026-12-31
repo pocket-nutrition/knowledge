@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: cloud_ear_fungus
+  verdict: same_food
+  reason: Dried black fungus (cloud ear); protein fits.
+  reader: ai

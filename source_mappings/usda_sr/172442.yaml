@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172442'
+review:
+  ingredient: miso
+  verdict: same_food
+  reason: Raw miso paste; values fit.
+  reader: ai

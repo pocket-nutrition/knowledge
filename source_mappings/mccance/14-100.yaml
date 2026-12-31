@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Tops and tails removed
   food_group: FA
+review:
+  ingredient: gooseberry
+  verdict: variety
+  reason: Cooking gooseberry, a tart variety the name covers
+  reader: ai

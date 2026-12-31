@@ -8,3 +8,8 @@ canonical_ingredient_id: kohl_rabi
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: kohl_rabi
+  verdict: same_food
+  reason: Stewed kohlrabi; values fit steamed vegetable.
+  reader: ai

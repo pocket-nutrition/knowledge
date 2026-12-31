@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 10 samples
   food_group: MAC
+review:
+  ingredient: beef_sirloin
+  verdict: same_food
+  reason: Raw lean sirloin steak; values fit
+  reader: ai

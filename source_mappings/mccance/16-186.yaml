@@ -7,3 +7,8 @@ meta:
   food_group: JA
 source: mccance
 source_id: 16-186
+review:
+  ingredient: katla
+  verdict: same_food
+  reason: Raw katla carp; values fit.
+  reader: ai

@@ -5,3 +5,8 @@ label: Pamplemousse chinois, chair sans peau, sans pépins, cru
 cooking_method: raw
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: pomelo
+  verdict: same_food
+  reason: Pamplemousse chinois is pomelo; values fit
+  reader: ai

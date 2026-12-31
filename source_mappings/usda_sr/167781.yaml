@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '167781'
+review:
+  ingredient: candied_fruit
+  verdict: same_food
+  reason: Candied fruit; sugar-infused, values fit.
+  reader: ai

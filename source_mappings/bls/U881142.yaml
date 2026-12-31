@@ -8,3 +8,9 @@ canonical_ingredient_id: leg_of_lamb
 confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
+review:
+  ingredient: leg_of_lamb
+  verdict: same_food
+  reason: Lean sheep leg braised without fat; matches accepted raw row
+  reader: ai
+  rechecked_by: ai

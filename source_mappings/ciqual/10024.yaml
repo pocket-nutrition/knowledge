@@ -5,3 +5,8 @@ label: Langoustine, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: langoustine
+  verdict: same_food
+  reason: Raw langoustine; matches the raw ingredient.
+  reader: ai

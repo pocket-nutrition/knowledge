@@ -1,4 +1,4 @@
-canonical_ingredient_id: brie
+canonical_ingredient_id: null
 confidence: 0.8
 label: Fromage à pâte molle type carré ou brique, à croûte fleurie, non allégé en
   matière grasse
@@ -7,3 +7,9 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12015'
+review:
+  ingredient: brie
+  verdict: other_food
+  reason: Generic square or brick bloomy-rind cheese, not brie
+  reader: ai
+  rechecked_by: ai

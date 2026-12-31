@@ -6,3 +6,8 @@ meta:
   group: JC
 source: mccance
 source_id: 16-183
+review:
+  ingredient: pickled_herring
+  verdict: same_food
+  reason: Pickled herring rollmops; values fit
+  reader: ai

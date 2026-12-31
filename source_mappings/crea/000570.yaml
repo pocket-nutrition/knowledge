@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: bread_crumb
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: bread_crumb
+  verdict: same_food
+  reason: Italian pangrattato, plain breadcrumbs; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: palm_oil
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: palm_oil
+  verdict: same_food
+  reason: Palm oil, values fit
+  reader: ai

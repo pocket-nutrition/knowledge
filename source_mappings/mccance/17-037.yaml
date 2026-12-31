@@ -6,3 +6,8 @@ meta:
   group: OC
 source: mccance
 source_id: 17-037
+review:
+  ingredient: hazelnut_oil
+  verdict: same_food
+  reason: Hazelnut oil, mean of samples; values fit.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: hake
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: hake
+  verdict: same_food
+  reason: Pan-fried without fat; values fit dry-fried fish.
+  reader: ai

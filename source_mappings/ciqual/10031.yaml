@@ -2,8 +2,14 @@ source: ciqual
 source_id: '10031'
 canonical_ingredient_id: crayfish
 label: Écrevisse, cuite
-cooking_method: boiled
+cooking_method: cooked
 match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: crayfish
+  verdict: same_food
+  reason: Plain cooked crayfish; method not named
+  reader: ai
+  rechecked_by: ai

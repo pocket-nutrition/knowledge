@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: brandy
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: brandy
+  verdict: same_food
+  reason: Brandy spirit; kcal and water fit about 40% ABV.
+  reader: ai

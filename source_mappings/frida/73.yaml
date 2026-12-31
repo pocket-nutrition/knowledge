@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: feta_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: feta_cheese
+  verdict: variety
+  reason: Feta 40+ fat level, a fat-level variant
+  reader: ai

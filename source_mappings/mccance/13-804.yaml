@@ -6,3 +6,8 @@ meta:
   group: H
 source: mccance
 source_id: 13-804
+review:
+  ingredient: basil
+  verdict: same_food
+  reason: Fresh basil; energy and carbs higher than other tables.
+  reader: ai

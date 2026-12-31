@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13731'
+review:
+  ingredient: canned_peach
+  verdict: variety
+  reason: Light syrup pack, undrained; common form of canned peach.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15203'
+review:
+  ingredient: tahini
+  verdict: same_food
+  reason: Raw tahin sesame paste, matches
+  reader: ai

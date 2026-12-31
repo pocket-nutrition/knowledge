@@ -8,3 +8,8 @@ canonical_ingredient_id: amaranth_leaves
 confidence: 0.85
 match_method: ai_review
 cooking_method: steamed
+review:
+  ingredient: amaranth_leaves
+  verdict: same_food
+  reason: Stewed leafy amaranth counted as steamed; state fits
+  reader: ai

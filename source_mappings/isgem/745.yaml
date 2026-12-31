@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: peach
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: peach
+  verdict: same_food
+  reason: Raw peach (ferskjur); values match.
+  reader: ai

@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: bulgur
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: bulgur
+  verdict: same_food
+  reason: Uncooked dry bulgur; bulgur is always parboiled
+  reader: ai
+  rechecked_by: ai

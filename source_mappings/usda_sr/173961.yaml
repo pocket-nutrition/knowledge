@@ -6,3 +6,9 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '173961'
+review:
+  ingredient: cranberry_sauce
+  verdict: same_food
+  reason: Sweetened canned cranberry sauce, as sold.
+  reader: ai
+  rechecked_by: ai

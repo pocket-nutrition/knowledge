@@ -3,7 +3,7 @@ names:
   en:
     name: dried orange peel
   fr:
-    name: écorce d’orange confite
+    name: écorce d’orange séchée
 serving_mode: measure
 food_group: spice_herb
 foodex2: A01QC
@@ -18,3 +18,4 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: g
+unavailable: 'No food table describes it: the rows once linked to it described other foods.'

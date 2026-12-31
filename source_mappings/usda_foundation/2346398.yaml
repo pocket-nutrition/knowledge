@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: pineapple
+  verdict: same_food
+  reason: Raw pineapple; values fit (USDA carbs include fibre).
+  reader: ai

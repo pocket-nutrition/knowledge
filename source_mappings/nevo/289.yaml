@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: buttermilk
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: buttermilk
+  verdict: same_food
+  reason: Dutch karnemelk is buttermilk; values plausible.
+  reader: ai

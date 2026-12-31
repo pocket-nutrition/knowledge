@@ -8,3 +8,9 @@ canonical_ingredient_id: wheat_berry
 confidence: 0.85
 match_method: ai_review
 cooking_method: roasted
+review:
+  ingredient: wheat_berry
+  verdict: same_food
+  reason: Whole wheat grain boiled then oven-baked, no added fat
+  reader: ai
+  rechecked_by: ai

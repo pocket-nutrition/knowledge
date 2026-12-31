@@ -6,3 +6,11 @@ meta:
   category: Nut and Seed Products
 source: usda_sr
 source_id: '170577'
+review:
+  ingredient: desiccated_coconut
+  verdict: added_fat
+  reason: 'Sweetened flakes: added sugar changes carbohydrate and fat.'
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry
+ignored: 'Sweetened flakes: added sugar changes carbohydrate and fat.'

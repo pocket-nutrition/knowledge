@@ -5,3 +5,8 @@ label: Roe, herring, soft, raw
 cooking_method: raw
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: roe
+  verdict: variety
+  reason: Raw soft herring roe; a kind of roe.
+  reader: ai

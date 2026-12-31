@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumes
+review:
+  ingredient: squash
+  verdict: same_food
+  reason: Generic raw courge, exactly the ingredient; watery values plausible
+  reader: ai
+  rechecked_by: ai

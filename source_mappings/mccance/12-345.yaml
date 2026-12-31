@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-345
+review:
+  ingredient: camembert_cheese
+  verdict: same_food
+  reason: Camembert cheese; values consistent.
+  reader: ai

@@ -7,3 +7,9 @@ meta:
   group: MBG
 source: mccance
 source_id: 19-490
+review:
+  ingredient: burger_patty
+  verdict: same_food
+  reason: Fried patty; fat no higher than grilled, so oil changes little.
+  reader: ai
+  rechecked_by: ai

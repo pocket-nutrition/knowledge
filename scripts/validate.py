@@ -19,6 +19,7 @@ import yaml
 from generate_variant_yields import sync, variant_errors
 
 sys.path.insert(0, str(Path(__file__).parent))
+from dried_states import mixed_state_errors  # noqa: E402
 from ingredient_links import ingredient_link_errors, load_ingredients, mapped_ingredients, searchable_ingredients  # noqa: E402
 from link_reviews import link_errors, update_waiting_list  # noqa: E402
 from food_names import searchable_labels  # noqa: E402
@@ -79,6 +80,7 @@ def validate_repo(repo_root: Path) -> list[str]:
 
     errors.extend(_validate_recipe_references(repo_root))
     errors.extend(_validate_mapping_targets(repo_root))
+    errors.extend(mixed_state_errors(repo_root))
     errors.extend(variant_errors(repo_root))
     errors.extend(f"cooking_relationships: variant yields out of step ({change}): "
                   "run scripts/generate_variant_yields.py" for change in sync(repo_root, write=False))
@@ -87,7 +89,9 @@ def validate_repo(repo_root: Path) -> list[str]:
     mapped = mapped_ingredients(repo_root)
     errors.extend(ingredient_link_errors(repo_root, mapped))
     errors.extend(link_errors(repo_root))
-    errors.extend(_validate_unique_labels(repo_root, searchable_ingredients(repo_root, mapped)))
+    searchable = searchable_ingredients(repo_root, mapped)
+    errors.extend(_validate_unique_labels(repo_root, searchable))
+    errors.extend(_validate_ml_density(repo_root, searchable))
     return errors
 
 
@@ -118,6 +122,29 @@ def _validate_swelling_portions(repo_root: Path) -> list[str]:
                 f"{path}: cooked portion {cooked_g} g is lighter than the raw portion "
                 f"{raw_g} g, but this food swells when cooked"
             )
+    return errors
+
+
+# The states whose density the API uses for a volume measured raw. It never borrows the cooked one.
+_UNCOOKED_STATES = ("raw", "processed")
+
+
+def _validate_ml_density(repo_root: Path, searchable: set[str]) -> list[str]:
+    """A searchable food shown in ml needs a density, or the API answers its volume as unavailable."""
+    ingredients = load_ingredients(repo_root)
+    errors: list[str] = []
+    for ingredient_id in sorted(searchable & ingredients.keys()):
+        data = ingredients[ingredient_id]
+        parent = ingredients.get(data.get("extends"), {})
+        if data.get("unavailable") or data.get("display_unit", parent.get("display_unit")) != "ml":
+            continue
+        states = data.get("states") or {}
+        if any((states.get(state) or {}).get("density_g_ml") for state in _UNCOOKED_STATES):
+            continue
+        errors.append(
+            f"{repo_root / 'ingredients' / ingredient_id}.yaml: shown in ml, but it has no density_g_ml "
+            "in its raw or processed state: a volume of it would be unavailable"
+        )
     return errors
 
 

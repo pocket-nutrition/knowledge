@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cottage_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cottage_cheese
+  verdict: variety
+  reason: 2-5% fat, low-lactose variant; fat level covered by name.
+  reader: ai

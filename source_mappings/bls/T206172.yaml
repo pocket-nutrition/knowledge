@@ -8,3 +8,8 @@ canonical_ingredient_id: haddock
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: haddock
+  verdict: same_food
+  reason: Grilled haddock, counted grilled; values fit.
+  reader: ai

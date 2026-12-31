@@ -6,3 +6,10 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19727'
+review:
+  ingredient: goat_yogurt
+  verdict: added_fat
+  reason: Goat yogurt with added fruit and sugar; carbohydrate much higher.
+  reader: ai
+  rechecked_by: ai
+ignored: Goat yogurt with added fruit and sugar; carbohydrate much higher.

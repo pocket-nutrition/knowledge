@@ -7,3 +7,8 @@ match_method: manual
 confidence: 1.0
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: chicken
+  verdict: variety
+  reason: Free-range farm chicken; a variety the name covers.
+  reader: ai

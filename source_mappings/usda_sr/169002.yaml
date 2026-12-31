@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '169002'
+review:
+  ingredient: sealion_heart
+  verdict: same_food
+  reason: Raw Steller sea lion heart; values plausible
+  reader: ai

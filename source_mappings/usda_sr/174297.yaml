@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '174297'
+review:
+  ingredient: extra_firm_tofu
+  verdict: variety
+  reason: Super firm cubed; adjacent firmness class, cut variant.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_foundation
 source_id: '1999630'
+review:
+  ingredient: soy_milk
+  verdict: same_food
+  reason: Plain unsweetened soy milk; values fit
+  reader: ai

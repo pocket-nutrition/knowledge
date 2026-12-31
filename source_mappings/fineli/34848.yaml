@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sprat
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: sprat
+  verdict: same_food
+  reason: Fresh European sprat, raw
+  reader: ai

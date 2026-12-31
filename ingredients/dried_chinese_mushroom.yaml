@@ -1,7 +1,7 @@
 id: dried_chinese_mushroom
 names:
   en:
-    name: dried chinese mushroom
+    name: dried shiitake mushroom
   fr:
     name: shiitaké séché
 serving_mode: weight
@@ -15,3 +15,6 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
 display_unit: g
+made_from:
+  ingredient: shiitake_mushroom
+  process: dried

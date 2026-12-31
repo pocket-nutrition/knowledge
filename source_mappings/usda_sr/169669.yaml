@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '169669'
+review:
+  ingredient: chocolate_fudge
+  verdict: variety
+  reason: Chocolate marshmallow fudge, a fudge variant
+  reader: ai

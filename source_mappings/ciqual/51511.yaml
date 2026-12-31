@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: cracked_wheat
+  verdict: same_food
+  reason: Cooked frik; values fit boiled cracked wheat.
+  reader: ai

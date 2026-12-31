@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chickpea_flour
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chickpea_flour
+  verdict: same_food
+  reason: Raw gram flour; values fit.
+  reader: ai

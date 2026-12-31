@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '171423'
+review:
+  ingredient: poppy_seed_oil
+  verdict: same_food
+  reason: Poppyseed oil; pure fat values fit.
+  reader: ai

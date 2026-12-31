@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: winter_melon
+  verdict: same_food
+  reason: Waxgourd boiled with salt only, correctly counted as boiled
+  reader: ai
+  rechecked_by: ai

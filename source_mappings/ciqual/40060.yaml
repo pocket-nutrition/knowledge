@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: pork_heart
+  verdict: same_food
+  reason: Coeur de porc cru; values fit raw pork heart
+  reader: ai

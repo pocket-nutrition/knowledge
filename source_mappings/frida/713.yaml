@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: trout
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: trout
+  verdict: variety
+  reason: Sea-run trout (Ørred, hav-), raw; a trout variety.
+  reader: ai

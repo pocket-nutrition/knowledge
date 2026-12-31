@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: pond_lily_tuber
+  verdict: same_food
+  reason: Wocas tuber, cooked and counted as cooked
+  reader: ai
+  rechecked_by: ai

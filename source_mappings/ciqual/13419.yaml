@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13419'
+review:
+  ingredient: moubin_juice
+  verdict: same_food
+  reason: Pure moubin juice; values fit.
+  reader: ai

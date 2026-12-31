@@ -6,3 +6,8 @@ meta:
   category: Lamb, Veal, and Game Products
 source: usda_sr
 source_id: '174370'
+review:
+  ingredient: ground_lamb
+  verdict: same_food
+  reason: Raw ground lamb; fat values fit.
+  reader: ai

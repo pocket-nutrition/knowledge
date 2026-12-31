@@ -8,3 +8,8 @@ canonical_ingredient_id: salmon
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: salmon
+  verdict: same_food
+  reason: Pan-fried salmon without added fat; values fit.
+  reader: ai

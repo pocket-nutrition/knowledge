@@ -6,3 +6,8 @@ meta:
   category: Soups, Sauces, and Gravies
 source: usda_sr
 source_id: '171610'
+review:
+  ingredient: worcestershire_sauce
+  verdict: same_food
+  reason: Worcestershire sauce; values fit.
+  reader: ai

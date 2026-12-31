@@ -6,3 +6,10 @@ meta:
   group: entrées et plats composés
 source: ciqual
 source_id: '7811'
+review:
+  ingredient: focaccia
+  verdict: added_fat
+  reason: Filled focaccia, classed as a sandwich; fillings change the values.
+  reader: ai
+  rechecked_by: ai
+ignored: Filled focaccia, classed as a sandwich; fillings change the values.

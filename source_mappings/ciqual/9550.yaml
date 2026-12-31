@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '9550'
+review:
+  ingredient: barley_flour
+  verdict: same_food
+  reason: Farine d'orge; values fit.
+  reader: ai

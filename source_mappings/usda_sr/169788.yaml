@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Baby Foods
+review:
+  ingredient: infant_formula
+  verdict: variety
+  reason: Soy toddler formula powder; values close to infant formula.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

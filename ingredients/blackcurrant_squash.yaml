@@ -1,0 +1,19 @@
+id: blackcurrant_squash
+names:
+  en:
+    name: blackcurrant squash
+  fr:
+    name: sirop de cassis
+food_group: beverage
+states:
+  raw:
+    portion_g: 25.0
+    density_g_ml: 1.25
+can_eat_raw: true
+can_eat_cooked: false
+typical_state: processed
+display_unit: ml
+serving_mode: measure
+serving_unit_types:
+- teaspoon
+- tablespoon

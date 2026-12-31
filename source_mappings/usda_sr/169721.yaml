@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '169721'
+review:
+  ingredient: durum_wheat
+  verdict: same_food
+  reason: Whole durum kernel, raw; carbs include fibre
+  reader: ai

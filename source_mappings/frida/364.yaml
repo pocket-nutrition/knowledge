@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: quince
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: quince
+  verdict: same_food
+  reason: Raw quinces; values consistent with the fruit.
+  reader: ai

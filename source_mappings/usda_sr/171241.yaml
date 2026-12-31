@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '171241'
+review:
+  ingredient: gouda_cheese
+  verdict: same_food
+  reason: Gouda cheese; values fit.
+  reader: ai

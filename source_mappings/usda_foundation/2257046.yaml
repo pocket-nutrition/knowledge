@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_foundation
 source_id: '2257046'
+review:
+  ingredient: oat_milk
+  verdict: same_food
+  reason: Unsweetened plain oat milk; values plausible.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19023'
+review:
+  ingredient: whole_milk
+  verdict: same_food
+  reason: UHT whole milk, 3.5% fat, raw state
+  reader: ai

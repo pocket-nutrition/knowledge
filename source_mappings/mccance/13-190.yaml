@@ -4,3 +4,8 @@ label: Cabbage, red, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-190
+review:
+  ingredient: red_cabbage
+  verdict: same_food
+  reason: Red cabbage raw, outer leaves removed; values fit.
+  reader: ai

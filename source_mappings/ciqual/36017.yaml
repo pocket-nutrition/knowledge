@@ -5,3 +5,8 @@ label: Poulet, filet sans peau, cru
 cooking_method: raw
 match_method: manual
 confidence: 0.9
+review:
+  ingredient: chicken_tender
+  verdict: variety
+  reason: Raw skinless breast fillet; tender is a breast cut.
+  reader: ai

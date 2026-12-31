@@ -6,3 +6,9 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '169584'
+review:
+  ingredient: baking_chocolate
+  verdict: variety
+  reason: Labelled baking chocolate; milk version, values close to semisweet bits.
+  reader: ai
+  rechecked_by: ai

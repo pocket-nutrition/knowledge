@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Finfish and Shellfish Products
+review:
+  ingredient: conch
+  verdict: same_food
+  reason: Baked or broiled conch, counted as roasted.
+  reader: ai

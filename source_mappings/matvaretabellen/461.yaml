@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: alaska_fish_fillet
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: alaska_fish_fillet
+  verdict: same_food
+  reason: Raw Alaska pollock; values fit.
+  reader: ai

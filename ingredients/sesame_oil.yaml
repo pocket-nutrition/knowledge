@@ -18,3 +18,6 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: ml
+made_from:
+  ingredient: sesame_seed
+  process: pressed_oil

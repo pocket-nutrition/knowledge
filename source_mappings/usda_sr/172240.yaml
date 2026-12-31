@@ -6,3 +6,8 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '172240'
+review:
+  ingredient: red_wine_vinegar
+  verdict: same_food
+  reason: Red wine vinegar; energy fits.
+  reader: ai

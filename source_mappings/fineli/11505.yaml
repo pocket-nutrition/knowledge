@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: banana_chip
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: banana_chip
+  verdict: same_food
+  reason: Banana chips as sold; 29% fat fits fried chips.
+  reader: ai
+  rechecked_by: ai

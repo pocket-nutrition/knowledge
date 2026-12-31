@@ -1,8 +1,15 @@
 source: ciqual
 source_id: '28812'
-canonical_ingredient_id: boneless_ham
+canonical_ingredient_id: prosciutto
 label: Jambon sec
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: prosciutto
+  verdict: same_food
+  reason: Dry-cured ham, a distinct product with twice the energy
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

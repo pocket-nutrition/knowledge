@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: beluga_whale_meat
+  verdict: prepared_form
+  reason: Dried beluga meat; the name means fresh meat.
+  reader: ai
+  rechecked_by: ai

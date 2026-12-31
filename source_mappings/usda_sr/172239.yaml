@@ -2,8 +2,14 @@ source: usda_sr
 source_id: '172239'
 canonical_ingredient_id: spearmint
 label: Spearmint, dried
-cooking_method: cooked
+cooking_method: dry
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: Spices and Herbs
+review:
+  ingredient: spearmint
+  verdict: prepared_form
+  reason: Dried spearmint, while the ingredient is the fresh herb.
+  reader: ai
+  rechecked_by: ai

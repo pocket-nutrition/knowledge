@@ -4,6 +4,12 @@ label: Mullet, fresh
 meta:
   foodex2: A02AD
   name_original: Triglia
-canonical_ingredient_id: mullet
+canonical_ingredient_id: red_mullet
 confidence: 0.8
-match_method: name_en_exact
+match_method: ai_review
+review:
+  ingredient: red_mullet
+  verdict: same_food
+  reason: Triglia is red mullet, not grey mullet.
+  reader: ai
+  rechecked_by: ai

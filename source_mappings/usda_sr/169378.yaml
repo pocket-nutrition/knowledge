@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169378'
+review:
+  ingredient: bread_butter_pickle
+  verdict: same_food
+  reason: Sweet pickled cucumber; includes bread and butter pickles.
+  reader: ai

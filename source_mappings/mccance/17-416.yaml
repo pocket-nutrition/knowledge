@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Calculated from raw mushroom
   food_group: DI
+review:
+  ingredient: dried_mushroom
+  verdict: same_food
+  reason: Dried mushroom, calculated from raw; values plausible.
+  reader: ai

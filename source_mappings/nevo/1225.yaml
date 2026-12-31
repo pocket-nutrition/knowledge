@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: cayenne_pepper
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cayenne_pepper
+  verdict: same_food
+  reason: Red cayenne pepper; values match the dry powder.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

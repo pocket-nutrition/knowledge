@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12036'
+review:
+  ingredient: maroilles
+  verdict: same_food
+  reason: Maroilles cheese without production detail; matches.
+  reader: ai

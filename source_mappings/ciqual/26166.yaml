@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: orphe_commune
+  verdict: same_food
+  reason: Raw orphie; higher fat within seasonal variation.
+  reader: ai

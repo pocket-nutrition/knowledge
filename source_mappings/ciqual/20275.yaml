@@ -7,3 +7,9 @@ meta:
 source: ciqual
 source_id: '20275'
 cooking_method: cooked
+review:
+  ingredient: bell_pepper
+  verdict: prepared_form
+  reason: Canned, drained red pepper; the ingredient means the fresh vegetable.
+  reader: ai
+  rechecked_by: ai

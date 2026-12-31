@@ -6,3 +6,10 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '171440'
+review:
+  ingredient: soybean_oil
+  verdict: prepared_form
+  reason: Fully hydrogenated industrial fat, not plain soybean oil
+  reader: ai
+  rechecked_by: ai
+ignored: Fully hydrogenated industrial fat, not plain soybean oil

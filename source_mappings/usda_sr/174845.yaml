@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Beverages
+review:
+  ingredient: white_wine
+  verdict: variety
+  reason: Semillon cultivar wine; values fit.
+  reader: ai

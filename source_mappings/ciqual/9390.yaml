@@ -2,9 +2,14 @@ source: ciqual
 source_id: '9390'
 canonical_ingredient_id: rye
 label: Seigle complet, cru
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
   subgroup: pâtes, riz et céréales
+review:
+  ingredient: rye
+  verdict: same_food
+  reason: Uncooked whole rye grain; fine.
+  reader: ai

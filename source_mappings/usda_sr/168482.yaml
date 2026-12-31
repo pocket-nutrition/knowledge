@@ -7,3 +7,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168482'
+review:
+  ingredient: sweet_potato
+  verdict: same_food
+  reason: Raw sweet potato; values fit USDA raw profile
+  reader: ai

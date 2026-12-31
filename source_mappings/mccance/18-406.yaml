@@ -7,3 +7,8 @@ meta:
   food_group: MG
 source: mccance
 source_id: 18-406
+review:
+  ingredient: pork_kidney
+  verdict: same_food
+  reason: Kidney, pig, raw; values fit
+  reader: ai

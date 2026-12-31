@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: pollack
+  verdict: same_food
+  reason: Cooked lieu jaune; counted as cooked matches the row.
+  reader: ai

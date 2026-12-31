@@ -1,4 +1,4 @@
-canonical_ingredient_id: ginger_root
+canonical_ingredient_id: ginger
 confidence: 0.92
 label: Ginger root, raw
 match_method: auto_precise
@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169231'
+review:
+  ingredient: ginger
+  verdict: same_food
+  reason: Raw ginger root; values match, carbs include fibre.
+  reader: ai

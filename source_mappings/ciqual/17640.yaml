@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17640'
+review:
+  ingredient: sardine_oil
+  verdict: same_food
+  reason: Sardine oil, fat 100 g, matches
+  reader: ai

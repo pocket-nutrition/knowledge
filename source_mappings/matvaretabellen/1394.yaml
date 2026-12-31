@@ -4,6 +4,12 @@ label: Milk, semi-skimmed, chocolate flavour, vitamin D
 meta:
   foodex2: A02LZ
   name_original: Lettmelk, kakaosmak, vitamin D
-canonical_ingredient_id: semi_skimmed_milk
+canonical_ingredient_id: chocolate_milk
 confidence: 0.8
-match_method: foodex2
+match_method: ai_review
+review:
+  ingredient: chocolate_milk
+  verdict: variety
+  reason: Cocoa-flavoured semi-skimmed milk drink, not plain milk.
+  reader: ai
+  rechecked_by: ai

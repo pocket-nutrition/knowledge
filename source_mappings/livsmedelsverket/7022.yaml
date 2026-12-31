@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: ricotta
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: ricotta
+  verdict: variety
+  reason: Ricotta with about 10% fat; fat-level variety.
+  reader: ai

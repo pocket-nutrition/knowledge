@@ -8,3 +8,8 @@ canonical_ingredient_id: tofu
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: tofu
+  verdict: same_food
+  reason: Baked tofu; higher protein fits water loss.
+  reader: ai

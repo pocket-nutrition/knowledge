@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12828'
+review:
+  ingredient: whey_cheese_sheep_goat
+  verdict: variety
+  reason: Sheep-only whey cheese; the name also covers goat whey cheese.
+  reader: ai

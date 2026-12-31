@@ -6,3 +6,10 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172435'
+review:
+  ingredient: peanut_flour
+  verdict: variety
+  reason: Low-fat peanut flour, a fat level of peanut flour
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

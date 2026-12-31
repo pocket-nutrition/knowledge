@@ -5,3 +5,8 @@ label: Ail, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: garlic
+  verdict: same_food
+  reason: Raw garlic; values fit the fresh food.
+  reader: ai

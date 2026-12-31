@@ -5,3 +5,8 @@ label: Tomate sans précision, crue (aliment moyen)
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: tomato
+  verdict: same_food
+  reason: Unspecified tomato, raw average; plausible values.
+  reader: ai

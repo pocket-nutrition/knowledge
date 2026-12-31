@@ -6,3 +6,9 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169262'
+review:
+  ingredient: okra
+  verdict: same_food
+  reason: Plain frozen okra, unprepared; values match raw okra
+  reader: ai
+  rechecked_by: ai

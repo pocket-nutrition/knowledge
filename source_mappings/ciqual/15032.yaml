@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '15032'
-canonical_ingredient_id: alfalfa
+canonical_ingredient_id: null
 label: Luzerne, graine
 cooking_method: raw
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: alfalfa
+  verdict: other_food
+  reason: Dry seed, not sprouts; 426 kcal against about 30.
+  reader: ai
+  rechecked_by: ai

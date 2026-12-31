@@ -7,3 +7,11 @@ meta:
 canonical_ingredient_id: muesli
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: muesli
+  verdict: added_fat
+  reason: Gluten-free granola; fat 20 g, far above plain muesli.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry
+ignored: Gluten-free granola; fat 20 g, far above plain muesli.

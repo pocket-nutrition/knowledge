@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '172341'
+review:
+  ingredient: fish_oil
+  verdict: variety
+  reason: Menhaden fish oil; a type of fish oil
+  reader: ai

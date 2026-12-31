@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13414'
+review:
+  ingredient: pomegranate_juice
+  verdict: same_food
+  reason: Martinique pomegranate juice, matches the ingredient
+  reader: ai

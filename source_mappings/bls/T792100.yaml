@@ -8,3 +8,8 @@ canonical_ingredient_id: mussel
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: mussel
+  verdict: same_food
+  reason: Raw common mussel; values match raw mussel.
+  reader: ai

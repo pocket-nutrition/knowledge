@@ -8,3 +8,8 @@ canonical_ingredient_id: tuna
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: tuna
+  verdict: same_food
+  reason: Deep-frozen tuna, pan-fried without fat; counted as fried.
+  reader: ai

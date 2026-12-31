@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: fruits
+review:
+  ingredient: cherimoya
+  verdict: same_food
+  reason: Raw cherimoya flesh without skin.
+  reader: ai

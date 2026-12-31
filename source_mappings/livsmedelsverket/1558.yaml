@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: hazelnut
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: hazelnut
+  verdict: same_food
+  reason: Raw hazelnut; carbs 0.5 looks implausibly low.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: bok_choy
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: bok_choy
+  verdict: same_food
+  reason: Pak choi boiled; values fit
+  reader: ai

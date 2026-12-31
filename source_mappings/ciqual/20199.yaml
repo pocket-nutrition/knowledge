@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '20199'
-canonical_ingredient_id: watercress
+canonical_ingredient_id: garden_cress
 label: Cresson alénois, cru
 cooking_method: raw
-match_method: name_fr_partial
+match_method: ai_review
 confidence: 0.7
+review:
+  ingredient: garden_cress
+  verdict: same_food
+  reason: Garden cress, Lepidium sativum, a different plant from watercress
+  reader: ai
+  rechecked_by: ai

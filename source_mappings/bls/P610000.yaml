@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cognac
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: cognac
+  verdict: same_food
+  reason: Cognac; values fit spirit profile.
+  reader: ai

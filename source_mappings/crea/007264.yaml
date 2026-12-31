@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pear
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pear
+  verdict: variety
+  reason: Max-Red Bartlett cultivar; covered by the pear name.
+  reader: ai

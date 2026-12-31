@@ -4,3 +4,8 @@ label: Quinoa, raw
 match_method: auto_precise
 source: mccance
 source_id: 14-843
+review:
+  ingredient: quinoa
+  verdict: same_food
+  reason: Quinoa seeds from goosefoot, raw; old table, low energy.
+  reader: ai

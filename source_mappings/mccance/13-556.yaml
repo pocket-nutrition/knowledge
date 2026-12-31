@@ -6,3 +6,8 @@ meta:
   group: DB
 source: mccance
 source_id: 13-556
+review:
+  ingredient: hummus
+  verdict: same_food
+  reason: Chickpea spread; high fat but within dish variation.
+  reader: ai

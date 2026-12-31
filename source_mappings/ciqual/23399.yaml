@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: produits céréaliers
+review:
+  ingredient: brisee
+  verdict: same_food
+  reason: Average baked shortcrust pastry, counted as cooked; cooking is only a state.
+  reader: ai
+  rechecked_by: ai

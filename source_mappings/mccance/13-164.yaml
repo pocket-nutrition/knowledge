@@ -4,3 +4,8 @@ label: Beetroot, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-164
+review:
+  ingredient: beetroot
+  verdict: same_food
+  reason: Raw beetroot, trimmed and peeled; values fit raw beet.
+  reader: ai

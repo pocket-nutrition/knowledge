@@ -6,3 +6,9 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12747'
+review:
+  ingredient: sheep_cheese
+  verdict: variety
+  reason: Pyrenees pressed sheep cheese; 'non cuite' describes the uncooked curd.
+  reader: ai
+  rechecked_by: ai

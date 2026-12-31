@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumes
+review:
+  ingredient: chard
+  verdict: variety
+  reason: 'Stalk only (côte), raw: a cut of chard.'
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: herbal_tea
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: herbal_tea
+  verdict: variety
+  reason: Ready-to-drink bottled herbal tea; close values.
+  reader: ai

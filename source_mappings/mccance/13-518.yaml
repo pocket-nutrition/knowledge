@@ -6,3 +6,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: DG
+review:
+  ingredient: fire_roasted_tomato
+  verdict: same_food
+  reason: Grilled tomato is what the ingredient's name means.
+  reader: ai
+  rechecked_by: ai

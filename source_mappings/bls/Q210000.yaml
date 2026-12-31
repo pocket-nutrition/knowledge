@@ -8,3 +8,8 @@ canonical_ingredient_id: peanut_oil
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: peanut_oil
+  verdict: same_food
+  reason: Peanut oil, fat 99.9 g; matches the oil.
+  reader: ai

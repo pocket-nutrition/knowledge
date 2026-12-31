@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: potato
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: potato
+  verdict: variety
+  reason: Frozen diced raw potato, no added fat; a cut.
+  reader: ai

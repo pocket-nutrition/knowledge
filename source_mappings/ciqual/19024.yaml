@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19024'
+review:
+  ingredient: whole_milk
+  verdict: same_food
+  reason: Pasteurised whole milk, raw state
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '171858'
+review:
+  ingredient: chocolate_wafer
+  verdict: variety
+  reason: Gluten-free version of chocolate wafer cookie.
+  reader: ai

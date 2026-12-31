@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: burger_bun
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: burger_bun
+  verdict: variety
+  reason: Fibre-rich coarse hot dog bun; a variety of the bun.
+  reader: ai

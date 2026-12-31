@@ -4,3 +4,8 @@ canonical_ingredient_id: apple
 label: Pomme, chair et peau, crue
 match_method: manual
 confidence: 1.0
+review:
+  ingredient: apple
+  verdict: same_food
+  reason: Raw apple, flesh and skin, generic.
+  reader: ai

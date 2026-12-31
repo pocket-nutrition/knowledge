@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: tuna
+  verdict: prepared_form
+  reason: Canned tuna in brine, drained; ingredient means fresh tuna.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ meta:
   group: DG
 source: mccance
 source_id: 13-379
+review:
+  ingredient: taro
+  verdict: same_food
+  reason: Steamed taro, counted steamed
+  reader: ai

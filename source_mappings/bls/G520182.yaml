@@ -8,3 +8,8 @@ canonical_ingredient_id: cucumber
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: cucumber
+  verdict: same_food
+  reason: Pan-cooked without added fat; counted fried, values fit.
+  reader: ai

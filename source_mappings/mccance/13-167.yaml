@@ -7,3 +7,8 @@ meta:
   food_group: DG
 source: mccance
 source_id: 13-167
+review:
+  ingredient: breadfruit
+  verdict: same_food
+  reason: Raw breadfruit; values match.
+  reader: ai

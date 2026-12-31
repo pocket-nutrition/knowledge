@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '168025'
+review:
+  ingredient: ringed_seal
+  verdict: same_food
+  reason: Raw ringed seal meat; values fit
+  reader: ai

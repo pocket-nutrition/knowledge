@@ -6,3 +6,9 @@ meta:
   group: WAA
 source: mccance
 source_id: 17-808
+review:
+  ingredient: lentil_soup
+  verdict: variety
+  reason: Homemade lentil soup, thicker and with more fat.
+  reader: ai
+  rechecked_by: ai

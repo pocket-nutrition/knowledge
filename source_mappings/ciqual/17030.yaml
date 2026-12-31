@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17030'
+review:
+  ingredient: almond_oil
+  verdict: same_food
+  reason: Almond oil; pure fat, values fit.
+  reader: ai

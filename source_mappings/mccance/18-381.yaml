@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: MCI
+review:
+  ingredient: partridge
+  verdict: same_food
+  reason: Roasted partridge meat, counted as roasted; values fit.
+  reader: ai
+  rechecked_by: ai

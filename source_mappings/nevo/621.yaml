@@ -4,6 +4,12 @@ label: MMs chocolate w peanuts
 meta:
   foodex2: A015H
   name_original: Pindas omhuld m chocolade in krokant suikerlaagje MMs
-canonical_ingredient_id: peanut
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: peanut
+  verdict: other_food
+  reason: Branded sugar-coated chocolate candy with peanut, not plain peanut.
+  reader: ai
+  rechecked_by: ai

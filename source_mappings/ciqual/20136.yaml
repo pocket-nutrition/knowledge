@@ -7,3 +7,8 @@ meta:
   subgroup: légumes
 source: ciqual
 source_id: '20136'
+review:
+  ingredient: melonette_gourd
+  verdict: same_food
+  reason: Raw melonette gourd flesh; values fit.
+  reader: ai

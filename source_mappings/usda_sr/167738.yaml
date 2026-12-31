@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Sweets
+review:
+  ingredient: canned_pie_filling
+  verdict: variety
+  reason: Blueberry flavour of canned pie filling, as sold.
+  reader: ai
+  rechecked_by: ai

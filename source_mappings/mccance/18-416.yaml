@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: MG
+review:
+  ingredient: beef_liver
+  verdict: added_fat
+  reason: Stewed liver coated in seasoned flour; adds carbs and fat.
+  reader: ai
+  rechecked_by: ai
+ignored: Stewed liver coated in seasoned flour; adds carbs and fat.

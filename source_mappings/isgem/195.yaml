@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tomato
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: tomato
+  verdict: same_food
+  reason: Raw tomato, Icelandic table; values plausible.
+  reader: ai

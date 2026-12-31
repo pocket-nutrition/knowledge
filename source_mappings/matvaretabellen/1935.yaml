@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: remoulade
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: remoulade
+  verdict: same_food
+  reason: Remoulade sauce; fat and energy fit.
+  reader: ai

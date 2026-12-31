@@ -8,3 +8,8 @@ canonical_ingredient_id: spring_onion
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: spring_onion
+  verdict: same_food
+  reason: Pan-fried without fat; no added fat, values fit.
+  reader: ai

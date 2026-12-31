@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: coconut_milk
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: coconut_milk
+  verdict: variety
+  reason: Coconut milk at about 24% fat; fat level the name covers.
+  reader: ai

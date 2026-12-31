@@ -1,4 +1,4 @@
-canonical_ingredient_id: plum_juice
+canonical_ingredient_id: null
 confidence: 0.9
 label: Jus de prune de cythère verte "naine" (variété hybride), fruit mûr, pur jus
   filtré, prélevée à la Martinique
@@ -7,3 +7,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13423'
+review:
+  ingredient: plum_juice
+  verdict: other_food
+  reason: Prune de cythère is Spondias dulcis, not plum; no matching candidate
+  reader: ai
+  rechecked_by: ai

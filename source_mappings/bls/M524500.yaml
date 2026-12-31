@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: halloumi_cheese
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: halloumi_cheese
+  verdict: same_food
+  reason: Halloumi cheese, raw; values fit.
+  reader: ai

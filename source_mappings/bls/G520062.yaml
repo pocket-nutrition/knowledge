@@ -8,3 +8,8 @@ canonical_ingredient_id: cucumber
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: cucumber
+  verdict: same_food
+  reason: Baked cucumber without added fat; counted roasted, values fit.
+  reader: ai

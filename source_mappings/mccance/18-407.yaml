@@ -7,3 +7,10 @@ meta:
   group: MG
 source: mccance
 source_id: 18-407
+review:
+  ingredient: pork_kidney
+  verdict: added_fat
+  reason: Fried; fat 9.5 g exceeds what water loss alone explains.
+  reader: ai
+  rechecked_by: ai
+ignored: Fried; fat 9.5 g exceeds what water loss alone explains.

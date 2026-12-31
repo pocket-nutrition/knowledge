@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: guinea_fowl
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: guinea_fowl
+  verdict: variety
+  reason: 'Thigh without skin: a cut of guinea fowl'
+  reader: ai

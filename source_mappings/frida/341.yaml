@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: gruyere_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: gruyere_cheese
+  verdict: variety
+  reason: 45% fat in dry matter Gruyère; fat level variant.
+  reader: ai

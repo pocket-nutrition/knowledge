@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17650'
+review:
+  ingredient: herring_oil
+  verdict: same_food
+  reason: Herring fish oil, pure fat; values fit.
+  reader: ai

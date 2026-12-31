@@ -4,3 +4,8 @@ label: Garlic, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-244
+review:
+  ingredient: garlic
+  verdict: same_food
+  reason: Raw garlic cloves; peeled cloves are the normal edible form.
+  reader: ai

@@ -7,3 +7,9 @@ meta:
 source: ciqual
 source_id: '20827'
 cooking_method: steamed
+review:
+  ingredient: kamanioc
+  verdict: same_food
+  reason: Kamanioc pulp, steamed and correctly counted as steamed.
+  reader: ai
+  rechecked_by: ai

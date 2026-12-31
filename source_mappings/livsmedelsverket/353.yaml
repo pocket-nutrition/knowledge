@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pumpkin
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pumpkin
+  verdict: same_food
+  reason: Raw pumpkin; values match.
+  reader: ai

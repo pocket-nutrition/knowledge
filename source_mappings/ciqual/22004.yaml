@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: egg_white_powder
+  verdict: same_food
+  reason: Dried egg white powder; protein fits.
+  reader: ai

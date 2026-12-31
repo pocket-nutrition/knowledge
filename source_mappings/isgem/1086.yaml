@@ -4,6 +4,12 @@ label: Pepper, sweet, average, (green, red, yellow)
 meta:
   foodex2: A00JA
   name_original: PAPRIKA, blanda (græn, rauð, gul)
-canonical_ingredient_id: red_bell_pepper
+canonical_ingredient_id: bell_pepper
 confidence: 0.8
-match_method: foodex2
+match_method: ai_review
+review:
+  ingredient: bell_pepper
+  verdict: same_food
+  reason: 'Average of green, red and yellow peppers: generic bell pepper.'
+  reader: ai
+  rechecked_by: ai

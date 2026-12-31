@@ -7,3 +7,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '169581'
+review:
+  ingredient: baking_chocolate
+  verdict: variety
+  reason: Semisweet baking chips; a brand form of baking chocolate.
+  reader: ai

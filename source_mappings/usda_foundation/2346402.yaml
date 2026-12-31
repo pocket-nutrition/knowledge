@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2346402'
+review:
+  ingredient: potato
+  verdict: variety
+  reason: Red-skinned cultivar, peeled, raw.
+  reader: ai

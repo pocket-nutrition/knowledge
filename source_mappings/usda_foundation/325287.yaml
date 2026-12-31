@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '325287'
+review:
+  ingredient: grapefruit_juice
+  verdict: variety
+  reason: White grapefruit juice, bottled; values fit.
+  reader: ai

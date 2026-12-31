@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: produits céréaliers
+review:
+  ingredient: rice_vermicelli
+  verdict: same_food
+  reason: Boiled rice vermicelli, no salt; cooked state fits.
+  reader: ai

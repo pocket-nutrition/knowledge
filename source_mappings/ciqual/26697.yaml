@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: sardine
+  verdict: added_fat
+  reason: Canned in sunflower oil, drained; oil raises fat.
+  reader: ai
+  rechecked_by: ai
+ignored: Canned in sunflower oil, drained; oil raises fat.

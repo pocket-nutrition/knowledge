@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7261'
+review:
+  ingredient: country_bread
+  verdict: variety
+  reason: Homemade country bread from bread-machine flour; same food.
+  reader: ai

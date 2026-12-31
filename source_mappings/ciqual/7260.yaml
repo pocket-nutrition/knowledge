@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7260'
+review:
+  ingredient: bread
+  verdict: same_food
+  reason: Homemade white bread; fits the bread ingredient.
+  reader: ai

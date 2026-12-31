@@ -8,3 +8,8 @@ canonical_ingredient_id: red_cabbage
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: red_cabbage
+  verdict: same_food
+  reason: Red cabbage pan-cooked without fat; fat 0.3 fits.
+  reader: ai

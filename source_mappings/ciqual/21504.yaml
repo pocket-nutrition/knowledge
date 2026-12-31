@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: lamb_shoulder
+  verdict: same_food
+  reason: Raw lamb shoulder with normal fat; same food.
+  reader: ai

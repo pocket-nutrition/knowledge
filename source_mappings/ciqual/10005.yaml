@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: crab
+  verdict: prepared_form
+  reason: Canned, drained crab meat; ingredient means fresh crab.
+  reader: ai
+  rechecked_by: ai

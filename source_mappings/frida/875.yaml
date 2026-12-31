@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: goose_egg
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: goose_egg
+  verdict: same_food
+  reason: Raw goose egg; values fit.
+  reader: ai

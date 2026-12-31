@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: canned_kidney_bean
+  verdict: variety
+  reason: Light red canned kidney beans, rinsed; brine sugar barely changes values
+  reader: ai
+  rechecked_by: ai

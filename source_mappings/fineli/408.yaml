@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: canned_apricot
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: canned_apricot
+  verdict: same_food
+  reason: Canned apricot in syrup, as sold; values fit.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,10 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '170919'
+review:
+  ingredient: cardamom
+  verdict: same_food
+  reason: Cardamom spice; carbohydrate includes fibre, values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

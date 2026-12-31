@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: peach
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: peach
+  verdict: variety
+  reason: Nectarine, a peach variety; values plausible.
+  reader: ai

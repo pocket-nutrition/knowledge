@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: clam
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: clam
+  verdict: same_food
+  reason: Fresh clam (vongola); protein a bit low, fits.
+  reader: ai

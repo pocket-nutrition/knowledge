@@ -4,3 +4,8 @@ label: Fromage frais type petit suisse, nature, 4% MG environ
 match_method: name_fr_partial
 source: ciqual
 source_id: '19664'
+review:
+  ingredient: petit_suisse_cheese
+  verdict: same_food
+  reason: Standard about 4% fat petit-suisse; matches the ingredient.
+  reader: ai

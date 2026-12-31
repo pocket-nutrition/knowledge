@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12763'
+review:
+  ingredient: tome_des_bauges
+  verdict: same_food
+  reason: Tome des Bauges cheese, values fit a Savoie tomme.
+  reader: ai

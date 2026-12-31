@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: plaice
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: plaice
+  verdict: same_food
+  reason: Norwegian rødspette is plaice; raw values fit.
+  reader: ai

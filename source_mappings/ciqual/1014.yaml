@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: eaux et autres boissons
+review:
+  ingredient: alcohol
+  verdict: same_food
+  reason: Pure ethanol sold as such; energy value fits.
+  reader: ai

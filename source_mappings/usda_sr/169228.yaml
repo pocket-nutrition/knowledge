@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169228'
+review:
+  ingredient: eggplant
+  verdict: same_food
+  reason: Raw eggplant; carbs include fibre, values fit.
+  reader: ai

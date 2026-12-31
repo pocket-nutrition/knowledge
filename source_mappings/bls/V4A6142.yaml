@@ -8,3 +8,9 @@ canonical_ingredient_id: chicken_breast
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Skinless breast braised without fat, moist cooking; values fit.
+  reader: ai
+  rechecked_by: ai

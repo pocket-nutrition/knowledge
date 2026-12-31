@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Also known as chayote, belongs to the gourd family Cucurbitaceae. Literature sources
   food_group: DG
+review:
+  ingredient: chayote
+  verdict: same_food
+  reason: Cho cho (chayote), raw; values plausible.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: radicchio
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: radicchio
+  verdict: variety
+  reason: Green radicchio, a cultivar the name covers.
+  reader: ai

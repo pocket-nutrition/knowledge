@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: black_pepper
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: black_pepper
+  verdict: same_food
+  reason: Dried black peppercorns; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -6,3 +6,9 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '168038'
+review:
+  ingredient: white_cornmeal
+  verdict: same_food
+  reason: White cornmeal, uncooked dry milled product; values fit
+  reader: ai
+  rechecked_by: ai

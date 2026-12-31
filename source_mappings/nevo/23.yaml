@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: green_peas
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: green_peas
+  verdict: same_food
+  reason: Raw peas; protein lower but within table variation.
+  reader: ai

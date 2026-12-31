@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: pommes de terre et autres tubercules
+review:
+  ingredient: jerusalem_artichoke
+  verdict: same_food
+  reason: Raw topinambour; values fit.
+  reader: ai

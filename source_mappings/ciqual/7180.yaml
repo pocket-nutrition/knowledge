@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7180'
+review:
+  ingredient: pita
+  verdict: same_food
+  reason: Raw pita bread; values consistent.
+  reader: ai

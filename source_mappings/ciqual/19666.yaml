@@ -4,3 +4,9 @@ label: Fromage frais type petit suisse, nature, 10% MG environ
 match_method: name_fr_partial
 source: ciqual
 source_id: '19666'
+review:
+  ingredient: petit_suisse_cheese
+  verdict: variety
+  reason: Plain petit-suisse at about 10% fat; a fat level.
+  reader: ai
+  rechecked_by: ai

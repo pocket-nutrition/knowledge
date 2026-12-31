@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168894'
+review:
+  ingredient: unbleached_all_purpose_flour
+  verdict: variety
+  reason: Bleached all-purpose wheat flour, nutritionally near identical
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168936'
+review:
+  ingredient: unbleached_all_purpose_flour
+  verdict: same_food
+  reason: Enriched unbleached all-purpose wheat flour, exact match
+  reader: ai

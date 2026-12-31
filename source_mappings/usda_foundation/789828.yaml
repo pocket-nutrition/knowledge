@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '789828'
+review:
+  ingredient: butter
+  verdict: variety
+  reason: Unsalted butter stick; fat 81.5 fits.
+  reader: ai

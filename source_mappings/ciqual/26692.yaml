@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: anchovy_raw
+  verdict: added_fat
+  reason: Marinated with oil and chillies; added ingredients change values.
+  reader: ai
+  rechecked_by: ai
+ignored: Marinated with oil and chillies; added ingredients change values.

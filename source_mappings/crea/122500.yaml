@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: saupe
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: saupe
+  verdict: same_food
+  reason: Raw salema, same fish as saupe; values fit.
+  reader: ai

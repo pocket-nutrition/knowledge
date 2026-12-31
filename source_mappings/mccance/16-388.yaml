@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: 9 samples, 9 products, warm-water prawns (Panaeus vannamei), frozen and chilled
   food_group: JK
+review:
+  ingredient: king_prawn
+  verdict: same_food
+  reason: King prawns grilled from raw, no fat added
+  reader: ai
+  rechecked_by: ai

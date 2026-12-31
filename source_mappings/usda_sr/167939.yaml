@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '167939'
+review:
+  ingredient: garlic_bread
+  verdict: same_food
+  reason: Frozen garlic bread as sold; values fit.
+  reader: ai

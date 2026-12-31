@@ -8,3 +8,8 @@ canonical_ingredient_id: cardoon
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: cardoon
+  verdict: same_food
+  reason: Cardoon correctly labelled boiled; not a raw row.
+  reader: ai

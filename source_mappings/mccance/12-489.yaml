@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-489
+review:
+  ingredient: wensleydale_cheese
+  verdict: same_food
+  reason: Wensleydale cheese, values fit a crumbly cow's milk cheese.
+  reader: ai

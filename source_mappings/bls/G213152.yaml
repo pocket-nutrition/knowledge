@@ -8,3 +8,8 @@ canonical_ingredient_id: tetragone_cornue
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: tetragone_cornue
+  verdict: same_food
+  reason: Stewed without fat, counted as steamed; fits.
+  reader: ai

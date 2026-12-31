@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: soy_flour
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: soy_flour
+  verdict: same_food
+  reason: Soy flour, raw; values fit, fibre high.
+  reader: ai

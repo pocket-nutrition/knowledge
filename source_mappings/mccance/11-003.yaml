@@ -7,3 +7,8 @@ meta:
   group: AA
 source: mccance
 source_id: 11-003
+review:
+  ingredient: pearl_barley
+  verdict: same_food
+  reason: Pearl barley boiled in water; values fit
+  reader: ai

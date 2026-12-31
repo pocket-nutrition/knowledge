@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: Literature sources
   food_group: DG
+review:
+  ingredient: chinese_mushroom
+  verdict: same_food
+  reason: Chinese mushrooms are typically sold dried; correctly counted as dry.
+  reader: ai
+  rechecked_by: ai

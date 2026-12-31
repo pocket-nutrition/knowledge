@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: foie_gra
+  verdict: variety
+  reason: Foie gras block with 30% pieces; product variant
+  reader: ai

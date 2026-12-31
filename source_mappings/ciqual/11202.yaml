@@ -6,3 +6,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: tikka_masala_sauce
+  verdict: same_food
+  reason: Pre-packaged tandoori or tikka masala sauce, values fit.
+  reader: ai

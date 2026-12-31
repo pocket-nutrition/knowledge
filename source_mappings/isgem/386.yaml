@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: tallow
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: tallow
+  verdict: variety
+  reason: Icelandic tallow containing cracklings; 93% fat fits tallow.
+  reader: ai
+  rechecked_by: ai

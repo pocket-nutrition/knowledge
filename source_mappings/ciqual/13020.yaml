@@ -4,3 +4,8 @@ canonical_ingredient_id: gooseberry
 label: Groseille à maquereau, crue
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: gooseberry
+  verdict: same_food
+  reason: Raw gooseberry; values fit
+  reader: ai

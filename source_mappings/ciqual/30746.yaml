@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '30746'
+review:
+  ingredient: cocktail_sausage
+  verdict: same_food
+  reason: Raw cocktail sausage; the same product.
+  reader: ai

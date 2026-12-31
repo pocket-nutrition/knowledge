@@ -4,3 +4,9 @@ label: Carotte, surgelée, crue
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '20208'
+review:
+  ingredient: carrot
+  verdict: same_food
+  reason: Plain frozen raw carrot; values match raw carrot
+  reader: ai
+  rechecked_by: ai

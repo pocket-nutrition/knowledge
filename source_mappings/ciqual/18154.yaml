@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18154'
+review:
+  ingredient: black_tea
+  verdict: same_food
+  reason: Brewed black tea infusion without added sugar; values fit.
+  reader: ai

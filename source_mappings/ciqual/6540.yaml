@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: veal_breast
+  verdict: same_food
+  reason: Veau poitrine crue; raw veal breast, values fit.
+  reader: ai

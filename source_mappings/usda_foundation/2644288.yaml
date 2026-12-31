@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: chickpea
+  verdict: prepared_form
+  reason: Canned chickpeas with added sodium, drained and rinsed.
+  reader: ai
+  rechecked_by: ai

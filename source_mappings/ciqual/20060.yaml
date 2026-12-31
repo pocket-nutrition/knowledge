@@ -7,3 +7,9 @@ meta:
 source: ciqual
 source_id: '20060'
 cooking_method: cooked
+review:
+  ingredient: spinach
+  verdict: prepared_form
+  reason: Canned, drained spinach; ingredient means fresh spinach
+  reader: ai
+  rechecked_by: ai

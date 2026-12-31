@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: horse_meat
+  verdict: same_food
+  reason: Raw horse meat, generic; values fit.
+  reader: ai

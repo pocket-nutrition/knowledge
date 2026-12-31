@@ -8,3 +8,8 @@ canonical_ingredient_id: white_cabbage
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: white_cabbage
+  verdict: same_food
+  reason: Baked cabbage counted as roasted; close match
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: hare
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: hare
+  verdict: same_food
+  reason: Raw whole hare; values fit.
+  reader: ai

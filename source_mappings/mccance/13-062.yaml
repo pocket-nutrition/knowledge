@@ -1,4 +1,4 @@
-canonical_ingredient_id: blackeye_beans
+canonical_ingredient_id: black_eyed_pea
 confidence: 0.9
 label: Beans, blackeye, whole, dried, raw
 match_method: auto_precise
@@ -7,3 +7,10 @@ meta:
   food_group: DB
 source: mccance
 source_id: 13-062
+review:
+  ingredient: black_eyed_pea
+  verdict: same_food
+  reason: Dried uncooked blackeye beans; values fit the dry pulse.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -7,3 +7,10 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '172363'
+review:
+  ingredient: soybean_oil
+  verdict: prepared_form
+  reason: Partially hydrogenated industrial frying oil, not plain soybean oil
+  reader: ai
+  rechecked_by: ai
+ignored: Partially hydrogenated industrial frying oil, not plain soybean oil

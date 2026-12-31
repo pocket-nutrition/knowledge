@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whitefish
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whitefish
+  verdict: variety
+  reason: Farmed whitefish; higher fat, still the same fish
+  reader: ai

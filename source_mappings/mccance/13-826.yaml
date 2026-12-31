@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: H
+review:
+  ingredient: dill_seed
+  verdict: same_food
+  reason: Dill seed spice, dry; values fit.
+  reader: ai

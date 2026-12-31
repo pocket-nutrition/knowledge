@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: H
+review:
+  ingredient: cilantro
+  verdict: same_food
+  reason: Fresh coriander leaves; values fit, no fibre given.
+  reader: ai

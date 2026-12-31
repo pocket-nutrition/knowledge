@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: DG
 ignored: "McCance gives steamed taro leaves a weight gain of 81 % against its own raw row; the largest one measured on leaves is 16 % (USDA AH102, collards)"
+review:
+  ingredient: taro_leaves
+  verdict: same_food
+  reason: Steamed taro leaves; cooked state, values fit.
+  reader: ai

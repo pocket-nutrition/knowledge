@@ -6,3 +6,8 @@ meta:
   group: WC
 source: mccance
 source_id: 17-797
+review:
+  ingredient: guacamole
+  verdict: same_food
+  reason: Homemade guacamole recipe; values fit.
+  reader: ai

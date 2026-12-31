@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: green_peas
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: green_peas
+  verdict: same_food
+  reason: Frozen raw green peas (frystar); values plausible.
+  reader: ai

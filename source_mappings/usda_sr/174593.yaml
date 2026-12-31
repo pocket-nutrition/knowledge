@@ -6,3 +6,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Sausages and Luncheon Meats
+review:
+  ingredient: turkey_pepperoni
+  verdict: variety
+  reason: Hormel branded sliced turkey pepperoni, a brand of the same food.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Raw broccoli; carbs include fibre, values fit.
+  reader: ai

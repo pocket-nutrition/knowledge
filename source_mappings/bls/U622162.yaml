@@ -8,3 +8,8 @@ canonical_ingredient_id: pork_loin
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: pork_loin
+  verdict: variety
+  reason: Cranial loin cut oven-cooked without fat; roasted state
+  reader: ai

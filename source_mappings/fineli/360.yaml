@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chard
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chard
+  verdict: same_food
+  reason: Swiss chard is chard; raw label fits.
+  reader: ai

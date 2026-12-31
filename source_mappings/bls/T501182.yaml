@@ -8,3 +8,8 @@ canonical_ingredient_id: carp
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: carp
+  verdict: same_food
+  reason: Carp pan-fried without added fat; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: DB
+review:
+  ingredient: bean_sprout
+  verdict: same_food
+  reason: Boiled mung bean sprouts, counted as boiled.
+  reader: ai

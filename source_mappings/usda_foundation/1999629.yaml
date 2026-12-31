@@ -6,3 +6,8 @@ match_method: manual
 confidence: 1.0
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Raw white button mushrooms; USDA carbs include fibre.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
   category: Poultry Products
 source: usda_sr
 source_id: '171513'
+review:
+  ingredient: chicken_patty
+  verdict: same_food
+  reason: Cooked form of the same patty; values fit.
+  reader: ai

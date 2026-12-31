@@ -8,3 +8,9 @@ canonical_ingredient_id: pineapple
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: pineapple
+  verdict: same_food
+  reason: Plain pineapple stewed without sugar; cooking is only a state
+  reader: ai
+  rechecked_by: ai

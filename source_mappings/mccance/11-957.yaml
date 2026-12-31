@@ -6,3 +6,8 @@ meta:
   group: AN
 source: mccance
 source_id: 11-957
+review:
+  ingredient: sponge_cake
+  verdict: same_food
+  reason: Fatless homemade sponge; matches génoise
+  reader: ai

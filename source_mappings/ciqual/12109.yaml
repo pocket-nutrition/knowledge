@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12109'
+review:
+  ingredient: cantal_cheese
+  verdict: variety
+  reason: Young Cantal; an age variety of Cantal.
+  reader: ai

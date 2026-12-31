@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: gnocchi
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: gnocchi
+  verdict: same_food
+  reason: Fresh potato gnocchi, uncooked; values fit raw.
+  reader: ai

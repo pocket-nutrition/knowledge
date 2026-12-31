@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: lettuce
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: lettuce
+  verdict: variety
+  reason: Little gem is a romaine-type cultivar
+  reader: ai

@@ -7,3 +7,8 @@ meta:
   subgroup: légumes
 source: ciqual
 source_id: '20828'
+review:
+  ingredient: massissi
+  verdict: same_food
+  reason: Raw massissi flesh; name and high water fit.
+  reader: ai

@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Literature sources
   food_group: DB
+review:
+  ingredient: sword_bean
+  verdict: same_food
+  reason: Raw sword bean pods; values fit
+  reader: ai

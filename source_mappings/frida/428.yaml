@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chayote
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chayote
+  verdict: same_food
+  reason: Raw chayote fruit; values match raw row.
+  reader: ai

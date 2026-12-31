@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Pork Products
+review:
+  ingredient: pork_loin_chops
+  verdict: variety
+  reason: Brand-name fresh center-cut chop; brand variant.
+  reader: ai

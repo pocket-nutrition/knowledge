@@ -6,3 +6,9 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '26004'
+review:
+  ingredient: lamprey_egg
+  verdict: same_food
+  reason: Lumpfish roe is normally sold as this semi-preserve.
+  reader: ai
+  rechecked_by: ai

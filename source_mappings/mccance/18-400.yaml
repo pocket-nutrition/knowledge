@@ -7,3 +7,8 @@ meta:
   food_group: MG
 source: mccance
 source_id: 18-400
+review:
+  ingredient: pork_heart
+  verdict: same_food
+  reason: Pig heart, raw; values fit
+  reader: ai

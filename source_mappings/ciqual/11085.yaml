@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: agar_seaweed
+  verdict: same_food
+  reason: Dried agar; agar is sold dry
+  reader: ai

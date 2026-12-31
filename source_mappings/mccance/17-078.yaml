@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-078
+review:
+  ingredient: marmalade
+  verdict: same_food
+  reason: Branded marmalade average; values fit.
+  reader: ai

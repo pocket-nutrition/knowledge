@@ -6,3 +6,8 @@ match_method: manual
 confidence: 1.0
 meta:
   category: Spices and Herbs
+review:
+  ingredient: salt
+  verdict: same_food
+  reason: Iodised table salt; energy values missing.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Soups, Sauces, and Gravies
 source: usda_sr
 source_id: '174069'
+review:
+  ingredient: cheese_dip
+  verdict: variety
+  reason: Tostitos brand salsa con queso dip; brand of same dip.
+  reader: ai

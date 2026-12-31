@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19641'
+review:
+  ingredient: faisselle
+  verdict: same_food
+  reason: Typical ~6% fat faisselle; values fit.
+  reader: ai

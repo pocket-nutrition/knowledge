@@ -1,8 +1,14 @@
 source: usda_sr
 source_id: '169001'
-canonical_ingredient_id: kidney
+canonical_ingredient_id: null
 label: Sea lion, Steller, kidney (Alaska Native)
 match_method: ai_review
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: kidney
+  verdict: other_food
+  reason: Sea lion kidney, not a common culinary kidney; no matching candidate.
+  reader: ai
+  rechecked_by: ai

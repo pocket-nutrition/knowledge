@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2647441'
+review:
+  ingredient: oaxaca_cheese
+  verdict: same_food
+  reason: Oaxaca cheese, solid; values fit a fresh cheese.
+  reader: ai

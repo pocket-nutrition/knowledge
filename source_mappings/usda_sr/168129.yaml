@@ -6,3 +6,11 @@ meta:
   category: Finfish and Shellfish Products
 source: usda_sr
 source_id: '168129'
+review:
+  ingredient: jellyfish
+  verdict: prepared_form
+  reason: Dried, salted jellyfish; the name means the plain fresh animal.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry
+ignored: Dried, salted jellyfish; the name means the plain fresh animal.

@@ -6,3 +6,9 @@ meta:
   group: S
 source: mccance
 source_id: 17-806
+review:
+  ingredient: lemon_curd
+  verdict: variety
+  reason: Homemade lemon curd, richer in butter and egg.
+  reader: ai
+  rechecked_by: ai

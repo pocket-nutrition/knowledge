@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumes
+review:
+  ingredient: wax_bean
+  verdict: same_food
+  reason: Raw haricot beurre; fibre and carbs higher but plausible.
+  reader: ai

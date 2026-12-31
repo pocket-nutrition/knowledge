@@ -5,3 +5,8 @@ label: Maquereau, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: mackerel
+  verdict: same_food
+  reason: Raw mackerel; values fit Atlantic mackerel.
+  reader: ai

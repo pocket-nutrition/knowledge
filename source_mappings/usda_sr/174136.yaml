@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '174136'
+review:
+  ingredient: cranberry_raspberry_juice
+  verdict: variety
+  reason: Light, reduced-sugar brand version of the same blend.
+  reader: ai

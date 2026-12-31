@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '173785'
+review:
+  ingredient: extra_firm_tofu
+  verdict: variety
+  reason: Tofu Plus extra firm; brand variant, values typical.
+  reader: ai

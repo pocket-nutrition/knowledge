@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '26247'
-canonical_ingredient_id: halibut
+canonical_ingredient_id: greenland_halibut
 label: Flétan du Groënland ou flétan noir ou flétan commun, cuit à la vapeur
 cooking_method: steamed
 match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: greenland_halibut
+  verdict: same_food
+  reason: Steamed Greenland halibut, a different, much fattier species.
+  reader: ai
+  rechecked_by: ai

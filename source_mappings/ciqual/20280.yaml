@@ -4,3 +4,8 @@ canonical_ingredient_id: broccoli
 label: Chou romanesco ou brocoli à pomme, cru
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: broccoli
+  verdict: variety
+  reason: Romanesco, a broccoli-type (curd) cultivar, raw.
+  reader: ai

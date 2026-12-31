@@ -6,3 +6,10 @@ meta:
   group: GA
 source: mccance
 source_id: 14-806
+review:
+  ingredient: betel_nut
+  verdict: same_food
+  reason: Betel nuts; 11.5% water shows a dried nut.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

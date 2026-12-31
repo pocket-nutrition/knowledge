@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172192'
+review:
+  ingredient: turkey_egg
+  verdict: same_food
+  reason: Raw whole turkey egg; values match.
+  reader: ai

@@ -8,3 +8,9 @@ canonical_ingredient_id: wheat_flakes
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: wheat_flakes
+  verdict: same_food
+  reason: Wheat flakes boiled in water, correctly counted as boiled
+  reader: ai
+  rechecked_by: ai

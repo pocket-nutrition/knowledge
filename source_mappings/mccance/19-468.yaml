@@ -6,3 +6,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: MI
+review:
+  ingredient: sausage_roll
+  verdict: same_food
+  reason: Ready-to-eat sausage roll as sold, like bread; values fit
+  reader: ai
+  rechecked_by: ai

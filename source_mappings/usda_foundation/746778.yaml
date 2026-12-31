@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '746778'
+review:
+  ingredient: milk
+  verdict: variety
+  reason: 2% reduced-fat milk, fortified; fat-level variety.
+  reader: ai

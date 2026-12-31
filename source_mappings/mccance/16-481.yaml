@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: JK
+review:
+  ingredient: king_prawn
+  verdict: prepared_form
+  reason: Weighed with shells; values are not per 100 g edible
+  reader: ai
+  rechecked_by: ai

@@ -2,9 +2,14 @@ source: ciqual
 source_id: '9690'
 canonical_ingredient_id: bulgur
 label: Boulgour de blé, cru
-cooking_method: dry
+cooking_method: raw
 match_method: ai_review
 confidence: 0.9
 meta:
   group: produits céréaliers
   subgroup: pâtes, riz et céréales
+review:
+  ingredient: bulgur
+  verdict: same_food
+  reason: Raw bulgur; values fit.
+  reader: ai

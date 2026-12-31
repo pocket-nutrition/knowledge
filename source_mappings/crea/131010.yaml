@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sheep_milk
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: sheep_milk
+  verdict: same_food
+  reason: Sheep milk; values fit
+  reader: ai

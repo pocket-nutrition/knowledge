@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: squid
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: squid
+  verdict: same_food
+  reason: Labelled squid; Finnish mustekala covers squid too, and values fit.
+  reader: ai
+  rechecked_by: ai

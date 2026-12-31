@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: popcorn
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: popcorn
+  verdict: variety
+  reason: Microwave popcorn, a fat level of popcorn, as eaten.
+  reader: ai
+  rechecked_by: ai

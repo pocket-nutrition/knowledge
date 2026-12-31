@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: red_snapper
+  verdict: same_food
+  reason: Cooked red snapper, no added fat; values fit.
+  reader: ai

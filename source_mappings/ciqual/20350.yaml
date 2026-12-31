@@ -7,3 +7,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '20350'
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Boiled average broccoli; values fit.
+  reader: ai

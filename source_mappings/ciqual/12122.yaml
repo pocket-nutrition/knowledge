@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12122'
+review:
+  ingredient: pecorino_cheese
+  verdict: same_food
+  reason: Pecorino sheep cheese, raw
+  reader: ai

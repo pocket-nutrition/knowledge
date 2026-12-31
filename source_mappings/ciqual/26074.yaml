@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: dogfish
+  verdict: same_food
+  reason: Roussette/saumonette, French dogfish names; lean species.
+  reader: ai

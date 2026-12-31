@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: celeriac
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: celeriac
+  verdict: same_food
+  reason: Raw celeriac; values identical to nevo/26 boiled row, check.
+  reader: ai

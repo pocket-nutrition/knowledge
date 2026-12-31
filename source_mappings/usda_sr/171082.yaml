@@ -7,3 +7,8 @@ meta:
   category: Poultry Products
 source: usda_sr
 source_id: '171082'
+review:
+  ingredient: turkey_skin
+  verdict: same_food
+  reason: Roasted turkey skin; cooked state, values fit.
+  reader: ai

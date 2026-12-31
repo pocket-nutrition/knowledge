@@ -1,0 +1,20 @@
+id: beef_hanger_steak
+names:
+  en:
+    name: beef hanger steak
+    aliases:
+    - hanger steak
+  fr:
+    name: onglet de bœuf
+    aliases:
+    - onglet
+food_group: meat
+states:
+  raw:
+    portion_g: 150.0
+    density_g_ml: 1.053
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: raw
+display_unit: g
+serving_mode: weight

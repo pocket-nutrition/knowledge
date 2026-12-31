@@ -1,9 +1,14 @@
 source: usda_sr
 source_id: '169698'
-canonical_ingredient_id: cornstarch
+canonical_ingredient_id: corn_starch
 label: Cornstarch
-cooking_method: dry
+cooking_method: raw
 match_method: auto_exact
 confidence: 0.95
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: corn_starch
+  verdict: same_food
+  reason: Cornstarch, sold dry; values fit.
+  reader: ai

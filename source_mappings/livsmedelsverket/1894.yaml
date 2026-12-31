@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: golden_syrup
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: golden_syrup
+  verdict: same_food
+  reason: Golden syrup; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '173415'
+review:
+  ingredient: cheshire_cheese
+  verdict: same_food
+  reason: Cheshire cheese; values fit crumbly hard cheese.
+  reader: ai

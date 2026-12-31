@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: hash_brown
+  verdict: variety
+  reason: Yellow-fleshed shredded frozen hash brown with salt added.
+  reader: ai

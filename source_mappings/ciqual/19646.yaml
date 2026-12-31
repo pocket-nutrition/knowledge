@@ -4,3 +4,8 @@ label: Fromage blanc, nature, 2-3% MG
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '19646'
+review:
+  ingredient: fromage_blanc_cheese
+  verdict: same_food
+  reason: Plain 2-3% fat fromage blanc, the typical product.
+  reader: ai

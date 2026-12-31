@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169386'
+review:
+  ingredient: dill_pickle_relish
+  verdict: variety
+  reason: Sweet hamburger relish; higher sugar than dill relish.
+  reader: ai

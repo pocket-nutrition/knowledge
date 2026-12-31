@@ -4,3 +4,8 @@ label: Nectarine ou brugnon, blanche, chair et peau, sans noyau, crue
 match_method: name_fr_partial
 source: ciqual
 source_id: '13149'
+review:
+  ingredient: nectarine
+  verdict: variety
+  reason: White-fleshed nectarine cultivar; the name covers it.
+  reader: ai

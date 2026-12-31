@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: mutton
+  verdict: variety
+  reason: Leg of mutton, a cut, roasted; energy and protein missing.
+  reader: ai
+  rechecked_by: ai

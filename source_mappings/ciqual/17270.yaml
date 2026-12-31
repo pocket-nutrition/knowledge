@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17270'
+review:
+  ingredient: extra_virgin_olive_oil
+  verdict: same_food
+  reason: Extra virgin olive oil; fat and energy fit.
+  reader: ai

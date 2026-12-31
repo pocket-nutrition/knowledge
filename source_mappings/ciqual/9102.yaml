@@ -2,6 +2,11 @@ source: ciqual
 source_id: '9102'
 canonical_ingredient_id: brown_rice
 label: Riz complet, cru
-cooking_method: dry
+cooking_method: raw
 match_method: manual
 confidence: 1.0
+review:
+  ingredient: brown_rice
+  verdict: same_food
+  reason: Raw brown rice; values fit.
+  reader: ai

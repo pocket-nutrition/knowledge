@@ -4,6 +4,12 @@ label: Bulgur, uncooked
 meta:
   foodex2: A004G
   name_original: Bulgurgryn, tørr
-canonical_ingredient_id: bulgur
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: bulgur
+  verdict: other_food
+  reader: human
+  reason: Labelled dry, but 26% water and low carbs do not fit
+  rechecked_by: human

@@ -1,9 +1,15 @@
-canonical_ingredient_id: goat_cheese
+canonical_ingredient_id: whey_cheese_sheep_goat
 confidence: 0.9
 label: Brocciu ou brucciu corse, fromage à base de lactosérum de brebis et/ou de chèvre
   non affiné
-match_method: auto_ai
+match_method: ai_review
 meta:
   group: produits laitiers
 source: ciqual
 source_id: '12059'
+review:
+  ingredient: whey_cheese_sheep_goat
+  verdict: variety
+  reason: Corsican whey cheese from sheep and/or goat, not goat curd cheese
+  reader: ai
+  rechecked_by: ai

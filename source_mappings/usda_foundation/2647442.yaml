@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2647442'
+review:
+  ingredient: queso_fresco_cheese
+  verdict: same_food
+  reason: Queso fresco cheese; values fit fresh cheese.
+  reader: ai

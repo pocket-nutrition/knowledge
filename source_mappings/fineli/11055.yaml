@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: watermelon
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: watermelon
+  verdict: same_food
+  reason: Flesh without skin; water slightly low, still fits.
+  reader: ai

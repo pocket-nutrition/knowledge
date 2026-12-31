@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: beef_sirloin
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: beef_sirloin
+  verdict: same_food
+  reason: Raw sirloin (ryggbiff); values fit
+  reader: ai

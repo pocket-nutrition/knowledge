@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4030'
+review:
+  ingredient: french_fries
+  verdict: same_food
+  reason: Oven-baked frozen fries, ready to eat; the ingredient as named.
+  reader: ai
+  rechecked_by: ai

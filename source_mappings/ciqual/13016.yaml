@@ -7,3 +7,9 @@ meta:
   subgroup: fruits
 source: ciqual
 source_id: '13016'
+review:
+  ingredient: passion_fruit
+  verdict: same_food
+  reason: Raw passion fruit with seeds, which explain the fat and fibre.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: agave_nectar
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: agave_nectar
+  verdict: same_food
+  reason: Agave syrup; sugar-rich values fit
+  reader: ai

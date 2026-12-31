@@ -8,3 +8,8 @@ canonical_ingredient_id: smoked_pork_bacon
 confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
+review:
+  ingredient: smoked_pork_bacon
+  verdict: same_food
+  reason: Boiled cured smoked bacon; counted as boiled; values fit.
+  reader: ai

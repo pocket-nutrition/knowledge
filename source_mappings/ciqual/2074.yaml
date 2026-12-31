@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '2074'
+review:
+  ingredient: apple_juice
+  verdict: same_food
+  reason: Pure apple juice; values fit.
+  reader: ai

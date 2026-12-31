@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '173410'
+review:
+  ingredient: butter
+  verdict: variety
+  reason: Salted butter, USDA; values fit.
+  reader: ai

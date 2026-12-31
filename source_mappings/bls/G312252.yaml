@@ -8,3 +8,9 @@ canonical_ingredient_id: broccoli
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: broccoli
+  verdict: same_food
+  reason: Plain frozen broccoli, stewed without fat; values fit.
+  reader: ai
+  rechecked_by: ai

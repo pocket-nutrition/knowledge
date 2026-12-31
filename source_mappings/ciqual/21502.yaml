@@ -7,3 +7,8 @@ meta:
   subgroup: viandes crues
 source: ciqual
 source_id: '21502'
+review:
+  ingredient: leg_of_lamb
+  verdict: same_food
+  reason: Raw lamb leg; values fit raw lean leg.
+  reader: ai

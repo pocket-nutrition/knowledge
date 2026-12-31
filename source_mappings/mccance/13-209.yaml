@@ -7,3 +7,8 @@ meta:
   group: DG
 source: mccance
 source_id: 13-209
+review:
+  ingredient: cassava
+  verdict: same_food
+  reason: Baked cassava counted roasted; values fit.
+  reader: ai

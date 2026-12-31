@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
   subgroup: épices
+review:
+  ingredient: ginger
+  verdict: same_food
+  reason: Label is fresh ginger root; watery sample but values remain plausible.
+  reader: ai
+  rechecked_by: ai

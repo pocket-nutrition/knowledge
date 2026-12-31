@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Dairy and Egg Products
+review:
+  ingredient: greek_yogurt
+  verdict: same_food
+  reason: Plain Greek yogurt, whole milk; values fit.
+  reader: ai

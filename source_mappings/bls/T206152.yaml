@@ -9,3 +9,8 @@ confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
 ignored: "BLS gives fish and seafood cooked in water a weight gain (11 % at the median against its own raw row); measured yields and the other tables show a loss"
+review:
+  ingredient: haddock
+  verdict: same_food
+  reason: Haddock stewed/steamed, counted steamed; values fit.
+  reader: ai

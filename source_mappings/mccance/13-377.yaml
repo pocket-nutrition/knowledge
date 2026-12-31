@@ -7,3 +7,8 @@ meta:
   group: DG
 source: mccance
 source_id: 13-377
+review:
+  ingredient: taro
+  verdict: same_food
+  reason: Baked taro, no added fat, counted roasted
+  reader: ai

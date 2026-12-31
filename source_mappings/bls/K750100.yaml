@@ -8,3 +8,8 @@ canonical_ingredient_id: mixed_mushroom
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: mixed_mushroom
+  verdict: same_food
+  reason: Raw mixed mushrooms; values fit raw mushrooms.
+  reader: ai

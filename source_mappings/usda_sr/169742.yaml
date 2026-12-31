@@ -2,8 +2,13 @@ source: usda_sr
 source_id: '169742'
 canonical_ingredient_id: rice_noodle
 label: Rice noodles, dry
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: rice_noodle
+  verdict: same_food
+  reason: Dry rice noodles; values match.
+  reader: ai

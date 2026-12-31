@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 5 samples. Tough skin removed
   food_group: DG
+review:
+  ingredient: ridge_gourd
+  verdict: same_food
+  reason: Raw ridge gourd, skin removed; values fit
+  reader: ai

@@ -22,3 +22,6 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: g
+made_from:
+  ingredient: raspberry
+  process: pureed

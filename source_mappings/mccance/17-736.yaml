@@ -6,3 +6,8 @@ meta:
   group: PCA
 source: mccance
 source_id: 17-736
+review:
+  ingredient: tonic_water
+  verdict: same_food
+  reason: Tonic water; lower sugar, same drink.
+  reader: ai

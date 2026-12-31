@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31010'
+review:
+  ingredient: white_chocolate
+  verdict: same_food
+  reason: Plain white chocolate bar; values fit.
+  reader: ai

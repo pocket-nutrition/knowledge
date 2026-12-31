@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2710823'
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: Raw green asparagus; values fit.
+  reader: ai

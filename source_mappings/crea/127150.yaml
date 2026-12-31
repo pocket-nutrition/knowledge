@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: octopus
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: octopus
+  verdict: same_food
+  reason: Fresh raw octopus; values fit.
+  reader: ai

@@ -6,3 +6,10 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Soups, Sauces, and Gravies
+review:
+  ingredient: green_pea_soup
+  verdict: added_fat
+  reason: Prepared with milk, which raises fat, protein and energy.
+  reader: ai
+  rechecked_by: ai
+ignored: Prepared with milk, which raises fat, protein and energy.

@@ -10,7 +10,9 @@ foodex2: A047E
 states:
   cooked:
     portion_g: 5.0
-    density_g_ml: 0.95
+    density_g_ml: 0.88
+  raw:
+    density_g_ml: 0.88
 can_eat_raw: true
 can_eat_cooked: true
 typical_state: processed

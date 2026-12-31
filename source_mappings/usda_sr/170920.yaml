@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Spices and Herbs
+review:
+  ingredient: celery_seed
+  verdict: same_food
+  reason: Dry celery seed spice; values match.
+  reader: ai

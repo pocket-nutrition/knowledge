@@ -1,4 +1,4 @@
-canonical_ingredient_id: ground_pork_sausage
+canonical_ingredient_id: null
 confidence: 0.9
 label: Saucisson sec de Lyon pur porc
 match_method: auto_ai
@@ -6,3 +6,9 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '30308'
+review:
+  ingredient: ground_pork_sausage
+  verdict: other_food
+  reason: Cured Lyon saucisson, not ground sausage; values too low for salami.
+  reader: ai
+  rechecked_by: ai

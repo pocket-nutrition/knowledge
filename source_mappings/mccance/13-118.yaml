@@ -6,3 +6,8 @@ meta:
   group: DB
 source: mccance
 source_id: 13-118
+review:
+  ingredient: tempeh
+  verdict: same_food
+  reason: Raw tempeh; values fit.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: spinach
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: spinach
+  verdict: same_food
+  reason: Deep-frozen pan-fried without fat; values fit
+  reader: ai

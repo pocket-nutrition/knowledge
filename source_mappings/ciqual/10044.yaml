@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: langoustine
+  verdict: same_food
+  reason: Cooked in water; boiled state matches its counted state.
+  reader: ai

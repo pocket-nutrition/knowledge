@@ -6,3 +6,9 @@ meta:
   group: WAA
 source: mccance
 source_id: 17-684
+review:
+  ingredient: vegetable_soup
+  verdict: same_food
+  reason: Homemade vegetable soup, ready to eat; values fit.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,10 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Fast Foods
+review:
+  ingredient: hash_brown
+  verdict: added_fat
+  reason: Hash browns, but deep-fried fast food with 19 g fat.
+  reader: ai
+  rechecked_by: ai
+ignored: Hash browns, but deep-fried fast food with 19 g fat.

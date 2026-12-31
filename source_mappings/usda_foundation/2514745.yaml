@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Pork Products
+review:
+  ingredient: pork
+  verdict: same_food
+  reason: Raw ground pork; values fit raw pork.
+  reader: ai

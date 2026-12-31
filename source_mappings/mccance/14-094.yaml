@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: Calculated from 450g fruit, 450g water
   food_group: FA
+review:
+  ingredient: dried_fig
+  verdict: same_food
+  reason: Dried figs stewed in water only, correctly counted as boiled
+  reader: ai
+  rechecked_by: ai

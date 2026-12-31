@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: tetragone_cornue
+  verdict: same_food
+  reason: Cooked horned tetragonia; values fit.
+  reader: ai

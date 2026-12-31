@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '167567'
+review:
+  ingredient: baking_chocolate
+  verdict: variety
+  reason: Unsweetened baking chocolate in liquid form.
+  reader: ai

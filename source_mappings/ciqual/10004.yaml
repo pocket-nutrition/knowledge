@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: scallop
+  verdict: same_food
+  reason: Cooked scallop with coral, method not named; values fit
+  reader: ai
+  rechecked_by: ai

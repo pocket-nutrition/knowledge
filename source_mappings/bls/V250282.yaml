@@ -8,3 +8,8 @@ canonical_ingredient_id: wild_boar
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: wild_boar
+  verdict: same_food
+  reason: Deep-frozen pan-fried without added fat.
+  reader: ai

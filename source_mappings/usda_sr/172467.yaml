@@ -7,3 +7,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172467'
+review:
+  ingredient: tempeh
+  verdict: same_food
+  reason: Cooked tempeh; no added fat stated; values fit.
+  reader: ai

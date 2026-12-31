@@ -8,3 +8,8 @@ canonical_ingredient_id: gnocchi
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: gnocchi
+  verdict: same_food
+  reason: Pan-fried without added fat; values fit gnocchi.
+  reader: ai

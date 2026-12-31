@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: asparagus
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: steamed
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: Plain frozen asparagus, gedämpft means steamed, not boiled.
+  reader: ai
+  rechecked_by: ai

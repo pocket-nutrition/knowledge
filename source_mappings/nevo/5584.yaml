@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rice_flour
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: rice_flour
+  verdict: variety
+  reason: Wholemeal rice flour, a variety of rice flour
+  reader: ai

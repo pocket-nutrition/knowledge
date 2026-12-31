@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Fats and Oils
+review:
+  ingredient: margarine
+  verdict: variety
+  reason: Reduced-calorie margarine-like spread, 50% fat, lower fat level.
+  reader: ai

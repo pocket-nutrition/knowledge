@@ -5,3 +5,8 @@ label: Corégone lavaret ou lavaret, cru
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: whitefish
+  verdict: same_food
+  reason: Raw lavaret, a whitefish; values consistent
+  reader: ai

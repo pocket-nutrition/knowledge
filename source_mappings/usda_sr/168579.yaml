@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: pasilla_pepper
+  verdict: same_food
+  reason: Dried pasilla chile, as the name states.
+  reader: ai

@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: glass_noodle
+  verdict: same_food
+  reason: Cooked soy vermicelli without salt, counted as boiled
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: dark_chocolate
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: dark_chocolate
+  verdict: variety
+  reason: 85% cocoa variety with higher fat
+  reader: ai

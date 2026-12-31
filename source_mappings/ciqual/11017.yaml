@@ -6,3 +6,8 @@ match_method: manual
 confidence: 1.0
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: salt
+  verdict: same_food
+  reason: Plain non-iodised salt; zero values fit.
+  reader: ai

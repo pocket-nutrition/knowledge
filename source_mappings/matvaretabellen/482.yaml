@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: brown_rice
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: brown_rice
+  verdict: same_food
+  reason: Uncooked unpolished brown long-grain rice; values fit.
+  reader: ai

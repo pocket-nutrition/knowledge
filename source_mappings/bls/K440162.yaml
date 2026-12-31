@@ -8,3 +8,8 @@ canonical_ingredient_id: yam
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: yam
+  verdict: same_food
+  reason: Baked yam counted as roasted; cooked state matches.
+  reader: ai

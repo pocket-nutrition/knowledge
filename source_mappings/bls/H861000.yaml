@@ -8,3 +8,8 @@ canonical_ingredient_id: tofu
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: tofu
+  verdict: same_food
+  reason: Raw tofu; values match.
+  reader: ai

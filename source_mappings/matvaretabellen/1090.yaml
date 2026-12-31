@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: coconut_fat
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: coconut_fat
+  verdict: same_food
+  reason: Coconut fat; values fit.
+  reader: ai

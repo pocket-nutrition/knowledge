@@ -6,3 +6,10 @@ meta:
   group: BN
 source: mccance
 source_id: 12-372
+review:
+  ingredient: fresh_cheese
+  verdict: added_fat
+  reason: Fruit-flavoured fromage frais; added fruit, not plain fresh cheese.
+  reader: ai
+  rechecked_by: ai
+ignored: Fruit-flavoured fromage frais; added fruit, not plain fresh cheese.

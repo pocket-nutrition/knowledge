@@ -4,3 +4,8 @@ label: Jackfruit, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-259
+review:
+  ingredient: jackfruit
+  verdict: same_food
+  reason: Raw jackfruit; values fit.
+  reader: ai

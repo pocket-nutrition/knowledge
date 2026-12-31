@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: shiitake_mushroom
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: shiitake_mushroom
+  verdict: same_food
+  reason: Raw shiitake; energy lower but same food
+  reader: ai

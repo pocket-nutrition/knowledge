@@ -5,3 +5,9 @@ label: Navet, surgelé, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: turnip
+  verdict: same_food
+  reason: Plain frozen raw turnip; values close to fresh
+  reader: ai
+  rechecked_by: ai

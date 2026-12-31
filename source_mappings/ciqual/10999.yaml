@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: chervil
+  verdict: prepared_form
+  reason: Dried chervil, while the ingredient means the fresh herb.
+  reader: ai
+  rechecked_by: ai

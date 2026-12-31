@@ -6,3 +6,10 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172204'
+review:
+  ingredient: egg_white_powder
+  verdict: same_food
+  reason: Dried egg white is egg white powder; values match.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

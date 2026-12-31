@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31034'
+review:
+  ingredient: maple_syrup
+  verdict: same_food
+  reason: Maple syrup, matches the ingredient.
+  reader: ai

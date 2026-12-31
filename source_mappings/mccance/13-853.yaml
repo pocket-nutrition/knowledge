@@ -6,3 +6,9 @@ meta:
   group: H
 source: mccance
 source_id: 13-853
+review:
+  ingredient: sage
+  verdict: same_food
+  reason: Labelled fresh sage; 66% water is plausible for fresh leaves.
+  reader: ai
+  rechecked_by: ai

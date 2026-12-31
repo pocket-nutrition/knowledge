@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: baking_powder
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: baking_powder
+  verdict: same_food
+  reason: Baking powder; values plausible.
+  reader: ai

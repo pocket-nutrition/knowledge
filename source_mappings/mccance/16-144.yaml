@@ -7,3 +7,8 @@ meta:
   group: JA
 source: mccance
 source_id: 16-144
+review:
+  ingredient: skate
+  verdict: same_food
+  reason: Grilled skate, calculated from raw; values fit.
+  reader: ai

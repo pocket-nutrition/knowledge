@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: phyllo_dough
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: phyllo_dough
+  verdict: same_food
+  reason: Unprepared filo pastry; values fit.
+  reader: ai

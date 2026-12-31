@@ -8,3 +8,8 @@ canonical_ingredient_id: cuttlefish
 confidence: 0.85
 match_method: ai_review
 cooking_method: grilled
+review:
+  ingredient: cuttlefish
+  verdict: same_food
+  reason: Grilled cuttlefish, no added fat; values fit.
+  reader: ai

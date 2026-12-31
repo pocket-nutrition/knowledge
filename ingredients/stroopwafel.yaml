@@ -1,0 +1,19 @@
+id: stroopwafel
+names:
+  en:
+    name: stroopwafel
+    unit_label: stroopwafel
+  fr:
+    name: stroopwafel
+    aliases:
+    - gaufre au sirop
+    unit_label: stroopwafel
+food_group: baked_good
+states:
+  raw:
+    portion_g: 30.0
+can_eat_raw: true
+can_eat_cooked: false
+typical_state: processed
+display_unit: g
+serving_mode: item

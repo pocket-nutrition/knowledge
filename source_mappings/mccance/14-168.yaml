@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Whole fruit
   food_group: FA
+review:
+  ingredient: mulberry
+  verdict: same_food
+  reason: Raw whole mulberries; values fit.
+  reader: ai

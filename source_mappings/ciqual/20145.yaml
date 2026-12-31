@@ -5,3 +5,8 @@ label: Courge spaghetti, chair sans peau, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: spaghetti_squash
+  verdict: same_food
+  reason: Raw spaghetti squash flesh; values fit.
+  reader: ai

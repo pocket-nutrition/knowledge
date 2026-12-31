@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: soy_protein_isolate
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: soy_protein_isolate
+  verdict: same_food
+  reason: Soy protein isolate powder, 86.5 g protein, 5 g water.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

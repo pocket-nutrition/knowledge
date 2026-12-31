@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Spices and Herbs
+review:
+  ingredient: dill_seed
+  verdict: same_food
+  reason: Dill seed spice, dry; values fit.
+  reader: ai

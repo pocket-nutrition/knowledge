@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Poultry Products
+review:
+  ingredient: emu
+  verdict: same_food
+  reason: Raw ground emu; minced form of the meat, values fit.
+  reader: ai

@@ -4,6 +4,12 @@ label: MULTIGRAIN BREAD, BREAD ROLL, CRUSHED GRAINS, WHEAT FLOUR, LEIPÄAITTA, L
 meta:
   foodex2: A005E
   name_original: SEKALEIPÄ, ROUHESÄMPYLÄ, LEIPÄAITTA, LIDL, VEHNÄJAUHO, VEHNÄROUHE
-canonical_ingredient_id: whole_wheat_bread
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whole_wheat_bread
+  verdict: other_food
+  reason: Roll of ordinary wheat flour with crushed wheat, not wholemeal.
+  reader: ai
+  rechecked_by: ai

@@ -5,3 +5,8 @@ label: Anguille, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: eel
+  verdict: same_food
+  reason: Raw eel; values fit.
+  reader: ai

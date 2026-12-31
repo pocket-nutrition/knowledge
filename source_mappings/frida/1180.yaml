@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: human_milk
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: human_milk
+  verdict: same_food
+  reason: Mature human milk; values fit.
+  reader: ai

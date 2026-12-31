@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: catfish
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: catfish
+  verdict: same_food
+  reason: Fresh catfish, uncooked; values fit.
+  reader: ai

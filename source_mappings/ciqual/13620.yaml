@@ -4,3 +4,8 @@ canonical_ingredient_id: apple
 label: Pomme Golden, chair et peau, crue
 match_method: manual
 confidence: 1.0
+review:
+  ingredient: apple
+  verdict: variety
+  reason: Golden cultivar, with skin.
+  reader: ai

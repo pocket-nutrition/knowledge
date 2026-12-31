@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: bitter_melon
+  verdict: same_food
+  reason: Boiled, salted bitter gourd; counted as boiled.
+  reader: ai

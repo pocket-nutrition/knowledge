@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12740'
+review:
+  ingredient: mimolette_cheese
+  verdict: same_food
+  reason: Mimolette without age specified; values fit.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: veal_tongue
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: veal_tongue
+  verdict: same_food
+  reason: Boiled veal tongue, counted as boiled; correct.
+  reader: ai

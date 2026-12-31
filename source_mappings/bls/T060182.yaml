@@ -8,3 +8,8 @@ canonical_ingredient_id: pike
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: pike
+  verdict: same_food
+  reason: Pike fried without fat, counted fried; consistent.
+  reader: ai

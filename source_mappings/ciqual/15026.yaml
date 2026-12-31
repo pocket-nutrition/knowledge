@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15026'
+review:
+  ingredient: pecan
+  verdict: same_food
+  reason: Unsalted raw pecans; values match.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: margarine
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: margarine
+  verdict: same_food
+  reason: Soft margarine, about 60% fat, matches the ingredient.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '325036'
+review:
+  ingredient: parmesan_cheese
+  verdict: variety
+  reason: Grated shaker-style Parmesan with added carbohydrate
+  reader: ai

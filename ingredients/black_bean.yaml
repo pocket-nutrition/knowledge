@@ -5,6 +5,8 @@ names:
     plural: black beans
   fr:
     name: haricot noir
+    aliases:
+    - fèves noires
 serving_mode: weight
 food_group: legume
 variant_of: kidney_bean

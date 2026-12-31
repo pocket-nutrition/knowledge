@@ -6,3 +6,10 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '173472'
+review:
+  ingredient: horseradish
+  verdict: prepared_form
+  reason: Prepared jarred condiment with vinegar and salt, not fresh root
+  reader: ai
+  rechecked_by: ai
+ignored: Prepared jarred condiment with vinegar and salt, not fresh root

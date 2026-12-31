@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: pigeon_pea
+  verdict: variety
+  reason: Immature green seeds boiled with salt.
+  reader: ai

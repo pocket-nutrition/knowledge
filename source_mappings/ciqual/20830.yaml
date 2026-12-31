@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: green_papaya
+  verdict: same_food
+  reason: Steamed green papaya, correctly counted as steamed.
+  reader: ai
+  rechecked_by: ai

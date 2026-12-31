@@ -7,3 +7,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4003'
+review:
+  ingredient: potato
+  verdict: same_food
+  reason: Boiled potato in water, counted boiled; values fit.
+  reader: ai

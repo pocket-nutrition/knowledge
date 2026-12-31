@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tonic_water
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: tonic_water
+  verdict: same_food
+  reason: Tonic water beverage; values fit.
+  reader: ai

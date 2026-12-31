@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '167999'
+review:
+  ingredient: baking_chocolate
+  verdict: variety
+  reason: Sweetened Mexican chocolate squares; a baking chocolate type.
+  reader: ai

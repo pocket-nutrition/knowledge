@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '169660'
+review:
+  ingredient: malt_syrup
+  verdict: same_food
+  reason: Malt syrup sold as such; values fit.
+  reader: ai

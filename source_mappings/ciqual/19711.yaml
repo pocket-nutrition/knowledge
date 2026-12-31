@@ -4,3 +4,8 @@ label: Fromage blanc, nature, 7-8% MG
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '19711'
+review:
+  ingredient: fromage_blanc_cheese
+  verdict: variety
+  reason: 7-8% fat fromage blanc; a fat level the name covers.
+  reader: ai

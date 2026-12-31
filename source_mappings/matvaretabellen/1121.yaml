@@ -4,6 +4,12 @@ label: Ghee, vegetable oil
 meta:
   foodex2: A036N
   name_original: Ghee, vegetabilsk
-canonical_ingredient_id: vegetable_oil
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: vegetable_oil
+  verdict: other_food
+  reason: Vegetable ghee, a solid cooking fat, neither liquid oil nor butter ghee.
+  reader: ai
+  rechecked_by: ai

@@ -5,3 +5,8 @@ label: Turbot, élevage, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: turbot
+  verdict: variety
+  reason: Farmed raw turbot; higher fat fits farming.
+  reader: ai

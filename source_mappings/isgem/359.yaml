@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: white_sugar
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: white_sugar
+  verdict: same_food
+  reason: White sucrose; values match sugar.
+  reader: ai

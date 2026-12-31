@@ -7,3 +7,8 @@ meta:
   food_group: MG
 source: mccance
 source_id: 18-413
+review:
+  ingredient: lamb_liver
+  verdict: same_food
+  reason: Raw lamb liver, 10 samples; same food.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '167988'
+review:
+  ingredient: chocolate_fudge
+  verdict: variety
+  reason: Chocolate fudge with nuts, a variant the name covers
+  reader: ai

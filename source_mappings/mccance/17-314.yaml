@@ -6,3 +6,8 @@ meta:
   group: WCN
 source: mccance
 source_id: 17-314
+review:
+  ingredient: horseradish_sauce
+  verdict: same_food
+  reason: Creamed and plain horseradish sauce samples; values fit.
+  reader: ai

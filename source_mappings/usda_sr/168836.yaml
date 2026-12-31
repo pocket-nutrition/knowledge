@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '168836'
+review:
+  ingredient: dark_corn_syrup
+  verdict: same_food
+  reason: Dark corn syrup; values fit.
+  reader: ai

@@ -6,3 +6,10 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '40601'
+review:
+  ingredient: offal
+  verdict: same_food
+  reason: Average cooked offal; right food, but cooked, not raw.
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

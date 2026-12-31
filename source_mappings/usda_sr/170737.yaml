@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Fast Foods
+review:
+  ingredient: popcorn_chicken
+  verdict: variety
+  reason: KFC brand of popcorn chicken, as sold.
+  reader: ai
+  rechecked_by: ai

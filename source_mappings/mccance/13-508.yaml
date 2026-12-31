@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: DG
+review:
+  ingredient: sweet_corn
+  verdict: same_food
+  reason: Boiled kernels, UK samples; counted as boiled, values fit
+  reader: ai

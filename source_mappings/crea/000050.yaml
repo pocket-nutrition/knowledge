@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: buckwheat
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: buckwheat
+  verdict: same_food
+  reason: Buckwheat grain; values fit, fibre high.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: mixed_ground_meat
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: mixed_ground_meat
+  verdict: same_food
+  reason: Raw pork-beef mince (jauheliha); values fit.
+  reader: ai

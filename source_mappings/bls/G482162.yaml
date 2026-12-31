@@ -8,3 +8,8 @@ canonical_ingredient_id: spring_onion
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: spring_onion
+  verdict: same_food
+  reason: Baked without added fat; cooked, values fit.
+  reader: ai

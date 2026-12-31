@@ -2,6 +2,11 @@ source: ciqual
 source_id: '9320'
 canonical_ingredient_id: barley
 label: Orge complète, crue
-cooking_method: dry
+cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: barley
+  verdict: same_food
+  reason: Whole raw barley; values match.
+  reader: ai

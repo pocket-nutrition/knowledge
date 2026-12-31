@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: spring_onion
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: spring_onion
+  verdict: same_food
+  reason: Vårløk raw is spring onion; values fit.
+  reader: ai

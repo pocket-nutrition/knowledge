@@ -6,3 +6,10 @@ meta:
   category: Finfish and Shellfish Products
 source: usda_foundation
 source_id: '2684446'
+review:
+  ingredient: crab
+  verdict: variety
+  reason: Blue swimming crab; pasteurized lump meat is cooked before picking.
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

@@ -4,3 +4,8 @@ label: Celery, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-636
+review:
+  ingredient: celery
+  verdict: same_food
+  reason: Raw stalk celery, stem only; values fit.
+  reader: ai

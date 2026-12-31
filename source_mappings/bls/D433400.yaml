@@ -8,3 +8,9 @@ canonical_ingredient_id: spice_cake
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: spice_cake
+  verdict: same_food
+  reason: Rührmasse is the cake type; 19 g water means baked cake
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ meta:
   group: DG
 source: mccance
 source_id: 13-398
+review:
+  ingredient: yam
+  verdict: same_food
+  reason: Baked yam calculated from raw; cooked state matches.
+  reader: ai

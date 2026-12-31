@@ -6,3 +6,11 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '170929'
+review:
+  ingredient: black_mustard_seed
+  verdict: prepared_form
+  reason: Ground mustard seed, species unspecified; ingredient is whole black seed.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry
+ignored: Ground mustard seed, species unspecified; ingredient is whole black seed.

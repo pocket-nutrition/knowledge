@@ -8,3 +8,8 @@ canonical_ingredient_id: porcini
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: porcini
+  verdict: same_food
+  reason: Raw porcini; values fit raw mushroom.
+  reader: ai

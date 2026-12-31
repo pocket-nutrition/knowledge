@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: broad_bean
+  verdict: prepared_form
+  reason: Dried mature bean; the ingredient is the fresh bean
+  reader: ai
+  rechecked_by: ai

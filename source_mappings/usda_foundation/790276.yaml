@@ -6,3 +6,9 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '790276'
+review:
+  ingredient: corn_flour
+  verdict: same_food
+  reason: Fine yellow corn flour, enriched; macronutrients fit.
+  reader: ai
+  rechecked_by: ai

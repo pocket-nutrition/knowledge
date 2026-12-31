@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Nut and Seed Products
+review:
+  ingredient: breadnut_seed
+  verdict: prepared_form
+  reason: Dried seeds; ingredient is the fresh seed, with a raw row.
+  reader: ai
+  rechecked_by: ai

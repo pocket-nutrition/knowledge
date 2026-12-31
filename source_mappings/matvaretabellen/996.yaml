@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pine_nut
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pine_nut
+  verdict: same_food
+  reason: Pine nuts; values typical for pine nuts.
+  reader: ai

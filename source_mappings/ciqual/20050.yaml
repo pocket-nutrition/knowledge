@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: jerusalem_artichoke
+  verdict: same_food
+  reason: Cooked topinambour, counted as cooked; values fit.
+  reader: ai

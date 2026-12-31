@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   group: DB
+review:
+  ingredient: runner_beans
+  verdict: same_food
+  reason: Boiled runner beans, counted as boiled; fits.
+  reader: ai

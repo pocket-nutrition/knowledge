@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '25566'
-canonical_ingredient_id: pork_chop
+canonical_ingredient_id: null
 label: Brochette de porc, crue
 cooking_method: raw
 match_method: auto_ai
@@ -8,3 +8,9 @@ confidence: 0.7
 meta:
   group: entrées et plats composés
   subgroup: plats composés
+review:
+  ingredient: pork_chop
+  verdict: other_food
+  reason: Pork skewer, a composed dish; carbohydrate and fibre suggest vegetables.
+  reader: ai
+  rechecked_by: ai

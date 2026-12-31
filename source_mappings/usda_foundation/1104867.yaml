@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '1104867'
+review:
+  ingredient: glutinous_rice_flour
+  verdict: same_food
+  reason: Dry glutinous rice flour; rice counted raw, acceptable.
+  reader: ai

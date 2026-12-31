@@ -7,3 +7,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: carangue
+  verdict: same_food
+  reason: Raw jack fish (carangue); values fit.
+  reader: ai

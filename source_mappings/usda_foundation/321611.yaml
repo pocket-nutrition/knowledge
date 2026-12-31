@@ -6,3 +6,9 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '321611'
+review:
+  ingredient: canned_green_bean
+  verdict: same_food
+  reason: Drained canned green beans, as sold; ingredient is canned
+  reader: ai
+  rechecked_by: ai

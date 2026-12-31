@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: arrowhead
+  verdict: same_food
+  reason: Raw arrowhead; values fit.
+  reader: ai

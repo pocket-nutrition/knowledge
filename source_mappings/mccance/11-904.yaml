@@ -2,9 +2,14 @@ source: mccance
 source_id: 11-904
 canonical_ingredient_id: bulgur
 label: Wheat, bulgur, raw
-cooking_method: dry
+cooking_method: raw
 match_method: ai_review
 confidence: 0.9
 meta:
   description: 6 samples, 6 products
   food_group: AA
+review:
+  ingredient: bulgur
+  verdict: same_food
+  reason: Raw bulgur; values fit.
+  reader: ai

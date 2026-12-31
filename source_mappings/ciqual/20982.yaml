@@ -5,3 +5,8 @@ label: Spiruline (algue), fraîche, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: spirulina
+  verdict: same_food
+  reason: Fresh raw spirulina, 90% water; values fit.
+  reader: ai

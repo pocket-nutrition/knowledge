@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: frozen_dumpling
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: frozen_dumpling
+  verdict: same_food
+  reason: Frozen uncooked dumplings; values fit.
+  reader: ai

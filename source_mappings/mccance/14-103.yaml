@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Tops and tails removed
   food_group: FA
+review:
+  ingredient: gooseberry
+  verdict: variety
+  reason: Dessert gooseberry, a variety the name covers
+  reader: ai

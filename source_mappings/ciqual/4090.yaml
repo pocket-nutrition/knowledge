@@ -7,3 +7,8 @@ match_method: auto_exact
 confidence: 0.95
 meta:
   group: produits céréaliers
+review:
+  ingredient: potato_starch
+  verdict: same_food
+  reason: Fécule de pomme de terre; values fit.
+  reader: ai

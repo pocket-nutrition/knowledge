@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Sausages and Luncheon Meats
+review:
+  ingredient: sausage
+  verdict: variety
+  reason: Raw turkey breakfast sausage; leaner sausage type.
+  reader: ai

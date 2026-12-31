@@ -7,3 +7,8 @@ meta:
   subgroup: herbes
 source: ciqual
 source_id: '11003'
+review:
+  ingredient: chive
+  verdict: same_food
+  reason: Fresh chives (ciboule ou ciboulette); values fit chives
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sorrel
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: sorrel
+  verdict: same_food
+  reason: Sorrel under Danish name; carbs low but same plant.
+  reader: ai

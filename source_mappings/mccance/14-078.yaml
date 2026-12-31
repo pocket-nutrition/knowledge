@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Calculated from 14-077
   food_group: FA
+review:
+  ingredient: damson
+  verdict: variety
+  reason: Raw damson weighed with stones; same fruit, stone weight included.
+  reader: ai

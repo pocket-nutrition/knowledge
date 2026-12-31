@@ -6,3 +6,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: refried_bean
+  verdict: same_food
+  reason: Canned refried beans, the product as sold; values fit.
+  reader: ai
+  rechecked_by: ai

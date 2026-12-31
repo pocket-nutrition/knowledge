@@ -1,9 +1,15 @@
 source: mccance
 source_id: 13-606
-canonical_ingredient_id: sweet_corn
+canonical_ingredient_id: null
 label: Sweetcorn, kernels, boiled 'on the cob' in unsalted water, weighed with core
 cooking_method: boiled
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: DG
+review:
+  ingredient: sweet_corn
+  verdict: other_food
+  reader: human
+  reason: Weighed with inedible core; values are not per 100 g edible
+  rechecked_by: human

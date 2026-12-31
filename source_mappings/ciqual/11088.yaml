@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11088'
+review:
+  ingredient: cayenne_pepper
+  verdict: same_food
+  reason: Cayenne pepper powder, a spice sold dry.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

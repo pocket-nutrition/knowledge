@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-539
+review:
+  ingredient: cottage_cheese
+  verdict: same_food
+  reason: Plain cottage cheese; protein lower but plausible.
+  reader: ai

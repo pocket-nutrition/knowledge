@@ -8,3 +8,10 @@ canonical_ingredient_id: cornmeal
 confidence: 0.95
 match_method: manual
 cooking_method: boiled
+review:
+  ingredient: cornmeal
+  verdict: added_fat
+  reason: Polenta boiled with added fat and salt; 6 g fat.
+  reader: ai
+  rechecked_by: ai
+ignored: Polenta boiled with added fat and salt; 6 g fat.

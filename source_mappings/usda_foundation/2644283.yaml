@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: lentil
+  verdict: same_food
+  reason: Dry lentils; values fit, carbs include fibre.
+  reader: ai

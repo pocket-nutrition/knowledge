@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Baby Foods
+review:
+  ingredient: baby_cereal
+  verdict: variety
+  reason: One flavour of dry instant baby cereal.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

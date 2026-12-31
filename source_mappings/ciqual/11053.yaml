@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: bay_leaf
+  verdict: same_food
+  reason: 'Bay leaf with 5.4% water: dried, not raw.'
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

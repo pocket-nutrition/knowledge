@@ -8,3 +8,8 @@ canonical_ingredient_id: grape_syrup
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: grape_syrup
+  verdict: same_food
+  reason: Grape syrup sold as such; values fit.
+  reader: ai

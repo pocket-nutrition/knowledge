@@ -6,3 +6,8 @@ meta:
   group: QE
 source: mccance
 source_id: 17-752
+review:
+  ingredient: red_wine
+  verdict: same_food
+  reason: Mixed-sample red wine; values consistent.
+  reader: ai

@@ -6,3 +6,9 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7431'
+review:
+  ingredient: crouton
+  verdict: variety
+  reason: Low-fat toasted crouton meant for spreading on; values fit toast.
+  reader: ai
+  rechecked_by: ai

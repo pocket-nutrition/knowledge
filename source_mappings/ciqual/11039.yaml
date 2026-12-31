@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11039'
+review:
+  ingredient: saffron
+  verdict: same_food
+  reason: Saffron spice, sold dried; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

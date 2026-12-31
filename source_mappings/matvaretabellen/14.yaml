@@ -4,6 +4,13 @@ label: Cheese, semi-hard, low-fat, Mozzarella, Norwegian
 meta:
   foodex2: A02QJ
   name_original: Mozzarella, lett, norsk
-canonical_ingredient_id: fresh_mozzarella_cheese
+canonical_ingredient_id: low_moisture_mozzarella
 confidence: 0.8
-match_method: foodex2
+match_method: ai_review
+review:
+  ingredient: low_moisture_mozzarella
+  verdict: same_food
+  reason: Labelled semi-hard; protein 30 shows low-moisture mozzarella, not fresh
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

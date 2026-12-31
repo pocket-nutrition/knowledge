@@ -7,3 +7,8 @@ match_method: manual
 confidence: 1.0
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: apple
+  verdict: same_food
+  reason: Baked apple counted as roasted; fibre 0.5 looks implausibly low.
+  reader: ai

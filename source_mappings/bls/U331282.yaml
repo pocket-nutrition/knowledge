@@ -8,3 +8,9 @@ canonical_ingredient_id: veal_steak
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: veal_steak
+  verdict: same_food
+  reason: Frozen veal steak pan-fried without added fat
+  reader: ai
+  rechecked_by: ai

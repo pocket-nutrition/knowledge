@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: JA
+review:
+  ingredient: plaice
+  verdict: added_fat
+  reason: Breadcrumbed and baked; coating adds carbohydrate and fat.
+  reader: ai
+  rechecked_by: ai
+ignored: Breadcrumbed and baked; coating adds carbohydrate and fat.

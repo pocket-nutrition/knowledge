@@ -7,3 +7,8 @@ meta:
   food_group: JC
 source: mccance
 source_id: 16-184
+review:
+  ingredient: hilsa
+  verdict: same_food
+  reason: Raw hilsa; fatty fish values fit.
+  reader: ai

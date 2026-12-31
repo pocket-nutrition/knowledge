@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: taro_shoots
+  verdict: same_food
+  reason: Raw taro shoots; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: ascophylae_nodosum
+  verdict: same_food
+  reason: Dried Ascophyllum seaweed, as sold; values fit.
+  reader: ai

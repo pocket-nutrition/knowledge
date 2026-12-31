@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: psyllium_husk
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: psyllium_husk
+  verdict: same_food
+  reason: Psyllium husk powder; fibre value fits husk.
+  reader: ai

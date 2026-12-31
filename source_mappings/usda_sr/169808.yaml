@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '169808'
+review:
+  ingredient: huckleberry
+  verdict: same_food
+  reason: Raw Alaska huckleberries; berry values fit.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: beef_tongue
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: beef_tongue
+  verdict: same_food
+  reason: Boiled beef tongue, counted as boiled; fits.
+  reader: ai

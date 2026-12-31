@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: purslane
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: purslane
+  verdict: same_food
+  reason: Raw purslane, values plausible.
+  reader: ai

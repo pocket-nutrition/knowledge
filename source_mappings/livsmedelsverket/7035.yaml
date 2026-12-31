@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: oyster_mushroom
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: oyster_mushroom
+  verdict: same_food
+  reason: Raw oyster mushroom; values fit.
+  reader: ai

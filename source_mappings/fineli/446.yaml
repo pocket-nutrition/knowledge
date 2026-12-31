@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: gooseberry
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: gooseberry
+  verdict: same_food
+  reason: Raw gooseberry; values fit
+  reader: ai

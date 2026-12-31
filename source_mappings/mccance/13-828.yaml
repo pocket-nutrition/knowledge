@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: H
+review:
+  ingredient: fenugreek_seed
+  verdict: same_food
+  reason: Dry fenugreek seeds; values fit.
+  reader: ai

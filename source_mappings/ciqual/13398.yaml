@@ -4,3 +4,8 @@ label: Pêche, chair sans peau, sans noyau, crue (aliment moyen)
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '13398'
+review:
+  ingredient: peach
+  verdict: same_food
+  reason: Average raw peach flesh without skin; matches.
+  reader: ai

@@ -7,3 +7,9 @@ meta:
   group: DG
 source: mccance
 source_id: 13-644
+review:
+  ingredient: butternut_squash
+  verdict: same_food
+  reason: Butternut flesh baked without fat, counted as roasted
+  reader: ai
+  rechecked_by: ai

@@ -1,6 +1,13 @@
-canonical_ingredient_id: dried_fruit
+canonical_ingredient_id: dried_pineapple
 confidence: 0.92
 label: Pineapple, dried
-match_method: auto_precise
+match_method: ai_review
 source: mccance
 source_id: 14-396
+review:
+  ingredient: dried_pineapple
+  verdict: same_food
+  reason: Dried pineapple is one specific fruit, not generic dried fruit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

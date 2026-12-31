@@ -1,8 +1,14 @@
 source: mccance
 source_id: 13-591
-canonical_ingredient_id: french_fried_onion
+canonical_ingredient_id: null
 label: Onions, fried in rapeseed oil
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: DG
+review:
+  ingredient: french_fried_onion
+  verdict: other_food
+  reason: Soft pan-fried onion, 80% water; not dry crispy fried onions.
+  reader: ai
+  rechecked_by: ai

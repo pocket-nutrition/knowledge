@@ -8,3 +8,8 @@ canonical_ingredient_id: hemp_oil
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: hemp_oil
+  verdict: same_food
+  reason: Hemp oil; fat 100 g fits oil.
+  reader: ai

@@ -8,3 +8,8 @@ canonical_ingredient_id: zucchini
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: zucchini
+  verdict: same_food
+  reason: Stewed (gedünstet) courgette, counted steamed; values fit.
+  reader: ai

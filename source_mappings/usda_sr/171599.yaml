@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Soups, Sauces, and Gravies
+review:
+  ingredient: beef_gravy
+  verdict: variety
+  reason: Branded ready beef gravy, as sold; values fit.
+  reader: ai
+  rechecked_by: ai

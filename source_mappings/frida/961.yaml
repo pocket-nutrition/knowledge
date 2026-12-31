@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: mushroom
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: mushroom
+  verdict: same_food
+  reason: Raw mushroom; values fit the ingredient.
+  reader: ai

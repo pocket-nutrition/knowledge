@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '14008'
-canonical_ingredient_id: deer_meat
+canonical_ingredient_id: null
 label: Gibier à poil, cuit (aliment moyen)
 cooking_method: cooked
 match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: deer_meat
+  verdict: other_food
+  reason: Average of several furred game species, not deer specifically
+  reader: ai
+  rechecked_by: ai

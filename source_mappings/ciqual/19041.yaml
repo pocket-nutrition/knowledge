@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19041'
+review:
+  ingredient: milk
+  verdict: variety
+  reason: Semi-skimmed UHT milk; fat-level variety.
+  reader: ai

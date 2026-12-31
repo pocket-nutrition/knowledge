@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: chicken_thigh
+  verdict: variety
+  reason: Adult hen thigh, not broiler chicken; leaner.
+  reader: ai

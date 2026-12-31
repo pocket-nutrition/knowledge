@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: pork_liver
+  verdict: same_food
+  reason: Raw pork liver; values fit raw liver.
+  reader: ai

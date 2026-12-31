@@ -8,3 +8,9 @@ canonical_ingredient_id: plum
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: plum
+  verdict: same_food
+  reason: Higher carbs match water loss; no added sugar.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Restaurant Foods
+review:
+  ingredient: beef_sirloin
+  verdict: variety
+  reason: Restaurant sirloin steak; fat and protein match grilled sirloin
+  reader: ai
+  rechecked_by: ai

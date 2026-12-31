@@ -6,3 +6,8 @@ meta:
   group: PE
 source: mccance
 source_id: 17-745
+review:
+  ingredient: grape_juice
+  verdict: same_food
+  reason: Unsweetened red grape juice; values match
+  reader: ai

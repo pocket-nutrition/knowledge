@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '13406'
-canonical_ingredient_id: dried_apricot
+canonical_ingredient_id: null
 label: Chips d'abricot pays, prélevé à la Martinique
 cooking_method: dry
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: dried_apricot
+  verdict: other_food
+  reason: Fried chips of abricot pays (mamey), not dried apricot; 19% fat.
+  reader: ai
+  rechecked_by: ai

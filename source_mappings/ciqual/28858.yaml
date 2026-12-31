@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '28858'
+review:
+  ingredient: pancetta
+  verdict: same_food
+  reason: Dry-cured pancetta, sold ready to eat, uncooked.
+  reader: ai

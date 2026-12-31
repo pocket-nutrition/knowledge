@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sea_buckthorn
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: sea_buckthorn
+  verdict: same_food
+  reason: Sea buckthorn berry; values fit
+  reader: ai

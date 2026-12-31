@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11301'
+review:
+  ingredient: teriyaki_sauce
+  verdict: same_food
+  reason: Pre-packaged teriyaki sauce, values fit a sweet soy glaze.
+  reader: ai

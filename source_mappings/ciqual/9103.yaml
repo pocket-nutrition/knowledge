@@ -7,3 +7,9 @@ match_method: manual
 confidence: 1.0
 meta:
   group: produits céréaliers
+review:
+  ingredient: brown_rice
+  verdict: same_food
+  reason: Cooked brown rice, less water absorbed; values are internally consistent
+  reader: ai
+  rechecked_by: ai

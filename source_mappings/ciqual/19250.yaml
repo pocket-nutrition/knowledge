@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19250'
+review:
+  ingredient: sheep_milk
+  verdict: same_food
+  reason: Whole sheep milk; values fit
+  reader: ai

@@ -2,8 +2,13 @@ source: ciqual
 source_id: '9533'
 canonical_ingredient_id: rye_flour
 label: Farine de seigle T130
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: rye_flour
+  verdict: variety
+  reason: Farine de seigle T130, a rye flour type
+  reader: ai

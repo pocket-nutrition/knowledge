@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: button_mushroom
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: button_mushroom
+  verdict: same_food
+  reason: Braised without fat; only a cooking state, values fit.
+  reader: ai
+  rechecked_by: ai

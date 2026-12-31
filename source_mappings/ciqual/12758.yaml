@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12758'
+review:
+  ingredient: tome
+  verdict: same_food
+  reason: Tomme de vache; values fit a raw cheese.
+  reader: ai

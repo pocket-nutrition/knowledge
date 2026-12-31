@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cardoon
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cardoon
+  verdict: same_food
+  reason: Raw cardoon; values fit.
+  reader: ai

@@ -6,3 +6,10 @@ meta:
   category: Breakfast Cereals
 source: usda_sr
 source_id: '171651'
+review:
+  ingredient: puffed_rice
+  verdict: variety
+  reason: Quaker brand of plain puffed rice; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

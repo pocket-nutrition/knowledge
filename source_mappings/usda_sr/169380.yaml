@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169380'
+review:
+  ingredient: bread_butter_pickle
+  verdict: variety
+  reason: Low-sodium version of the same sweet pickle.
+  reader: ai

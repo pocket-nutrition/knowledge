@@ -1,0 +1,15 @@
+id: soy_based_plant_mince
+names:
+  en:
+    name: soy-based plant mince
+  fr:
+    name: haché végétal à base de soja
+food_group: legume
+states:
+  raw:
+    portion_g: 100.0
+can_eat_raw: true
+can_eat_cooked: true
+typical_state: processed
+display_unit: g
+serving_mode: weight

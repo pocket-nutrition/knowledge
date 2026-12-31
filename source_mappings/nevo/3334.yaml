@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rice_bran_oil
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: rice_bran_oil
+  verdict: same_food
+  reason: Rice bran oil; fat values fit.
+  reader: ai

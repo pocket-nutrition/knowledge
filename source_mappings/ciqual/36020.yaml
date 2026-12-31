@@ -8,3 +8,8 @@ confidence: 1.0
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: chicken
+  verdict: same_food
+  reason: Whole raw eviscerated chicken without giblets.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: bok_choy
+  verdict: same_food
+  reason: Pak choi, cooked; method unspecified, values fit
+  reader: ai

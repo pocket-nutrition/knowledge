@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: prosciutto
+  verdict: same_food
+  reason: Dry-cured Parma ham, uncooked; values fit
+  reader: ai

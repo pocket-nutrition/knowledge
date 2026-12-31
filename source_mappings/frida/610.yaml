@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: nectarine
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: nectarine
+  verdict: same_food
+  reason: Raw nectarine; values fit.
+  reader: ai

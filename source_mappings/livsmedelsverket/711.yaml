@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: wheat_bran
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: wheat_bran
+  verdict: variety
+  reason: Coarse wheat bran, a cut of wheat bran
+  reader: ai

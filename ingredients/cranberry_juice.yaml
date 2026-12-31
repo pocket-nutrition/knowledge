@@ -18,3 +18,6 @@ serving_unit_types:
 - glass
 - cup
 display_unit: ml
+made_from:
+  ingredient: cranberry
+  process: juiced

@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: mint
+  verdict: prepared_form
+  reason: Dried mint; the ingredient name means fresh mint.
+  reader: ai
+  rechecked_by: ai

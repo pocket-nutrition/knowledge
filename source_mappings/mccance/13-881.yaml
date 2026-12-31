@@ -6,3 +6,10 @@ meta:
   group: H
 source: mccance
 source_id: 13-881
+review:
+  ingredient: white_pepper
+  verdict: same_food
+  reason: White pepper, a dry spice; partial values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19039'
+review:
+  ingredient: milk
+  verdict: same_food
+  reason: UHT milk, fat level unspecified; same food.
+  reader: ai

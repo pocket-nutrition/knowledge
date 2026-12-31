@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: stinging_nettle
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: stinging_nettle
+  verdict: same_food
+  reason: Raw stinging nettle; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Soups, Sauces, and Gravies
+review:
+  ingredient: beef_broth
+  verdict: same_food
+  reason: Powder reconstituted with water; matches ready broth values.
+  reader: ai

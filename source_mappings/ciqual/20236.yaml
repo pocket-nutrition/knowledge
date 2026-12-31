@@ -5,3 +5,9 @@ label: Poireau, surgelé, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: leek
+  verdict: same_food
+  reason: Plain frozen raw leek, values match fresh raw
+  reader: ai
+  rechecked_by: ai

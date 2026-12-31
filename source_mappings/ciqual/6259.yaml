@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: ground_beef
+  verdict: same_food
+  reason: Cooked minced beef, average, method not named
+  reader: ai
+  rechecked_by: ai

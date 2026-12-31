@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: granola_bar
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: granola_bar
+  verdict: same_food
+  reason: Müsli bar, same food as granola bar
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-164
+review:
+  ingredient: gruyere_cheese
+  verdict: same_food
+  reason: Gruyère cheese; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: poppy_seed
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: poppy_seed
+  verdict: same_food
+  reason: Poppy seed; values consistent
+  reader: ai

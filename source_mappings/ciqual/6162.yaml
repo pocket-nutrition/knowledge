@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: beef_roast
+  verdict: same_food
+  reason: Round cut roasted in oven; values fit a roast.
+  reader: ai

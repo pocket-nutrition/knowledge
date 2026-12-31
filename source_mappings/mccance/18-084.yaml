@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 10 samples
   food_group: MAC
+review:
+  ingredient: beef_topside
+  verdict: variety
+  reason: Raw lean topside; lean fat level covered by name.
+  reader: ai

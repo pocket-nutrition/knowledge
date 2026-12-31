@@ -6,3 +6,9 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12039'
+review:
+  ingredient: muenster_cheese
+  verdict: variety
+  reason: French Munster, covered by the French name; values close
+  reader: ai
+  rechecked_by: ai

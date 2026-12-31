@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: chickpea
+  verdict: prepared_form
+  reason: Canned, drained chickpeas; ingredient means the plain pulse.
+  reader: ai
+  rechecked_by: ai

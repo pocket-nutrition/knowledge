@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: mamey
+  verdict: same_food
+  reason: Raw mamey sapote fruit; values fit.
+  reader: ai

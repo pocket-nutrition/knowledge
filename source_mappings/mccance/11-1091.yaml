@@ -6,3 +6,8 @@ meta:
   group: AF
 source: mccance
 source_id: 11-1091
+review:
+  ingredient: milk_bread
+  verdict: same_food
+  reason: Homemade milk bread recipe; values within normal range.
+  reader: ai

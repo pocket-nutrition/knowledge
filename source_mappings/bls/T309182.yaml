@@ -8,3 +8,8 @@ canonical_ingredient_id: sole
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: sole
+  verdict: same_food
+  reason: Sole pan-fried without added fat, counted as fried
+  reader: ai

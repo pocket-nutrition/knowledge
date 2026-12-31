@@ -6,3 +6,10 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '175041'
+review:
+  ingredient: cream_of_tartar
+  verdict: same_food
+  reason: Cream of tartar powder; tartrate is counted as carbohydrate.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

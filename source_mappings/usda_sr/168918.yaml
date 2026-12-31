@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: teff
+  verdict: same_food
+  reason: Cooked teff grain counted boiled; values fit.
+  reader: ai

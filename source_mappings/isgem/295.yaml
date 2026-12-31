@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: turbot
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: turbot
+  verdict: variety
+  reason: Raw turbot fillet; a cut of turbot.
+  reader: ai

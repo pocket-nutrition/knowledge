@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chicken_heart
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: chicken_heart
+  verdict: same_food
+  reason: Raw chicken heart, identical values.
+  reader: ai

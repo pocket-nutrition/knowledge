@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17390'
+review:
+  ingredient: rice_bran_oil
+  verdict: same_food
+  reason: Rice bran oil; fat values fit.
+  reader: ai

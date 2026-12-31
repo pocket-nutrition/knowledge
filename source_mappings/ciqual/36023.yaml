@@ -7,3 +7,8 @@ match_method: manual
 confidence: 1.0
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: chicken_wing
+  verdict: same_food
+  reason: Raw chicken wing, meat and skin; values consistent.
+  reader: ai

@@ -2,9 +2,14 @@ source: ciqual
 source_id: '9380'
 canonical_ingredient_id: buckwheat
 label: Sarrasin complet, cru
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
   subgroup: pâtes, riz et céréales
+review:
+  ingredient: buckwheat
+  verdict: same_food
+  reason: Whole buckwheat grain, dry; values fit.
+  reader: ai

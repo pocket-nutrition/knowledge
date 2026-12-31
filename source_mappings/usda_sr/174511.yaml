@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Poultry Products
+review:
+  ingredient: turkey
+  verdict: prepared_form
+  reason: Raw meat and skin injected with added solution
+  reader: ai
+  rechecked_by: ai
+ignored: Raw meat and skin injected with added solution

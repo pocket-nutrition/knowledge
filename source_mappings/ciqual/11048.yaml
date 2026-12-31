@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11048'
+review:
+  ingredient: nutmeg
+  verdict: same_food
+  reason: Nutmeg spice; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

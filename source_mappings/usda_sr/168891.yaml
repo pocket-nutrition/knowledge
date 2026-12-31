@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: soft_red_winter_wheat
+  verdict: same_food
+  reason: Dried wheat grain; values fit
+  reader: ai

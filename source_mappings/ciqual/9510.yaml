@@ -2,8 +2,13 @@ source: ciqual
 source_id: '9510'
 canonical_ingredient_id: corn_starch
 label: Amidon de maïs ou fécule de maïs
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: corn_starch
+  verdict: same_food
+  reason: Corn starch sold dry; values match.
+  reader: ai

@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: chocolate_cake
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chocolate_cake
+  verdict: variety
+  reason: Sachertorte is a type of chocolate cake; values fit.
+  reader: ai
+  rechecked_by: ai

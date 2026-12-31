@@ -7,3 +7,8 @@ meta:
   subgroup: légumes
 source: ciqual
 source_id: '20269'
+review:
+  ingredient: flat_bean
+  verdict: same_food
+  reason: Raw flat green bean; values plausible.
+  reader: ai

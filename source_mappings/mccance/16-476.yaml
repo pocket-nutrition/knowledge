@@ -6,3 +6,10 @@ meta:
   group: JC
 source: mccance
 source_id: 16-476
+review:
+  ingredient: kipper
+  verdict: same_food
+  reason: Grilled kipper; values lowered by bones and skin in weight.
+  reader: ai
+  rechecked_by: ai
+cooking_method: grilled

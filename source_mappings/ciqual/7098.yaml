@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7098'
+review:
+  ingredient: seed_bread
+  verdict: same_food
+  reason: Prepacked seeded bread; values fit bread.
+  reader: ai

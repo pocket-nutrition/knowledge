@@ -7,3 +7,8 @@ meta:
   subgroup: fromages et alternatives végétales
 source: ciqual
 source_id: '12832'
+review:
+  ingredient: goat_cheese
+  verdict: variety
+  reason: Raw-milk crottin goat cheese, a variety
+  reader: ai

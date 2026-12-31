@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 10 samples
   food_group: MG
+review:
+  ingredient: veal_liver
+  verdict: same_food
+  reason: Raw calf liver, matches ingredient.
+  reader: ai

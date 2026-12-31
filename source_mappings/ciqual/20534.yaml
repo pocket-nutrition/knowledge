@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '20534'
+review:
+  ingredient: lupini_bean
+  verdict: same_food
+  reason: Dry lupin seed sold uncooked; values match USDA.
+  reader: ai

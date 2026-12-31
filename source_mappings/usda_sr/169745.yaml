@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '169745'
+review:
+  ingredient: spelt
+  verdict: same_food
+  reason: Uncooked spelt grain; values match
+  reader: ai

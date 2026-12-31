@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: butter
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: butter
+  verdict: added_fat
+  reason: Butter mixed with herbs; fat lower and water higher than butter.
+  reader: ai
+  rechecked_by: ai
+ignored: Butter mixed with herbs; fat lower and water higher than butter.

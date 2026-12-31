@@ -130,6 +130,9 @@ typical_state: roasted        # raw | processed | boiled | steamed | grilled | r
 display_unit: g               # g | ml
 ```
 
+A searchable food with `display_unit: ml` needs a `density_g_ml` under `raw` or `processed`, or `validate.py` fails:
+a volume measured raw never uses the cooked density, and without one the API answers "unavailable".
+
 Only the fields marked `required` are mandatory, plus `unit_label` when `serving_mode` is `item`. `plural` goes next to `name` when the plural is worth
 searching (`potato`, `potatoes`). In one language, a name, plural or alias belongs to one food.
 `schemas/ingredient.schema.json` describes every field.
@@ -181,6 +184,11 @@ Every new or changed link needs a `review`, or `validate.py` fails:
 | `prepared_form` (dried, canned, cooked) | `cooking_method` is not `raw`, or `ignored` is set |
 | `added_fat` | `ignored` is set (see below for vegetables fried in oil) |
 | `other_food`, `doubt` | never: unlink or move the row |
+
+The values of a food before cooking come from its `raw` rows, and from its `dry` rows only when it has no `raw`
+one. So all the uncooked rows of a food sold only dried (rice, flour, prunes) carry the same state, `raw` or `dry`,
+and `validate.py` refuses a mix. A `dry` row next to `raw` ones is another form of a fresh food (dried basil on
+basil): its verdict is `prepared_form`.
 
 A vegetable fried in oil still says how much the vegetable weighs once fried. Its row is `ignored` with a
 reason that starts with `weight only:`. ingest then reads its weight, without the oil, and nothing else.

@@ -17,3 +17,6 @@ serving_unit_types:
 - bowl
 - cup
 display_unit: g
+made_from:
+  ingredient: rice_white
+  process: other

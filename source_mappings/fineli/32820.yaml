@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: muffin
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: muffin
+  verdict: variety
+  reason: Gluten-free muffin, a variety of muffin; values fit.
+  reader: ai

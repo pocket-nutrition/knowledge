@@ -6,3 +6,9 @@ meta:
   category: Spices and Herbs
 source: usda_foundation
 source_id: '326698'
+review:
+  ingredient: mustard
+  verdict: variety
+  reason: Yellow prepared mustard, a milder and more watery type.
+  reader: ai
+  rechecked_by: ai

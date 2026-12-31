@@ -2,8 +2,13 @@ source: ciqual
 source_id: '96781'
 canonical_ingredient_id: rice_starch
 label: Amidon de riz
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: rice_starch
+  verdict: same_food
+  reason: Rice starch sold dry; values fit.
+  reader: ai

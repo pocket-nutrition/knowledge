@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19050'
+review:
+  ingredient: skim_milk
+  verdict: same_food
+  reason: UHT skim milk; values fit
+  reader: ai

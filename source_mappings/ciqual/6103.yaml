@@ -1,10 +1,16 @@
 source: ciqual
 source_id: '6103'
-canonical_ingredient_id: beef_sirloin
+canonical_ingredient_id: beef_rib_eye_steak
 label: Boeuf, entrecôte crue
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: beef_rib_eye_steak
+  verdict: same_food
+  reason: Entrecôte is boneless rib eye, a fattier cut than sirloin
+  reader: ai
+  rechecked_by: ai

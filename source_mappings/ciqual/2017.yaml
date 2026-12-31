@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '2017'
+review:
+  ingredient: pomegranate_juice
+  verdict: same_food
+  reason: Pure pomegranate juice, matches the ingredient
+  reader: ai

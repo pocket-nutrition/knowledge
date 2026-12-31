@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '1999633'
+review:
+  ingredient: spinach
+  verdict: variety
+  reason: Mature spinach leaves; a stage of spinach
+  reader: ai

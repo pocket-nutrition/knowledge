@@ -1,6 +1,12 @@
-canonical_ingredient_id: biscuit
+canonical_ingredient_id: cracker
 confidence: 0.7
 label: Biscuit ou cracker apéritif, à base de blé, nature ou aromatisé
-match_method: name_fr_partial
+match_method: ai_review
 source: ciqual
 source_id: '38402'
+review:
+  ingredient: cracker
+  verdict: variety
+  reason: Savoury wheat aperitif cracker, not a sweet biscuit.
+  reader: ai
+  rechecked_by: ai

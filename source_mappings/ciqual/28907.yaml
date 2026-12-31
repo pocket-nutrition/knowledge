@@ -6,3 +6,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: cooked_ham
+  verdict: variety
+  reason: Reduced-salt, trimmed cooked ham, as sold.
+  reader: ai
+  rechecked_by: ai

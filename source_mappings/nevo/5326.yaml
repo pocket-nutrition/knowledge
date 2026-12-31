@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: mussel
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: mussel
+  verdict: same_food
+  reason: Raw mussels; values fit.
+  reader: ai

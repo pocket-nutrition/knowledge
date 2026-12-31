@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-496
+review:
+  ingredient: halloumi_cheese
+  verdict: same_food
+  reason: Halloumi cheese; values fit.
+  reader: ai

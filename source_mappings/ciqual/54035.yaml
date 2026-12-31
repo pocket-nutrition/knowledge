@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '54035'
-canonical_ingredient_id: cassava_flour
+canonical_ingredient_id: gari
 label: Gari, semoule de manioc fermentée et séchée
 cooking_method: dry
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: gari
+  verdict: same_food
+  reason: Gari is fermented, toasted cassava granules, not plain cassava flour.
+  reader: ai
+  rechecked_by: ai

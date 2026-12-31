@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Fats and Oils
+review:
+  ingredient: mayonnaise
+  verdict: same_food
+  reason: Mayonnaise with salt, soybean and safflower oil; same food.
+  reader: ai

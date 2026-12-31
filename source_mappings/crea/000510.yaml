@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rye_bread
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: rye_bread
+  verdict: same_food
+  reason: Rye bread in raw state; values consistent.
+  reader: ai

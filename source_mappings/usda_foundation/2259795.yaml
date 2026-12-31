@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2259795'
+review:
+  ingredient: parmesan_cheese
+  verdict: variety
+  reason: Grated refrigerated Parmesan, a cut form
+  reader: ai

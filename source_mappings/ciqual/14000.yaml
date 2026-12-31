@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: deer_meat
+  verdict: same_food
+  reason: Roe deer (chevreuil) roasted; chevreuil is in the ingredient names.
+  reader: ai

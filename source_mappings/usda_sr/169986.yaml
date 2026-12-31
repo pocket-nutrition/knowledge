@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169986'
+review:
+  ingredient: cauliflower
+  verdict: same_food
+  reason: Raw cauliflower; USDA values plausible.
+  reader: ai

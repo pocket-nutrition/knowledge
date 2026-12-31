@@ -8,3 +8,8 @@ canonical_ingredient_id: turkey_breast
 confidence: 0.92
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: turkey_breast
+  verdict: same_food
+  reason: Deep-frozen, oven-cooked without fat; counted roasted, fits.
+  reader: ai

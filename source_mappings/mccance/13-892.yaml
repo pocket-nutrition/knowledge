@@ -6,3 +6,8 @@ meta:
   group: H
 source: mccance
 source_id: 13-892
+review:
+  ingredient: rosemary
+  verdict: same_food
+  reason: Fresh rosemary; partly calculated from dried values.
+  reader: ai

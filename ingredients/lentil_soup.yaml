@@ -11,3 +11,6 @@ states:
   raw:
     portion_g: 283
 typical_state: raw
+made_from:
+  ingredient: lentil
+  process: cooked

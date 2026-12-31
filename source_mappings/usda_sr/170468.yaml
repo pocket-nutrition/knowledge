@@ -6,3 +6,9 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170468'
+review:
+  ingredient: turnip_greens
+  verdict: same_food
+  reason: Plain frozen turnip greens, uncooked; values close to fresh
+  reader: ai
+  rechecked_by: ai

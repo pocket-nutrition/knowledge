@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '172345'
+review:
+  ingredient: bacon_grease
+  verdict: same_food
+  reason: Rendered bacon fat; pure fat values fit.
+  reader: ai

@@ -4,3 +4,8 @@ label: Flounder, raw
 match_method: auto_precise
 source: mccance
 source_id: 16-040
+review:
+  ingredient: flounder
+  verdict: same_food
+  reason: Flounder, raw; values fit.
+  reader: ai

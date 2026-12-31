@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sherry
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: sherry
+  verdict: variety
+  reason: Medium dry sherry, 17% vol; a type of sherry.
+  reader: ai

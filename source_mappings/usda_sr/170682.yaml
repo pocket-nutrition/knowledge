@@ -2,8 +2,13 @@ source: usda_sr
 source_id: '170682'
 canonical_ingredient_id: amaranth
 label: Amaranth grain, uncooked
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: amaranth
+  verdict: same_food
+  reason: Uncooked amaranth grain; values consistent
+  reader: ai

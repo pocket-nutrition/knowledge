@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: mineral_water
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: mineral_water
+  verdict: same_food
+  reason: Mineral water, counted raw; zero values fit.
+  reader: ai

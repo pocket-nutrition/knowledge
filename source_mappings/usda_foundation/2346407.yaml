@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2346407'
+review:
+  ingredient: cabbage
+  verdict: same_food
+  reason: Raw green cabbage; values fit.
+  reader: ai

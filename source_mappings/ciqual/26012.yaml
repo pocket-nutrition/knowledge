@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: herring
+  verdict: same_food
+  reason: Fried herring; fat near raw, no carbs, no visible fat uptake
+  reader: ai
+  rechecked_by: ai

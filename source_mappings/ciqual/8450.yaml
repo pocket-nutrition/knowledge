@@ -6,3 +6,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: muceau_de_boeuf
+  verdict: same_food
+  reason: Museau is a charcuterie product sold ready to eat; values fit.
+  reader: ai
+  rechecked_by: ai

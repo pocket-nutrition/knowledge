@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12034'
+review:
+  ingredient: cheese
+  verdict: variety
+  reason: Soft washed-rind cheese; a type the name covers.
+  reader: ai

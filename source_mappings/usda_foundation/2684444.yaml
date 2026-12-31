@@ -1,9 +1,15 @@
 source: usda_foundation
 source_id: '2684444'
-canonical_ingredient_id: fish_raw
+canonical_ingredient_id: cod
 label: Fish, cod, Atlantic, wild caught, raw
 cooking_method: raw
-match_method: auto_before_comma
+match_method: ai_review
 confidence: 0.8
 meta:
   category: Finfish and Shellfish Products
+review:
+  ingredient: cod
+  verdict: same_food
+  reason: Atlantic cod, a specific species, not generic fish.
+  reader: ai
+  rechecked_by: ai

@@ -5,3 +5,8 @@ label: Coquille Saint-Jacques, noix et corail, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: scallop
+  verdict: same_food
+  reason: Raw scallop meat and coral; fits raw scallop
+  reader: ai

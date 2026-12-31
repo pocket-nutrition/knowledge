@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7111'
+review:
+  ingredient: whole_wheat_bread
+  verdict: variety
+  reason: Packaged whole-wheat sandwich loaf with crust
+  reader: ai

@@ -4,3 +4,8 @@ label: Tofu nature, préemballé
 match_method: name_fr_partial
 source: ciqual
 source_id: '20904'
+review:
+  ingredient: tofu
+  verdict: same_food
+  reason: Plain tofu; slightly higher fat, within normal range.
+  reader: ai

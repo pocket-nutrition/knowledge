@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: garlic
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: garlic
+  verdict: same_food
+  reason: Frozen garlic braised without fat; values fit water loss.
+  reader: ai
+  rechecked_by: ai

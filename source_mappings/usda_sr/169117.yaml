@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: nectar
+  verdict: variety
+  reason: Sucralose peach nectar, a sweetened variety; values fit.
+  reader: ai

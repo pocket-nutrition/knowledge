@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: herbal_tea
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: herbal_tea
+  verdict: same_food
+  reason: Herbal tea infusion; matches ingredient.
+  reader: ai

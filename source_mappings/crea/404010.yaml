@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: beer
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: beer
+  verdict: same_food
+  reason: Light-coloured beer; standard beer, values fit.
+  reader: ai

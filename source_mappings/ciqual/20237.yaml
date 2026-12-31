@@ -8,3 +8,10 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumes
+review:
+  ingredient: salsify
+  verdict: prepared_form
+  reason: Frozen salsify, uncooked; wetter and much lower in carbohydrate than fresh.
+  reader: ai
+  rechecked_by: ai
+ignored: Frozen salsify, uncooked; wetter and much lower in carbohydrate than fresh.

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: haddock
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: haddock
+  verdict: same_food
+  reason: Raw haddock; values fit.
+  reader: ai

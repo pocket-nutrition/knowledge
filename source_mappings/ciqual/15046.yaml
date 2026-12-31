@@ -6,3 +6,10 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '15046'
+review:
+  ingredient: pecan
+  verdict: added_fat
+  reason: Salted pecans; added salt changes sodium, other values match plain pecans.
+  reader: ai
+  rechecked_by: ai
+ignored: Salted pecans; added salt changes sodium, other values match plain pecans.

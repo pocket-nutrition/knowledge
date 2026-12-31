@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168412'
+review:
+  ingredient: endive
+  verdict: same_food
+  reason: Raw endive (curly type); values fit.
+  reader: ai

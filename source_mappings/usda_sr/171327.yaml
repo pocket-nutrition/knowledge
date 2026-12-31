@@ -6,3 +6,10 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '171327'
+review:
+  ingredient: onion_powder
+  verdict: same_food
+  reason: Onion powder; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

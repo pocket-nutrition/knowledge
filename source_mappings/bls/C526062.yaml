@@ -8,3 +8,10 @@ canonical_ingredient_id: cornmeal
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: cornmeal
+  verdict: added_fat
+  reason: Polenta with added fat, boiled then baked.
+  reader: ai
+  rechecked_by: ai
+ignored: Polenta with added fat, boiled then baked.

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tomato
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: tomato
+  verdict: variety
+  reason: Nerina ripe cultivar, fresh raw.
+  reader: ai

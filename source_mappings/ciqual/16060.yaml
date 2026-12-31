@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16060'
+review:
+  ingredient: coconut_oil
+  verdict: same_food
+  reason: Refined coconut oil (copra); still coconut oil
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13417'
+review:
+  ingredient: mandarin_juice
+  verdict: variety
+  reason: Common mandarin filtered juice; a mandarin variety.
+  reader: ai

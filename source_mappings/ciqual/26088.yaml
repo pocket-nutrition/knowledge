@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: sea_bream
+  verdict: variety
+  reason: Farmed gilt-head bream; same species, farmed variety.
+  reader: ai

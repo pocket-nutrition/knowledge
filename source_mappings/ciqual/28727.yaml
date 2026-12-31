@@ -1,8 +1,14 @@
-canonical_ingredient_id: back_bacon
+canonical_ingredient_id: canadian_bacon
 confidence: 0.9
 label: Filet de bacon
-match_method: auto_ai
+match_method: ai_review
 meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '28727'
+review:
+  ingredient: canadian_bacon
+  verdict: same_food
+  reason: Lean cured loin, 2.6 g fat; matches Canadian bacon, not back rashers.
+  reader: ai
+  rechecked_by: ai

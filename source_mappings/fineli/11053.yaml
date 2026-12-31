@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: plum
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: plum
+  verdict: same_food
+  reason: Plum without stone, raw; values fit.
+  reader: ai

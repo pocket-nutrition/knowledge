@@ -6,3 +6,9 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '39700'
+review:
+  ingredient: custard
+  verdict: same_food
+  reason: Crème anglaise itself, ready to eat as sold
+  reader: ai
+  rechecked_by: ai

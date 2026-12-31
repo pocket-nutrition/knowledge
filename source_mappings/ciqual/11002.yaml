@@ -5,3 +5,8 @@ label: Cerfeuil, frais
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: chervil
+  verdict: same_food
+  reason: Fresh chervil; values fit the herb.
+  reader: ai

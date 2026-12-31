@@ -4,3 +4,8 @@ label: Fromage de chèvre frais, type palet, crottin ou bûchette
 match_method: name_fr_partial
 source: ciqual
 source_id: '12805'
+review:
+  ingredient: goat_cheese
+  verdict: same_food
+  reason: Fresh goat cheese; values fit
+  reader: ai

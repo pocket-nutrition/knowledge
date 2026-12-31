@@ -6,3 +6,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: boneless_ham
+  verdict: variety
+  reason: Standard-grade cooked ham without rind or fat, as sold.
+  reader: ai
+  rechecked_by: ai

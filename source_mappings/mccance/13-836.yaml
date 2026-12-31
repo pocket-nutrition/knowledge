@@ -6,3 +6,8 @@ meta:
   group: H
 source: mccance
 source_id: 13-836
+review:
+  ingredient: mint
+  verdict: same_food
+  reason: Fresh mint, matches the ingredient.
+  reader: ai

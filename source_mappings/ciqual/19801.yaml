@@ -4,3 +4,8 @@ canonical_ingredient_id: fermented_milk_drink
 label: Lait fermenté à boire ou lait ribot, nature, maigre
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: fermented_milk_drink
+  verdict: variety
+  reason: Skimmed drinking sour milk; fat-level variety.
+  reader: ai

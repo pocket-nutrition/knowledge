@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Literature sources. Imported frozen from Bangladesh
   food_group: JC
+review:
+  ingredient: bacha
+  verdict: same_food
+  reason: Raw bacha fish; values fit.
+  reader: ai

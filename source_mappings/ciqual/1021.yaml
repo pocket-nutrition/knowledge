@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '1021'
+review:
+  ingredient: creme_de_cassis
+  verdict: same_food
+  reason: Blackcurrant liqueur; matches ingredient.
+  reader: ai

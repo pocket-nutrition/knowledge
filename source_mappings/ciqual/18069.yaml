@@ -6,3 +6,10 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18069'
+review:
+  ingredient: instant_coffee
+  verdict: variety
+  reason: Decaffeinated soluble coffee powder; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

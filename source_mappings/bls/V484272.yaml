@@ -8,3 +8,8 @@ canonical_ingredient_id: turkey_meat
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: turkey_meat
+  verdict: variety
+  reason: With skin, deep-frozen, grilled; fat-level variety
+  reader: ai

@@ -7,3 +7,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4014'
+review:
+  ingredient: potato
+  verdict: same_food
+  reason: Steamed vacuum-packed potato, no added fat.
+  reader: ai

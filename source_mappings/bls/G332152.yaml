@@ -8,3 +8,8 @@ canonical_ingredient_id: brussels_sprout
 confidence: 0.85
 match_method: ai_review
 cooking_method: steamed
+review:
+  ingredient: brussels_sprout
+  verdict: same_food
+  reason: Stewed (gedünstet) sprouts, counted as steamed.
+  reader: ai

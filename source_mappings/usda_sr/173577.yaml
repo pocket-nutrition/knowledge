@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '173577'
+review:
+  ingredient: fish_oil
+  verdict: variety
+  reason: Cod liver oil; a fish oil variety
+  reader: ai

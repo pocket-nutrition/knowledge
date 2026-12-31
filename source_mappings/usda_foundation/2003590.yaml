@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '2003590'
+review:
+  ingredient: apple_juice
+  verdict: variety
+  reason: From-concentrate apple juice with added vitamin C.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: walnut
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: walnut
+  verdict: same_food
+  reason: Raw walnuts, values typical
+  reader: ai

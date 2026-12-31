@@ -17,3 +17,6 @@ serving_unit_types:
 - small_handful
 - handful
 display_unit: g
+made_from:
+  ingredient: plantain
+  process: fried

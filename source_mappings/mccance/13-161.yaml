@@ -7,3 +7,8 @@ meta:
   food_group: DG
 source: mccance
 source_id: 13-161
+review:
+  ingredient: eggplant
+  verdict: variety
+  reason: Raw aubergine with ends trimmed; a cut of it.
+  reader: ai

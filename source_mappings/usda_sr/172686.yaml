@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '172686'
+review:
+  ingredient: wheat_bread
+  verdict: same_food
+  reason: Wheat bread; values match.
+  reader: ai

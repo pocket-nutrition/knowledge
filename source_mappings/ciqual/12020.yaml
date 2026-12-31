@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12020'
+review:
+  ingredient: brie
+  verdict: same_food
+  reason: Generic brie, unspecified; values consistent
+  reader: ai

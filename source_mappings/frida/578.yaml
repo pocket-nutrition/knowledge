@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: fig
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: fig
+  verdict: same_food
+  reason: Raw figs; values fit.
+  reader: ai

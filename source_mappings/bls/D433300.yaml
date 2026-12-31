@@ -8,3 +8,9 @@ canonical_ingredient_id: chocolate_cake
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: chocolate_cake
+  verdict: same_food
+  reason: Rührmasse names the cake type; 21% water fits baked cake.
+  reader: ai
+  rechecked_by: ai

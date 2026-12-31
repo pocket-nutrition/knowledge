@@ -6,3 +6,8 @@ meta:
   group: DG
 source: mccance
 source_id: 13-574
+review:
+  ingredient: quorn
+  verdict: same_food
+  reason: Quorn pieces as purchased; values fit mycoprotein
+  reader: ai

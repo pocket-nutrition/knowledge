@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: Whole fruit, stalks removed
   food_group: FA
+review:
+  ingredient: blackcurrant
+  verdict: same_food
+  reason: Raw blackcurrants; low kcal matches its available carbohydrate, fibre excluded.
+  reader: ai
+  rechecked_by: ai

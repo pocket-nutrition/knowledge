@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '168026'
+review:
+  ingredient: seal_liver
+  verdict: same_food
+  reason: Raw ringed seal liver; values plausible
+  reader: ai

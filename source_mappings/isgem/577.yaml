@@ -4,6 +4,12 @@ label: Haddock, emulsion, raw
 meta:
   foodex2: A02CA
   name_original: ÝSUFARS, hrátt
-canonical_ingredient_id: haddock
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: haddock
+  verdict: other_food
+  reason: Fish farce with starch and other ingredients; 7.9 g carbs
+  reader: ai
+  rechecked_by: ai

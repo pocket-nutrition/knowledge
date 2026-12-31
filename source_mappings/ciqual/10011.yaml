@@ -5,3 +5,8 @@ label: Huître, sans précision, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: oyster
+  verdict: same_food
+  reason: Unspecified raw oyster; covers the ingredient.
+  reader: ai

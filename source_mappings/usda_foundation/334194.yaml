@@ -1,9 +1,15 @@
 source: usda_foundation
 source_id: '334194'
-canonical_ingredient_id: fish_raw
+canonical_ingredient_id: canned_tuna
 label: Fish, tuna, light, canned in water, drained solids
 cooking_method: cooked
-match_method: auto_before_comma
+match_method: ai_review
 confidence: 0.8
 meta:
   category: Finfish and Shellfish Products
+review:
+  ingredient: canned_tuna
+  verdict: same_food
+  reason: Light tuna canned in water, drained; belongs to canned tuna.
+  reader: ai
+  rechecked_by: ai

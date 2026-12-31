@@ -8,3 +8,8 @@ canonical_ingredient_id: glass_noodle
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: glass_noodle
+  verdict: same_food
+  reason: Uncooked mung bean glass noodles; values fit dry noodle
+  reader: ai

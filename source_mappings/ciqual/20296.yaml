@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: bok_choy
+  verdict: same_food
+  reason: Bok choy/pak choi leaves and stems, steamed
+  reader: ai

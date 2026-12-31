@@ -6,3 +6,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: sun_dried_tomato_in_oil
+  verdict: same_food
+  reason: Sun-dried tomatoes in oil, drained; values fit.
+  reader: ai

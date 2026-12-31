@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '9231'
+review:
+  ingredient: popcorn
+  verdict: same_food
+  reason: Plain popped corn, no oil, unsalted; values fit.
+  reader: ai

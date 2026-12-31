@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pork_tongue
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pork_tongue
+  verdict: same_food
+  reason: Raw pork tongue; values fit.
+  reader: ai

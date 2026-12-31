@@ -6,3 +6,10 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '171332'
+review:
+  ingredient: pumpkin_pie_spice
+  verdict: same_food
+  reason: Pumpkin pie spice blend, sold dry; values fit
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

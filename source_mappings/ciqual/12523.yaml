@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12523'
+review:
+  ingredient: blue_cheese
+  verdict: variety
+  reason: Bleu des Causses, a named blue cheese variety.
+  reader: ai

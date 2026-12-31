@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chocolate_bitter
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: chocolate_bitter
+  verdict: same_food
+  reason: Bitter cooking chocolate; values fit.
+  reader: ai

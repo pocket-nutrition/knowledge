@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: halibut
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: halibut
+  verdict: same_food
+  reason: Sliced raw Atlantic halibut; matches row 440.
+  reader: ai

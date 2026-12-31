@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: brie
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: brie
+  verdict: variety
+  reason: Low-fat 17% brie variety
+  reader: ai

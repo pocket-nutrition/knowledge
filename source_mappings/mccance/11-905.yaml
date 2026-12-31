@@ -5,3 +5,8 @@ match_method: manual
 cooking_method: boiled
 source: mccance
 source_id: 11-905
+review:
+  ingredient: cornmeal
+  verdict: same_food
+  reason: Hydrated polenta; label says raw but values fit cooked.
+  reader: ai

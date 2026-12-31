@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: partridge
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: partridge
+  verdict: same_food
+  reason: Raw partridge; values match.
+  reader: ai

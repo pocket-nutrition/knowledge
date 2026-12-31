@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_foundation
 source_id: '748608'
+review:
+  ingredient: extra_virgin_olive_oil
+  verdict: same_food
+  reason: Extra virgin olive oil; no values to check.
+  reader: ai

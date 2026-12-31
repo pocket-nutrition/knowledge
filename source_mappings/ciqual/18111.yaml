@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18111'
+review:
+  ingredient: almond_milk
+  verdict: same_food
+  reason: Average prepacked almond beverage; values match almond milk.
+  reader: ai

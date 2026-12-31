@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: rye
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: rye
+  verdict: prepared_form
+  reason: Malted, kiln-dried rye, not the plain grain.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

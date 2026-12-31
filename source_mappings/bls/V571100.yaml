@@ -8,3 +8,8 @@ canonical_ingredient_id: beef_kidney
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: beef_kidney
+  verdict: same_food
+  reason: Raw beef kidney; values fit
+  reader: ai

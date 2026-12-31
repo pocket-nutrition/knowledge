@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pollack
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: pollack
+  verdict: same_food
+  reason: Raw pollack; values fit raw fish.
+  reader: ai

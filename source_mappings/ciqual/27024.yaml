@@ -5,3 +5,8 @@ label: Sandre, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: zander
+  verdict: same_food
+  reason: Raw sandre (pike-perch); values consistent
+  reader: ai

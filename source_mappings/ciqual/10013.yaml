@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: mussel
+  verdict: same_food
+  reason: Boiled mussel; values fit other boiled rows.
+  reader: ai

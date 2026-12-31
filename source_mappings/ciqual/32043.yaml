@@ -7,3 +7,8 @@ confidence: 0.9
 meta:
   group: produits sucrés
   subgroup: céréales de petit-déjeuner
+review:
+  ingredient: breakfast_cereal
+  verdict: same_food
+  reason: Plain unsweetened unenriched ready-to-eat cereal flakes.
+  reader: ai

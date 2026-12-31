@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: hyacinth_bean
+  verdict: same_food
+  reason: Raw immature seeds; fits fresh hyacinth bean.
+  reader: ai

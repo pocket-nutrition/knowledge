@@ -6,3 +6,8 @@ meta:
   group: MI
 source: mccance
 source_id: 19-517
+review:
+  ingredient: salami
+  verdict: same_food
+  reason: Mixed-sample salami, 90-100% meat; values fit.
+  reader: ai

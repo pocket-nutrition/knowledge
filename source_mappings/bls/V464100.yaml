@@ -8,3 +8,8 @@ canonical_ingredient_id: duck
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: duck
+  verdict: same_food
+  reason: Raw duck with skin; values fit.
+  reader: ai

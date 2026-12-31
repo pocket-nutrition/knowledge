@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '2346386'
+review:
+  ingredient: heavy_cream
+  verdict: same_food
+  reason: Heavy cream, 35.6% fat; values fit.
+  reader: ai

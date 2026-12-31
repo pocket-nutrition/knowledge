@@ -6,3 +6,10 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '167682'
+review:
+  ingredient: pectin
+  verdict: prepared_form
+  reason: Liquid pectin is a dilute solution, not the powder
+  reader: ai
+  rechecked_by: ai
+ignored: Liquid pectin is a dilute solution, not the powder

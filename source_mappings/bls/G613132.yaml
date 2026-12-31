@@ -8,3 +8,8 @@ canonical_ingredient_id: beetroot
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: beetroot
+  verdict: same_food
+  reason: Boiled beetroot; values fit boiled beet.
+  reader: ai

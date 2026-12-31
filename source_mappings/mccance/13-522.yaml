@@ -7,3 +7,8 @@ confidence: 0.9
 meta:
   description: 19 samples, autumn and winter, UK grown and imported
   food_group: DG
+review:
+  ingredient: arugula
+  verdict: same_food
+  reason: Raw rocket; values match.
+  reader: ai

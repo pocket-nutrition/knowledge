@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: beef_brisket
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: beef_brisket
+  verdict: same_food
+  reason: Raw beef brisket; values fit.
+  reader: ai

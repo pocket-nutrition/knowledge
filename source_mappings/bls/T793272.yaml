@@ -8,3 +8,9 @@ canonical_ingredient_id: scallop
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: scallop
+  verdict: same_food
+  reason: Frozen scallop, grilled; same values as fresh grilled
+  reader: ai
+  rechecked_by: ai

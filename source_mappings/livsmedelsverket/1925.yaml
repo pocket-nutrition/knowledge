@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: gin
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: gin
+  verdict: same_food
+  reason: Gin 40% vol; energy matches the strength.
+  reader: ai

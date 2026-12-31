@@ -6,3 +6,8 @@ meta:
   group: BJC
 source: mccance
 source_id: 12-335
+review:
+  ingredient: creme_fraiche
+  verdict: same_food
+  reason: Plain full-fat crème fraîche; values fit.
+  reader: ai

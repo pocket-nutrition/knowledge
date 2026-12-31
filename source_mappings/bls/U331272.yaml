@@ -8,3 +8,9 @@ canonical_ingredient_id: veal_steak
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: veal_steak
+  verdict: same_food
+  reason: Frozen veal steak, grilled; values fit
+  reader: ai
+  rechecked_by: ai

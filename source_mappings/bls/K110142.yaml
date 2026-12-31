@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: potato
 confidence: 0.85
 match_method: ai_review
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: potato
+  verdict: same_food
+  reason: Peeled potato braised without fat; braising is not boiling, values fit
+  reader: ai
+  rechecked_by: ai

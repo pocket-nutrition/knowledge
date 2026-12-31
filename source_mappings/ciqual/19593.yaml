@@ -4,3 +4,8 @@ label: Yaourt ou lait fermenté, nature
 match_method: name_fr_partial
 source: ciqual
 source_id: '19593'
+review:
+  ingredient: yogurt
+  verdict: same_food
+  reason: Plain yogurt; values fit
+  reader: ai

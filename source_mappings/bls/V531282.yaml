@@ -8,3 +8,8 @@ canonical_ingredient_id: beef_liver
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: beef_liver
+  verdict: same_food
+  reason: Deep-frozen, pan-fried without fat; matches counted state.
+  reader: ai

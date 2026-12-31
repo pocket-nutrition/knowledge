@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '30351'
+review:
+  ingredient: salami
+  verdict: variety
+  reason: Pure pork salami; a composition variety.
+  reader: ai

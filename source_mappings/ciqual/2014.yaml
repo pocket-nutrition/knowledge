@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '2014'
+review:
+  ingredient: apple_juice
+  verdict: variety
+  reason: Apple juice made from concentrate; still apple juice.
+  reader: ai

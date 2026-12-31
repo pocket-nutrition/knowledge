@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: dandelion
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: dandelion
+  verdict: variety
+  reason: Dandelion buds, a plant part; name covers it.
+  reader: ai

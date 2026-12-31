@@ -4,3 +4,8 @@ label: Lait entier, cru
 match_method: name_fr_partial
 source: ciqual
 source_id: '19010'
+review:
+  ingredient: milk
+  verdict: same_food
+  reason: Raw whole milk; same food.
+  reader: ai

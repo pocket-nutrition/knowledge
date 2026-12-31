@@ -6,3 +6,9 @@ meta:
   group: PAA
 source: mccance
 source_id: 17-825
+review:
+  ingredient: malted_milk_powder
+  verdict: same_food
+  reader: human
+  reason: Malted drink powder; low protein leaves milk content unclear.
+  rechecked_by: human

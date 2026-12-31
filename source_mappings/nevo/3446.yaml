@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: hemp_seed
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: hemp_seed
+  verdict: same_food
+  reason: Hemp seed, raw; values fit.
+  reader: ai

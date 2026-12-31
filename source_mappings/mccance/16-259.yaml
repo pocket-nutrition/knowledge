@@ -4,3 +4,8 @@ label: Octopus, raw
 match_method: auto_precise
 source: mccance
 source_id: 16-259
+review:
+  ingredient: octopus
+  verdict: same_food
+  reason: Raw octopus; values fit.
+  reader: ai

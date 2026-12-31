@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Ends and sides trimmed
   food_group: DB
+review:
+  ingredient: runner_beans
+  verdict: same_food
+  reason: Raw runner beans, trimmed; values match.
+  reader: ai

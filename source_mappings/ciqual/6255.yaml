@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: ground_beef_15pct
+  verdict: same_food
+  reason: Same 15% ground beef, cooked and counted as cooked.
+  reader: ai
+  rechecked_by: ai

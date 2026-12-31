@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 5 packets from Chinese supermarkets. Shrimps and prawns
   food_group: JK
+review:
+  ingredient: dried_shrimp
+  verdict: same_food
+  reason: Dried shrimps and prawns; values plausible.
+  reader: ai

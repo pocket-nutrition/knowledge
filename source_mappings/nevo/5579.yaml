@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: almond_flour
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: almond_flour
+  verdict: same_food
+  reason: Almond meal; fat and protein slightly high but within range.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pomelo
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pomelo
+  verdict: same_food
+  reason: Pomelo, raw; values fit
+  reader: ai

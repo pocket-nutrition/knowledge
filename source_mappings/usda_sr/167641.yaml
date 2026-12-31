@@ -1,4 +1,4 @@
-canonical_ingredient_id: bearded_seal_oil
+canonical_ingredient_id: null
 confidence: 0.9
 label: Oil, spotted seal (Alaska Native)
 match_method: auto_ai
@@ -6,3 +6,9 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '167641'
+review:
+  ingredient: bearded_seal_oil
+  verdict: other_food
+  reason: Oil of spotted seal, another species; too rare for catalogue.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '168117'
+review:
+  ingredient: cranberry_juice
+  verdict: same_food
+  reason: Unsweetened cranberry juice; values fit.
+  reader: ai

@@ -8,3 +8,9 @@ canonical_ingredient_id: chili_pepper
 confidence: 0.85
 match_method: ai_review
 cooking_method: steamed
+review:
+  ingredient: chili_pepper
+  verdict: same_food
+  reason: Plain stewed red chilli without fat, counted as steamed.
+  reader: ai
+  rechecked_by: ai

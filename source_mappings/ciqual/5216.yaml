@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '5216'
+review:
+  ingredient: rose_wine
+  verdict: same_food
+  reason: Rosé wine; values fit.
+  reader: ai

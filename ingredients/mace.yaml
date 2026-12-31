@@ -17,3 +17,4 @@ serving_unit_types:
 - pinch
 - teaspoon
 display_unit: g
+part_of: nutmeg

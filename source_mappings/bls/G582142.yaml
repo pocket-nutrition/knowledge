@@ -8,3 +8,9 @@ canonical_ingredient_id: zucchini
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: zucchini
+  verdict: same_food
+  reason: Braised without fat, a moist cooking method; values fit courgette.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11220'
+review:
+  ingredient: red_wine_vinegar
+  verdict: same_food
+  reason: Red wine vinegar; energy and water fit.
+  reader: ai

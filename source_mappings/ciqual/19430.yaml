@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19430'
+review:
+  ingredient: light_cream
+  verdict: same_food
+  reason: Crème légère, 12-25% fat, UHT; fits light cream.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '174289'
+review:
+  ingredient: hummus
+  verdict: same_food
+  reason: Commercial hummus; values fit.
+  reader: ai

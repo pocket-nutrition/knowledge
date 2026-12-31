@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16400'
+review:
+  ingredient: butter
+  verdict: same_food
+  reason: Sweet butter, 80% fat; values fit butter.
+  reader: ai

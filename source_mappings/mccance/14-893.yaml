@@ -6,3 +6,8 @@ meta:
   group: GA
 source: mccance
 source_id: 14-893
+review:
+  ingredient: marzipan
+  verdict: same_food
+  reason: Homemade marzipan recipe; values fit.
+  reader: ai

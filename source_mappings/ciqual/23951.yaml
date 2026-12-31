@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '23951'
+review:
+  ingredient: muffin
+  verdict: same_food
+  reason: Packaged fruit muffin sold as such; values fit.
+  reader: ai

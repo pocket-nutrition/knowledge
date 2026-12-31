@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Dairy and Egg Products
+review:
+  ingredient: sour_cream
+  verdict: same_food
+  reason: Full-fat sour cream; values fit
+  reader: ai

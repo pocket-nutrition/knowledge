@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '168009'
+review:
+  ingredient: gluten_free_bread
+  verdict: variety
+  reason: Brand white gluten-free bread; values fit.
+  reader: ai

@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: lamb
+  verdict: variety
+  reason: Raw chop cut with bone; fat high but plausible.
+  reader: ai

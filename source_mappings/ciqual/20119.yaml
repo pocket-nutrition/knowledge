@@ -4,3 +4,8 @@ label: Tomate verte, crue
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '20119'
+review:
+  ingredient: green_tomato
+  verdict: same_food
+  reason: Raw green (unripe) tomato; values plausible.
+  reader: ai

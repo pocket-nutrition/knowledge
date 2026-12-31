@@ -6,3 +6,8 @@ meta:
   category: Poultry Products
 source: usda_sr
 source_id: '171482'
+review:
+  ingredient: turkey_skin
+  verdict: same_food
+  reason: Raw turkey skin; fat-dominant composition fits.
+  reader: ai

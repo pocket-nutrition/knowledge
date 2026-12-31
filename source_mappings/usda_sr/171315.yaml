@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Spices and Herbs
+review:
+  ingredient: allspice
+  verdict: same_food
+  reason: Ground allspice, sold dry; values match
+  reader: ai

@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: blood_sausage
+  verdict: same_food
+  reason: Blood sausage grilled or pan-fried; no fat gain visible.
+  reader: ai
+  rechecked_by: ai

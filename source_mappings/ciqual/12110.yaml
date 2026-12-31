@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12110'
+review:
+  ingredient: comte_cheese
+  verdict: same_food
+  reason: Comté cheese; values fit.
+  reader: ai

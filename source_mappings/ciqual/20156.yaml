@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '20156'
+review:
+  ingredient: canned_artichoke
+  verdict: variety
+  reason: Canned drained artichoke bottoms, as sold; a cut.
+  reader: ai
+  rechecked_by: ai

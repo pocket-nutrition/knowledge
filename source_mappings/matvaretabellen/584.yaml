@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sesame_seed
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: sesame_seed
+  verdict: variety
+  reason: Hulled raw sesame seed, a variety.
+  reader: ai

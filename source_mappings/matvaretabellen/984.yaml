@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: ghee
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: ghee
+  verdict: same_food
+  reason: Ghee; values match.
+  reader: ai

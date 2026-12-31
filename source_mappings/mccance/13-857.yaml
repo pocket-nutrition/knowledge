@@ -6,3 +6,8 @@ meta:
   group: H
 source: mccance
 source_id: 13-857
+review:
+  ingredient: tarragon
+  verdict: same_food
+  reason: Fresh tarragon; partly calculated from dried values.
+  reader: ai

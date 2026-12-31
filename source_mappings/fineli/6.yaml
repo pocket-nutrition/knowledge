@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chocolate
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: chocolate
+  verdict: same_food
+  reason: Average chocolate; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: apple
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: apple
+  verdict: variety
+  reason: Pink Lady cultivar.
+  reader: ai

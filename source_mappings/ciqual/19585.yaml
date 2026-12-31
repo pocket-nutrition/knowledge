@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: produits laitiers
+review:
+  ingredient: ricotta
+  verdict: same_food
+  reason: Fresh ricotta; values fit.
+  reader: ai

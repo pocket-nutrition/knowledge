@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: No seed coat
   food_group: DF
+review:
+  ingredient: dried_pea
+  verdict: variety
+  reason: Split dried peas; a cut of dried peas.
+  reader: ai

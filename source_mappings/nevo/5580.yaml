@@ -4,6 +4,12 @@ label: Semolina wheat
 meta:
   foodex2: A004F
   name_original: Meel tarwegries-
-canonical_ingredient_id: semolina
+canonical_ingredient_id: null
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: semolina
+  verdict: other_food
+  reader: human
+  reason: Label is semolina, but fibre 10.4 and water 4.4 do not fit
+  rechecked_by: human

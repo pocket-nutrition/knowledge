@@ -8,3 +8,9 @@ canonical_ingredient_id: veal_liver
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: veal_liver
+  verdict: same_food
+  reason: Frozen veal liver pan-fried without fat, same values
+  reader: ai
+  rechecked_by: ai

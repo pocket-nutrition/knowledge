@@ -8,3 +8,9 @@ canonical_ingredient_id: pizza_dough
 confidence: 0.85
 match_method: ai_review
 cooking_method: roasted
+review:
+  ingredient: pizza_dough
+  verdict: same_food
+  reason: Same yeast pizza dough, baked; correctly counted as roasted
+  reader: ai
+  rechecked_by: ai

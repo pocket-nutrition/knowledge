@@ -5,3 +5,8 @@ label: Poulpe, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: octopus
+  verdict: same_food
+  reason: Raw octopus; values fit.
+  reader: ai

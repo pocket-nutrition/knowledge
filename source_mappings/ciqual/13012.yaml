@@ -5,3 +5,8 @@ label: Figue, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: fig
+  verdict: same_food
+  reason: Raw fresh fig; values fit.
+  reader: ai

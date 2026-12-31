@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31016'
+review:
+  ingredient: white_sugar
+  verdict: same_food
+  reason: White sugar, raw; values match sucrose.
+  reader: ai

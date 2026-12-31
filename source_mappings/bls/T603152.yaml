@@ -9,3 +9,8 @@ confidence: 0.85
 match_method: ai_review
 cooking_method: steamed
 ignored: "BLS gives fish and seafood cooked in water a weight gain (11 % at the median against its own raw row); measured yields and the other tables show a loss"
+review:
+  ingredient: zander
+  verdict: same_food
+  reason: Stewed pike-perch counted as steamed; state fits
+  reader: ai

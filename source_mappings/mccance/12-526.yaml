@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-526
+review:
+  ingredient: parmesan_cheese
+  verdict: same_food
+  reason: Parmesan wedges and grated samples, values fit
+  reader: ai

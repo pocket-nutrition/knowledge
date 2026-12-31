@@ -6,3 +6,10 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '26186'
+review:
+  ingredient: mackerel
+  verdict: prepared_form
+  reason: Marinated mackerel product; ingredient means the plain fish.
+  reader: ai
+  rechecked_by: ai
+ignored: Marinated mackerel product; ingredient means the plain fish.

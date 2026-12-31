@@ -4,3 +4,8 @@ canonical_ingredient_id: fermented_milk_drink
 label: Lait fermenté à boire, nature, sucré, au L Casei
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: fermented_milk_drink
+  verdict: variety
+  reason: Sweetened L. casei drinking fermented milk; a variety.
+  reader: ai

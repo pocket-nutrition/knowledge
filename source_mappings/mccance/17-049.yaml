@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-049
+review:
+  ingredient: glucose
+  verdict: variety
+  reason: Liquid glucose syrup; a liquid form of glucose.
+  reader: ai

@@ -19,3 +19,6 @@ typical_state: raw
 serving_unit_types:
 - tablespoon
 display_unit: g
+made_from:
+  ingredient: milk
+  process: fermented

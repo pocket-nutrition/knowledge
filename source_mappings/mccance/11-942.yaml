@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: Calculated from medium cooked noodles
   food_group: AD
+review:
+  ingredient: egg_noodle
+  verdict: variety
+  reason: Thick egg noodles, boiled, correctly counted as boiled.
+  reader: ai
+  rechecked_by: ai

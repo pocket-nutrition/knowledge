@@ -6,3 +6,8 @@ meta:
   group: WC
 source: mccance
 source_id: 17-809
+review:
+  ingredient: mayonnaise
+  verdict: same_food
+  reason: Homemade mayonnaise from recipe; same food.
+  reader: ai

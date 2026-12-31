@@ -4,8 +4,11 @@ names:
     name: beef tongue
     aliases:
     - ox tongue
+    - tongue
   fr:
     name: langue de bœuf
+    aliases:
+    - langue
 serving_mode: weight
 food_group: meat
 foodex2: A020S

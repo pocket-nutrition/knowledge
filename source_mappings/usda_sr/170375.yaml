@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '170375'
+review:
+  ingredient: beet_greens
+  verdict: same_food
+  reason: Raw beet greens; values fit.
+  reader: ai

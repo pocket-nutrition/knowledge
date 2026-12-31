@@ -1,8 +1,15 @@
-canonical_ingredient_id: fresh_mozzarella_cheese
+canonical_ingredient_id: low_moisture_mozzarella
 confidence: 0.8
 label: Cheese, mozzarella, low moisture, part-skim
-match_method: auto_before_comma
+match_method: ai_review
 meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '329370'
+review:
+  ingredient: low_moisture_mozzarella
+  verdict: same_food
+  reason: Explicitly low-moisture part-skim mozzarella, not fresh
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

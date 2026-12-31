@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: monkfish
+  verdict: same_food
+  reason: Raw baudroie or lotte, the monkfish species; values fit.
+  reader: ai

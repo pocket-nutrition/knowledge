@@ -4,3 +4,8 @@ label: Biscuit sec nature
 match_method: name_fr_partial
 source: ciqual
 source_id: '24001'
+review:
+  ingredient: biscuit
+  verdict: same_food
+  reason: Plain sweet dry biscuit; fits the biscuit ingredient.
+  reader: ai

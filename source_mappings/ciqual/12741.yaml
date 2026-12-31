@@ -6,3 +6,9 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12741'
+review:
+  ingredient: maasdam_cheese
+  verdict: same_food
+  reason: Maasdam-type cheese; 'non cuite' describes the curd, values fit
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '173418'
+review:
+  ingredient: cream_cheese
+  verdict: same_food
+  reason: Cream cheese; values fit.
+  reader: ai

@@ -5,3 +5,8 @@ label: Champignon, tout type, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: mixed_mushroom
+  verdict: same_food
+  reason: Raw mushroom, all types; values fit.
+  reader: ai

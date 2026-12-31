@@ -1,6 +1,6 @@
 source: ciqual
 source_id: '6550'
-canonical_ingredient_id: veal
+canonical_ingredient_id: null
 label: Veau, rôti cru
 cooking_method: raw
 match_method: auto_ai
@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: veal
+  verdict: other_food
+  reader: human
+  reason: Labelled raw, but protein and water match cooked roast.
+  rechecked_by: human

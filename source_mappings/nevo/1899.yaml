@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: scallop
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: scallop
+  verdict: same_food
+  reason: Raw scallop (Dutch label); values fit
+  reader: ai

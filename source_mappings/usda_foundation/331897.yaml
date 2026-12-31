@@ -2,8 +2,14 @@ source: usda_foundation
 source_id: '331897'
 canonical_ingredient_id: chicken_drumstick
 label: Chicken, broilers or fryers, drumstick, meat only, cooked, braised
-cooking_method: boiled
+cooking_method: cooked
 match_method: ai_review
 confidence: 0.9
 meta:
   category: Poultry Products
+review:
+  ingredient: chicken_drumstick
+  verdict: variety
+  reason: Drumstick meat without skin, braised; values fit.
+  reader: ai
+  rechecked_by: ai

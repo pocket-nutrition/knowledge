@@ -51,7 +51,7 @@
         "cooked",
         "dry"
       ],
-      "description": "Preparation state of the source row. Absent = raw (default). Cooked Ciqual / USDA entries (label contains 'cuit', 'cooked', 'boiled', …) must carry a non-raw value so the UI can group raw vs. cooked references on the same canonical ingredient. Use 'dry' for dehydrated/freeze-dried entries (e.g. Ciqual 'pomme séchée' → canonical apple): these link the dried source row to the base ingredient and are not used by the ML training pipeline."
+      "description": "Preparation state of the source row. Absent = raw (default). Cooked Ciqual / USDA entries (label contains 'cuit', 'cooked', 'boiled', …) must carry a non-raw value so the UI can group raw vs. cooked references on the same canonical ingredient. 'dry' is an uncooked, dried food. The training pipeline reads the 'dry' rows of a food only when it has no 'raw' one, so all the uncooked rows of a food sold only dried carry the same state, 'raw' or 'dry'. Next to 'raw' rows, 'dry' is for another form of a fresh food (e.g. dried basil → basil), with the verdict 'prepared_form'."
     },
     "match_method": {
       "type": "string",

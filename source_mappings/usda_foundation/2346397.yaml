@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: oat
+  verdict: variety
+  reason: Steel-cut oats, a cut of oats.
+  reader: ai

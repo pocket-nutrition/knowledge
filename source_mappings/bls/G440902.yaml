@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: hearts_of_palm
 confidence: 0.92
 match_method: auto_precise
-cooking_method: raw
+cooking_method: cooked
+review:
+  ingredient: hearts_of_palm
+  verdict: prepared_form
+  reason: Canned, drained palm heart; not the raw vegetable.
+  reader: ai
+  rechecked_by: ai

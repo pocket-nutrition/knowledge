@@ -5,3 +5,8 @@ label: Navet, pelé, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: turnip
+  verdict: same_food
+  reason: Navet pelé cru; peeled raw turnip, values fit.
+  reader: ai

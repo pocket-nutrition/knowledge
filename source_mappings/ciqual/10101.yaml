@@ -2,8 +2,14 @@ source: ciqual
 source_id: '10101'
 canonical_ingredient_id: shrimp
 label: Crevette, élevage, cuite (aliment moyen)
-cooking_method: boiled
+cooking_method: cooked
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: shrimp
+  verdict: same_food
+  reason: Average farmed shrimp, cooked; method not named
+  reader: ai
+  rechecked_by: ai

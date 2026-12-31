@@ -6,3 +6,8 @@ meta:
   group: DR
 source: mccance
 source_id: 13-336
+review:
+  ingredient: sauerkraut
+  verdict: same_food
+  reason: Drained bottled or canned sauerkraut; values fit.
+  reader: ai

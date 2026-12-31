@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: corn_on_the_cob
+  verdict: same_food
+  reason: Frozen sweet corn on the cob, uncooked
+  reader: ai

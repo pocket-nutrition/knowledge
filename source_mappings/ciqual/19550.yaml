@@ -4,3 +4,8 @@ canonical_ingredient_id: greek_yogurt
 label: Yaourt à la grecque nature, au lait de brebis
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: greek_yogurt
+  verdict: variety
+  reason: Greek-style yogurt from sheep's milk; higher fat.
+  reader: ai

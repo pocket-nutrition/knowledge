@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169248'
+review:
+  ingredient: iceberg_lettuce
+  verdict: same_food
+  reason: Raw iceberg lettuce; values fit
+  reader: ai

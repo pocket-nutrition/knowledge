@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: fennel_seed
+  verdict: same_food
+  reason: Fennel seed spice, sold dry; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

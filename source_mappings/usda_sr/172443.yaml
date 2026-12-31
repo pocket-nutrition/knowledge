@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172443'
+review:
+  ingredient: natto
+  verdict: same_food
+  reason: Natto as sold, fermented soybeans; values plausible.
+  reader: ai

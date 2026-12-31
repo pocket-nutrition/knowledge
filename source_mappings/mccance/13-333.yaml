@@ -7,3 +7,8 @@ meta:
   food_group: DG
 source: mccance
 source_id: 13-333
+review:
+  ingredient: rape_leaf
+  verdict: same_food
+  reason: Raw rape leaves; values fit
+  reader: ai

@@ -4,3 +4,10 @@ label: Yeast, dried
 match_method: auto_precise
 source: mccance
 source_id: 17-379
+review:
+  ingredient: yeast
+  verdict: prepared_form
+  reason: Dried yeast, 5% water; must not count as raw.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

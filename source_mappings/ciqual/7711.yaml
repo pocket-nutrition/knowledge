@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '7711'
+review:
+  ingredient: milk_bread
+  verdict: same_food
+  reason: Pre-packaged pain au lait; values fit milk bread.
+  reader: ai

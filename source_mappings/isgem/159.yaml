@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: light_cream
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: light_cream
+  verdict: same_food
+  reason: Coffee cream 12% fat; fits.
+  reader: ai

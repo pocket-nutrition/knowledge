@@ -2,8 +2,14 @@ source: mccance
 source_id: 14-870
 canonical_ingredient_id: almond_meal
 label: Almonds, flaked and ground
-cooking_method: dry
+cooking_method: raw
 match_method: auto_ai
 confidence: 0.9
 meta:
   group: GA
+review:
+  ingredient: almond_meal
+  verdict: same_food
+  reason: Flaked and ground plain almonds, uncooked; values fit.
+  reader: ai
+  rechecked_by: ai

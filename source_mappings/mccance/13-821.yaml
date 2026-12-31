@@ -6,3 +6,8 @@ meta:
   group: H
 source: mccance
 source_id: 13-821
+review:
+  ingredient: curry_leaves
+  verdict: same_food
+  reason: Fresh curry leaves; values plausible.
+  reader: ai

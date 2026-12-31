@@ -4,3 +4,8 @@ label: Pêche blanche, chair et peau, sans noyau, crue
 match_method: name_fr_partial
 source: ciqual
 source_id: '13193'
+review:
+  ingredient: peach
+  verdict: variety
+  reason: White-fleshed peach variety, raw; values plausible.
+  reader: ai

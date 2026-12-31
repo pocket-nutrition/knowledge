@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cottage_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cottage_cheese
+  verdict: variety
+  reason: 5% fat in dry matter; fat-level variant.
+  reader: ai

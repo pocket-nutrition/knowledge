@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '327357'
+review:
+  ingredient: nectarine
+  verdict: same_food
+  reason: Raw nectarines; USDA carbs include fibre, consistent.
+  reader: ai

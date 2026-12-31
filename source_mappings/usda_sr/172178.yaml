@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172178'
+review:
+  ingredient: camembert_cheese
+  verdict: same_food
+  reason: Camembert cheese; values consistent.
+  reader: ai

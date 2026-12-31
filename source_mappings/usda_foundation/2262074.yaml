@@ -6,3 +6,8 @@ meta:
   category: Nut and Seed Products
 source: usda_foundation
 source_id: '2262074'
+review:
+  ingredient: almond_butter
+  verdict: same_food
+  reason: Creamy almond butter; values fit
+  reader: ai

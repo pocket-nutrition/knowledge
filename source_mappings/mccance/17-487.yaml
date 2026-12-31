@@ -6,3 +6,8 @@ meta:
   group: OF
 source: mccance
 source_id: 17-487
+review:
+  ingredient: beef_dripping
+  verdict: same_food
+  reason: Beef dripping; rendered fat values fit.
+  reader: ai

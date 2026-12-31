@@ -5,3 +5,8 @@ label: Merlu blanc du Cap, surgelé, cru
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: hake
+  verdict: variety
+  reason: Cape hake species, frozen raw; the hake name covers it.
+  reader: ai

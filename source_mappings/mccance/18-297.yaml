@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Calculated from 33% light meat, 42% dark meat and 25% skin
   food_group: MCA
+review:
+  ingredient: whole_chicken
+  verdict: same_food
+  reason: Raw whole chicken with skin; values match.
+  reader: ai

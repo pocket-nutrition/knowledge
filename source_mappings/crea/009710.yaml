@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: grapeseed_oil
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: grapeseed_oil
+  verdict: same_food
+  reason: Grapeseed oil (olio di vinacciolo); values match
+  reader: ai

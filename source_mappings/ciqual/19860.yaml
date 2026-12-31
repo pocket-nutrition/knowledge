@@ -4,3 +4,8 @@ canonical_ingredient_id: greek_yogurt
 label: Yaourt à la grecque nature
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: greek_yogurt
+  verdict: same_food
+  reason: Plain Greek-style yogurt; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: produits laitiers
+review:
+  ingredient: milk_powder
+  verdict: same_food
+  reason: Whole milk powder, dry state matches the ingredient.
+  reader: ai

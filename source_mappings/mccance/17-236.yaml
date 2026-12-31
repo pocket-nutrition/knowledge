@@ -6,3 +6,8 @@ meta:
   group: QF
 source: mccance
 source_id: 17-236
+review:
+  ingredient: sherry
+  verdict: variety
+  reason: Medium sherry; a type of sherry.
+  reader: ai

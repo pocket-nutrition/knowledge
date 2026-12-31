@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: cardamom
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: cardamom
+  verdict: same_food
+  reason: Ground cardamom, a dry spice; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

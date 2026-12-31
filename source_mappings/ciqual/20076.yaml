@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '20076'
+review:
+  ingredient: canned_asparagus
+  verdict: same_food
+  reason: Canned drained asparagus, exactly the ingredient as sold.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '76071'
+review:
+  ingredient: mineral_water
+  verdict: variety
+  reason: Bottled brand of mineral water; values fit.
+  reader: ai

@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: corn_starch
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: corn_starch
+  verdict: same_food
+  reason: Maizena is plain uncooked corn starch; values match.
+  reader: ai
+  rechecked_by: ai

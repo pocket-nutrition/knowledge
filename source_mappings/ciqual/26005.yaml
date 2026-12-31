@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '26005'
+review:
+  ingredient: caviar
+  verdict: same_food
+  reason: Semi-preserved caviar is still caviar.
+  reader: ai

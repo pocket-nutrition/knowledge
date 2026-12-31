@@ -7,3 +7,8 @@ meta:
 source: ciqual
 source_id: '40003'
 cooking_method: cooked
+review:
+  ingredient: lamb_brain
+  verdict: same_food
+  reason: Cooked lamb brain; cooking method not named.
+  reader: ai

@@ -6,3 +6,10 @@ meta:
   group: BH
 source: mccance
 source_id: 12-545
+review:
+  ingredient: cocoa_powder
+  verdict: same_food
+  reason: Plain cocoa powder; protein and fat fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

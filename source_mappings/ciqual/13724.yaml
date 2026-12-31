@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: lychee
+  verdict: prepared_form
+  reason: Canned in light syrup, drained; the name means fresh lychee.
+  reader: ai
+  rechecked_by: ai

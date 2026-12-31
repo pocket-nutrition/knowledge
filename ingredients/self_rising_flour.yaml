@@ -1,0 +1,19 @@
+id: self_rising_flour
+names:
+  en:
+    name: self-rising flour
+  fr:
+    name: farine à levure incorporée
+food_group: cereal
+states:
+  raw:
+    portion_g: 60.0
+    density_g_ml: 0.6
+can_eat_raw: false
+can_eat_cooked: true
+typical_state: processed
+display_unit: g
+serving_mode: weight
+serving_unit_types:
+- tablespoon
+- cup

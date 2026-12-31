@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: salsify
+  verdict: same_food
+  reason: Salsify boiled in water, counted as boiled; values fit.
+  reader: ai
+  rechecked_by: ai

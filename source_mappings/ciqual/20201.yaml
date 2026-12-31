@@ -5,3 +5,8 @@ label: Rutabaga, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: rutabaga
+  verdict: same_food
+  reason: Raw rutabaga; label and values fit.
+  reader: ai

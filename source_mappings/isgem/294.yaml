@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whale_blubber
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whale_blubber
+  verdict: same_food
+  reason: Raw whale blubber; values fit.
+  reader: ai

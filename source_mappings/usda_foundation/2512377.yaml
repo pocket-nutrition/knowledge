@@ -6,3 +6,10 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2512377'
+review:
+  ingredient: cassava_flour
+  verdict: same_food
+  reason: Cassava flour; carbohydrate includes fibre, values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

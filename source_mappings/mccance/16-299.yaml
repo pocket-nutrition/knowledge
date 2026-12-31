@@ -5,3 +5,8 @@ label: Roe, cod, hard, raw
 cooking_method: raw
 match_method: name_en_before_comma
 confidence: 0.75
+review:
+  ingredient: roe
+  verdict: variety
+  reason: Raw hard cod roe; a kind of roe.
+  reader: ai

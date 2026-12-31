@@ -8,3 +8,8 @@ canonical_ingredient_id: yam
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: yam
+  verdict: same_food
+  reason: Pan-fried without fat; cooked state matches, no added fat.
+  reader: ai

@@ -5,3 +5,8 @@ label: Perche du Nil, crue
 cooking_method: raw
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: nile_perch
+  verdict: same_food
+  reason: Nile perch, raw; values fit a lean white fish.
+  reader: ai

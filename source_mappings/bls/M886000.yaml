@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: buttermilk_powder
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: buttermilk_powder
+  verdict: same_food
+  reason: Buttermilk powder, exact name; 3% water fits.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

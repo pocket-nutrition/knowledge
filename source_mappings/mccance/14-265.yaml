@@ -6,3 +6,8 @@ meta:
   group: FA
 source: mccance
 source_id: 14-265
+review:
+  ingredient: tamarind
+  verdict: same_food
+  reason: Raw tamarind, literature values; values fit.
+  reader: ai

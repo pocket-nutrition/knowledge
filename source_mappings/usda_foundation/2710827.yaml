@@ -7,3 +7,10 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: einkorn_flour
+  verdict: prepared_form
+  reason: Whole einkorn grain, while the ingredient is the ground flour.
+  reader: ai
+  rechecked_by: ai
+ignored: Whole einkorn grain, while the ingredient is the ground flour.

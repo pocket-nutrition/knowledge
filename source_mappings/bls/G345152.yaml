@@ -8,3 +8,9 @@ canonical_ingredient_id: sauerkraut
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: sauerkraut
+  verdict: same_food
+  reason: Plain sauerkraut, gently stewed (gedünstet), no added fat
+  reader: ai
+  rechecked_by: ai

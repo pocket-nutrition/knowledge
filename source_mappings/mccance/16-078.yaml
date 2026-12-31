@@ -7,3 +7,8 @@ meta:
   food_group: JA
 source: mccance
 source_id: 16-078
+review:
+  ingredient: hoki
+  verdict: same_food
+  reason: Raw hoki; values match.
+  reader: ai

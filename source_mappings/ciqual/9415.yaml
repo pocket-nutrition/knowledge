@@ -1,8 +1,15 @@
-canonical_ingredient_id: wheat_flour
+canonical_ingredient_id: whole_wheat_flour
 confidence: 0.9
 label: Farine de blé tendre ou froment T150
-match_method: auto_ai
+match_method: ai_review
 meta:
   group: produits céréaliers
 source: ciqual
 source_id: '9415'
+review:
+  ingredient: whole_wheat_flour
+  verdict: same_food
+  reason: T150 is wholemeal flour; fibre three times that of white flour
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

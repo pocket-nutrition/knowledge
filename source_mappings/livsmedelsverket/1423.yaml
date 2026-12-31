@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: blood
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: blood
+  verdict: variety
+  reason: Raw pork blood; generic name covers species, values fit.
+  reader: ai
+  rechecked_by: ai

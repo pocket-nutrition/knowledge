@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: fruits
+review:
+  ingredient: blackcurrant
+  verdict: same_food
+  reason: Raw blackcurrant; values fit.
+  reader: ai

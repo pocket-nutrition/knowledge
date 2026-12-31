@@ -4,6 +4,13 @@ label: Potato-Flour
 meta:
   foodex2: A011F
   name_original: Fecola di patate
-canonical_ingredient_id: potato_flour
+canonical_ingredient_id: potato_starch
 confidence: 0.8
-match_method: name_en_exact
+match_method: ai_review
+review:
+  ingredient: potato_starch
+  verdict: same_food
+  reason: Italian fecola di patate is potato starch; low protein confirms.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

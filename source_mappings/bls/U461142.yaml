@@ -8,3 +8,9 @@ canonical_ingredient_id: veal_shoulder
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: veal_shoulder
+  verdict: same_food
+  reason: Veal shoulder braised without fat; moist cooking
+  reader: ai
+  rechecked_by: ai

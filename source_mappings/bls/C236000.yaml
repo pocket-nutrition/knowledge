@@ -8,3 +8,8 @@ canonical_ingredient_id: spelt
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: spelt
+  verdict: same_food
+  reason: Raw whole spelt grain; values match
+  reader: ai

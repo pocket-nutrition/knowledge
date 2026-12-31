@@ -1,6 +1,13 @@
-canonical_ingredient_id: apricot
+canonical_ingredient_id: mamey_apple
 confidence: 0.7
 label: Abricot pays, chair et peau, sans noyau, cru, prélevé à la Martinique
-match_method: name_fr_partial
+match_method: ai_review
 source: ciqual
 source_id: '13401'
+review:
+  ingredient: mamey_apple
+  verdict: same_food
+  reason: Martinique 'abricot pays' is Mammea americana; candidate 'mamey' may mean sapote.
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

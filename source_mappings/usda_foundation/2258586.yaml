@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2258586'
+review:
+  ingredient: carrot
+  verdict: same_food
+  reason: Mature raw carrot; USDA carbs include fibre, values fit.
+  reader: ai

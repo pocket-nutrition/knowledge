@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '24684'
+review:
+  ingredient: chocolate_cookie
+  verdict: same_food
+  reason: Chocolate cookie, prepacked; values fit
+  reader: ai

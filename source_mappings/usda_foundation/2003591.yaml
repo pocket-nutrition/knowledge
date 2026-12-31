@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '2003591'
+review:
+  ingredient: orange_juice
+  verdict: variety
+  reason: Juice from concentrate, refrigerated; still orange juice.
+  reader: ai

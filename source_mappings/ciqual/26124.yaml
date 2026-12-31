@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: whiting
+  verdict: added_fat
+  reason: Breaded whiting; 13 g carbohydrate and 9.6 g fat from coating.
+  reader: ai
+  rechecked_by: ai
+ignored: Breaded whiting; 13 g carbohydrate and 9.6 g fat from coating.

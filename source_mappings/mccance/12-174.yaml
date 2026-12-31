@@ -6,3 +6,8 @@ meta:
   group: BL
 source: mccance
 source_id: 12-174
+review:
+  ingredient: quark_cheese
+  verdict: same_food
+  reason: Skimmed milk soft cheese (Magerquark); values fit
+  reader: ai

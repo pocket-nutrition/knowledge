@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12848'
+review:
+  ingredient: goat_cheese
+  verdict: variety
+  reason: Valençay goat cheese, a named variety
+  reader: ai

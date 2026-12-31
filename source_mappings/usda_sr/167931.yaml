@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Baked Products
+review:
+  ingredient: pie_crust
+  verdict: same_food
+  reason: Deep-dish pie crust, baked; cooking state only.
+  reader: ai
+  rechecked_by: ai

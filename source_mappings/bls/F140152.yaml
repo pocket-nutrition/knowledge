@@ -8,3 +8,8 @@ canonical_ingredient_id: quince
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: quince
+  verdict: same_food
+  reason: Stewed quince, counted as steamed; values plausible.
+  reader: ai

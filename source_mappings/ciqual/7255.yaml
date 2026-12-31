@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7255'
+review:
+  ingredient: seed_bread
+  verdict: same_food
+  reason: Cereal and seed bread; values fit, carbs slightly higher.
+  reader: ai

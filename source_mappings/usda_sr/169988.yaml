@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169988'
+review:
+  ingredient: celery
+  verdict: same_food
+  reason: Raw celery; carbs include fibre, values fit.
+  reader: ai

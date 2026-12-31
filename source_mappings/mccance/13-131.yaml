@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Whole peas; soaked 24 hours, boiled 2 hours
   food_group: DF
+review:
+  ingredient: dried_pea
+  verdict: same_food
+  reason: Whole dried peas boiled; cooked state of same food.
+  reader: ai

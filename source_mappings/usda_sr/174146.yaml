@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '174146'
+review:
+  ingredient: hard_cider
+  verdict: variety
+  reason: Amber-style hard cider; a style the name covers.
+  reader: ai

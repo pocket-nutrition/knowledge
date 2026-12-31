@@ -6,3 +6,10 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168909'
+review:
+  ingredient: somen_japanese
+  verdict: same_food
+  reason: Cooked somen; hydrated values, not the dry noodle.
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

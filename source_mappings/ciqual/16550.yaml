@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16550'
+review:
+  ingredient: duck_fat
+  verdict: same_food
+  reason: Duck fat; values match a pure fat.
+  reader: ai

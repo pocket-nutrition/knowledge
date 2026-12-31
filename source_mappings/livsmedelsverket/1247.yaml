@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whiting
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whiting
+  verdict: same_food
+  reason: Raw whiting (Vitling); values fit
+  reader: ai

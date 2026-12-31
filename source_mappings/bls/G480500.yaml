@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: onion_powder
 confidence: 0.95
 match_method: auto_precise
-cooking_method: raw
+cooking_method: dry
+review:
+  ingredient: onion_powder
+  verdict: same_food
+  reason: Onion powder; values fit, carbs exclude fibre
+  reader: ai
+  rechecked_by: ai

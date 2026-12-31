@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11009'
+review:
+  ingredient: brewer_s_yeast
+  verdict: same_food
+  reason: Brewer's yeast flakes, the usual dried form sold.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whole_milk
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whole_milk
+  verdict: same_food
+  reason: UHT whole milk, 3.5% fat
+  reader: ai

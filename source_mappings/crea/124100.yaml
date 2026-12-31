@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chinchard
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: chinchard
+  verdict: same_food
+  reason: Scad (suro), same species; raw values.
+  reader: ai

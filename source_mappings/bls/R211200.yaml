@@ -4,6 +4,11 @@ label: Ginger root raw
 meta:
   group: R
   name_de: Ingwer/Ingwerwurzel, roh
-canonical_ingredient_id: ginger_root
+canonical_ingredient_id: ginger
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: ginger
+  verdict: same_food
+  reason: Raw ginger root; values plausible.
+  reader: ai

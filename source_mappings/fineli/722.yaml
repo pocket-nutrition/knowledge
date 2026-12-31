@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: beef_sirloin
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: beef_sirloin
+  verdict: same_food
+  reason: Finnish ulkofilee is the outer fillet, meaning sirloin; values fit
+  reader: ai
+  rechecked_by: ai

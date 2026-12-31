@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17645'
+review:
+  ingredient: salmon_oil
+  verdict: same_food
+  reason: Salmon oil, fat 100 g, matches
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '173471'
+review:
+  ingredient: vanilla_extract
+  verdict: same_food
+  reason: Vanilla extract; standard product.
+  reader: ai

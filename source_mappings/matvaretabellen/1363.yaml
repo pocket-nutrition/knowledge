@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: white_wine
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: white_wine
+  verdict: variety
+  reason: Half-sweet to sweet white wine, incl. sparkling; style.
+  reader: ai

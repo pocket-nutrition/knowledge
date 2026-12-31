@@ -6,3 +6,10 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169400'
+review:
+  ingredient: malabar_spinach
+  verdict: same_food
+  reason: Malabar spinach, cooked, method not given.
+  reader: ai
+  rechecked_by: ai
+cooking_method: cooked

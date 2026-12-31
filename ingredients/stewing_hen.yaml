@@ -1,16 +1,15 @@
-id: raccoon
+id: stewing_hen
 names:
   en:
-    name: raccoon
+    name: stewing hen
   fr:
-    name: raton laveur
-serving_mode: weight
+    name: poule
 food_group: meat
 states:
   raw:
     portion_g: 150.0
 can_eat_raw: false
 can_eat_cooked: true
-typical_state: grilled
+typical_state: raw
 display_unit: g
-extends: raccoon_meat
+serving_mode: weight

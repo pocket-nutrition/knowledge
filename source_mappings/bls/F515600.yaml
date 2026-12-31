@@ -8,3 +8,8 @@ canonical_ingredient_id: lychee_juice
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: lychee_juice
+  verdict: same_food
+  reason: Lychee juice sold as such; sugar fits.
+  reader: ai

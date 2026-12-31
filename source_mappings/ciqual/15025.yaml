@@ -7,3 +7,8 @@ match_method: auto_exact
 confidence: 0.95
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: pine_nut
+  verdict: same_food
+  reason: Pine nut; values typical for pine nuts.
+  reader: ai

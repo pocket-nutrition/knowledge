@@ -8,3 +8,8 @@ canonical_ingredient_id: veal_chop
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: veal_chop
+  verdict: same_food
+  reason: Grilled veal chop, counted as grilled
+  reader: ai

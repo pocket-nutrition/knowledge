@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rutabaga
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: rutabaga
+  verdict: same_food
+  reason: Raw swede; label and values fit.
+  reader: ai

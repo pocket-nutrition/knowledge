@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '2015'
+review:
+  ingredient: grapefruit_juice
+  verdict: variety
+  reason: Juice reconstituted from concentrate; still grapefruit juice.
+  reader: ai

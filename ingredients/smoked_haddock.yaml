@@ -20,3 +20,6 @@ can_eat_raw: false
 can_eat_cooked: true
 typical_state: boiled
 display_unit: g
+made_from:
+  ingredient: haddock
+  process: smoked

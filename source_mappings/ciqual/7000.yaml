@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7000'
+review:
+  ingredient: bread
+  verdict: same_food
+  reason: Average bread; values fit bread.
+  reader: ai

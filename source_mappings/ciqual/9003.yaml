@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: produits céréaliers
   subgroup: pâtes, riz et céréales
+review:
+  ingredient: khorasan_wheat
+  verdict: same_food
+  reason: Raw khorasan grain, counted dry; values fit.
+  reader: ai

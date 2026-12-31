@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '175097'
+review:
+  ingredient: coffee_liqueur
+  verdict: variety
+  reason: Same coffee liqueur at 53 proof; strength variant.
+  reader: ai

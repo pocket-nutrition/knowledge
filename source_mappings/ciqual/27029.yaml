@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: trout
+  verdict: prepared_form
+  reason: Smoked trout, a cured product; the ingredient means fresh trout.
+  reader: ai
+  rechecked_by: ai

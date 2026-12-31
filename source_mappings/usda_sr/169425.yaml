@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Nut and Seed Products
+review:
+  ingredient: pecan
+  verdict: added_fat
+  reason: Roasted in oil with added salt; fat and sodium raised.
+  reader: ai
+  rechecked_by: ai
+ignored: Roasted in oil with added salt; fat and sodium raised.

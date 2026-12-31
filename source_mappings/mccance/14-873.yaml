@@ -6,3 +6,10 @@ meta:
   group: GA
 source: mccance
 source_id: 14-873
+review:
+  ingredient: desiccated_coconut
+  verdict: same_food
+  reason: Plain desiccated coconut; low water and high fat fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

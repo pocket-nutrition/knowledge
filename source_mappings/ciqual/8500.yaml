@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '8500'
+review:
+  ingredient: andouille
+  verdict: same_food
+  reason: Ready-to-eat andouille sausage; values match.
+  reader: ai

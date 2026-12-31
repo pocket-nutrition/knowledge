@@ -7,3 +7,8 @@ meta:
   group: MBG
 source: mccance
 source_id: 19-491
+review:
+  ingredient: burger_patty
+  verdict: same_food
+  reason: Grilled 98-99% beef patty; no added fat.
+  reader: ai

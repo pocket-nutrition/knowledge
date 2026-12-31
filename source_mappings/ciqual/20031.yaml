@@ -5,3 +5,8 @@ label: Laitue, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: lettuce
+  verdict: same_food
+  reason: Plain raw lettuce; values fit
+  reader: ai

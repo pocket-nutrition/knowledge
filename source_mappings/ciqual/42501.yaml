@@ -1,9 +1,15 @@
 source: ciqual
 source_id: '42501'
-canonical_ingredient_id: cocoa_powder
+canonical_ingredient_id: baby_cereal
 label: Poudre cacaotée pour bébé
 cooking_method: dry
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   group: aliments infantiles
+review:
+  ingredient: baby_cereal
+  verdict: variety
+  reason: Cocoa-flavoured infant cereal powder, 85 g carbohydrate, not cocoa.
+  reader: ai
+  rechecked_by: ai

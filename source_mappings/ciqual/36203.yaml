@@ -1,7 +1,13 @@
 source: ciqual
 source_id: '36203'
-canonical_ingredient_id: duck
+canonical_ingredient_id: null
 label: Canard, cuisse avec peau, sans os, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: duck
+  verdict: other_food
+  reader: human
+  reason: Label says with skin, but 3.1 g fat suggests skinless meat.
+  rechecked_by: human

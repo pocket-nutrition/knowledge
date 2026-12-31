@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: carrot
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: carrot
+  verdict: same_food
+  reason: Plain carrot braised without fat; braising is not boiling, values fit
+  reader: ai
+  rechecked_by: ai

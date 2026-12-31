@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4011'
+review:
+  ingredient: canned_potato
+  verdict: same_food
+  reason: Drained canned potato, as sold; the ingredient is this preparation.
+  reader: ai
+  rechecked_by: ai

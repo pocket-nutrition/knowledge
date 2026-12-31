@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: soy_protein_isolate
+  verdict: same_food
+  reason: Soy isolate dry powder; values fit.
+  reader: ai

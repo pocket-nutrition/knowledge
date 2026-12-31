@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: cod_liver
+  verdict: prepared_form
+  reason: Canned, drained cod liver; ingredient means fresh liver.
+  reader: ai
+  rechecked_by: ai

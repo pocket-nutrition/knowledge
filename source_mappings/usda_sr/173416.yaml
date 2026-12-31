@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '173416'
+review:
+  ingredient: colby_cheese
+  verdict: same_food
+  reason: Colby cheese; values fit.
+  reader: ai

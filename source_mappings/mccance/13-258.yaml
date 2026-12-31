@@ -4,3 +4,8 @@ label: Horseradish, raw
 match_method: auto_precise
 source: mccance
 source_id: 13-258
+review:
+  ingredient: horseradish
+  verdict: same_food
+  reason: Raw horseradish root flesh; values fit.
+  reader: ai

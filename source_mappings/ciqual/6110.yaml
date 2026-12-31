@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: beef_sirloin
+  verdict: same_food
+  reason: Grilled or pan-cooked sirloin; fat fits lean cut, little added fat
+  reader: ai

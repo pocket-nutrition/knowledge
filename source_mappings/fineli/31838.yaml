@@ -4,6 +4,12 @@ label: WHITE BREAD, WHEAT FLOUR, WHEAT BRAN, REILU VEHNÄLESEVIIPALEET, FAZER
 meta:
   foodex2: A005E
   name_original: VAALEA LEIPÄ, OULULAINEN REILU VEHNÄLESEVIIPALEET, FAZER, VEHNÄJAUHO, -LESE
-canonical_ingredient_id: whole_wheat_bread
+canonical_ingredient_id: bread
 confidence: 0.8
-match_method: foodex2
+match_method: ai_review
+review:
+  ingredient: bread
+  verdict: variety
+  reason: Wheat flour bread with added bran, not whole grain.
+  reader: ai
+  rechecked_by: ai

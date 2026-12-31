@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: canned_black_bean
+  verdict: same_food
+  reason: Canned drained black beans, exactly the ingredient as sold.
+  reader: ai
+  rechecked_by: ai

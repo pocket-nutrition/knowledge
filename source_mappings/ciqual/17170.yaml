@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17170'
+review:
+  ingredient: cottonseed_oil
+  verdict: same_food
+  reason: Cottonseed oil; values fit.
+  reader: ai

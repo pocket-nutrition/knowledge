@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: corn_tortilla
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: corn_tortilla
+  verdict: same_food
+  reason: Corn tortilla; values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '25620'
+review:
+  ingredient: guacamole
+  verdict: same_food
+  reason: Packaged guacamole; the name covers it, values fit.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '1003'
+review:
+  ingredient: liqueur
+  verdict: same_food
+  reason: Generic liqueur; covers the ingredient.
+  reader: ai

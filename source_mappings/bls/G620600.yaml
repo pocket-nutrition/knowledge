@@ -8,3 +8,8 @@ canonical_ingredient_id: carrot_juice
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: carrot_juice
+  verdict: same_food
+  reason: Carrot juice, raw product; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: belgian_endive
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: belgian_endive
+  verdict: same_food
+  reason: Raw witloof chicory; values consistent.
+  reader: ai

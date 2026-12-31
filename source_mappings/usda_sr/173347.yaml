@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Meals, Entrees, and Side Dishes
+review:
+  ingredient: rice_a_roni
+  verdict: same_food
+  reason: Unprepared Rice-a-Roni mix, sold dry
+  reader: ai

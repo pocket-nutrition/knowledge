@@ -8,3 +8,9 @@ canonical_ingredient_id: cherry
 confidence: 0.85
 match_method: ai_review
 cooking_method: steamed
+review:
+  ingredient: cherry
+  verdict: same_food
+  reason: Cherry stewed without added sugar; cooking is only a state.
+  reader: ai
+  rechecked_by: ai

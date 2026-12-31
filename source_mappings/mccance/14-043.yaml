@@ -6,3 +6,8 @@ meta:
   group: FA
 source: mccance
 source_id: 14-043
+review:
+  ingredient: babaco
+  verdict: same_food
+  reason: Babaco flesh; values fit the fruit.
+  reader: ai

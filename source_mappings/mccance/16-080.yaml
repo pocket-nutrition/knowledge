@@ -4,3 +4,8 @@ label: John Dory, raw
 match_method: auto_precise
 source: mccance
 source_id: 16-080
+review:
+  ingredient: john_dory
+  verdict: same_food
+  reason: Raw John Dory; values fit.
+  reader: ai

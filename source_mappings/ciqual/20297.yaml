@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: chayote
+  verdict: same_food
+  reason: Steamed flesh without skin, counted as steamed.
+  reader: ai

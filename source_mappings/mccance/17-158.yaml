@@ -6,3 +6,10 @@ meta:
   group: PAA
 source: mccance
 source_id: 17-158
+review:
+  ingredient: instant_coffee
+  verdict: same_food
+  reason: Instant coffee powder; only available carbohydrate counted, hence low energy.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

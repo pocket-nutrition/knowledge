@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '790508'
+review:
+  ingredient: butter
+  verdict: variety
+  reason: Salted butter stick; fat 82.2 fits.
+  reader: ai

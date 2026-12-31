@@ -5,3 +5,8 @@ label: Artichaut, fond, surgelé, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: artichoke
+  verdict: variety
+  reason: 'Frozen artichoke bottoms: a cut, not whole artichoke.'
+  reader: ai

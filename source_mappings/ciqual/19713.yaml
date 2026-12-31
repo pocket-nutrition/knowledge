@@ -4,3 +4,8 @@ label: Fromage blanc, nature, au lait de chèvre, 7% MG environ
 match_method: name_fr_before_comma
 source: ciqual
 source_id: '19713'
+review:
+  ingredient: fromage_blanc_cheese
+  verdict: variety
+  reason: Goat-milk fromage blanc, about 7% fat; a type it covers.
+  reader: ai

@@ -6,3 +6,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Sweets
+review:
+  ingredient: ice_cream
+  verdict: variety
+  reason: Vanilla-chocolate-strawberry, no sugar added; values fit.
+  reader: ai

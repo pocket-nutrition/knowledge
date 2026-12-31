@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_foundation
 source_id: '2346411'
+review:
+  ingredient: blueberry
+  verdict: same_food
+  reason: Raw blueberries; values fit (USDA carbs include fibre).
+  reader: ai

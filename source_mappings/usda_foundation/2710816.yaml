@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: honeydew_melon
+  verdict: same_food
+  reason: Raw honeydew melon; values match.
+  reader: ai

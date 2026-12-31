@@ -7,3 +7,8 @@ meta:
   group: DG
 source: mccance
 source_id: 13-638
+review:
+  ingredient: asparagus
+  verdict: same_food
+  reason: Steamed asparagus, no added fat; values fit.
+  reader: ai

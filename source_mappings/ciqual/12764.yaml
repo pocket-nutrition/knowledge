@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12764'
+review:
+  ingredient: tete_de_moine
+  verdict: same_food
+  reason: Tête de Moine cheese, values fit a semi-hard cheese.
+  reader: ai

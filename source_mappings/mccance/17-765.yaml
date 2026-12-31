@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-765
+review:
+  ingredient: mincemeat
+  verdict: same_food
+  reason: Commercial mincemeat; values fit.
+  reader: ai

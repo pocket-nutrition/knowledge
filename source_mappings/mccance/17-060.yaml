@@ -6,3 +6,8 @@ meta:
   group: SC
 source: mccance
 source_id: 17-060
+review:
+  ingredient: brown_sugar
+  verdict: same_food
+  reason: UK brown sugar; values fit.
+  reader: ai

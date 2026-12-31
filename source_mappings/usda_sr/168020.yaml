@@ -2,8 +2,14 @@ source: usda_sr
 source_id: '168020'
 canonical_ingredient_id: bearded_seal
 label: Seal, bearded (Oogruk), meat, dried (Alaska Native)
-cooking_method: cooked
+cooking_method: dry
 match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: bearded_seal
+  verdict: prepared_form
+  reason: Dried seal meat, 83 g protein; not fresh meat.
+  reader: ai
+  rechecked_by: ai

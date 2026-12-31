@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '173571'
+review:
+  ingredient: turkey_fat
+  verdict: same_food
+  reason: Turkey fat; values fit.
+  reader: ai

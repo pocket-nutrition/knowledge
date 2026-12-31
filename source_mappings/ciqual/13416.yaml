@@ -6,3 +6,8 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '13416'
+review:
+  ingredient: mandarin_juice
+  verdict: variety
+  reason: Common mandarin pure juice, Martinique; a mandarin variety.
+  reader: ai

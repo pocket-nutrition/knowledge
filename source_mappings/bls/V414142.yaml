@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: whole_chicken
 confidence: 0.85
 match_method: ai_review
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: whole_chicken
+  verdict: same_food
+  reason: Whole chicken with skin, braised without fat; braising is not boiling.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: yeast_extract_spread
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: yeast_extract_spread
+  verdict: variety
+  reason: Marmite, a brand of yeast extract spread
+  reader: ai

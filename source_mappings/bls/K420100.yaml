@@ -8,3 +8,9 @@ canonical_ingredient_id: sweet_potato
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: sweet_potato
+  verdict: same_food
+  reason: Clearly labelled raw; lower water explains higher carbs and energy
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,10 @@ meta:
   food_group: MAC
 source: mccance
 source_id: 18-058
+review:
+  ingredient: beef_silverside
+  verdict: prepared_form
+  reason: Salted (cured) silverside; ingredient means fresh meat.
+  reader: ai
+  rechecked_by: ai
+ignored: Salted (cured) silverside; ingredient means fresh meat.

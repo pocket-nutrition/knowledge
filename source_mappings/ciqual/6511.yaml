@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: veal
+  verdict: variety
+  reason: Rib cut, grilled; state matches label.
+  reader: ai

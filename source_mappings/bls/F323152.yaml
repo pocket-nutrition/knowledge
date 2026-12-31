@@ -8,3 +8,9 @@ canonical_ingredient_id: blackcurrant
 confidence: 0.85
 match_method: ai_review
 cooking_method: steamed
+review:
+  ingredient: blackcurrant
+  verdict: same_food
+  reason: Plain stewed blackcurrant, counted as steamed; values fit.
+  reader: ai
+  rechecked_by: ai

@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '172813'
+review:
+  ingredient: pie_crust
+  verdict: variety
+  reason: Vanilla wafer cookie-type crust, butter-rich variety.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: vegetable_oil
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: vegetable_oil
+  verdict: same_food
+  reason: Average vegetable oil values; matches ingredient.
+  reader: ai

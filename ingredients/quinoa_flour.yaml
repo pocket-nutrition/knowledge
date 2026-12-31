@@ -16,3 +16,6 @@ typical_state: processed
 serving_unit_types:
 - tablespoon
 - cup
+made_from:
+  ingredient: quinoa
+  process: ground

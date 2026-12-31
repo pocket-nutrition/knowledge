@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumes
+review:
+  ingredient: dandelion
+  verdict: same_food
+  reason: Raw dandelion; values fit.
+  reader: ai

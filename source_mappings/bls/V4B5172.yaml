@@ -8,3 +8,8 @@ canonical_ingredient_id: chicken_drumstick
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: chicken_drumstick
+  verdict: same_food
+  reason: Grilled drumstick with skin; values fit.
+  reader: ai

@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: drumstick_leaves
+  verdict: same_food
+  reason: Drumstick leaves boiled without salt, correctly counted as boiled
+  reader: ai
+  rechecked_by: ai

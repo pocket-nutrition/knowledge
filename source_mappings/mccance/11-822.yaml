@@ -6,3 +6,8 @@ meta:
   group: AM
 source: mccance
 source_id: 11-822
+review:
+  ingredient: crispbread
+  verdict: variety
+  reason: Rye crispbread brand (Ryvita); generic crispbread name covers it.
+  reader: ai

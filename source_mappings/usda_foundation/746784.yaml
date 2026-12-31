@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_foundation
 source_id: '746784'
+review:
+  ingredient: white_sugar
+  verdict: same_food
+  reason: Granulated sugars; values match sugar.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: veal_kidney
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: veal_kidney
+  verdict: same_food
+  reason: Raw veal kidney; values match.
+  reader: ai

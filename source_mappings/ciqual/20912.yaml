@@ -6,3 +6,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: smoked_tofu
+  verdict: same_food
+  reason: Packaged smoked tofu; values fit
+  reader: ai

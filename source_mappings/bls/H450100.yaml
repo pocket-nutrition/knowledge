@@ -8,3 +8,8 @@ canonical_ingredient_id: poppy_seed
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: poppy_seed
+  verdict: same_food
+  reason: Poppy seed; values consistent with raw seed
+  reader: ai

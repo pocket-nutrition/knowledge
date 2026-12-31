@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: vodka
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: vodka
+  verdict: same_food
+  reason: Vodka; values fit spirit at about 40% ABV.
+  reader: ai

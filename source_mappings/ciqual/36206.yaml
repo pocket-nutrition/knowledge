@@ -5,3 +5,9 @@ label: Canard, magret cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: duck
+  verdict: variety
+  reason: Raw duck breast cut with its skin and fat; values fit.
+  reader: ai
+  rechecked_by: ai

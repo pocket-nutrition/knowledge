@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '167625'
+review:
+  ingredient: whale_oil
+  verdict: same_food
+  reason: Bowhead whale oil, pure fat, values fit.
+  reader: ai

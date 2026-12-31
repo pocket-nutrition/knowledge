@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '746782'
+review:
+  ingredient: milk
+  verdict: same_food
+  reason: Whole milk 3.25% fat, vitamin D added; same food.
+  reader: ai

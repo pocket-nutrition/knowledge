@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17850'
+review:
+  ingredient: hemp_oil
+  verdict: same_food
+  reason: Hemp oil; values fit.
+  reader: ai

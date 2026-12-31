@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '789890'
+review:
+  ingredient: flour
+  verdict: variety
+  reason: Bleached enriched all-purpose wheat flour; values fit.
+  reader: ai

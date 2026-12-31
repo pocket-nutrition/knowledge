@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rice_cake
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: rice_cake
+  verdict: same_food
+  reason: Unsalted rice cake; higher water, values plausible.
+  reader: ai

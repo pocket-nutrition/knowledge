@@ -1,9 +1,15 @@
 source: usda_sr
 source_id: '169909'
-canonical_ingredient_id: mamey
+canonical_ingredient_id: mamey_apple
 label: Mammy-apple, (mamey), raw
 cooking_method: raw
-match_method: auto_ai
+match_method: ai_review
 confidence: 0.9
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: mamey_apple
+  verdict: same_food
+  reason: Mammea americana, a different species from mamey sapote.
+  reader: ai
+  rechecked_by: ai

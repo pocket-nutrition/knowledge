@@ -8,4 +8,10 @@ meta:
 canonical_ingredient_id: mixed_vegetables
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: mixed_vegetables
+  verdict: same_food
+  reason: Same frozen mix braised without fat; braising is not boiling.
+  reader: ai
+  rechecked_by: ai

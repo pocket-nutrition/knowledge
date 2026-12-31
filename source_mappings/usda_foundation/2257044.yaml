@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_foundation
 source_id: '2257044'
+review:
+  ingredient: soy_milk
+  verdict: variety
+  reason: Sweetened soy milk; carbs fit the sweetened variety
+  reader: ai

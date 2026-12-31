@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16110'
+review:
+  ingredient: shea_butter
+  verdict: same_food
+  reason: Shea oil or butter; pure fat, values fit
+  reader: ai

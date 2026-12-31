@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: giraumon
+  verdict: variety
+  reason: Local giraumon variety, steamed; values fit
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: alfalfa
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: alfalfa
+  verdict: same_food
+  reason: Raw alfalfa sprouts; values fit.
+  reader: ai

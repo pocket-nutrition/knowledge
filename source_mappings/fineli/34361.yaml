@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: mango
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: mango
+  verdict: same_food
+  reason: Mango without skin; values fit.
+  reader: ai

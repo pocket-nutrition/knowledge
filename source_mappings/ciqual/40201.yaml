@@ -1,9 +1,14 @@
 source: ciqual
 source_id: '40201'
-canonical_ingredient_id: tongue
+canonical_ingredient_id: null
 label: Langue, veau, cuite
 cooking_method: cooked
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: beef_tongue
+  verdict: other_food
+  reason: Veal tongue, while the merged food is beef tongue.
+  reader: ai

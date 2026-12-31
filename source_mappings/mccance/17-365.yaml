@@ -6,3 +6,8 @@ meta:
   group: WY
 source: mccance
 source_id: 17-365
+review:
+  ingredient: wholegrain_mustard
+  verdict: same_food
+  reason: Wholegrain mustard, several brands; values fit.
+  reader: ai

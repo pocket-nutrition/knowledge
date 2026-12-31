@@ -5,3 +5,8 @@ label: Citron vert ou lime, chair sans peau, sans pépins, cru
 cooking_method: raw
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: lime
+  verdict: same_food
+  reason: Raw edible flesh without peel or seeds; the eaten part.
+  reader: ai

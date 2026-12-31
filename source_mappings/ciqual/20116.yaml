@@ -4,3 +4,8 @@ label: Chou blanc, cru
 match_method: name_fr_partial
 source: ciqual
 source_id: '20116'
+review:
+  ingredient: cabbage
+  verdict: variety
+  reason: Raw white cabbage, a cultivar of cabbage.
+  reader: ai

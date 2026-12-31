@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: tilapia
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: tilapia
+  verdict: same_food
+  reason: Raw tilapia, labelled imported fish; values fit.
+  reader: ai

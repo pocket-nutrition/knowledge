@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11042'
+review:
+  ingredient: cumin
+  verdict: same_food
+  reason: Cumin seeds, a spice sold dry.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -20,3 +20,4 @@ serving_unit_types:
 - tablespoon
 - cup
 display_unit: g
+part_of: oat

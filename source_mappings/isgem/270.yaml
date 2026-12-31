@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: ketchup
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: ketchup
+  verdict: same_food
+  reason: Bottled tomato ketchup (tómatsósa); values fit.
+  reader: ai

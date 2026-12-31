@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12736'
+review:
+  ingredient: gouda_cheese
+  verdict: same_food
+  reason: Gouda cheese; values fit.
+  reader: ai

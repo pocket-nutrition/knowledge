@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17100'
+review:
+  ingredient: avocado_oil
+  verdict: same_food
+  reason: Pure avocado oil, 100% fat, as sold.
+  reader: ai

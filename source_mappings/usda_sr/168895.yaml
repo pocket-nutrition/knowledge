@@ -1,8 +1,15 @@
-canonical_ingredient_id: unbleached_all_purpose_flour
+canonical_ingredient_id: self_rising_flour
 confidence: 0.65
 label: Wheat flour, white, all-purpose, self-rising, enriched
-match_method: auto_token
+match_method: ai_review
 meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168895'
+review:
+  ingredient: self_rising_flour
+  verdict: same_food
+  reason: Self-rising flour contains leavening and salt; sodium differs greatly
+  reader: ai
+  rechecked_by: ai
+cooking_method: raw

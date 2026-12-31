@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '167599'
+review:
+  ingredient: gluten_free_bread
+  verdict: variety
+  reason: Brand whole-grain gluten-free bread; values fit.
+  reader: ai

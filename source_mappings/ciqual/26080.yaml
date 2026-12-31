@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: poissons crus
+review:
+  ingredient: sea_bream
+  verdict: same_food
+  reason: Wild gilt-head bream, raw; values consistent.
+  reader: ai

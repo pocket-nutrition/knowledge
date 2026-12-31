@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: American Indian/Alaska Native Foods
+review:
+  ingredient: stinging_nettle
+  verdict: same_food
+  reason: Blanched nettles; protein far lower than other tables.
+  reader: ai

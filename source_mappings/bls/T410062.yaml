@@ -8,3 +8,8 @@ canonical_ingredient_id: salmon
 confidence: 0.95
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: salmon
+  verdict: same_food
+  reason: Oven-baked salmon without added fat; values fit.
+  reader: ai

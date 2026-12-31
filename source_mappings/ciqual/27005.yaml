@@ -7,3 +7,9 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: perch
+  verdict: same_food
+  reason: Plain oven-roasted European perch; values fit.
+  reader: ai
+  rechecked_by: ai

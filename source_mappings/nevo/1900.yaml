@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: goat_meat
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: goat_meat
+  verdict: variety
+  reason: Lean-type raw goat meat; lower fat, name covers cuts
+  reader: ai

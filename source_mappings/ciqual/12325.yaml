@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12325'
+review:
+  ingredient: cancoillotte_cheese
+  verdict: same_food
+  reason: Cancoillotte melted cheese spread, sold as such.
+  reader: ai

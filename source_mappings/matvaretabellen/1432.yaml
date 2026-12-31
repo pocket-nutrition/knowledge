@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: semi_skimmed_milk
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: semi_skimmed_milk
+  verdict: variety
+  reason: 0.5% fat, vitamin D milk; low fat level variant.
+  reader: ai

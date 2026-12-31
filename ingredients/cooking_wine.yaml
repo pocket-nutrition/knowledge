@@ -17,3 +17,6 @@ serving_unit_types:
 - tablespoon
 - glass
 display_unit: ml
+made_from:
+  ingredient: grape
+  process: fermented

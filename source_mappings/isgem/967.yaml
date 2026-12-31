@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: energy_drink
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: energy_drink
+  verdict: variety
+  reason: Magic brand energy drink; values fit
+  reader: ai

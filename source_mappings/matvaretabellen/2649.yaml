@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: ice_cream
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: ice_cream
+  verdict: variety
+  reason: Vanilla ice cream, 15% cream; fat level fits.
+  reader: ai

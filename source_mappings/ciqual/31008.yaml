@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31008'
+review:
+  ingredient: honey
+  verdict: same_food
+  reason: Miel (honey); values fit.
+  reader: ai

@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: pomegranate
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pomegranate
+  verdict: same_food
+  reason: Seeds are the edible part; freezing barely changes values.
+  reader: ai
+  rechecked_by: ai

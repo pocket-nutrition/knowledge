@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Literature sources
   food_group: DG
+review:
+  ingredient: acorn_squash
+  verdict: same_food
+  reason: Raw acorn squash; values fit
+  reader: ai

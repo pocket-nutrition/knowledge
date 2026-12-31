@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12052'
+review:
+  ingredient: saint_felicien
+  verdict: same_food
+  reason: Saint-Félicien cheese; fat and water fit
+  reader: ai

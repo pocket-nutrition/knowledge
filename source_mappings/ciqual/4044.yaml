@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '4044'
+review:
+  ingredient: frozen_french_fries
+  verdict: same_food
+  reason: Par-fried frozen oven fries, sold uncooked; values fit.
+  reader: ai
+  rechecked_by: ai

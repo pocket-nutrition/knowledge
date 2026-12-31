@@ -6,3 +6,9 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '16411'
+review:
+  ingredient: light_butter
+  verdict: variety
+  reason: Half-salted 60% fat butter, a fat level the names cover.
+  reader: ai
+  rechecked_by: ai

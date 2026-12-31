@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits céréaliers
+review:
+  ingredient: wheat_bread
+  verdict: prepared_form
+  reason: Packaged crisp toast, 3.6% water; dried out compared with bread.
+  reader: ai
+  rechecked_by: ai

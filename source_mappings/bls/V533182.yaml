@@ -8,3 +8,8 @@ canonical_ingredient_id: pork_liver
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: pork_liver
+  verdict: same_food
+  reason: Pan-fried without added fat; values fit cooked liver.
+  reader: ai

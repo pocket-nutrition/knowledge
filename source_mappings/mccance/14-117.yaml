@@ -6,3 +6,8 @@ meta:
   group: FA
 source: mccance
 source_id: 14-117
+review:
+  ingredient: grenadilla
+  verdict: same_food
+  reason: Grenadilla flesh and seeds; fruit values fit.
+  reader: ai

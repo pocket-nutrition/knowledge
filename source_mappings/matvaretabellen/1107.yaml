@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: extra_virgin_olive_oil
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: extra_virgin_olive_oil
+  verdict: same_food
+  reason: Extra virgin olive oil; values fit.
+  reader: ai

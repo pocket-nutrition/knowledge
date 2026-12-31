@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12115'
+review:
+  ingredient: swiss_cheese
+  verdict: same_food
+  reason: Emmental; values fit
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: calvados
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: calvados
+  verdict: same_food
+  reason: Calvados apple spirit; values fit a spirit.
+  reader: ai

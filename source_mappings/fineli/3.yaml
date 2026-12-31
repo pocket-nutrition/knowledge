@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: syrup
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: syrup
+  verdict: same_food
+  reason: Generic syrup; values fit sugar syrup.
+  reader: ai

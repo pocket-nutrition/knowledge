@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12060'
+review:
+  ingredient: feta_cheese
+  verdict: variety
+  reason: Cow-milk feta-type cheese; feta is usually sheep or goat
+  reader: ai

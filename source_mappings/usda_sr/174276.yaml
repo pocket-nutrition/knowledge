@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Legumes and Legume Products
+review:
+  ingredient: soy_protein_isolate
+  verdict: same_food
+  reason: Soy protein isolate, dry; values fit.
+  reader: ai

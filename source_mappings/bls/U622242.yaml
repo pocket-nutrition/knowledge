@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: pork_loin
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: pork_loin
+  verdict: variety
+  reason: Cranial part of pork loin, frozen then braised without fat
+  reader: ai
+  rechecked_by: ai

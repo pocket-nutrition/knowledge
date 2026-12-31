@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: matières grasses
+review:
+  ingredient: argan_oil
+  verdict: same_food
+  reason: Argan oil; fat content fits pure oil.
+  reader: ai

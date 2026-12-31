@@ -7,3 +7,8 @@ meta:
 source: usda_sr
 source_id: '171639'
 cooking_method: cooked
+review:
+  ingredient: turkey_bacon
+  verdict: same_food
+  reason: Microwaved turkey bacon; cooked values fit.
+  reader: ai

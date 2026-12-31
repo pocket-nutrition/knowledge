@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Vegetables and Vegetable Products
+review:
+  ingredient: arugula
+  verdict: variety
+  reason: Baby arugula, a size/cut of arugula; name covers it.
+  reader: ai

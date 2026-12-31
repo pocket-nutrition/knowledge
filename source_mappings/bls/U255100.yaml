@@ -8,3 +8,8 @@ canonical_ingredient_id: beef_brisket
 confidence: 0.85
 match_method: ai_review
 cooking_method: raw
+review:
+  ingredient: beef_brisket
+  verdict: variety
+  reason: Centre cut of raw brisket; values fit.
+  reader: ai

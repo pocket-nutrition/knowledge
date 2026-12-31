@@ -6,3 +6,8 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '13184'
+review:
+  ingredient: olives
+  verdict: same_food
+  reason: Average olive; values fit olives, likely brine-cured table type.
+  reader: ai

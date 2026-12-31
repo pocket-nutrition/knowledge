@@ -6,3 +6,8 @@ meta:
   category: American Indian/Alaska Native Foods
 source: usda_sr
 source_id: '167611'
+review:
+  ingredient: bearded_seal_oil
+  verdict: same_food
+  reason: Bearded seal (Oogruk) oil; fits.
+  reader: ai

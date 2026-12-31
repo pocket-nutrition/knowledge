@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: buckwheat_groats
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: buckwheat_groats
+  verdict: same_food
+  reason: Dutch buckwheat groats; values fit.
+  reader: ai

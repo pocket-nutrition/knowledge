@@ -4,3 +4,8 @@ label: Crème 12 à 25% MG, légère, épaisse, rayon frais
 match_method: manual
 source: ciqual
 source_id: '19431'
+review:
+  ingredient: light_cream
+  verdict: same_food
+  reason: Crème légère, thick, 12-25% fat; fits.
+  reader: ai

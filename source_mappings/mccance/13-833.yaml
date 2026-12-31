@@ -6,3 +6,10 @@ meta:
   group: H
 source: mccance
 source_id: 13-833
+review:
+  ingredient: licorice
+  verdict: same_food
+  reason: Liquorice as a spice is dried root; powder is merely ground
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

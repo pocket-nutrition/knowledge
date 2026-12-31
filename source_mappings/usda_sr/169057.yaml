@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '169057'
+review:
+  ingredient: green_goddess_dressing
+  verdict: same_food
+  reason: Green goddess dressing as sold; fat values fit.
+  reader: ai

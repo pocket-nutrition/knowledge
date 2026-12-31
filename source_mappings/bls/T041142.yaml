@@ -7,5 +7,11 @@ meta:
 canonical_ingredient_id: eel
 confidence: 0.95
 match_method: auto_precise
-cooking_method: boiled
+cooking_method: cooked
 ignored: "BLS gives fish and seafood cooked in water a weight gain (11 % at the median against its own raw row); measured yields and the other tables show a loss"
+review:
+  ingredient: eel
+  verdict: same_food
+  reason: Eel braised without fat; braising is neither boiling nor steaming.
+  reader: ai
+  rechecked_by: ai

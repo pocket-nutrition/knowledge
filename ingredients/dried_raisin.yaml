@@ -26,3 +26,6 @@ serving_unit_types:
 - small_handful
 - tablespoon
 display_unit: g
+made_from:
+  ingredient: grape
+  process: dried

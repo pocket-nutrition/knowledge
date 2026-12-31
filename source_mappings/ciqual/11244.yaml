@@ -6,3 +6,9 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '11244'
+review:
+  ingredient: cocktail_sauce
+  verdict: same_food
+  reason: Matches French name; French sauce cocktail is mayonnaise-based.
+  reader: ai
+  rechecked_by: ai

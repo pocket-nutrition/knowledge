@@ -8,3 +8,9 @@ confidence: 0.9
 meta:
   description: Whole fruit, stalks removed
   food_group: FA
+review:
+  ingredient: currant
+  verdict: same_food
+  reason: Raw redcurrants; lower energy reflects fibre energy and carbohydrate differences.
+  reader: ai
+  rechecked_by: ai

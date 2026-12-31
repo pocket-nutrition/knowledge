@@ -8,3 +8,8 @@ canonical_ingredient_id: prickly_pear
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: prickly_pear
+  verdict: same_food
+  reason: Raw prickly pear; values fit.
+  reader: ai

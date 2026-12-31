@@ -6,3 +6,8 @@ meta:
   group: produits céréaliers
 source: ciqual
 source_id: '7110'
+review:
+  ingredient: whole_wheat_bread
+  verdict: same_food
+  reason: Whole-wheat bread, T150 flour, fibre matches
+  reader: ai

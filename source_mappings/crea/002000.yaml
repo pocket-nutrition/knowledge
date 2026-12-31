@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: breadstick
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: breadstick
+  verdict: same_food
+  reason: Grissini breadsticks; values match.
+  reader: ai

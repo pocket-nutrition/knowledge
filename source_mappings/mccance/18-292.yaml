@@ -7,3 +7,8 @@ meta:
   food_group: MCA
 source: mccance
 source_id: 18-292
+review:
+  ingredient: chicken_skin
+  verdict: same_food
+  reason: Raw chicken skin; values fit
+  reader: ai

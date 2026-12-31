@@ -8,3 +8,8 @@ canonical_ingredient_id: trout
 confidence: 0.92
 match_method: auto_precise
 cooking_method: roasted
+review:
+  ingredient: trout
+  verdict: same_food
+  reason: Deep-frozen oven-cooked trout without fat, counted roasted.
+  reader: ai

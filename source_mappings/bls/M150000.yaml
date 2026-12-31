@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: buttermilk
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: buttermilk
+  verdict: same_food
+  reason: Cultured buttermilk; values fit typical buttermilk.
+  reader: ai

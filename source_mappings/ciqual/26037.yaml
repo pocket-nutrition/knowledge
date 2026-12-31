@@ -2,8 +2,14 @@ source: ciqual
 source_id: '26037'
 canonical_ingredient_id: smoked_salmon
 label: Saumon fumé
-cooking_method: cooked
+cooking_method: raw
 match_method: auto_exact
 confidence: 0.95
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: smoked_salmon
+  verdict: same_food
+  reason: Plain smoked salmon sold as such; matches cold-smoked values.
+  reader: ai
+  rechecked_by: ai

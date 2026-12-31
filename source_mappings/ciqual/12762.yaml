@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12762'
+review:
+  ingredient: sheep_cheese
+  verdict: variety
+  reason: Corsican soft sheep cheese; a variety.
+  reader: ai

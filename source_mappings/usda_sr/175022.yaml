@@ -6,3 +6,10 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '175022'
+review:
+  ingredient: pie_crust
+  verdict: prepared_form
+  reason: Dry powder mix, before water is added; not dough.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '169089'
+review:
+  ingredient: longan
+  verdict: same_food
+  reason: Raw longan; values fit.
+  reader: ai

@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: cinnamon
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cinnamon
+  verdict: same_food
+  reason: Cinnamon, a spice sold dry; values fit.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

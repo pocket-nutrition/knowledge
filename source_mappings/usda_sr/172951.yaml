@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Sausages and Luncheon Meats
+review:
+  ingredient: canned_pork
+  verdict: same_food
+  reason: Spam-type canned pork, as sold; values fit.
+  reader: ai
+  rechecked_by: ai

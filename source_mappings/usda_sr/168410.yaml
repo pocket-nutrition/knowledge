@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '168410'
+review:
+  ingredient: edamame
+  verdict: same_food
+  reason: Unprepared frozen edamame; values match raw beans.
+  reader: ai

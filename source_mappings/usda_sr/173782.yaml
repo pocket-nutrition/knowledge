@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '173782'
+review:
+  ingredient: hazelnut_creamer
+  verdict: variety
+  reason: Silk brand hazelnut creamer; a brand the name covers.
+  reader: ai

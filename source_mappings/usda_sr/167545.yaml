@@ -6,3 +6,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Snacks
+review:
+  ingredient: granola_bar
+  verdict: added_fat
+  reason: Milk chocolate coating raises fat well above plain granola bars
+  reader: ai
+  rechecked_by: ai
+ignored: Milk chocolate coating raises fat well above plain granola bars

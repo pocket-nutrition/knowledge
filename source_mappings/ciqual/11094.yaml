@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: cilantro
+  verdict: same_food
+  reason: Fresh coriander leaves; values fit.
+  reader: ai

@@ -5,3 +5,9 @@ label: Pigeon, viande crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: pigeon
+  verdict: same_food
+  reason: Raw pigeon meat; higher fat plausible with skin.
+  reader: ai
+  rechecked_by: ai

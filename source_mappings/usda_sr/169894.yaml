@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   category: Fats and Oils
+review:
+  ingredient: butter_replacement_powder
+  verdict: same_food
+  reason: Powdered butter replacement, no fat; name matches.
+  reader: ai

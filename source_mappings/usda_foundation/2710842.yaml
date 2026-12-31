@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: sorghum
+  verdict: same_food
+  reason: Dry whole sorghum grain; values fit
+  reader: ai

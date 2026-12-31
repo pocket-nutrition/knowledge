@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: fennel
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: fennel
+  verdict: same_food
+  reason: Raw Florence fennel; values fit.
+  reader: ai

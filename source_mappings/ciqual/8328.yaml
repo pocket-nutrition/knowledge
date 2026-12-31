@@ -5,3 +5,9 @@ label: Foie gras, canard, cru
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: foie_gra
+  verdict: same_food
+  reason: Raw duck foie gras; water merely unreported, values plausible
+  reader: ai
+  rechecked_by: ai

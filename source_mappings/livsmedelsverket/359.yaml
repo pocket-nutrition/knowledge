@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: snow_pea
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: snow_pea
+  verdict: same_food
+  reason: Mangetout peas, raw; values fit
+  reader: ai

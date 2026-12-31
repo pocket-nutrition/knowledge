@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_foundation
 source_id: '748323'
+review:
+  ingredient: corn_oil
+  verdict: same_food
+  reason: Corn oil; row has no nutrient values
+  reader: ai

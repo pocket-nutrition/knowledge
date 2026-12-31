@@ -6,3 +6,10 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '2076'
+review:
+  ingredient: apple_juice
+  verdict: prepared_form
+  reason: Nectar is juice diluted with water and usually sugar.
+  reader: ai
+  rechecked_by: ai
+ignored: Nectar is juice diluted with water and usually sugar.

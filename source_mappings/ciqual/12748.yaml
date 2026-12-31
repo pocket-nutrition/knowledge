@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: produits laitiers
+review:
+  ingredient: saint_nectaire
+  verdict: same_food
+  reason: Industrial Saint-Nectaire cheese; values fit a semi-hard cheese
+  reader: ai

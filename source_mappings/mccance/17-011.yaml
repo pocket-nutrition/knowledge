@@ -6,3 +6,10 @@ meta:
   group: OF
 source: mccance
 source_id: 17-011
+review:
+  ingredient: beef_suet
+  verdict: added_fat
+  reason: Shredded suet coated with flour; 12 g carbohydrate added.
+  reader: ai
+  rechecked_by: ai
+ignored: Shredded suet coated with flour; 12 g carbohydrate added.

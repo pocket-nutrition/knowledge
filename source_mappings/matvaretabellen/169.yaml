@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: beef_roast
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: beef_roast
+  verdict: variety
+  reason: Clod or chuck roast cut, raw; values fit.
+  reader: ai

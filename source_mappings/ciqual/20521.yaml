@@ -7,3 +7,8 @@ meta:
   subgroup: légumes
 source: ciqual
 source_id: '20521'
+review:
+  ingredient: lentil_sprout
+  verdict: same_food
+  reason: Fresh raw lentil sprouts; values fit the other table.
+  reader: ai

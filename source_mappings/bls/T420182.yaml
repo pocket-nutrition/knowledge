@@ -8,3 +8,8 @@ canonical_ingredient_id: trout
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: trout
+  verdict: same_food
+  reason: Pan-cooked trout without added fat, counted fried.
+  reader: ai

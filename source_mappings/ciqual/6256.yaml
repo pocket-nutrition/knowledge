@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: viandes crues
+review:
+  ingredient: ground_beef_20pct
+  verdict: same_food
+  reason: Raw 20% fat minced beef; values fit.
+  reader: ai

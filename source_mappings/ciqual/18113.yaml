@@ -1,4 +1,4 @@
-canonical_ingredient_id: soy_beverage
+canonical_ingredient_id: soy_milk
 confidence: 0.8
 label: Boisson au soja, préemballée (aliment moyen)
 match_method: auto_before_comma
@@ -6,3 +6,8 @@ meta:
   group: eaux et autres boissons
 source: ciqual
 source_id: '18113'
+review:
+  ingredient: soy_milk
+  verdict: same_food
+  reason: Plain packaged soy drink; values fit
+  reader: ai

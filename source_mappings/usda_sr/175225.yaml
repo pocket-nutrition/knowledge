@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '175225'
+review:
+  ingredient: soy_yogurt
+  verdict: variety
+  reason: SILK vanilla family-size soy yogurt; size variant
+  reader: ai

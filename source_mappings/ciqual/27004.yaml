@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: carp
+  verdict: same_food
+  reason: Oven-roasted carp; values fit cooked carp.
+  reader: ai

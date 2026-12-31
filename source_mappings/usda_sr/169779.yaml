@@ -6,3 +6,8 @@ meta:
   category: Meals, Entrees, and Side Dishes
 source: usda_sr
 source_id: '169779'
+review:
+  ingredient: frozen_dumpling
+  verdict: variety
+  reason: Potato or cheese-filled frozen dumpling; a filling variety.
+  reader: ai

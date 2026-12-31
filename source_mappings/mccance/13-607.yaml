@@ -6,3 +6,8 @@ meta:
   group: DG
 source: mccance
 source_id: 13-607
+review:
+  ingredient: carrot_juice
+  verdict: same_food
+  reason: Bottled and carton carrot juice; values fit.
+  reader: ai

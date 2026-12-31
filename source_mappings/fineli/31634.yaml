@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chocolate_chip_cookie
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chocolate_chip_cookie
+  verdict: variety
+  reason: Gluten-free recipe version of the cookie; values fit.
+  reader: ai

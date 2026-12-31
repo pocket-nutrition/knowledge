@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: beef_brisket
 confidence: 0.85
 match_method: ai_review
-cooking_method: boiled
+cooking_method: cooked
+review:
+  ingredient: beef_brisket
+  verdict: variety
+  reason: Brisket centre cut braised without fat; braised, not boiled.
+  reader: ai
+  rechecked_by: ai

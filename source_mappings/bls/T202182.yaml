@@ -8,3 +8,9 @@ canonical_ingredient_id: ling
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: ling
+  verdict: same_food
+  reason: Ling pan-fried without added fat
+  reader: ai
+  rechecked_by: ai

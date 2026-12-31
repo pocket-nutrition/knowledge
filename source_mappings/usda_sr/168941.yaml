@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168941'
+review:
+  ingredient: unbleached_all_purpose_flour
+  verdict: variety
+  reason: Industrial unbleached flour at 11.5% protein level
+  reader: ai

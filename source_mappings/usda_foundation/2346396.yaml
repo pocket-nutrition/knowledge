@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: oat
+  verdict: same_food
+  reason: Dry rolled oats; values fit.
+  reader: ai

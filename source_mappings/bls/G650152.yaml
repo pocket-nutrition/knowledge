@@ -8,3 +8,9 @@ canonical_ingredient_id: salsify
 confidence: 0.85
 match_method: ai_review
 cooking_method: steamed
+review:
+  ingredient: salsify
+  verdict: same_food
+  reason: 'Gedünstet: gently cooked in own moisture, no fat; values fit.'
+  reader: ai
+  rechecked_by: ai

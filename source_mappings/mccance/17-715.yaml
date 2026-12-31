@@ -6,3 +6,8 @@ meta:
   group: WCG
 source: mccance
 source_id: 17-715
+review:
+  ingredient: blue_cheese_dressing
+  verdict: same_food
+  reason: Blue cheese dressing, sold as such; values fit.
+  reader: ai

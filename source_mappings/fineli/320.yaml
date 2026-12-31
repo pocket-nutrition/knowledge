@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: white_cabbage
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: white_cabbage
+  verdict: same_food
+  reason: Raw white cabbage; values fit
+  reader: ai

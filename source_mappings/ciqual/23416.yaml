@@ -7,3 +7,9 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: produits céréaliers
+review:
+  ingredient: brisee
+  verdict: variety
+  reason: Baked all-butter shortcrust pastry, correctly counted as cooked.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: DG
+review:
+  ingredient: leek
+  verdict: added_fat
+  reason: Roasted in rapeseed oil, which raises the fat
+  reader: ai
+  rechecked_by: ai
+ignored: Roasted in rapeseed oil, which raises the fat

@@ -1,4 +1,4 @@
-canonical_ingredient_id: oil
+canonical_ingredient_id: null
 confidence: 0.9
 label: Oil, cupu assu
 match_method: auto_ai
@@ -6,3 +6,9 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '173563'
+review:
+  ingredient: oil
+  verdict: other_food
+  reason: Rare cupuaçu seed fat, not representative of generic cooking oil
+  reader: ai
+  rechecked_by: ai

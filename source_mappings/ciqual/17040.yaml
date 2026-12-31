@@ -6,3 +6,8 @@ meta:
   group: matières grasses
 source: ciqual
 source_id: '17040'
+review:
+  ingredient: peanut_oil
+  verdict: same_food
+  reason: Huile d'arachide, pure oil; values fit.
+  reader: ai

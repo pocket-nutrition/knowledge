@@ -8,3 +8,9 @@ canonical_ingredient_id: spelt
 confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
+review:
+  ingredient: spelt
+  verdict: same_food
+  reason: Whole grain spelt, boiled; values fit water uptake
+  reader: ai
+  rechecked_by: ai

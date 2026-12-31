@@ -5,3 +5,8 @@ label: Figue de Barbarie, chair et peau, avec pépins, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: prickly_pear
+  verdict: same_food
+  reason: Raw prickly pear with skin and seeds; values fit.
+  reader: ai

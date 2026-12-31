@@ -6,3 +6,9 @@ meta:
   group: WC
 source: mccance
 source_id: 17-787
+review:
+  ingredient: french_dressing
+  verdict: variety
+  reason: Homemade French dressing; close to the USDA home recipe.
+  reader: ai
+  rechecked_by: ai

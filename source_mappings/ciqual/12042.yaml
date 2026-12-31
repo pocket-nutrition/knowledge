@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12042'
+review:
+  ingredient: pont_leveque
+  verdict: same_food
+  reason: Pont l'Évêque cheese as sold; values fit.
+  reader: ai

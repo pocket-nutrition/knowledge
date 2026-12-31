@@ -7,3 +7,8 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: wakame_seaweed
+  verdict: variety
+  reason: Atlantic wakame (Alaria), a different species sold as wakame.
+  reader: ai

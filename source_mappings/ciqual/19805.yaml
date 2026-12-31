@@ -4,3 +4,8 @@ canonical_ingredient_id: fermented_milk_drink
 label: Lait fermenté à boire ou lait ribot, nature, au lait entier
 match_method: ai_review
 confidence: 0.9
+review:
+  ingredient: fermented_milk_drink
+  verdict: same_food
+  reason: Plain whole-milk drinking sour milk; matches fermented milk.
+  reader: ai

@@ -6,3 +6,11 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '20993'
+review:
+  ingredient: ogo_seaweed
+  verdict: prepared_form
+  reason: Dried Gracilaria; the name ogo seaweed usually means it fresh
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry
+ignored: Dried Gracilaria; the name ogo seaweed usually means it fresh

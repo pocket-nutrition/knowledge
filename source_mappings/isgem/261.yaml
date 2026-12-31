@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: sparkling_water
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: sparkling_water
+  verdict: variety
+  reason: Icelandic carbonated mineral water; a sparkling water variety.
+  reader: ai

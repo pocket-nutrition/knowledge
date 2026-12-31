@@ -7,3 +7,10 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: DG
+review:
+  ingredient: baby_corn
+  verdict: added_fat
+  reason: Stir-fried in rapeseed oil; fat rises from 0.6 to 6 g.
+  reader: ai
+  rechecked_by: ai
+ignored: Stir-fried in rapeseed oil; fat rises from 0.6 to 6 g.

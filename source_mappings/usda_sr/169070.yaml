@@ -6,3 +6,8 @@ meta:
   category: Beverages
 source: usda_sr
 source_id: '169070'
+review:
+  ingredient: cooking_wine
+  verdict: same_food
+  reason: Cooking wine as sold; values fit.
+  reader: ai

@@ -7,3 +7,8 @@ match_method: manual
 confidence: 1.0
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: chicken_breast
+  verdict: same_food
+  reason: Skinless fillet grilled or pan-cooked; 2 g fat, no added fat.
+  reader: ai

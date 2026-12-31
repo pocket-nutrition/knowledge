@@ -7,3 +7,8 @@ match_method: ai_review
 confidence: 0.9
 meta:
   group: aides culinaires et ingrédients divers
+review:
+  ingredient: coriander_seeds
+  verdict: same_food
+  reason: Dried coriander seed spice; values match dry seed.
+  reader: ai

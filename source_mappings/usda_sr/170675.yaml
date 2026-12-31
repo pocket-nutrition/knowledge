@@ -6,3 +6,8 @@ meta:
   category: Sweets
 source: usda_sr
 source_id: '170675'
+review:
+  ingredient: brown_sugar_substitute
+  verdict: same_food
+  reason: Granulated brown sugar substitute; name matches.
+  reader: ai

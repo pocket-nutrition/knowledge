@@ -8,3 +8,9 @@ canonical_ingredient_id: leek
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: leek
+  verdict: same_food
+  reason: Plain frozen leek, boiled; values fit
+  reader: ai
+  rechecked_by: ai

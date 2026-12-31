@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: okra
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: okra
+  verdict: same_food
+  reason: Raw okra, counted raw
+  reader: ai

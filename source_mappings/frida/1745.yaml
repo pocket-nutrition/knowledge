@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: butternut_squash
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: butternut_squash
+  verdict: same_food
+  reason: Raw butternut squash; values consistent.
+  reader: ai

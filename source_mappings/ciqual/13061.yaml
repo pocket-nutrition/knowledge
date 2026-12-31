@@ -7,3 +7,8 @@ meta:
   subgroup: fruits
 source: ciqual
 source_id: '13061'
+review:
+  ingredient: feijoa
+  verdict: same_food
+  reason: Raw feijoa flesh; carbs fit excluding fibre.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Spices and Herbs
 source: usda_sr
 source_id: '172238'
+review:
+  ingredient: caper
+  verdict: same_food
+  reason: Capers in brine; values match raw caper buds.
+  reader: ai

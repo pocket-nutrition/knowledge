@@ -4,3 +4,8 @@ label: Nectarine ou brugnon, jaune, chair et peau, sans noyau, crue
 match_method: name_fr_partial
 source: ciqual
 source_id: '13148'
+review:
+  ingredient: nectarine
+  verdict: variety
+  reason: Yellow-fleshed nectarine cultivar; the name covers it.
+  reader: ai

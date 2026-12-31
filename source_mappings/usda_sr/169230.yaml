@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_sr
 source_id: '169230'
+review:
+  ingredient: garlic
+  verdict: same_food
+  reason: Raw garlic; matches standard USDA reference values.
+  reader: ai

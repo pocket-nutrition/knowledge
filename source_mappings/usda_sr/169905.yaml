@@ -7,3 +7,8 @@ meta:
   category: Poultry Products
 source: usda_sr
 source_id: '169905'
+review:
+  ingredient: dove
+  verdict: same_food
+  reason: Cooked dove; counted cooked, which is correct.
+  reader: ai

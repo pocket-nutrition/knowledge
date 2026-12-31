@@ -8,3 +8,8 @@ canonical_ingredient_id: eggplant
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: eggplant
+  verdict: same_food
+  reason: Grilled without added fat; values fit.
+  reader: ai

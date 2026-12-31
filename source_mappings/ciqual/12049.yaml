@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12049'
+review:
+  ingredient: saint_marcellin
+  verdict: same_food
+  reason: Saint-Marcellin cheese; fat and water fit
+  reader: ai

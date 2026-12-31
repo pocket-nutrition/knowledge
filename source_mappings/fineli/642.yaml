@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: swiss_cheese
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: swiss_cheese
+  verdict: variety
+  reason: Emmental at 27-30% fat level; values fit
+  reader: ai

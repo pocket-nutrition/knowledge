@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '172462'
+review:
+  ingredient: extra_firm_tofu
+  verdict: variety
+  reason: Silken extra firm tofu; brand variant of extra firm.
+  reader: ai

@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: viandes, oeufs, poissons
   subgroup: mollusques et crustacés crus
+review:
+  ingredient: bigorneau
+  verdict: same_food
+  reason: Raw periwinkle; partial values, fat matches.
+  reader: ai

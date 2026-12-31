@@ -4,6 +4,11 @@ label: Fermented milk 3% fat e.g. Kefir
 meta:
   foodex2: A02NV
   name_original: Kefir fett 3% berikad
-canonical_ingredient_id: kefir_milk
+canonical_ingredient_id: kefir
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: kefir
+  verdict: variety
+  reason: Fermented 3% fat milk, kefir as example; fat level variety.
+  reader: ai

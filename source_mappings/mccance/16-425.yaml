@@ -7,3 +7,8 @@ meta:
   group: JK
 source: mccance
 source_id: 16-425
+review:
+  ingredient: langoustine
+  verdict: same_food
+  reason: Boiled langoustine; values fit the boiled state.
+  reader: ai

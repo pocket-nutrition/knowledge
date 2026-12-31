@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: eel
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: eel
+  verdict: same_food
+  reason: River eel, raw; values fit.
+  reader: ai

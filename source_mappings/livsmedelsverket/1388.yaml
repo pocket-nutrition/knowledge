@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: frog_meat
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: frog_meat
+  verdict: same_food
+  reason: Raw frozen frog leg; values fit.
+  reader: ai

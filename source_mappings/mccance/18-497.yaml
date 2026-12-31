@@ -7,3 +7,8 @@ meta:
   food_group: MAE
 source: mccance
 source_id: 18-497
+review:
+  ingredient: lamb_rack
+  verdict: same_food
+  reason: Raw loin chops match côtelettes d'agneau; fat fits.
+  reader: ai

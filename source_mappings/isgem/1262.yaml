@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: barley
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: barley
+  verdict: variety
+  reason: Partly debranned barley; a milling form the name covers.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chicory_coffee
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: chicory_coffee
+  verdict: same_food
+  reason: Chicory infusion is the drink itself; values fit.
+  reader: ai

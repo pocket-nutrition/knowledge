@@ -5,3 +5,8 @@ label: Tomate ronde, crue
 cooking_method: raw
 match_method: name_fr_partial
 confidence: 0.7
+review:
+  ingredient: tomato
+  verdict: same_food
+  reason: Round tomato, raw; standard tomato type.
+  reader: ai

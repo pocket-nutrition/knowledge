@@ -8,3 +8,8 @@ canonical_ingredient_id: trout
 confidence: 0.92
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: trout
+  verdict: same_food
+  reason: Deep-frozen pan-cooked trout without fat, counted fried.
+  reader: ai

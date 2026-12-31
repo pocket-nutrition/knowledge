@@ -7,3 +7,8 @@ meta:
   group: JA
 source: mccance
 source_id: 16-079
+review:
+  ingredient: hoki
+  verdict: same_food
+  reason: Grilled hoki fillet, counted as grilled; values consistent.
+  reader: ai

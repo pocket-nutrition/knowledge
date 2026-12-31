@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: blood_sausage
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: blood_sausage
+  verdict: same_food
+  reason: Raw black pudding (bloedworst); values plausible.
+  reader: ai

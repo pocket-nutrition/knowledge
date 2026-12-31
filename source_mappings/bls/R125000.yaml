@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: balsamic_vinegar
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: balsamic_vinegar
+  verdict: same_food
+  reason: Balsamic vinegar; 95 kcal and 20 g carbs fit.
+  reader: ai

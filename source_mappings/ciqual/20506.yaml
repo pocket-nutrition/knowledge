@@ -7,3 +7,8 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: split_pea
+  verdict: same_food
+  reason: Boiled split peas; cooked state of the same food.
+  reader: ai

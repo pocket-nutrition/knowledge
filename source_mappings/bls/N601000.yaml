@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rooibos_tea
 confidence: 0.95
 match_method: auto_precise
+review:
+  ingredient: rooibos_tea
+  verdict: same_food
+  reason: Rooibos infusion; zero energy, water 100 g fits
+  reader: ai

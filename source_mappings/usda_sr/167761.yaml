@@ -6,3 +6,8 @@ meta:
   category: Fruits and Fruit Juices
 source: usda_sr
 source_id: '167761'
+review:
+  ingredient: corossol
+  verdict: same_food
+  reason: Raw soursop; values fit.
+  reader: ai

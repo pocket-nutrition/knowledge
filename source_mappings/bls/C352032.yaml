@@ -8,3 +8,8 @@ canonical_ingredient_id: rice_white
 confidence: 0.95
 match_method: auto_precise
 cooking_method: boiled
+review:
+  ingredient: rice_white
+  verdict: same_food
+  reason: Boiled white rice; values fit boiled rice.
+  reader: ai

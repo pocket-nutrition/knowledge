@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: palm_kernel_oil
 confidence: 0.8
 match_method: name_en_exact
+review:
+  ingredient: palm_kernel_oil
+  verdict: same_food
+  reason: Palm kernel oil; pure fat values fit.
+  reader: ai

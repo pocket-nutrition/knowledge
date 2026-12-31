@@ -6,3 +6,8 @@ meta:
   category: Baked Products
 source: usda_sr
 source_id: '172791'
+review:
+  ingredient: phyllo_dough
+  verdict: same_food
+  reason: Phyllo dough, uncooked; values fit.
+  reader: ai

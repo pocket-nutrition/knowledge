@@ -5,3 +5,8 @@ label: Orange, chair sans peau, sans pépins, crue
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: orange
+  verdict: same_food
+  reason: Raw orange flesh, peeled, seedless.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_foundation
 source_id: '2512373'
+review:
+  ingredient: sorghum_flour
+  verdict: same_food
+  reason: Sorghum flour counted as raw; values fit flour.
+  reader: ai

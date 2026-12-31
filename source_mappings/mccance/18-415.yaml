@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: 33 samples
   food_group: MG
+review:
+  ingredient: beef_liver
+  verdict: same_food
+  reason: Raw ox liver; matches the raw state.
+  reader: ai

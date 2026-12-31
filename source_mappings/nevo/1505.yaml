@@ -7,3 +7,9 @@ meta:
 canonical_ingredient_id: potato_chip
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: potato_chip
+  verdict: variety
+  reason: Light unflavoured crisps as sold; lower fat level.
+  reader: ai
+  rechecked_by: ai

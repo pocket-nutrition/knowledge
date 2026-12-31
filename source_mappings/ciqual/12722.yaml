@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12722'
+review:
+  ingredient: cantal_cheese
+  verdict: variety
+  reason: Cantal entre-deux; an age variety of Cantal.
+  reader: ai

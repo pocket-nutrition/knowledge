@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: royal_jelly
 confidence: 0.8
 match_method: manual
+review:
+  ingredient: royal_jelly
+  verdict: same_food
+  reason: Royal jelly supplement; values fit within table differences.
+  reader: ai

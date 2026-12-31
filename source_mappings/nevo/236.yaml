@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: whole_wheat_bread
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: whole_wheat_bread
+  verdict: variety
+  reason: Brown wheat bread; wholemeal status not stated
+  reader: ai

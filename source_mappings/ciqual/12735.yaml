@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12735'
+review:
+  ingredient: mimolette_cheese
+  verdict: variety
+  reason: Young mimolette (under 6 months ripening); age variety.
+  reader: ai

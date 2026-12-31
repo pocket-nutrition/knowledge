@@ -6,3 +6,8 @@ meta:
   group: viandes, oeufs, poissons
 source: ciqual
 source_id: '8293'
+review:
+  ingredient: tarama
+  verdict: variety
+  reason: Cod-roe tarama; a flavour version the name covers.
+  reader: ai

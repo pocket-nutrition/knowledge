@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '171427'
+review:
+  ingredient: hazelnut_oil
+  verdict: same_food
+  reason: Hazelnut oil; values fit pure oil.
+  reader: ai

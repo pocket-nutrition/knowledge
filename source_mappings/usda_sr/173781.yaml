@@ -6,3 +6,8 @@ meta:
   category: Legumes and Legume Products
 source: usda_sr
 source_id: '173781'
+review:
+  ingredient: soy_yogurt
+  verdict: variety
+  reason: SILK blueberry flavour of soy yogurt
+  reader: ai

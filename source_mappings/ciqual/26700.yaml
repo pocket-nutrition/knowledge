@@ -7,3 +7,10 @@ match_method: auto_before_comma
 confidence: 0.8
 meta:
   group: viandes, oeufs, poissons
+review:
+  ingredient: anchovy_raw
+  verdict: added_fat
+  reason: Average of marinated fillets; fat and low water indicate added marinade.
+  reader: ai
+  rechecked_by: ai
+ignored: Average of marinated fillets; fat and low water indicate added marinade.

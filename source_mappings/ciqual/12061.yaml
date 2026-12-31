@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '12061'
+review:
+  ingredient: feta_cheese
+  verdict: same_food
+  reason: Sheep-milk feta-type cheese, fits feta
+  reader: ai

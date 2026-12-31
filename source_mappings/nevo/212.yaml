@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: pearl_barley
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: pearl_barley
+  verdict: same_food
+  reason: Gort parel rauw, raw pearl barley; values fit
+  reader: ai

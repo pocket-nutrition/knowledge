@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: rabbit
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: rabbit
+  verdict: variety
+  reason: Raw wild rabbit; same species, values plausible.
+  reader: ai

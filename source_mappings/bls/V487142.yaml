@@ -8,3 +8,9 @@ canonical_ingredient_id: turkey_wing
 confidence: 0.85
 match_method: ai_review
 cooking_method: boiled
+review:
+  ingredient: turkey_wing
+  verdict: same_food
+  reason: Turkey wings braised without fat; moist cooking, closest to boiled
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: ice_cream
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: ice_cream
+  verdict: variety
+  reason: Lactose-free cream-based ice cream; values fit.
+  reader: ai

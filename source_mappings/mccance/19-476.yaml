@@ -6,3 +6,9 @@ match_method: auto_token
 confidence: 0.65
 meta:
   group: MR
+review:
+  ingredient: bolognese_sauce
+  verdict: same_food
+  reason: Homemade bolognese with meat; the ingredient is this ready sauce.
+  reader: ai
+  rechecked_by: ai

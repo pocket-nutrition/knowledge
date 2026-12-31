@@ -2,8 +2,13 @@ source: usda_foundation
 source_id: '2710820'
 canonical_ingredient_id: bulgur
 label: Bulgur, dry, raw
-cooking_method: dry
+cooking_method: raw
 match_method: auto_before_comma
 confidence: 0.8
 meta:
   category: Cereal Grains and Pasta
+review:
+  ingredient: bulgur
+  verdict: same_food
+  reason: Dry raw bulgur; values fit.
+  reader: ai

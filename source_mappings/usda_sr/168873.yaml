@@ -7,3 +7,9 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '168873'
+review:
+  ingredient: oat_bran
+  verdict: same_food
+  reason: Oat bran cooked in water; cooking is only a state.
+  reader: ai
+  rechecked_by: ai

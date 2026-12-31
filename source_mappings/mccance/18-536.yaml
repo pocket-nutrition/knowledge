@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Calculated from 83% lean and 17% fat
   food_group: MAG
+review:
+  ingredient: pork_loin_chops
+  verdict: variety
+  reason: Lean and fat blend; a fat-level variant of loin chop.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Vegetables and Vegetable Products
 source: usda_foundation
 source_id: '2258591'
+review:
+  ingredient: bell_pepper
+  verdict: variety
+  reason: Raw orange bell pepper; colour variety of bell pepper.
+  reader: ai

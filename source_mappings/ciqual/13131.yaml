@@ -6,3 +6,10 @@ meta:
   group: aides culinaires et ingrédients divers
 source: ciqual
 source_id: '13131'
+review:
+  ingredient: black_olive
+  verdict: added_fat
+  reason: Olives in oil, partly dried; fat nearly double the others.
+  reader: ai
+  rechecked_by: ai
+ignored: Olives in oil, partly dried; fat nearly double the others.

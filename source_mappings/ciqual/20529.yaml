@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   group: fruits, légumes, légumineuses et oléagineux
   subgroup: légumineuses
+review:
+  ingredient: lima_bean
+  verdict: same_food
+  reason: Raw fresh lima beans; energy fits fresh, not dried.
+  reader: ai

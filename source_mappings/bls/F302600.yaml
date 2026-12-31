@@ -8,3 +8,8 @@ canonical_ingredient_id: raspberry_juice
 confidence: 0.95
 match_method: auto_precise
 cooking_method: raw
+review:
+  ingredient: raspberry_juice
+  verdict: same_food
+  reason: Raspberry juice; values fit
+  reader: ai

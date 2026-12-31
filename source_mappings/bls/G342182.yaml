@@ -8,3 +8,8 @@ canonical_ingredient_id: white_cabbage
 confidence: 0.95
 match_method: auto_precise
 cooking_method: fried
+review:
+  ingredient: white_cabbage
+  verdict: same_food
+  reason: Pan-fried without fat, counted as fried
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_foundation
 source_id: '1750349'
+review:
+  ingredient: sunflower_oil
+  verdict: same_food
+  reason: Oil, sunflower; no nutrient values to compare.
+  reader: ai

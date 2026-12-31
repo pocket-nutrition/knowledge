@@ -7,3 +7,9 @@ meta:
   category: Poultry Products
 source: usda_sr
 source_id: '171506'
+review:
+  ingredient: ground_turkey
+  verdict: same_food
+  reason: Cooked ground turkey, counted as cooked; values fit
+  reader: ai
+  rechecked_by: ai

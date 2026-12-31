@@ -7,3 +7,8 @@ match_method: auto_token
 confidence: 0.65
 meta:
   category: Finfish and Shellfish Products
+review:
+  ingredient: king_crab
+  verdict: same_food
+  reason: Steamed Alaska king crab; cooked state, values fit.
+  reader: ai

@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: cherry_tomato
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: cherry_tomato
+  verdict: same_food
+  reason: Raw red cherry tomato, matches the ingredient.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19037'
+review:
+  ingredient: semi_skimmed_milk
+  verdict: variety
+  reason: UHT vitamin D fortified semi-skimmed milk variant.
+  reader: ai

@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '171016'
+review:
+  ingredient: salad_oil
+  verdict: variety
+  reason: Sesame salad/cooking oil, a specific salad oil type.
+  reader: ai

@@ -5,3 +5,9 @@ label: Melon, chair sans peau, sans pépins, cru, prélevé à la Martinique
 cooking_method: raw
 match_method: name_fr_before_comma
 confidence: 0.8
+review:
+  ingredient: cantaloupe
+  verdict: same_food
+  reason: Raw melon flesh; ingredient is also named melon, values fit.
+  reader: ai
+  rechecked_by: ai

@@ -7,3 +7,9 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '169746'
+review:
+  ingredient: spelt
+  verdict: same_food
+  reason: Plain cooked spelt, method not named; values fit
+  reader: ai
+  rechecked_by: ai

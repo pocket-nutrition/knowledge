@@ -7,3 +7,9 @@ match_method: auto_ai
 confidence: 0.9
 meta:
   category: Fruits and Fruit Juices
+review:
+  ingredient: dried_fig
+  verdict: same_food
+  reason: Dried figs stewed, no sugar indicated; correctly counted as boiled
+  reader: ai
+  rechecked_by: ai

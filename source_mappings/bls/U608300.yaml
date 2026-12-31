@@ -7,4 +7,10 @@ meta:
 canonical_ingredient_id: pork_rind
 confidence: 0.95
 match_method: auto_precise
-cooking_method: raw
+cooking_method: boiled
+review:
+  ingredient: pork_rind
+  verdict: prepared_form
+  reason: Boiled moist rind; ingredient mainly means the dry fried snack.
+  reader: ai
+  rechecked_by: ai

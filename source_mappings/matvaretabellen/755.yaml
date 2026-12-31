@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: napa_cabbage
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: napa_cabbage
+  verdict: same_food
+  reason: Raw Norwegian Chinese cabbage; values consistent.
+  reader: ai

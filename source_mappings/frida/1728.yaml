@@ -7,3 +7,8 @@ meta:
 canonical_ingredient_id: chia_seeds
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chia_seeds
+  verdict: same_food
+  reason: Chia seeds; carbs listed as 0, likely a missing value.
+  reader: ai

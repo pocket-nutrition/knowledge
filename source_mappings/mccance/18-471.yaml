@@ -8,3 +8,8 @@ confidence: 0.9
 meta:
   description: Calculated from 88% lean and 11% fat
   food_group: MAC
+review:
+  ingredient: rump_steak
+  verdict: variety
+  reason: Raw rump steak with fat; fat-level variety.
+  reader: ai

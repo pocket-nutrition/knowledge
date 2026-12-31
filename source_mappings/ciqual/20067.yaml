@@ -6,3 +6,9 @@ meta:
   group: fruits, légumes, légumineuses et oléagineux
 source: ciqual
 source_id: '20067'
+review:
+  ingredient: canned_artichoke
+  verdict: same_food
+  reason: Canned drained artichoke, as sold; exactly the ingredient.
+  reader: ai
+  rechecked_by: ai

@@ -2,8 +2,12 @@ id: ranch_dressing
 names:
   en:
     name: ranch dressing
+    aliases:
+    - buttermilk ranch dressing
   fr:
     name: sauce ranch
+    aliases:
+    - sauce ranch au babeurre
 serving_mode: measure
 food_group: sauce
 states:
@@ -20,4 +24,3 @@ serving_unit_types:
 - teaspoon
 - tablespoon
 display_unit: ml
-extends: buttermilk_ranch_dressing

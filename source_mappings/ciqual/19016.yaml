@@ -6,3 +6,8 @@ meta:
   group: produits laitiers
 source: ciqual
 source_id: '19016'
+review:
+  ingredient: milk
+  verdict: same_food
+  reason: Average whole milk, raw; same food.
+  reader: ai

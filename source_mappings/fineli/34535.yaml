@@ -7,3 +7,10 @@ meta:
 canonical_ingredient_id: chanterelle
 confidence: 0.8
 match_method: foodex2
+review:
+  ingredient: chanterelle
+  verdict: same_food
+  reason: Label says boiled in water; values fit chanterelle without fat.
+  reader: ai
+  rechecked_by: ai
+cooking_method: boiled

@@ -7,3 +7,8 @@ meta:
   subgroup: viandes crues
 source: ciqual
 source_id: '40120'
+review:
+  ingredient: goose_liver
+  verdict: same_food
+  reason: Raw goose liver; values fit.
+  reader: ai

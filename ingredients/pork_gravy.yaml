@@ -18,3 +18,4 @@ serving_unit_types:
 - tablespoon
 - cup
 display_unit: ml
+unavailable: 'No food table describes it: the rows once linked to it described other foods.'

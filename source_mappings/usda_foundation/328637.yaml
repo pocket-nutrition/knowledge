@@ -6,3 +6,8 @@ meta:
   category: Dairy and Egg Products
 source: usda_foundation
 source_id: '328637'
+review:
+  ingredient: cheddar_cheese
+  verdict: same_food
+  reason: USDA cheddar cheese; values fit cheddar
+  reader: ai

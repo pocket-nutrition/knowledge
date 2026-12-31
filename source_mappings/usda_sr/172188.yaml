@@ -6,3 +6,10 @@ meta:
   category: Dairy and Egg Products
 source: usda_sr
 source_id: '172188'
+review:
+  ingredient: egg_powder
+  verdict: same_food
+  reason: Dried whole egg is egg powder; values match Ciqual.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

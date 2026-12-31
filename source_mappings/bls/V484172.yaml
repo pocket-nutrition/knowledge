@@ -8,3 +8,8 @@ canonical_ingredient_id: turkey_meat
 confidence: 0.95
 match_method: auto_precise
 cooking_method: grilled
+review:
+  ingredient: turkey_meat
+  verdict: variety
+  reason: With skin, grilled; higher fat level of turkey meat
+  reader: ai

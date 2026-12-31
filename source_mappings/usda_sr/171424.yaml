@@ -6,3 +6,8 @@ meta:
   category: Fats and Oils
 source: usda_sr
 source_id: '171424'
+review:
+  ingredient: tomato_seed_oil
+  verdict: same_food
+  reason: Tomato seed oil, pure fat, values fit.
+  reader: ai

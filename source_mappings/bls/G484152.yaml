@@ -8,3 +8,8 @@ canonical_ingredient_id: pearl_onion
 confidence: 0.95
 match_method: auto_precise
 cooking_method: steamed
+review:
+  ingredient: pearl_onion
+  verdict: same_food
+  reason: Stewed (steamed) pearl onion; values fit.
+  reader: ai

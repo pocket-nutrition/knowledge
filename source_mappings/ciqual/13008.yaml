@@ -7,3 +7,8 @@ meta:
   subgroup: fruits
 source: ciqual
 source_id: '13008'
+review:
+  ingredient: cherry
+  verdict: same_food
+  reason: Sweet cherry flesh and skin, pitted, raw
+  reader: ai

@@ -4,3 +4,8 @@ label: Carp, raw
 match_method: auto_precise
 source: mccance
 source_id: 16-172
+review:
+  ingredient: carp
+  verdict: same_food
+  reason: Raw carp; values fit.
+  reader: ai

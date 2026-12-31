@@ -6,3 +6,8 @@ meta:
   group: produits sucrés
 source: ciqual
 source_id: '31044'
+review:
+  ingredient: vanilla_sugar
+  verdict: same_food
+  reason: Vanilla sugar; values fit.
+  reader: ai

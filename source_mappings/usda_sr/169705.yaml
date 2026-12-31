@@ -6,3 +6,10 @@ meta:
   category: Cereal Grains and Pasta
 source: usda_sr
 source_id: '169705'
+review:
+  ingredient: oat
+  verdict: same_food
+  reason: Plain dry oats; carbohydrate includes fibre, values match Ciqual.
+  reader: ai
+  rechecked_by: ai
+cooking_method: dry

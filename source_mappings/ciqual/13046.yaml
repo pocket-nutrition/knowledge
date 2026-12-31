@@ -7,3 +7,8 @@ match_method: auto_exact
 confidence: 0.95
 meta:
   group: fruits, légumes, légumineuses et oléagineux
+review:
+  ingredient: dried_raisin
+  verdict: same_food
+  reason: Dried grape raisins; values fit.
+  reader: ai
