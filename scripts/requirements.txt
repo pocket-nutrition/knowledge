@@ -1,5 +1,5 @@
 jsonschema==4.26.0
-PyYAML==6.0.4
-SQLAlchemy==2.0.31
-psycopg2-binary==2.9.9
+PyYAML==6.0.5
+SQLAlchemy==2.1.10
+psycopg2-binary==2.9.13
 openpyxl==3.1.5
